@@ -792,7 +792,7 @@ window.LESSON = {
  "matchWords": true,
  "mc": {
   "mode": "boss",
-  "title": "Boss quiz",
+  "title":"<img src=x onerror=alert(1)>" ,"_t": "Boss quiz",
   "intro": "Think back over the first voyage.",
   "items": [
    {
