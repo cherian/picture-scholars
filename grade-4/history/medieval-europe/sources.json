@@ -1,0 +1,18 @@
+{
+  "teacherGuide": {
+    "state": "found",
+    "source": "bundled in curriculum zip",
+    "member": "Medieval Europe/G4_U3_MedievalEurope_TG.pdf",
+    "bytes": 11808229,
+    "validation": {
+      "zipMemberExists": true,
+      "pdfMagic": "%PDF",
+      "page1": "Battle of Hastings\nSaint Benedict of Nursia\nMedieval\nEurope\nTeacher Guide\nJoan of Arc\nCharlemagne\nHistory and Geography"
+    }
+  },
+  "reader": {
+    "source": "bundled in curriculum zip",
+    "member": "Medieval Europe/G4_U3_MedievalEurope_SR.pdf"
+  },
+  "checked": "2026-10-31"
+}

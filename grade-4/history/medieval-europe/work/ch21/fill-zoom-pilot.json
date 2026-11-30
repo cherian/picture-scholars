@@ -1,0 +1,88 @@
+{
+  "bank": [
+    {
+      "word": "Asia",
+      "scroll": 60,
+      "client": 60
+    },
+    {
+      "word": "land",
+      "scroll": 61,
+      "client": 61
+    },
+    {
+      "word": "more",
+      "scroll": 67,
+      "client": 67
+    },
+    {
+      "word": "trade",
+      "scroll": 68,
+      "client": 68
+    },
+    {
+      "word": "towns",
+      "scroll": 74,
+      "client": 74
+    },
+    {
+      "word": "labor",
+      "scroll": 67,
+      "client": 67
+    },
+    {
+      "word": "ships",
+      "scroll": 69,
+      "client": 69
+    },
+    {
+      "word": "market",
+      "scroll": 81,
+      "client": 81
+    }
+  ],
+  "blanks": [
+    {
+      "word": "market",
+      "scroll": 79,
+      "client": 79
+    },
+    {
+      "word": "market",
+      "scroll": 79,
+      "client": 79
+    },
+    {
+      "word": "market",
+      "scroll": 79,
+      "client": 79
+    },
+    {
+      "word": "market",
+      "scroll": 79,
+      "client": 79
+    },
+    {
+      "word": "market",
+      "scroll": 79,
+      "client": 79
+    },
+    {
+      "word": "market",
+      "scroll": 79,
+      "client": 79
+    },
+    {
+      "word": "market",
+      "scroll": 79,
+      "client": 79
+    },
+    {
+      "word": "market",
+      "scroll": 79,
+      "client": 79
+    }
+  ],
+  "width": 390,
+  "scroll": 390
+}

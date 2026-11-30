@@ -1,0 +1,38 @@
+{
+  "source": "Bundled CKHG Medieval Europe Teacher Guide: Unit Assessment Q17/Q18, printed p. 193/PDF 199, official keys d/b at printed p. 214/PDF 220. Q28 jury definition g at printed p. 195/PDF 201, key g at p. 214. Visually verified and appended to tg.txt. Chapter14 Timeline Image Card in report.txt supplies 1154. No activity page exists for this chapter.",
+  "answers": {
+    "mc-unit-q17": 3,
+    "mc-unit-q18": 1
+  },
+  "vocab": [
+    "successor",
+    "government",
+    "court",
+    "trial",
+    "administrator",
+    "jury",
+    "dynasty"
+  ],
+  "bqPoints": 4,
+  "timelineYears": [
+    "1154"
+  ],
+  "officialTimelineCards": [
+    {
+      "year": "1154",
+      "text": "In 1154, Henry II became the king of England. During his reign, he challenged opposing lords and raised taxes.",
+      "displayed": false,
+      "reason": "The Reader says Henry introduced the shield tax; raised taxes could imply an increase. The displayed timeline keeps the verified date and uses the Reader’s specific description instead."
+    }
+  ],
+  "officialMatching": [
+    {
+      "id": "unit-q28",
+      "term": "jury",
+      "officialAnswer": "g",
+      "definition": "a group of people who listen to information during a trial to decide whether a person is guilty or innocent",
+      "scored": false,
+      "reason": "The original whole-unit matching exercise is preserved as a source record; the chapter word-matching game uses the Reader vocabulary definition."
+    }
+  ]
+}

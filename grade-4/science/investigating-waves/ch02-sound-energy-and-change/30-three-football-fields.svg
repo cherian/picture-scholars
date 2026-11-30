@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<rect x="140" y="560" width="420" height="230" fill="#3f9a5b" stroke="#fff" stroke-width="8"/>
+<line x1="210" y1="566" x2="210" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="280" y1="566" x2="280" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="350" y1="566" x2="350" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="420" y1="566" x2="420" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="490" y1="566" x2="490" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<rect x="590" y="560" width="420" height="230" fill="#3f9a5b" stroke="#fff" stroke-width="8"/>
+<line x1="660" y1="566" x2="660" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="730" y1="566" x2="730" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="800" y1="566" x2="800" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="870" y1="566" x2="870" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="940" y1="566" x2="940" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<rect x="1040" y="560" width="420" height="230" fill="#3f9a5b" stroke="#fff" stroke-width="8"/>
+<line x1="1110" y1="566" x2="1110" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="1180" y1="566" x2="1180" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="1250" y1="566" x2="1250" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="1320" y1="566" x2="1320" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line x1="1390" y1="566" x2="1390" y2="784" stroke="#fff" stroke-width="4" opacity=".7"/>
+<line class="dim" x1="140" y1="500" x2="1474" y2="500"/><path class="dimh" d="M1500,500L1474,515.6L1474,484.4z"/>
+<text x="820" y="470" class="t tr mid" style="font-size:50px">over three football fields in one second</text>
+<text x="800" y="330" class="t tm mid" style="font-size:50px">about 1,124 feet (343 meters) per second</text>
+<text x="800" y="860" class="t tm mid" style="font-size:40px">when the conditions are right</text>
+</svg>

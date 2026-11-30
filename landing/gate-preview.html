@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Coffee note preview · Picture Scholars</title>
+<link rel="stylesheet" href="landing.css">
+<link rel="stylesheet" href="gate.css">
+<style>html,body{height:100%}body{overflow:hidden}iframe{display:block;width:100%;height:100%;border:0}</style>
+</head>
+<body>
+<iframe src="../grade-4/reading/robin-hood/ch02-met-little-john/index.html" title="Robin Hood, Chapter 2"></iframe>
+<script>
+// Keep this review link immediate even when other preview parameters are present.
+const preview = new URL(location.href);
+preview.searchParams.set('gate', '');
+history.replaceState(null, '', preview);
+</script>
+<script src="gate.js"></script>
+</body>
+</html>

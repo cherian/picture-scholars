@@ -1,0 +1,439 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did the captain offer Crusoe in London?
+   * Go with him at no expense
+     Work on a farm
+     Return to York
+     Buy his own vessel
+   evidence: He told me I could go with him at no expense and be his companion.
+   explanation shown to the child: Go with him at no expense (p. 11).
+[mc-2] What did Crusoe learn from the captain?
+   * The rules of navigation
+     How to make baskets
+     The practice of law
+     Ways to grow tobacco
+   evidence: Under him I also got to know the rules of navigation and to understand some things needful to sailors.
+   explanation shown to the child: The rules of navigation (p. 12).
+[mc-3] What did Crusoe bring home?
+   * Six ounces of gold dust
+     A chest of silver coins
+     Four bags of corn
+     An elephant tusk
+   evidence: This voyage made me both a sailor and a merchant, for I brought home six ounces of gold dust, which filled me with the thoughts that led to my ruin.
+   explanation shown to the child: Six ounces of gold dust (p. 12).
+[mc-4] What happened to Crusoe in Sallee?
+   * He was made the pirate captain’s slave
+     He bought a trading ship
+     He became a governor
+     He returned to his parents
+   evidence: I was kept by the pirate captain and made his slave. I was overwhelmed by this change from merchant to miserable slave.
+   explanation shown to the child: He was made the pirate captain’s slave (p. 13).
+[mc-5] What work did he do on shore?
+   * Look after the garden and do chores around the house
+     Build a town wall
+     Teach children
+     Make bread for travelers
+   evidence: But he left me on shore to look after his garden and do chores around his house.
+   explanation shown to the child: Look after the garden and do chores around the house (p. 13).
+[mc-6] What did the carpenter build in the longboat?
+   * A little cabin in the middle
+     A second mast at the stern
+     A tall wooden tower
+     A bridge across the deck
+   evidence: He ordered his ship’s carpenter, who was also an English slave, to build a little cabin in the middle of the long boat he had taken from our ship. It lay very low and snug and had room for him and a slave or two, with some small lockers to keep bread and liquors in.
+   explanation shown to the child: A little cabin in the middle (p. 14).
+[mc-7] How much farther out did Crusoe take the boat?
+   * A league farther
+     Two inches farther
+     Ten yards farther
+     Half a mile farther
+   evidence: The Moor, thinking no harm, agreed, and I ran the boat out to sea a league farther.
+   explanation shown to the child: A league farther (p. 15).
+[mc-8] What did Xury promise?
+   * To be faithful and go all over the world with him
+     To return to Sallee that night
+     To hide on the coast
+     To sail alone to London
+   evidence: He swore to be faithful to me and go all over the world with me.
+   explanation shown to the child: To be faithful and go all over the world with him (p. 16).
+[mc-9] Which direction did Crusoe steer at dusk?
+   * Directly south
+     Directly north
+     Directly east
+     Directly west
+   evidence: But as it grew dusk, I changed course and steered directly south, bending a little back toward shore.
+   explanation shown to the child: Directly south (p. 16).
+[mc-10] How did Crusoe ask the people for food?
+   * With signs
+     By writing a letter
+     Through a translator
+     By ringing a bell
+   evidence: I kept at a distance but talked to them with signs as well as I could. I particularly made signs for something to eat.
+   explanation shown to the child: With signs (p. 18).
+[mc-11] What food did the people first bring?
+   * Corn and dried meat
+     Grapes and limes
+     Rice and fish
+     Bread and cheese
+   evidence: In a half an hour, they brought some corn and dried meat to the shore and laid it down. They went and stood a great way off until we had fetched it on board our boat, and then they came close again.
+   explanation shown to the child: Corn and dried meat (p. 18).
+[mc-12] What did the people give him after the leopard?
+   * The skin and more food and water
+     A new sail and mast
+     A bag of silver
+     Three new muskets
+   evidence: The other creature ran directly to the mountains. I made signs to them that they might have the flesh, but made signs also that I wished for the skin, which they gave to me and brought me more food and water as well.
+   explanation shown to the child: The skin and more food and water (p. 19).
+[mc-13] Who called out about a ship?
+   * Xury
+     His father
+     His old captain friend
+     The adult Moor
+   evidence: All of a sudden, Xury called out, “Master, a ship with a sail!”
+   explanation shown to the child: Xury (p. 19).
+[mc-14] What payment did the Portuguese captain take for saving Crusoe?
+   * Nothing
+     A musket and all the food
+     Half the gold dust
+     A new boat and sail
+   evidence: But he generously told me he would take nothing.
+   explanation shown to the child: Nothing (p. 20).
+[mc-15] What did the captain promise about Xury?
+   * To set him free in ten years if he turned Christian
+     To send him home immediately
+     To make him captain next month
+     To return him to Sallee
+   evidence: The captain said he would give the boy a written contract to set him free in ten years, if he turned Christian. Upon Xury saying he was willing to go to him, I let the captain have him.
+   explanation shown to the child: To set him free in ten years if he turned Christian (p. 20).
+
+== FACT OR FIB ==
+[tf-1] The first captain charged Crusoe for the voyage.  -> False   evidence: He told me I could go with him at no expense and be his companion.
+[tf-2] Crusoe learned navigation.  -> True   evidence: Under him I also got to know the rules of navigation and to understand some things needful to sailors.
+[tf-3] Crusoe was made a slave at Sallee.  -> True   evidence: I was kept by the pirate captain and made his slave. I was overwhelmed by this change from merchant to miserable slave.
+[tf-4] In the fog, the boat went toward land all night.  -> False   evidence: One time, a fog rose so thick we lost sight of shore. We rowed all night and when morning came we found we had pulled off to sea, instead of toward land.
+[tf-5] Xury promised to go all over the world with Crusoe.  -> True   evidence: He swore to be faithful to me and go all over the world with me.
+[tf-6] Crusoe steered north at dusk.  -> False   evidence: But as it grew dusk, I changed course and steered directly south, bending a little back toward shore.
+[tf-7] The people gave them corn and dried meat.  -> True   evidence: In a half an hour, they brought some corn and dried meat to the shore and laid it down. They went and stood a great way off until we had fetched it on board our boat, and then they came close again.
+[tf-8] The captain promised to free Xury immediately.  -> False   evidence: The captain said he would give the boy a written contract to set him free in ten years, if he turned Christian. Upon Xury saying he was willing to go to him, I let the captain have him.
+
+== ORDER ==
+  He learns navigation on the successful voyage.
+     evidence: Under him I also got to know the rules of navigation and to understand some things needful to sailors.
+  He sails again and is captured.
+     evidence: I resolved to make the same voyage again and embarked in the same vessel with his mate, who now had command of the ship.
+  He escapes in the longboat.
+     evidence: I prepared, not for fishing, but for a voyage, though I knew not which way I should steer.
+  People on shore give him food.
+     evidence: In a half an hour, they brought some corn and dried meat to the shore and laid it down. They went and stood a great way off until we had fetched it on board our boat, and then they came close again.
+  A Portuguese ship takes him in.
+     evidence: At last, a Scot who was on board called to me and I told him that I was an Englishman escaped out of slavery from the Moors. Then they very kindly took me in.
+  He lets the captain have Xury.
+     evidence: The captain said he would give the boy a written contract to set him free in ten years, if he turned Christian. Upon Xury saying he was willing to go to him, I let the captain have him.
+
+== CAUSE -> EFFECT ==
+  Fog was so thick.  =>  They lost sight of shore.
+     evidence: One time, a fog rose so thick we lost sight of shore.
+  He wanted the Moors to think he went to Gibraltar.  =>  He steered out to sea.
+     evidence: I steered out to sea, so that the Moors might think I had gone to Gibraltar, as anyone in their wits might be supposed to do.
+  He feared falling into the hands of the Moors.  =>  He sailed for five days without stopping.
+     evidence: I had such a dreadful fear of falling into the hands of the Moors that I would not stop, or go ashore, or anchor, until I had sailed for five days.
+
+== BOOK QUOTES ("real words") ==
+[quote-xury] "Master, a ship with a sail!" said by Xury (p. 19)
+   attribution sentence: All of a sudden, Xury called out, “Master, a ship with a sail!”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book-voyage: words = ['cabin', 'corn', 'embarked', 'integrity', 'slave', 'south']
+bank book-discovery: words = ['embarked', 'leopard', 'navigation']
+bank book-freedom: words = ['escape', 'steered']
+bank today: words = ['cabin', 'embarked', 'integrity', 'south']
+[fill-l1e3-9] (book, TG List 1, Exercise 3, item 9, p. 12) Of all my adventures, this is the only voyage that I may say was successful, which I owe to the ___ of my friend.
+   -> ['integrity']
+[fill-l1e3-10] (book, TG List 1, Exercise 3, item 10, p. 12) I resolved to make the same voyage again and ___ in the same vessel with his mate, who now had command of the ship.
+   -> ['embarked']
+[fill-b-slave] (book, p. 13) I was kept by the pirate captain and made his ___.
+   -> ['slave']
+[fill-b-cabin] (book, p. 14) He ordered his ship’s carpenter, who was also an English slave, to build a little ___ in the middle of the long boat he had taken from our ship.
+   -> ['cabin']
+[fill-b-south] (book, p. 16) But as it grew dusk, I changed course and steered directly ___, bending a little back toward shore.
+   -> ['south']
+[fill-b-navigation] (book, p. 12) Under him I also got to know the rules of ___ and to understand some things needful to sailors.
+   -> ['navigation']
+[fill-b-leopard] (book, p. 19) It was a ___, spotted and fine looking.
+   -> ['leopard']
+[fill-b-escape] (book, p. 13) I thought about nothing but ___.
+   -> ['escape']
+[fill-l1e2-10] (tg, TG List 1, Exercise 2, item 10, p. 12) Supreme Court justices must be people of absolute ___ because they make final decisions on our nation's laws.
+   -> ['integrity']
+[fill-l1e2-12] (tg, TG List 1, Exercise 2, item 12, p. 12) The night before she ___ on her first trip to Europe, Marie was so excited she couldn't sleep.
+   -> ['embarked']
+
+== ASIDES (our framing, not the book: is it fair, short, attributed to Crusoe, and recorded in tg-edits.md?) ==
+[aside-slavery] after panel 7: What Crusoe thinks, and what we know:  In Crusoe’s time, people on many sides captured others and sold them as slaves. Crusoe hates being a slave, and he dreams only of escape. Today we know that slavery is always wrong: no person should ever own another person. 
+[aside-xury] after panel 34: What Crusoe thinks, and what we know:  This story is told by Crusoe himself, in a book written long ago. Crusoe lets the captain have Xury for sixty pieces of gold, though he was very reluctant to sell him; the captain promises to set Xury free in ten years if he becomes Christian, and the book says Xury was willing to go. Crusoe accepts this deal. Today we know it is wrong to sell a person, and that Xury had the right to be free. 
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (tg) What does the master of the ship going to Guinea teach Crusoe?
+   model: He learned the rules of navigation and other things a sailor needed. Crusoe said the voyage made him both a sailor and a merchant.
+   mention: He learned navigation. (p. 12)
+   mention: He became a sailor and a merchant. (p. 12)
+   TEACHER GUIDE ORIGINAL: 1. What does the master of the ship going to Guinea teach Crusoe? He teaches Crusoe the rules of navigation and other information sailors need. Crusoe says the voyage makes him both a sailor and a merchant, so he must have learned things about trading from this man as well.
+[qa-2] CORE (tg) What happens that makes Crusoe say his father’s earlier prophecy had “come to pass”?
+   model: On his second voyage to Guinea, pirates attacked his ship and made him a slave. In Sallee, he remembered his father’s warning and thought it had come to pass.
+   mention: Pirates took him and he was made a slave. (p. 13)
+   mention: He thought his father’s warning had come true. (p. 13)
+   TEACHER GUIDE ORIGINAL: 2. What happens that makes Crusoe say his father's earlier prophecy has "come to pass"? On the second trip to Guinea the ship is attacked and Crusoe is made the slave of the pirate captain. He is taken to Sallee where he remembers his father having earlier said that if men followed the middle way they would not be "sold as slaves for daily bread."
+[qa-3] (tg) What sorts of work does Crusoe do for his new master at Sallee?
+   model: He looked after the captain’s garden and did chores around his house. When the captain was home, he looked after the ship’s cabin. He also went fishing with him.
+   mention: Garden work and house chores. (p. 13)
+   mention: Care of the ship’s cabin and fishing. (p. 13-14)
+   TEACHER GUIDE ORIGINAL: 3. What sorts of work does Crusoe do for his new master in Sallee? He looks after his garden and does chores around the house while his master is away. When he is at home, Crusoe looks after his ship's cabin. Sometimes he goes with his master on a small boat to catch fish.
+[qa-4] CORE (tg) What combination of lucky events results in Crusoe being able to gain his freedom?
+   model: The captain arranged to take guests fishing and bird hunting, so the boat had more provisions than usual, including muskets. The guests put off going, but Crusoe, the man and the boy were sent to catch fish. Crusoe had the boat at his command without the captain.
+   mention: The boat had extra provisions and muskets. (p. 14)
+   mention: The guests put off going and the captain did not go. (p. 14-15)
+   TEACHER GUIDE ORIGINAL: 4. What combination of lucky events results in Crusoe being able to gain his freedom? The master has arranged to take guests fishing so the boat is full of more provisions than usual. At the last minute they can't go but the master still wants Crusoe and two other slaves to go out to bring fish back for dinner that night. Thus Crusoe is on the ship without his master for the first time in two years.
+[qa-5] (sample) How does Crusoe treat the adult Moor who is on board ship with him? Does this behavior seem fair to you? Explain.
+   model: He tossed the Moor overboard and threatened to shoot him if he came back. Crusoe told him he could swim to shore and believed he reached it. I think threatening him was not fair, even though Crusoe wanted liberty. You may give a different answer, with words from the book.
+   mention: Describe throwing him overboard and the threat. (p. 15-16)
+   mention: Say if this was fair and explain with words from the book. (p. 16)
+   TEACHER GUIDE ORIGINAL: 5. How does Crusoe treat the adult Moor who is on board ship with him? Does this behavior seem fair to you? Explain. He makes sure the boat is fairly far out to sea then pushes the Moor overboard and threatens to shoot him if he tries to come back on board. He tells the Moor that he swims well enough to make it back to shore. Students may question whether Crusoe is being callous in just assuming the Moor makes it back safely, as Defoe is certainly hoping by describing this early example of Crusoe's egocentricity. 35
+[qa-6] CORE (tg) What is smart about Crusoe’s attempt to prevent being followed?
+   model: He first steered out to sea so the Moors would think he was going to Gibraltar. At dusk he turned south, a little toward shore, and kept sailing for five days. This hid his real course and took him farther from the Moors.
+   mention: He made them think he was going to Gibraltar. (p. 16)
+   mention: At dusk he changed course south. (p. 16)
+   TEACHER GUIDE ORIGINAL: 6. What is smart about Crusoe's attempt to prevent being followed? He starts out to sea so the Moors will think he is heading for the most logical place, Gibraltar, but at dusk he turns to head south. He continues in this direction five days, trying to get as far away from the Moors as possible and hoping that he will run across an English ship that will save him.
+[qa-7] (sample) How is Crusoe able to impress the Africans he sees on the shore? What do they give him in return?
+   model: He shot a leopard, and the people were astonished at the noise and fire of his gun. He let them have the meat and asked for the skin. They gave him the skin and more food and water.
+   mention: He shot a leopard; the gun astonished the people. (p. 18-19)
+   mention: They gave him the skin, more food and water. (p. 19)
+   TEACHER GUIDE ORIGINAL: 7. How is Crusoe able to impress the Africans he sees on the shore? What do they give him in return? He kills one of the leopards with his musket and gives the Africans the meat. In return they give Crusoe food and water so he can continue his voyage.
+[qa-8] CORE (tg) How is the Portugese captain very generous and fair in his treatment of Crusoe?
+   model: The captain took him in and refused money for saving him. He said he would wish to be saved on those same terms. He explained that Crusoe would need his goods in Brazil so he would not starve there.
+   mention: He took Crusoe in and refused money. (p. 19-20)
+   mention: He wanted Crusoe to have enough to live in Brazil. (p. 20)
+   TEACHER GUIDE ORIGINAL: 8. How is the Portugese captain very generous and fair in his treatment of Crusoe? He not only takes Crusoe on board but he refuses to take any money from him, saying he is treating him as he himself would want to be treated in the same situation. He also explains that since he will be taking Crusoe to Brazil, Crusoe will need all his money to survive there.
+[qa-9] (sample) Do you think Crusoe is generous and fair in his treatment of Xury? Explain.
+   model: I think he was not fair to Xury. Xury helped him gain his own liberty, yet Crusoe let the captain have him for sixty pieces of gold. Crusoe was very reluctant; the captain promised freedom after ten years if Xury became Christian, and Xury said he was willing to go. These events help explain Crusoe’s decision, but no one should be sold. Explain what you think with the book’s words.
+   mention: Say both Xury’s help and Crusoe’s decision. (p. 20)
+   mention: Explain your answer using the book, including the promise of freedom if he turned Christian. (p. 20)
+   TEACHER GUIDE ORIGINAL: 9. Do you think Crusoe is generous and fair in his treatment of Xury? Explain. Earlier Crusoe had told Xury that if he would be faithful to him, Crusoe would make him "a great man." As soon as the captain offers Crusoe sixty pieces of gold for Xury, however, Crusoe accepts it. He does admit feeling a bit guilty, but justifies the act by saying the captain promised to set Xury free in ten years if he became a Christian. (Students may see the difference in the captain's and Crusoe's generosity or they may reason that when Crusoe asks Xury if he is willing to go he agrees, therefore letting Crusoe off the hook. By discussing Crusoe's attitude about this incident in detail now, they will be better able to contrast it with Crusoe's later behavior with Friday.)
+[qa-10] (sample) Write a short dialog between Crusoe’s master and the Moor upon his return to shore.
+   model: Master: Where is the boat? Moor: Crusoe took it farther out, then tossed me overboard. Master: How did you return? Moor: I swam for shore when he would not let me come near the boat. This is a dialog written for this page, not words printed in the book.
+   mention: Use words about the escape. (p. 15-16)
+   mention: Write what each man said in your dialog for this page. (p. 16)
+   TEACHER GUIDE ORIGINAL: 10. Write a short dialog between Crusoe’s master and the moor upon his return to shore. Answers will vary. 36
+
+== DEEP QUESTIONS ==
+[why] Why did the canceled fishing trip give Crusoe a chance to escape?
+   premise: By and by, my master came aboard alone and told me his guests had put off going, having some other business. (p. 14)
+   premise: At that moment notions of deliverance darted into my thoughts, for I was to have the little ship at my command. (p. 15)
+   starter: The change helped him because...
+   checklist: The provisions were ready. (p. 14)
+   checklist: The captain stayed behind. (p. 14-15)
+   talk: What would you want someone in this situation to understand?
+[compare] Compare the honest first captain with the Portuguese captain. How did each help Crusoe?
+   premise: Under him I also got to know the rules of navigation and to understand some things needful to sailors. (p. 12)
+   premise: But he generously told me he would take nothing. (p. 20)
+   starter: The first captain... The Portuguese captain...
+   checklist: The first captain taught him navigation. (p. 12)
+   checklist: The Portuguese captain saved him and refused payment. (p. 19-20)
+   talk: What would you want someone in this situation to understand?
+[whatif] What might have happened if the Portuguese ship had sailed past without slowing?
+   premise: Using all the sail I had, I found they would be gone by before I could get near enough to signal. (p. 19)
+   premise: But it seems they saw me and shortened sail to let me come up. (p. 19)
+   starter: If the ship had gone past...
+   checklist: Crusoe could not get near enough to signal. (p. 19)
+   checklist: Shortening sail let him catch up. (p. 19)
+   talk: What would you want someone in this situation to understand?
+[judge] Was Crusoe fair to Xury? Explain your judgment with two facts from the book.
+   premise: He offered me sixty pieces of gold for Xury, but I was very reluctant to sell the poor boy’s liberty. He had helped me so faithfully to get my own. (p. 20)
+   premise: The captain said he would give the boy a written contract to set him free in ten years, if he turned Christian. Upon Xury saying he was willing to go to him, I let the captain have him. (p. 20)
+   starter: I think Crusoe was...
+   checklist: You said what you think. (p. 20)
+   checklist: You used one fact about Xury’s help. (p. 20)
+   checklist: You used a second fact about the agreement. (p. 20)
+   checklist: You explained how the facts support your judgment. Explain either reading of Crusoe’s decision; selling a person is wrong. (p. 20)
+   talk: What would you want someone in this situation to understand?
+
+== PANELS ==
+--- panel 1 (Reader p. 11)
+  caption: In  London , Crusoe meets a captain who offers him a free voyage to the coast of Guinea.
+  alt text: In London, Crusoe meets a captain who offers him a free voyage to the coast of Guinea.
+  Crusoe: I can go as his companion.
+--- panel 2 (Reader p. 12)
+  caption: This captain is honest. Crusoe credits the success of this voyage to his friend’s  integrity .
+  alt text: This captain is honest. Crusoe credits the success of this voyage to his friend’s integrity.
+  Crusoe: He is an honest friend.
+--- panel 3 (Reader p. 12)
+  caption: The captain teaches him  navigation  and other things a sailor needs.
+  alt text: The captain teaches him navigation and other things a sailor needs.
+  Crusoe: There is so much to learn.
+--- panel 4 (Reader p. 12)
+  caption: He returns with  six ounces of gold dust . Now he is both a sailor and a merchant.
+  alt text: He returns with six ounces of gold dust. Now he is both a sailor and a merchant.
+  Crusoe: I have earned gold dust.
+--- panel 5 (Reader p. 12)
+  caption: His friend dies soon after they return. Crusoe  embarks  again in the same vessel, now commanded by the mate.
+  alt text: His friend dies soon after they return. Crusoe embarks again in the same vessel, now commanded by the mate.
+  Crusoe: I will make the voyage again.
+--- panel 6 (Reader p. 12-13)
+  caption: While the ship heads toward the Canary Islands, a pirate attacks. The crew fights, but their ship is disabled and they must give in.
+  alt text: While the ship heads toward the Canary Islands, a pirate attacks. The crew fights, but their ship is disabled and they must give in.
+  Crusoe: Our ship cannot escape.
+--- panel 7 (Reader p. 13)
+  caption: At  Sallee , the pirate captain makes Crusoe his slave. Crusoe thinks his father’s warning has come true.
+  alt text: At Sallee, the pirate captain makes Crusoe his slave. Crusoe thinks his father’s warning has come true.
+  Crusoe: I long to be free.
+--- panel 8 (Reader p. 13)
+  caption: He must tend the captain’s  garden  and do chores at his house.
+  alt text: He must tend the captain’s garden and do chores at his house.
+  Crusoe: I keep thinking about escape.
+--- panel 9 (Reader p. 13)
+  caption: When the captain is home, Crusoe looks after his  ship’s cabin .
+  alt text: When the captain is home, Crusoe looks after his ship’s cabin.
+  Crusoe: This is not the voyage I wanted.
+--- panel 10 (Reader p. 13-14)
+  caption: For  two years , he thinks only of escape but has no chance. The captain sometimes takes him fishing.
+  alt text: For two years, he thinks only of escape but has no chance. The captain sometimes takes him fishing.
+  Crusoe: Will there ever be a chance?
+--- panel 11 (Reader p. 14)
+  caption: One fishing trip is lost in thick  fog . They row all night and discover they went away from shore.
+  alt text: One fishing trip is lost in thick fog. They row all night and discover they went away from shore.
+  Crusoe: We have gone the wrong way.
+--- panel 12 (Reader p. 14)
+  caption: After that, the captain orders a small, low  cabin  built in a captured longboat. Lockers hold bread and drinks.
+  alt text: After that, the captain orders a small, low cabin built in a captured longboat. Lockers hold bread and drinks.
+  Crusoe: The boat now has a little cabin.
+--- panel 13 (Reader p. 14)
+  caption: The captain plans a fishing and bird-hunting trip with guests. The boat gets extra  provisions , including three muskets.
+  alt text: The captain plans a fishing and bird-hunting trip with guests. The boat gets extra provisions, including three muskets.
+  Crusoe: Everything is ready.
+--- panel 14 (Reader p. 14-15)
+  caption: The guests cancel. Instead, the captain sends Crusoe, a man and a boy to catch fish for supper.
+  alt text: The guests cancel. Instead, the captain sends Crusoe, a man and a boy to catch fish for supper.
+  Crusoe: I will have the boat at my command.
+--- panel 15 (Reader p. 15)
+  caption: Crusoe prepares for  escape , though he does not yet know where to steer.
+  alt text: Crusoe prepares for escape, though he does not yet know where to steer.
+  Crusoe: This may be my chance.
+--- panel 16 (Reader p. 15)
+  caption: After catching nothing, he says they must go farther out. The Moor agrees.
+  alt text: After catching nothing, he says they must go farther out. The Moor agrees.
+  Crusoe: Let us try farther out.
+--- panel 17 (Reader p. 15-16)
+  caption: Crusoe throws the Moor overboard and threatens to shoot if he comes back. The man swims for shore. Crusoe believes he reached it.
+  alt text: Crusoe throws the Moor overboard and threatens to shoot if he comes back. The man swims for shore. Crusoe believes he reached it.
+  Crusoe: I am determined to be free.
+--- panel 18 (Reader p. 16)
+  caption: Crusoe promises to make  Xury  a great man if he is faithful, but threatens him too. Xury promises to stay with him.
+  alt text: Crusoe promises to make Xury a great man if he is faithful, but threatens him too. Xury promises to stay with him.
+  Crusoe: Xury says he will go with me.
+--- panel 19 (Reader p. 16)
+  caption: First he steers out to sea so the Moors may think he is going to  Gibraltar .
+  alt text: First he steers out to sea so the Moors may think he is going to Gibraltar.
+  Crusoe: Let them think I am heading that way.
+--- panel 20 (Reader p. 16)
+  caption: At dusk, he turns  south  and a little back toward shore.
+  alt text: At dusk, he turns south and a little back toward shore.
+  Crusoe: Now south, along the coast.
+--- panel 21 (Reader p. 16)
+  caption: Fearing capture, he sails for  five days  without stopping. He hopes to meet an English trading vessel.
+  alt text: Fearing capture, he sails for five days without stopping. He hopes to meet an English trading vessel.
+  Crusoe: We must keep moving.
+--- panel 22 (Reader p. 16-17)
+  caption: They eat  sparingly  as supplies run low, going ashore only for fresh water.
+  alt text: They eat sparingly as supplies run low, going ashore only for fresh water.
+  Crusoe: Make the food last.
+--- panel 23 (Reader p. 17-18)
+  caption: After about ten days, they see  people on the shore . Crusoe sails nearer and talks with signs.
+  alt text: After about ten days, they see people on the shore. Crusoe sails nearer and talks with signs.
+  Crusoe: Perhaps they can help us.
+--- panel 24 (Reader p. 18)
+  caption: The people bring  corn and dried meat , lay it down, and stand back so the visitors can collect it.
+  alt text: The people bring corn and dried meat, lay it down, and stand back so the visitors can collect it.
+  Crusoe: We thank them with signs.
+--- panel 25 (Reader p. 18)
+  caption: Two large beasts rush down from the mountains. The people flee, and the beasts plunge into the sea.
+  alt text: Two large beasts rush down from the mountains. The people flee, and the beasts plunge into the sea.
+  Crusoe: Two creatures have come down!
+--- panel 26 (Reader p. 18-19)
+  caption: Crusoe shoots one beast near the boat. It dies before reaching shore. It is a spotted  leopard . The people are amazed by his gun.
+  alt text: Crusoe shoots one beast near the boat. It dies before reaching shore. It is a spotted leopard. The people are amazed by his gun.
+  Crusoe: The people are astonished.
+--- panel 27 (Reader p. 19)
+  caption: He lets them have the meat and asks for the skin. They give it to him, with more  food and water .
+  alt text: He lets them have the meat and asks for the skin. They give it to him, with more food and water.
+  Crusoe: Now we can go on.
+--- panel 28 (Reader p. 19)
+  caption: With roots and corn, they sail  eleven more days . Crusoe sees land he thinks is Cape Verde.
+  alt text: With roots and corn, they sail eleven more days. Crusoe sees land he thinks is Cape Verde.
+  Crusoe: Could that be Cape Verde?
+--- panel 29 (Reader p. 19)
+  caption: Xury spots a  ship with a sail . It is Portuguese.
+  alt text: Xury spots a ship with a sail. It is Portuguese.
+  Crusoe: A ship! Could it take us in?
+--- panel 30 (Reader p. 19)
+  caption: The ship sees them and  shortens sail , allowing the little boat to catch up.
+  alt text: The ship sees them and shortens sail, allowing the little boat to catch up.
+  Crusoe: They have seen us!
+--- panel 31 (Reader p. 19)
+  caption: Crusoe cannot understand the first languages spoken. A  Scot  helps him explain that he escaped slavery. They take him aboard.
+  alt text: Crusoe cannot understand the first languages spoken. A Scot helps him explain that he escaped slavery. They take him aboard.
+  Crusoe: At last, someone understands me.
+--- panel 32 (Reader p. 19-20)
+  caption: The captain refuses to take Crusoe’s goods as payment. He says Crusoe will need them in  Brazil .
+  alt text: The captain refuses to take Crusoe’s goods as payment. He says Crusoe will need them in Brazil.
+  Crusoe: He will take nothing for saving me.
+--- panel 33 (Reader p. 20)
+  caption: The captain offers  sixty pieces of gold for Xury . Crusoe is very reluctant to sell the liberty of the boy who helped him escape.
+  alt text: The captain offers sixty pieces of gold for Xury. Crusoe is very reluctant to sell the liberty of the boy who helped him escape.
+  Crusoe: Xury helped me win my liberty.
+--- panel 34 (Reader p. 20)
+  caption: The captain promises Xury freedom in ten years  if he becomes Christian . Xury says he is willing to go, and Crusoe lets the captain have him.
+  alt text: The captain promises Xury freedom in ten years if he becomes Christian. Xury says he is willing to go, and Crusoe lets the captain have him.
+  Crusoe: I let the captain have him.
+--- vocabulary integrity: honesty, trustworthiness
+--- vocabulary embark: to start on a journey
+--- vocabulary navigation: Finding the way a ship should go.
+--- vocabulary merchant: A person who buys and sells goods.
+--- vocabulary rigging: The ropes that support the mast and work the sails.
+--- vocabulary cabin: A small room on a ship or boat.
+--- vocabulary fog: A thick cloud of tiny water drops near the ground or sea.
+--- vocabulary provisions: Supplies of food and drink for a journey.
+--- vocabulary tiller: A handle used to steer a boat.
+--- vocabulary sparingly: In small amounts.
+--- vocabulary Scot: A person from Scotland.
+--- vocabulary liberty: Freedom.
+--- true/false 1: The first captain charged Crusoe for the voyage. The captain let him go at no expense. (p. 11).
+--- true/false 2: Crusoe learned navigation. He learned the rules of navigation. (p. 12).
+--- true/false 3: Crusoe was made a slave at Sallee. The pirate captain made him his slave. (p. 13).
+--- true/false 4: In the fog, the boat went toward land all night. They pulled off to sea, instead of toward land. (p. 14).
+--- true/false 5: Xury promised to go all over the world with Crusoe. He swore to be faithful and go all over the world with him. (p. 16).
+--- true/false 6: Crusoe steered north at dusk. He changed course and steered directly south. (p. 16).
+--- true/false 7: The people gave them corn and dried meat. They brought corn and dried meat to the shore. (p. 18).
+--- true/false 8: The captain promised to free Xury immediately. He promised to set him free in ten years, if he turned Christian. (p. 20).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book iresolvedtomakethesamevo-144abdff: p.12: the Reader route map and labels interrupt the sentence between 'again and' and 'embarked ... command of the ship'.
+  book butheleftmeonshoretolook-4be95722: p.13: MAN-OF-WAR sidebar interrupts 'on shore ... garden and do chores around his house'.
+  book themoorthinkingnoharmagr-e75b010a: p.15: MOOR glossary interrupts 'out to sea a league farther'.
+  book wemadeonsouthwardlivingv-65b76fbf: pp.16-17: full-page illustration's violent threat caption interrupts 'on our provisions'; retained the clean full sentence without that caption.
+  vocab navigation: Kid definition of word on p.12; not defined by Reader.
+  vocab merchant: Kid definition of word on p.12; not defined by Reader.
+  vocab rigging: Exact Reader p.13 glossary definition, but interleaved extraction mixes its lines with the adjacent BROADSIDE definition; checked by eye.
+  vocab cabin: Kid definition of word on pp.13-14; not defined by Reader.
+  vocab fog: Kid definition of word on p.14; not defined by Reader.
+  vocab provisions: Kid definition of word on p.14; not defined by Reader.
+  vocab tiller: Kid definition of word on p.15; not defined by Reader.
+  vocab sparingly: Kid definition of word on pp.16-17; not defined by Reader.
+  vocab Scot: Kid definition of p.19 word; not defined by Reader.
+  evidence butheleftmeonshoretolook-4be95722: Same p.13 sidebar-split sentence in mc-5.
+  evidence themoorthinkingnoharmagr-e75b010a: Same p.15 MOOR glossary interruption in mc-7.
+  neg mc-7: The Moor 'thinking no harm' concerns his trusting attitude, not whether the boat went a league farther.
+  evidence iresolvedtomakethesamevo-144abdff: Same p.12 map interruption; used for order and TG Exercise 3 item 10.
+  evidence iresolvedtomakethesamevo-144abdff: Same p.12 map interruption; used for order and TG Exercise 3 item 10.

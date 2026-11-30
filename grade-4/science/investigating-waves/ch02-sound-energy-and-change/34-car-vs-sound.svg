@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<g transform="translate(250,520) scale(1.0)"><path d="M-90,0 V-30 Q-90,-40 -78,-42 L-50,-46 L-25,-75 H40 L70,-46 L88,-40 Q96,-36 96,-26 V0Z" fill="#d1432f" stroke="#1f2f3d" stroke-width="6" stroke-linejoin="round"/><path d="M-18,-66 H10 V-46 H-38Z M20,-66 H36 L56,-46 H20Z" fill="#cfe8f6"/><circle cx="-52" cy="4" r="20" fill="#1f2f3d"/><circle cx="56" cy="4" r="20" fill="#1f2f3d"/></g>
+<line class="dim" x1="380" y1="500" x2="734" y2="500"/><path class="dimh" d="M760,500L734,515.6L734,484.4z"/>
+<text x="790" y="515" class="t tm" style="font-size:48px">a car: one mile per minute</text>
+<g transform="translate(250,740) scale(0.6)"><rect x="-70" y="-100" width="140" height="200" rx="16" fill="#3a4a58" stroke="#1f2f3d" stroke-width="6"/><circle cx="0" cy="25" r="52" fill="#25313b" stroke="#8aa0b0" stroke-width="6"/><circle cx="0" cy="25" r="16" fill="#8aa0b0"/><circle cx="0" cy="-60" r="18" fill="#25313b" stroke="#8aa0b0" stroke-width="5"/></g>
+<line class="dim" x1="380" y1="740" x2="1434" y2="740"/><path class="dimh" d="M1460,740L1434,755.6L1434,724.4z"/>
+<text x="380" y="690" class="t tr" style="font-size:48px">sound: one mile in five seconds</text>
+<text x="800" y="300" class="t tr mid" style="font-size:62px">about twelve times faster</text>
+<text x="800" y="370" class="t tm mid" style="font-size:46px">than a car on a highway</text>
+</svg>

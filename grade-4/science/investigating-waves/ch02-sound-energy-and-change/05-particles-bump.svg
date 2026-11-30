@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}@keyframes push{0%,100%{transform:translateX(0)}12%{transform:translateX(56px)}26%{transform:translateX(0)}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:0.00s"><circle cx="160" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:0.18s"><circle cx="275" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:0.36s"><circle cx="390" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:0.54s"><circle cx="505" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:0.72s"><circle cx="620" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:0.90s"><circle cx="735" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:1.08s"><circle cx="850" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:1.26s"><circle cx="965" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:1.44s"><circle cx="1080" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:1.62s"><circle cx="1195" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:1.80s"><circle cx="1310" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<g style="animation:push 2.4s ease-in-out infinite;animation-delay:1.98s"><circle cx="1425" cy="620" r="34" fill="#9fc7e0" stroke="#1f2f3d" stroke-width="4"/></g>
+<line class="dim" x1="160" y1="760" x2="1424" y2="760"/><path class="dimh" d="M1450,760L1424,775.6L1424,744.4z"/>
+<text x="800" y="830" class="t tr mid" style="font-size:50px">from air particle to air particle</text>
+<text x="800" y="450" class="t tm mid" style="font-size:46px">tiny, invisible particles bump into each other</text>
+</svg>

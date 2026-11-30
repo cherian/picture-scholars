@@ -1,0 +1,234 @@
+{
+ "01-royal-archers": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:55:29"
+ },
+ "02-countess": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:59:28"
+ },
+ "03-two-bands": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:55"
+ },
+ "04-longing": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:55"
+ },
+ "05-bowstring": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:55"
+ },
+ "06-foreign-lands": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:42"
+ },
+ "07-grief": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:42"
+ },
+ "08-return-court": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:42"
+ },
+ "09-taunt": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:42"
+ },
+ "10-tower": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:42"
+ },
+ "11-freed": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:04:06"
+ },
+ "12-old-call": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:04:06"
+ },
+ "13-reunion": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:05:33"
+ },
+ "14-waiting": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:04:06"
+ },
+ "15-king-dead": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:05:33"
+ },
+ "16-john-returns": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:07:06"
+ },
+ "17-derbyshire": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:07:06"
+ },
+ "18-fever": {
+  "note": "Exactly ONE person: Robin alone, tired and feverish, resting fully clothed against a tree outdoors. No woman, abbess, nun or other person. He has NOT reached the abbey yet. No buildings, room, fire, food or medical treatment. Upper-body portrait, hands resting, arms covered, no blood or injury visible.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:19:38"
+ },
+ "19-abbey-gate": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:08:45"
+ },
+ "20-help": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:08:45"
+ },
+ "21-face-bathed": {
+  "note": "Preserve the gentle face-bathing action: Robin seated and abbess touching clean cloth to his FACE only. They are in an UPSTAIRS front room reached by stairs, not a ground-floor cottage. Use closed stone walls and small elevated window showing sky/treetops. No open exterior door, courtyard exit or ground-level opening. No treatment instruments, wounds or blood.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:21:09"
+ },
+ "22-old-treatment": {
+  "note": "Preserve abbess SPEAKING to fully clothed seated Robin, no procedure. Place them in an UPSTAIRS abbey front room, with continuous stone walls and a small elevated window showing sky/treetops. No exterior door, courtyard exit or ground-level opening, medical instruments, treatment, blood or wounds.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:21:10"
+ },
+ "23-exhausted": {
+  "note": "Exactly ONE person, Robin awake and exhausted, fully clothed sitting propped upright in an UPSTAIRS abbey room. No abbess, woman, nun, attendant or food. Window only shows sky and upper tree branches; no exterior door or ground-level courtyard. Arms fully covered, no treatment, blood or wounds.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:21:10"
+ },
+ "24-uncertain": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:10:24"
+ },
+ "25-window": {
+  "note": "Robin ALONE inside an UPSTAIRS front room, seated safely well back from a small open WINDOW cut into a continuous stone wall. Window overlooks treetops and distant forest; ground far below, never a walk-out cloister. No arcade, balcony, courtyard door, ground-level opening, abbess or other person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:22:55"
+ },
+ "26-three-notes": {
+  "note": "Exactly ONE person: Robin ALONE, weak and fully clothed, seated upright blowing his horn in an UPSTAIRS front room. No abbess, woman, nun or attendant. Stone wall, window with sky and treetops, no exterior door or ground-level opening. No blood, wounds or procedure.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:22:55"
+ },
+ "27-heard": {
+  "note": "Exactly ONE person, Little John ALONE in the forest, rising urgently with a worried face as he hears a faint horn. No other outlaws, no Robin, no group or companions. Robin is inside the distant abbey and cannot be visible.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:22:55"
+ },
+ "28-door": {
+  "note": "Little John arrives through an INTERIOR doorway from a dark UPSTAIRS corridor into Robin's upstairs room. Robin is awake, pale and exhausted, propped upright; John deeply WORRIED, neither man smiling. No exterior door or ground-level courtyard exit, no other people. Window shows sky and upper tree branches only. No blood or injuries.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:24:54"
+ },
+ "29-request": {
+  "note": "Two-person close upper-body view in an UPSTAIRS stone abbey room: Little John deeply grieving speaks urgently to pale exhausted Robin seated upright. Neither smiles. Solid wall and small elevated window with sky/treetops. No exterior door, courtyard, food, other people or burning. No blood or wounds.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:24:54"
+ },
+ "30-forgive": {
+  "note": "Close upper-body view: pale exhausted Robin seated upright speaks gently and seriously to deeply grieving Little John. They are in an UPSTAIRS abbey room with solid stone walls and elevated window. No broad smiles, cheerful faces, exterior door, ground-level courtyard, other people, blood or wounds.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:24:54"
+ },
+ "31-tears": {
+  "note": "Exactly Robin and Little John INSIDE an UPSTAIRS abbey room, close-up faces and hands. Robin pale and weak but awake, gently takes John's arm; John crying. Background must be plain STONE WALL and dim elevated window, no forest setting, outdoors, trees, other people or injuries.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:24:54"
+ },
+ "32-bow": {
+  "note": "Robin awake but pale and weak, Little John supports him upright beside a small open upstairs window. John grieving and WORRIED, no smile. Robin holds one yew longbow with one broad arrow set on string, not yet drawn. Outside only sky and upper oak branches, ground well below; no ground-level opening, doorway or courtyard. No injuries, blood or other people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:27:04"
+ },
+ "33-last-arrow": {
+  "note": "ZERO PEOPLE anywhere. Landscape close view of exactly one arrow falling in shade at base of largest oak, after striking that oak. No Robin, Little John, outlaws, kneeling people or retrieval. Robin is still INSIDE the abbey, not outdoors. Just arrow, huge oak trunk and forest; no grave or memorial yet.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:27:04"
+ },
+ "34-bow-at-side": {
+  "note": "Two-person CLOSE portrait INSIDE UPSTAIRS ABBEY ROOM. Pale exhausted Robin awake speaking quietly to Little John, who is crying or deeply grieving; no smiles. The yew bow rests beside Robin. Plain interior stone wall behind faces, no forest, outdoors, tree trunk or other people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:27:04"
+ },
+ "35-marian": {
+  "note": "Robin ALONE in an UPSTAIRS ABBEY ROOM, tight close portrait of awake pale face, eyes briefly brightening as he looks into distance. Interior stone wall behind him, NOT outdoors, no forest, castle, other people, imaginary Marian or death shown. No bow held for an outdoor adventure.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:27:04"
+ },
+ "36-remembered": {
+  "note": "ZERO PEOPLE. Absolutely empty forest landscape with one memorial STONE under the largest oak. View only BACK of stone; inscription faces away so not visible. NO Robin, abbess, Little John, outlaws, mourners or any human figure. Robin has died and cannot attend his own grave. No cottage, body, coffin, digging or lettering.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:27:04"
+ }
+}

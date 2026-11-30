@@ -1,0 +1,367 @@
+{
+ "01-finsbury-field": {
+  "note": "L5/I3 added central actors and premature shooting: the opening scene shows spectators settling before the royal family arrives, but the candidate invented Robin-like outlaws shooting in the foreground. Show ONLY ordinary adult country spectators seated in the background tiered benches. The entire grass practice ground and foreground must be EMPTY of people: no archer, no bowman, no Robin Hood, no outlaw group, no active shooting, no drawn bow, no foreground person. Keep a wide establishing view of the open grass field and empty royal seating pavilion in the middle of the surrounding tiered seats. No royal figures yet. No text, letters, frames, white margins or gore.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T22:47:51"
+ },
+ "02-ten-pavilions": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:10:51"
+ },
+ "03-captains-colors": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:12:38"
+ },
+ "04-busy-seats": {
+  "note": "The first picture wrongly showed a Robin-like group of green-clad bowmen on the field before the outlaws arrive. Show the two vendors moving among ordinary seated adult spectators in the tiered wooden stands: one vendor carries small pennants, the other a tray of pies and small cakes with covered cider jug nearby. The customers are unarmed townspeople in varied plain clothing. No bows, arrows, quivers, Robin Hood, merry men, green archer hats, or forest-outlaw group. The royal seats remain empty. Keep food and pennant vending clear.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T23:59:48"
+ },
+ "05-king-arrives": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:13:35"
+ },
+ "06-royal-procession": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:15:02"
+ },
+ "07-rich-prizes": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:15:02"
+ },
+ "08-two-hundred-paces": {
+  "note": "Correct the action: Tepus is SETTING UP a target before shooting begins, not aiming or shooting. Show exactly one sturdy adult man with short brown beard beside the target, using both hands to adjust its wooden stand. His bow and arrows are set down away from his hands; no bow at full draw and no arrow nocked. Place a company pennant beside this target. Other targets recede across the open field. No other people, especially no Robin Hood or outlaws. Do not depict a tiny shooting distance.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:04:50"
+ },
+ "09-company-rules": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:16:45"
+ },
+ "10-close-arrows": {
+  "note": "A tightly framed close view of the target ONLY. Absolutely ZERO PEOPLE: no Robin Hood, no merry men, no archers, no hands, no body parts. Fill most of the frame with a real straw archery target densely bristling with many overlapping wooden arrows already lodged in it. No live shooting action, no bow, no nocked arrow, no new arrow in flight, no readable numbers or letters. Keep the surroundings minimal so no figures can appear.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:04:50"
+ },
+ "11-company-champions": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:18:23"
+ },
+ "12-open-target": {
+  "note": "The second image still wrongly shows the empty royal thrones after the King and Queen have arrived. Change camera direction and crop: show ONLY the long grassy shooting lane and one small distant target, with grass/trees/sky behind. NO royal platform, NO canopy, NO thrones, NO spectator seating, NO tents, NO other structures in frame. The camera faces away from all those occupied areas. Keep the image completely people-free, emphasizing the long distance. This is an ordinary painted field view, not a diagram.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-09T00:32:53"
+ },
+ "13-twelve-challengers": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:20:37"
+ },
+ "14-king-boasts": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:20:37"
+ },
+ "15-amnesty-bargain": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:20:37"
+ },
+ "16-richards-hint": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:22:17"
+ },
+ "17-bishop-refuses": {
+  "note": "The Bishop must be STANDING beside the seated Queen, not sitting on a throne. Show his upright body and both feet on the platform floor; no chair, throne or armrest under or behind him. He stands on the left and glances nervously away. Queen Eleanor remains seated on her own throne at the right, amused. Exactly these two people. Do not put the Bishop in the King\u2019s seat.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:09:36"
+ },
+ "18-bishop-bets": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:23:58"
+ },
+ "19-marian-sent": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:23:58"
+ },
+ "20-open-finalists": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:23:58"
+ },
+ "21-one-more-contest": {
+  "note": "Keep the royal platform, King, Queen and Bishop OUTSIDE this cropped view. The previous image invented royal figures in inconsistent costumes. Show only the herald standing on the grass with a lowered trumpet and raised announcing hand, and ordinary adult spectators in the tiered wooden seats leaning toward him in surprise. No crowned people, bishops, royal thrones or outlaws. Preserve the announcement action and seated audience.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:04:50"
+ },
+ "22-marian-escort": {
+  "note": "Remove the invented musical instrument: Allan is an archer in this procession, not playing or carrying a lute, harp or mandolin. Exactly six people: Marian in blue on horseback and exactly five men on foot. Robin alone wears scarlet; John, Stutely, Will Scarlet and Allan all wear green with black caps and white feathers. Each man carries a longbow, arrows and a short sheathed hunting knife. No green-and-gold scarves yet. No musical instrument anywhere.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:09:36"
+ },
+ "23-scarlet-and-green": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:26:12"
+ },
+ "24-queens-colors": {
+  "note": "The previous image incorrectly dressed ALL FIVE men green. Robin Hood, the clean-shaven young leader with light-brown hair closest to the Queen, MUST wear a clearly SCARLET-RED velvet tunic and SCARLET-RED breeches. His new scarf is green-and-gold, but his tunic and legs remain red and clearly visible. Exactly four other men wear green: giant fair-bearded John, dark muscular Stutely, long-blond-haired Will Scarlet, and Allan. Keep exactly five men plus the Queen, all five kissing their green-and-gold scarves and holding their black white-feather caps down. Do not turn Robin green.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:06:23"
+ },
+ "25-bishop-names-robin": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:28:09"
+ },
+ "26-forty-days": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:28:09"
+ },
+ "27-royal-challenge": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:29:54"
+ },
+ "28-penny-toss": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:29:54"
+ },
+ "29-cliftons-three": {
+  "note": "Exactly ONE PERSON: Clifton, the dark-haired clean-shaven royal archer, draws his longbow toward a distant target along a clear empty lane. The previous image incorrectly added a crowned King and another court figure in changed clothing. Keep the royal platform and all seats/courtiers OUTSIDE the cropped view. No King, Queen, prince, attendant, spectator or outlaw anywhere. Show Clifton alone with open grass and the small distant round target.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:06:23"
+ },
+ "30-scarlet-too-careful": {
+  "note": "TOURNAMENT CLOTHING OVERRIDES THE CHARACTER\u2019S USUAL CLOTHES. Will Scarlet, the clean-shaven long-blond-haired man on the RIGHT, wears a GREEN tunic and GREEN hose, a BLACK close-fitting cap with a WHITE feather, and the Queen\u2019s GREEN-AND-GOLD SCARF. No red clothing or red feather on Will; no decorated long sword, only a short sheathed hunting knife. Robin on the LEFT remains SCARLET RED with black cap, white feather and green-and-gold scarf. Exactly these two people. Preserve this scene\u2019s stated action and expressions; change Will\u2019s incorrect clothing and add his missing scarf.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:06:23"
+ },
+ "31-clifton-wins": {
+  "note": "TOURNAMENT CLOTHING OVERRIDES THE CHARACTER\u2019S USUAL CLOTHES. Will Scarlet, the clean-shaven long-blond-haired man on the RIGHT, wears a GREEN tunic and GREEN hose, a BLACK close-fitting cap with a WHITE feather, and the Queen\u2019s GREEN-AND-GOLD SCARF. No red clothing or red feather on Will; no decorated long sword, only a short sheathed hunting knife. Robin on the LEFT remains SCARLET RED with black cap, white feather and green-and-gold scarf. Exactly these two people. Preserve this scene\u2019s stated action and expressions; change Will\u2019s incorrect clothing and add his missing scarf.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:09:36"
+ },
+ "32-geoffreys-turn": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:31:47"
+ },
+ "33-allan-wins": {
+  "note": "Exactly ONE ARCHER: Allan-a-Dale alone in the foreground, smiling modestly and lowering his longbow. Remove the six invented green-clad bowmen completely. Allan wears a GREEN tunic and GREEN hose, BLACK close-fitting cap with WHITE feather, and GREEN-AND-GOLD SCARF; absolutely no scarlet clothing. Only a few ordinary noblewomen applaud in distant spectator seats. No Robin, John, Stutely, Will, other men, crowned queen, royal family or musicians anywhere. Keep the royal platform outside this crop.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:09:36"
+ },
+ "34-friendly-rivals": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:33:42"
+ },
+ "35-drawing-straws": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:35:17"
+ },
+ "36-elwyn-shoots": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:35:17"
+ },
+ "37-stutely-hurries": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:35:17"
+ },
+ "38-stutely-center": {
+  "note": "Exactly ONE PERSON anywhere: Will Stutely alone after releasing his last arrow. Remove the five invented green-clad companions behind him. No Robin, John, Will Scarlet, Allan, extra archer or spectator. Stutely has dark hair, muscular build, GREEN tournament tunic/hose, BLACK cap with WHITE feather and GREEN-AND-GOLD SCARF. Keep his just-released bow pose and steadier humble expression. The target is small and distant; no scoreboard or inset.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:09:36"
+ },
+ "39-two-to-one": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:37:12"
+ },
+ "40-tepus-three": {
+  "note": "Exactly ONE PERSON: Tepus, sturdy adult man with short brown beard, concentrating at full draw. The previous image wrongly added a crowned King and a green-clad young man behind him. Keep the royal platform and all other people OUTSIDE this crop. No King, Queen, prince, courtier, spectator, Robin or outlaw anywhere. Tepus faces a clear empty shooting lane toward a small distant target.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:09:09"
+ },
+ "41-john-first-two": {
+  "note": "Exactly ONE PERSON anywhere: Little John alone releasing his longbow. Remove the four invented companions behind him. John is a giant, broad and strong, with fair hair and short fair beard, GREEN tournament tunic/hose, BLACK cap with WHITE feather and GREEN-AND-GOLD SCARF. No Robin, Stutely, Will Scarlet, Allan, other archers, spectators or royal figures. Keep his confident release pose and open shooting lane; no trajectory diagram.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:12:11"
+ },
+ "42-john-center-trick": {
+  "note": "TARGET DETAIL ONLY: absolutely ZERO PEOPLE, no Robin or merry men, no hands or body parts. Fill the view with the real round straw target and arrows. The bull\u2019s-eye is BLACK, with a pale second ring, not a yellow/red/blue modern target. Show exactly FIVE arrows still embedded: one newly arrived wooden arrow at the exact center at a slight descending angle, and FOUR earlier arrows arranged in two close off-center pairs, each newer arrow just inward of its rival. Show exactly ONE additional dislodged arrow falling in front of the target, detached from it. Six arrows total: five embedded plus one falling. No extra shafts, no written marks, no diagram or trajectory lines. Open grass only around the close target.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:12:11"
+ },
+ "43-score-tied": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:40:47"
+ },
+ "44-gilberts-best": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:43:42"
+ },
+ "45-robins-three": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:43:42"
+ },
+ "46-king-calls-tie": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:45:42"
+ },
+ "47-willow-target": {
+  "note": "Robin plants a THIN, STRAIGHT, PEELED WHITE WILLOW WAND, not a leafy sapling. The target is one bare narrow branch with NO LEAVES, NO FORKS and NO SIDE BRANCHES, its pale stripped wood clearly visible. Keep Robin alone in scarlet with black cap/white feather and green-and-gold scarf, kneeling to set the wand upright in grass. His bow is lowered and no arrow is nocked. The royal platform and seats stay outside this close crop; no other people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:15:37"
+ },
+ "48-gilbert-misses": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:43:42"
+ },
+ "49-wand-split": {
+  "note": "CLOSE TARGET DETAIL ONLY, with absolutely ZERO PEOPLE. Remove the invented five bowmen completely. Show one thin peeled white willow wand splitting lengthwise into TWO narrow pieces as exactly ONE wooden arrow passes through it. No person, bow, second arrow, nocked arrow, hands, Robin or merry men anywhere. The close surroundings are only grass and open ground; royal platform and spectator seats outside the crop. No knife, labels, diagram or magical effects.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:15:37"
+ },
+ "50-forest-practice": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:45:42"
+ },
+ "51-king-departs": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:45:42"
+ },
+ "52-queens-winnings": {
+  "note": "Critical costume correction: ROBIN HOOD must wear a clearly SCARLET-RED velvet tunic and SCARLET-RED breeches. Robin is the clean-shaven young leader with light-brown hair kneeling nearest the Queen. Do not dress all five men green. Exactly FOUR companions wear green: giant fair-bearded John, dark muscular Stutely, long-blond-haired Will Scarlet, and Allan. Keep exactly five kneeling men plus the gold-gowned Queen. All five have black caps with white feathers and green-and-gold scarves. Preserve the scene\u2019s stated respectful action and empty hands; do not add money, gifts or purchased swords.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:15:37"
+ },
+ "53-swords-of-queen": {
+  "note": "Critical costume correction: ROBIN HOOD must wear a clearly SCARLET-RED velvet tunic and SCARLET-RED breeches. Robin is the clean-shaven young leader with light-brown hair kneeling nearest the Queen. Do not dress all five men green. Exactly FOUR companions wear green: giant fair-bearded John, dark muscular Stutely, long-blond-haired Will Scarlet, and Allan. Keep exactly five kneeling men plus the gold-gowned Queen. All five have black caps with white feathers and green-and-gold scarves. Preserve the scene\u2019s stated respectful action and empty hands; do not add money, gifts or purchased swords.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:16:07"
+ },
+ "54-crowd-gathers": {
+  "note": "The corrected scarlet Robin, four green companions, two royal archers and ordinary spectator crowd are right. Remove the newly invented LUTE held by Allan, the curly-haired young man at the right edge of the five outlaws beside Robin. Allan must hold a lowered LONGBOW and carry arrows, with empty hands otherwise. Absolutely no lute, mandolin, harp, musical instrument, playing or strumming in this greeting scene; his bugle prize comes later. Preserve exactly five outlaws, Robin alone scarlet, four companions green, all black caps with white feathers and green-and-gold scarves, and the approaching Gilbert/Tepus and ordinary crowd. No royal family.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-09T00:37:26"
+ },
+ "55-prize-winners": {
+  "note": "Keep the correct four-person award scene and prize assignments, but correct ROBIN\u2019S CLOTHING: the young clean-shaven light-brown-haired man receiving a closed purse from the judge must wear a clearly SCARLET-RED velvet tunic and SCARLET-RED breeches, not green. Little John and Allan remain GREEN. All three winners wear black caps with white feathers and green-and-gold scarves. Robin holds one closed purse; giant fair-bearded John holds a second closed purse; Allan admires the silver bugle with gold inlay. Exactly these three winners plus one judge, no extra people, coins or prizes.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T00:16:07"
+ },
+ "56-share-the-feast": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:51:06"
+ },
+ "57-friendly-handshake": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T23:51:06"
+ }
+}

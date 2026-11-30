@@ -1,0 +1,573 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What do we call all the colors and wavelengths of light that humans can see?
+   * Visible light
+     Infrared light
+     Ultraviolet light
+     Radio waves
+   evidence: All the colors and all the wavelengths of light that humans can see are called visible light.
+   explanation shown to the child: All the colors and all the wavelengths of light that humans can see are called visible light.
+[mc-2] An object reflects the wavelength for its color. What happens to the other colors?
+   * They are absorbed by the object
+     They turn into sound
+     They make the object glow
+     They bounce twice as far
+   evidence: All other colors in the wavelength are absorbed by the object.
+   explanation shown to the child: All other colors in the wavelength are absorbed by the object.
+[mc-3] Compared with visible violet light, ultraviolet energy waves have...
+   * A shorter wavelength
+     A louder sound
+     A slower speed
+     A warmer color
+   evidence: Ultraviolet energy waves have a shorter wavelength than visible violet light.
+   explanation shown to the child: Ultraviolet energy waves have a shorter wavelength than visible violet light.
+[mc-4] Why do you need sunscreen on a sunny day?
+   * To keep your skin from burning
+     To help you see in the dark
+     To make your skin glow
+     To keep sand off your feet
+   evidence: When you go outdoors on a sunny day, you need to wear sunscreen to keep your skin from burning.
+   explanation shown to the child: When you go outdoors on a sunny day, you need to wear sunscreen to keep your skin from burning.
+[mc-5] What is infrared light?
+   * Light with wavelengths longer than visible red light
+     A kind of sound
+     Light that only the moon gives off
+     A color you can see in a rainbow
+   evidence: Some light has wavelengths that are longer than visible red light.
+   explanation shown to the child: Some light has wavelengths that are longer than visible red light. This light is called infrared light.
+[mc-6] What do infrared cameras allow us to see?
+   * Warmer and cooler objects in pictures
+     Sounds in the air
+     Radio signals from ships
+     Bones inside the body
+   evidence: Infrared cameras allow us to see warmer and cooler objects in pictures.
+   explanation shown to the child: Infrared cameras allow us to see warmer and cooler objects in pictures.
+[mc-7] Infrared light is also used in most...
+   * Television remote controls
+     Kitchen sinks
+     Bicycle bells
+     Garden hoses
+   evidence: Infrared light is also used in most television remote controls.
+   explanation shown to the child: Infrared light is also used in most television remote controls.
+[mc-8] Which kind of light is the kind that heats matter?
+   * Infrared light
+     Visible violet light
+     Radio waves
+     X-rays
+   evidence: Infrared light is the kind of light that heats matter.
+   explanation shown to the child: Infrared light is the kind of light that heats matter.
+[mc-9] What causes sunburns?
+   * Ultraviolet light from the sun
+     Infrared light from a remote
+     Radio waves from a tower
+     Sound waves from thunder
+   evidence: Ultraviolet light from the sun is what causes sunburns.
+   explanation shown to the child: Ultraviolet light from the sun is what causes sunburns.
+[mc-10] Can you get a sunburn on a cold or cloudy day?
+   * Yes, from ultraviolet light waves
+     Only on hot days
+     Clouds stop every kind of light
+     Only at night
+   evidence: You can get a sunburn from ultraviolet light waves even on cold or cloudy days.
+   explanation shown to the child: You can get a sunburn from ultraviolet light waves even on cold or cloudy days.
+[mc-11] Light energy is also called...
+   * Electromagnetic energy
+     Sound energy
+     Chemical energy
+     Motion energy
+   evidence: All these wavelengths, including visible light, are examples of light energy, also called electromagnetic energy.
+   explanation shown to the child: All these wavelengths are examples of light energy, also called electromagnetic energy.
+[mc-12] Which waves have the shortest wavelength?
+   * Gamma rays
+     Radio waves
+     Microwaves
+     Infrared light
+   evidence: Gamma rays have the shortest wavelength.
+   explanation shown to the child: Gamma rays have the shortest wavelength.
+[mc-13] Which waves have the longest wavelengths and the lowest energy?
+   * Radio waves
+     Gamma rays
+     X-rays
+     Ultraviolet light
+   evidence: Radio waves have the longest wavelengths and the lowest energy.
+   explanation shown to the child: Radio waves have the longest wavelengths and the lowest energy.
+[mc-14] Where do X-rays fit?
+   * Longer than gamma rays, shorter than ultraviolet light
+     Longer than radio waves
+     The same as visible light
+     Longer than microwaves
+   evidence: X-rays have wavelengths longer than gamma rays but shorter than ultraviolet light.
+   explanation shown to the child: X-rays have wavelengths longer than gamma rays but shorter than ultraviolet light.
+[mc-15] Microwaves have wavelengths longer than...
+   * Infrared light
+     Radio waves
+     Every other wave
+     Sound
+   evidence: Microwaves have wavelengths longer than infrared light.
+   explanation shown to the child: Microwaves have wavelengths longer than infrared light.
+[mc-16] What do gamma rays have a lot of?
+   * Energy
+     Color
+     Sound
+     Water
+   evidence: These rays have a lot of energy.
+   explanation shown to the child: Gamma rays have the shortest wavelength. These rays have a lot of energy.
+[mc-ap11.1-radio] What are radio waves used for?
+   * Communication
+     Taking pictures of bones
+     Quickly heating food
+     Radiation therapy
+   evidence: Radio waves can carry signals over long distances, so they are used for communication.
+   explanation shown to the child: Radio waves can carry signals over long distances, so they are used for communication.
+[mc-ap11.1-microwaves] What are microwaves used for in the kitchen?
+   * Quickly heating food
+     Taking pictures of bones
+     Changing TV channels
+     Radiation therapy
+   evidence: Microwaves are used in kitchen appliances that quickly heat food.
+   explanation shown to the child: Microwaves are used in kitchen appliances that quickly heat food.
+[mc-ap11.1-xrays] What can X-rays be used for?
+   * Taking medical images, such as pictures of leg bones
+     Quickly heating food
+     Changing TV channels
+     Forecasting weather
+   evidence: X-rays can be used to take medical images, such as these pictures of leg bones.
+   explanation shown to the child: X-rays can be used to take medical images, such as these pictures of leg bones.
+[mc-ap11.1-gamma] How are gamma rays used in medicine?
+   * In radiation therapy, to help kill certain cells in some types of cancer
+     To quickly heat food
+     To change TV channels
+     To connect headphones
+   evidence: They are used in radiation therapy to help kill certain cells that occur in some types of cancer.
+   explanation shown to the child: Gamma rays are used in radiation therapy to help kill certain cells that occur in some types of cancer.
+[mc-17] What do cell phones and Wi-Fi routers use?
+   * Radio waves
+     Gamma rays
+     X-rays
+     Ultraviolet light
+   evidence: Cell phones and wireless internet routers (Wi-Fi) use radio waves.
+   explanation shown to the child: Cell phones and wireless internet routers (Wi-Fi) use radio waves.
+[mc-18] What does Bluetooth use to connect electronic devices without wires?
+   * Radio waves
+     Infrared cameras
+     X-rays
+     Gamma rays
+   evidence: Bluetooth® uses radio waves to connect electronic devices without wires.
+   explanation shown to the child: Bluetooth uses radio waves to connect electronic devices without wires.
+[mc-19] Radio devices can communicate to and from which of these?
+   * Ships at sea, airplanes in flight, and spacecraft
+     Only rooms in the same house
+     Only the moon
+     Only fish
+   evidence: Radio devices can communicate to and from ships at sea, airplanes in flight, and spacecraft.
+   explanation shown to the child: Radio devices can communicate to and from ships at sea, airplanes in flight, and spacecraft.
+[mc-20] Radar technology uses radio waves for what?
+   * Tracking objects and forecasting weather
+     Cooking dinner
+     Taking pictures of bones
+     Making sunscreen
+   evidence: Radio waves are also used in radar technology for tracking objects and forecasting weather.
+   explanation shown to the child: Radio waves are also used in radar technology for tracking objects and forecasting weather.
+[mc-21] Which waves are used in the network of satellites and devices that make up GPS?
+   * Microwaves
+     Sound waves
+     Gamma rays
+     Infrared light
+   evidence: Microwaves are used in the network of satellites and devices that make up the Global Positioning System (GPS).
+   explanation shown to the child: Microwaves are used in the network of satellites and devices that make up the Global Positioning System (GPS).
+[mc-22] Too much exposure to X-rays can cause what?
+   * Some types of cancer
+     Stronger bones
+     Better eyesight
+     A louder voice
+   evidence: Too much exposure to X-rays can cause some types of cancer.
+   explanation shown to the child: Too much exposure to X-rays can cause some types of cancer.
+[mc-23] Why can gamma rays be deadly to living things?
+   * Because of their high energy
+     Because they are cold
+     Because they are loud
+     Because they are visible
+   evidence: Because of their high energy, gamma rays can be deadly to living things.
+   explanation shown to the child: Because of their high energy, gamma rays can be deadly to living things.
+[mc-24] How must radioactive materials be treated if they are used for technology?
+   * Contained and handled very carefully
+     Left out in the open
+     Mixed with water
+     Thrown away at home
+   evidence: Therefore, radioactive materials must be contained and handled very carefully if they are used for technology.
+   explanation shown to the child: Radioactive materials must be contained and handled very carefully if they are used for technology.
+[mc-25] What do radioactive materials give off?
+   * Radiation
+     Sound
+     Water
+     Seeds
+   evidence: Certain materials that are called radioactive give off radiation.
+   explanation shown to the child: Certain materials that are called radioactive give off radiation.
+
+== TRAPS ("Wait, is that true?"; confirm every marked answer) ==
+[trap-1] myth: You can skip sunscreen when it is cold or cloudy.
+   Sam says, “You can skip sunscreen when it is cold or cloudy.” What does the book say?
+   * You can get a sunburn from ultraviolet light waves even on cold or cloudy days
+     Sunburns happen only on hot days
+   evidence: You can get a sunburn from ultraviolet light waves even on cold or cloudy days. (p. 24, panel 12)
+   explanation shown to the child: Ultraviolet light can burn you even on cold or cloudy days.
+[trap-2] myth: Radio waves have the most energy of all.
+   Ana says, “Radio waves have the most energy of all.” What does the book say?
+     Radio waves have the most energy
+   * Radio waves have the longest wavelengths and the lowest energy
+   evidence: Radio waves have the longest wavelengths and the lowest energy. (p. 25, panel 21)
+   explanation shown to the child: Radio waves have the lowest energy. Gamma rays have a lot of energy.
+[trap-3] myth: Only the light I can see counts as light energy.
+   Max says, “Only the light I can see counts as light energy.” What does the book say?
+   * All these wavelengths, including visible light, are examples of light energy
+     Only visible light is light energy
+   evidence: All these wavelengths, including visible light, are examples of light energy, also called electromagnetic energy. (p. 24, panel 13)
+   explanation shown to the child: Infrared, ultraviolet, X-rays, gamma rays, microwaves and radio waves are all light energy too.
+[trap-4] myth: Radiation is always bad for us.
+   Zoe says, “Radiation is always bad for us.” What does the book say?
+     Radiation is never useful
+   * Many engineering designs use electromagnetic energy to solve problems
+   evidence: Many engineering designs use electromagnetic energy to solve problems. (p. 26, panel 23)
+   explanation shown to the child: Electromagnetic energy can be very useful, though some forms of radiation can be harmful.
+[trap-5] myth: X-rays are safe no matter how much you get.
+   Leo says, “X-rays are safe no matter how much you get.” What does the book say?
+   * Too much exposure to X-rays can cause some types of cancer
+     Any amount of X-rays is safe
+   evidence: Too much exposure to X-rays can cause some types of cancer. (p. 26, panel 28)
+   explanation shown to the child: X-rays are useful for medical images, but too much exposure can cause some types of cancer.
+[trap-6] myth: Wireless headphones work with no waves at all.
+   Kim says, “Wireless headphones work with no waves at all.” What does the book say?
+     Wireless headphones use no waves
+   * Bluetooth uses radio waves to connect electronic devices without wires
+   evidence: Bluetooth® uses radio waves to connect electronic devices without wires. (p. 26, panel 24)
+   explanation shown to the child: Bluetooth uses radio waves to connect devices without wires.
+[trap-7] myth: Infrared light is just a red you can see.
+   Raj says, “Infrared light is just a red you can see.” What does the book say?
+   * Infrared light has wavelengths longer than visible red light
+     Infrared is a red color in the rainbow
+   evidence: Some light has wavelengths that are longer than visible red light. (p. 24, panel 6)
+   explanation shown to the child: Infrared light has wavelengths longer than visible red light. We cannot see it, but special cameras can detect it.
+
+== TRY IT YOURSELF (safe to do alone? does the result match the Reader sentence?) ==
+[try-1] Sunscreen check
+   1. Before you go outside on a sunny day, ask a grown-up for sunscreen.
+   2. Look at the sky. Is it sunny or cloudy?
+   3. Put sunscreen on your arms and face either way.
+   notice: When you go outdoors on a sunny day, you need to wear sunscreen to keep your skin from burning.
+   evidence: When you go outdoors on a sunny day, you need to wear sunscreen to keep your skin from burning. (p. 23)
+[try-2] The remote control beam
+   1. Look at the front end of a TV remote control.
+   2. Press a button while you watch it. Can you see any light come out?
+   3. Point it at the TV and press a button again. What changes on the TV?
+   notice: A beam of infrared light goes from the remote to the TV, and changes occur when the energy hits the TV.
+   evidence: A beam of infrared light goes from the remote to the TV, and changes occur when the energy hits the TV. (p. 24)
+[try-3] Color check
+   1. In daylight, look at a red apple, a green leaf and a yellow banana.
+   2. Each one looks a different color. Which color of light does each one send back to your eyes?
+   3. Talk about it with a grown-up.
+   notice: The color of an object is the reflection of the wavelength for that color.
+   evidence: The color of an object is the reflection of the wavelength for that color. (p. 23)
+[try-4] Radio wave hunt
+   1. Walk around your home with a grown-up.
+   2. Find a cell phone, a Wi-Fi router, and any Bluetooth headphones or speakers.
+   3. Count how many things you found.
+   notice: Cell phones and wireless internet routers (Wi-Fi) use radio waves.
+   evidence: Cell phones and wireless internet routers (Wi-Fi) use radio waves. (p. 26)
+
+== PROBES (grown-up page) ==
+[probe-1] ask: Name two kinds of light we cannot see, and say where each sits next to visible light.
+   listen for: Infrared: longer wavelengths than red. Ultraviolet: shorter wavelengths than violet.
+   common wrong: Swapping them, or saying infrared is a red you can see.
+   fix: Show the infrared and ultraviolet diagrams.
+   evidence: Some light has wavelengths that are longer than visible red light. (p. 24, panel 6)
+[probe-2] ask: Why can you get a sunburn on a cloudy day?
+   listen for: Ultraviolet light from the sun causes sunburns, even on cold or cloudy days.
+   common wrong: "You can only get sunburned when it is hot."
+   fix: Show the ski and cloudy beach panels.
+   evidence: You can get a sunburn from ultraviolet light waves even on cold or cloudy days. (p. 24, panel 12)
+[probe-3] ask: Put these in order from longest to shortest wavelength: radio waves, gamma rays, visible light, X-rays.
+   listen for: Radio waves, visible light, X-rays, gamma rays.
+   common wrong: Putting gamma rays first because they are "strongest".
+   fix: Play the order game together.
+   evidence: Gamma rays have the shortest wavelength. (p. 25, panel 14)
+[probe-4] ask: Tell me one helpful use of radio waves and one helpful use of X-rays.
+   listen for: Radio: phones, Wi-Fi, Bluetooth, radar, communication. X-rays: medical images of bones.
+   common wrong: Saying microwaves are used for radar (the Reader says radio waves).
+   fix: Show the radar and X-ray panels.
+   evidence: Radio waves are also used in radar technology for tracking objects and forecasting weather. (p. 26, panel 26)
+[probe-5] ask: Why must radioactive materials be handled very carefully?
+   listen for: They give off radiation; gamma rays have high energy, can be deadly and can damage living tissue.
+   common wrong: "Because they are hot."
+   fix: Show the hazard symbol and careful-handling panels.
+   evidence: Because of their high energy, gamma rays can be deadly to living things. (p. 26, panel 30)
+
+== FACT OR FIB ==
+[tf-1] People can see infrared light.  -> False   evidence: We can’t see infrared light, but special cameras can detect it.
+[tf-2] Ultraviolet light waves can cause sunburn.  -> True   evidence: Ultraviolet light waves can cause sunburn.
+[tf-3] The color of an object is the reflection of the wavelength for that color.  -> True   evidence: The color of an object is the reflection of the wavelength for that color.
+[tf-4] Infrared light has wavelengths shorter than visible violet light.  -> False   evidence: Some light has wavelengths that are longer than visible red light.
+[tf-5] A beam of infrared light goes from the remote to the TV.  -> True   evidence: A beam of infrared light goes from the remote to the TV, and changes occur when the energy hits the TV.
+[tf-6] You can only get a sunburn on hot days.  -> False   evidence: You can get a sunburn from ultraviolet light waves even on cold or cloudy days.
+[tf-7] All of these forms of light are capable of causing changes.  -> True   evidence: All of these forms of light are capable of causing changes.
+[tf-8] Radio waves have the shortest wavelengths.  -> False   evidence: Radio waves have the longest wavelengths and the lowest energy.
+[tf-9] Gamma rays are used in radiation therapy.  -> True   evidence: They are used in radiation therapy to help kill certain cells that occur in some types of cancer.
+[tf-10] X-rays can be used to take medical images.  -> True   evidence: X-rays can be used to take medical images, such as these pictures of leg bones.
+[tf-11] Microwaves have wavelengths shorter than infrared light.  -> False   evidence: Microwaves have wavelengths longer than infrared light.
+[tf-12] Radio waves can carry signals over long distances.  -> True   evidence: Radio waves can carry signals over long distances, so they are used for communication.
+[tf-13] Bluetooth uses X-rays to connect devices.  -> False   evidence: Bluetooth® uses radio waves to connect electronic devices without wires.
+[tf-14] Radio waves are used in radar for forecasting weather.  -> True   evidence: Radio waves are also used in radar technology for tracking objects and forecasting weather.
+[tf-15] Every form of radiation is completely safe.  -> False   evidence: Though electromagnetic energy can be very useful, some forms of radiation can also be harmful.
+[tf-16] Gamma rays can damage living tissue.  -> True   evidence: This radiation can damage living tissue.
+[tf-17] Radio devices can communicate with spacecraft.  -> True   evidence: Radio devices can communicate to and from ships at sea, airplanes in flight, and spacecraft.
+[tf-18] Cell phones use radio waves.  -> True   evidence: Cell phones and wireless internet routers (Wi-Fi) use radio waves.
+[tf-19] Infrared light is the kind of light that heats matter.  -> True   evidence: Infrared light is the kind of light that heats matter.
+
+== ORDER ==
+  Radio waves
+     evidence: Radio waves have the longest wavelengths and the lowest energy.
+  Microwaves
+     evidence: Radio waves have the longest wavelengths and the lowest energy.
+  Infrared light
+     evidence: Microwaves have wavelengths longer than infrared light.
+  Visible light
+     evidence: Some light has wavelengths that are longer than visible red light. This light is called infrared light.
+  Ultraviolet light
+     evidence: Some waves of light have wavelengths that are shorter than visible violet light. This light is called ultraviolet light.
+  X-rays
+     evidence: X-rays have wavelengths longer than gamma rays but shorter than ultraviolet light.
+  Gamma rays
+     evidence: Gamma rays have the shortest wavelength.
+
+== CAUSE -> EFFECT ==
+  Infrared energy from the remote hits the TV  =>  Changes occur
+     evidence: A beam of infrared light goes from the remote to the TV, and changes occur when the energy hits the TV.
+  Ultraviolet light from the sun  =>  Sunburns
+     evidence: Ultraviolet light from the sun is what causes sunburns.
+  Too much exposure to X-rays  =>  Some types of cancer
+     evidence: Too much exposure to X-rays can cause some types of cancer.
+  Gamma rays have high energy  =>  They can be deadly to living things
+     evidence: Because of their high energy, gamma rays can be deadly to living things.
+  Radio waves can carry signals over long distances  =>  They are used for communication
+     evidence: Radio waves can carry signals over long distances, so they are used for communication.
+
+== DEEP QUESTIONS ==
+[why] Why should you wear sunscreen even on a cloudy day?
+   premise: Ultraviolet light from the sun is what causes sunburns. (p. 24)
+   premise: You can get a sunburn from ultraviolet light waves even on cold or cloudy days. (p. 24)
+   starter: I should wear sunscreen on a cloudy day because...
+   checklist: Ultraviolet light from the sun causes sunburns. (p. 24)
+   checklist: You can get a sunburn even on cold or cloudy days. (p. 24)
+   checklist: We cannot see ultraviolet light. (p. 23)
+   talk: Tell a grown-up one time you might forget sunscreen, and why you should not.
+[compare] How are infrared light and ultraviolet light alike, and how are they different?
+   premise: Some light has wavelengths that are longer than visible red light. (p. 24)
+   premise: Some waves of light have wavelengths that are shorter than visible violet light. (p. 24)
+   starter: They are alike because... They are different because...
+   checklist: Both are light we cannot see. (p. 23)
+   checklist: Infrared is longer than red; ultraviolet is shorter than violet. (p. 24)
+   checklist: Infrared heats matter; ultraviolet causes sunburns. (p. 24)
+   talk: Which one would you use to change the TV channel? Which one do you protect your skin from?
+[whatif] What if there were no radio waves? What might be different in your day?
+   premise: Cell phones and wireless internet routers (Wi-Fi) use radio waves. (p. 26)
+   premise: Radio waves are also used in radar technology for tracking objects and forecasting weather. (p. 26)
+   starter: Without radio waves, my day might...
+   checklist: Phones and Wi-Fi might not work. (p. 26)
+   checklist: Weather forecasts from radar might not be possible. (p. 26)
+   checklist: Ships and airplanes might not be able to talk by radio. (p. 26)
+   talk: Which radio-wave device would you miss the most?
+[judge] Is electromagnetic energy more helpful or more harmful? Use facts from the book.
+   premise: Many engineering designs use electromagnetic energy to solve problems. (p. 26)
+   premise: Though electromagnetic energy can be very useful, some forms of radiation can also be harmful. (p. 26)
+   starter: I think it is more... because...
+   checklist: It helps: phones, radar, GPS, microwaves, medical images. (p. 26)
+   checklist: It can harm: sunburn, too many X-rays, gamma rays. (p. 26)
+   checklist: Radioactive materials must be handled very carefully. (p. 26)
+   talk: Which fact from the book is your best reason?
+
+== PANELS ==
+--- panel 1 (Reader p. 23)
+  caption: On a sunny day you wear sunscreen to keep your skin from burning. But what  invisible energy  can burn your skin from far away?
+  alt text: On a sunny beach a girl in a sun hat rubs sunscreen on her arm while her little brother waits.
+  Mia: Why do I need sunscreen?
+  Ms. Reyes: Something you cannot see can burn your skin.
+--- panel 2 (Reader p. 23)
+  caption: All the colors and wavelengths of light that people can see are called  visible light .
+  alt text: A rainbow-colored band labeled visible light: all the colors humans can see.
+  Mia: Visible means I can see it.
+  Ms. Reyes: Yes. All the colors humans can see.
+--- panel 3 (Reader p. 23)
+  caption: Remember: an object's color is the wavelength it  reflects . It  absorbs  the other colors.
+  alt text: Sunlight with red, green and blue arrows hits a red apple. Only red bounces off to an eye; the other colors are absorbed.
+  Mia: The apple bounces red light to my eye.
+  Ms. Reyes: And it absorbs the other colors.
+--- panel 4 (Reader p. 23)
+  caption:  Ultraviolet  waves have a  shorter  wavelength than visible violet light. There are wavelengths we cannot see!
+  alt text: A rainbow band from red to violet, and past violet a dashed box with a tight wave labeled ultraviolet: we cannot see it.
+  Mia: Light I cannot see?
+  Ms. Reyes: Keep reading to learn more.
+--- panel 5 (Reader p. 23)
+  caption: Ultraviolet light waves can cause  sunburn . That is why we protect our skin in the sun.
+  alt text: Children swim in a sunny outdoor pool wearing sun hats and swim shirts while a lifeguard sits under an umbrella.
+  Mia: Hats and swim shirts at the pool!
+  Ms. Reyes: Ultraviolet light can cause sunburn.
+--- panel 6 (Reader p. 24)
+  caption:  Infrared  light has wavelengths  longer  than visible red light. We cannot see it, but special cameras can detect it.
+  alt text: A dashed box with a long wave labeled infrared sits before the red end of a rainbow band.
+  Mia: Infrared is on the other side of red.
+  Ms. Reyes: Its wavelengths are longer than red light.
+--- panel 7 (Reader p. 24)
+  caption: Infrared cameras let us see  warmer and cooler  objects. What looks hottest here? What looks coldest?
+  alt text: A dark picture from an infrared camera showing a drink labeled warmer and ice labeled cooler.
+  Mia: The drink looks hottest!
+  Ms. Reyes: And the ice looks coldest.
+--- panel 8 (Reader p. 24)
+  caption: Infrared light is used in most  TV remote controls .
+  alt text: A girl on a sofa points a remote control at a television.
+  Mia: My remote uses light?
+  Ms. Reyes: Infrared light, which you cannot see.
+--- panel 9 (Reader p. 24)
+  caption: A  beam  of infrared light goes from the remote to the TV. When the energy hits the TV,  changes  occur.
+  alt text: A remote control sends a faint red beam labeled a beam of infrared light to a TV. The words say we cannot see the beam.
+  Mia: The beam carries energy to the TV.
+  Ms. Reyes: And that energy causes changes.
+--- panel 10 (Reader p. 24)
+  caption: Infrared light is the kind of light that  heats matter .
+  alt text: Red arrows labeled infrared light hit a block of matter, which gives off wavy heat lines. The words say matter warms up.
+  Mia: Infrared light warms things up?
+  Ms. Reyes: It is the kind of light that heats matter.
+--- panel 11 (Reader p. 24)
+  caption: Light with wavelengths  shorter  than visible violet light is  ultraviolet  light. Ultraviolet light from the sun causes sunburns.
+  alt text: On a snowy mountain a father dabs sunscreen on his daughter's cheeks.
+  Mia: Sunscreen in the snow?
+  Ms. Reyes: Ultraviolet light from the sun causes sunburns.
+--- panel 12 (Reader p. 24)
+  caption: You can get a sunburn even on  cold or cloudy  days!
+  alt text: On a grey, cloudy beach day a family in sun hats and long sleeves builds a sandcastle.
+  Mia: But it is cloudy today.
+  Ms. Reyes: You can still get a sunburn.
+--- panel 13 (Reader p. 24)
+  caption: All these wavelengths, even the ones we cannot see, are  light energy , also called  electromagnetic energy . And all of them can cause changes.
+  alt text: Seven boxes in a row: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. The words say all of these are light energy, also called electromagnetic energy.
+  Mia: They are all light?
+  Ms. Reyes: All light energy. All can cause changes.
+--- panel 14 (Reader p. 25)
+  caption: Here they are in order, from the  longest  wavelength to the  shortest .
+  alt text: Seven waves in a row from a long wave (radio waves) to a very tight one (gamma rays), with visible light in the middle.
+  Mia: Radio waves are the longest.
+  Ms. Reyes: And gamma rays are the shortest.
+--- panel 15 (Reader p. 25)
+  caption:  Gamma rays  have the shortest wavelength. They have a  lot of energy .
+  alt text: A very tight purple wave labeled gamma rays: the shortest wavelength. They have a lot of energy.
+  Mia: Those crests are so close together!
+  Ms. Reyes: Gamma rays have a lot of energy.
+--- panel 16 (Reader p. 25)
+  caption: Gamma rays are used in  radiation therapy  to help kill certain cells in some types of cancer.
+  alt text: In a calm hospital room a patient lies on a padded table under a large treatment machine while a nurse smiles nearby.
+  Mia: Doctors use gamma rays?
+  Ms. Reyes: In radiation therapy, carefully.
+--- panel 17 (Reader p. 25)
+  caption:  X-rays  have wavelengths longer than gamma rays but shorter than ultraviolet light.
+  alt text: Three waves: ultraviolet, then X-rays in red with tighter crests, then gamma rays with the tightest crests.
+  Mia: X-rays are in the middle.
+  Ms. Reyes: Longer than gamma rays, shorter than ultraviolet.
+--- panel 18 (Reader p. 25)
+  caption: X-rays can take  medical images , like these pictures of leg bones.
+  alt text: A doctor holds up an X-ray picture of a child's leg bones against a bright light box.
+  Mia: I can see the bones inside!
+  Ms. Reyes: X-rays can take medical images.
+--- panel 19 (Reader p. 25)
+  caption:  Microwaves  have wavelengths longer than infrared light.
+  alt text: Two waves: microwaves in red with long wavelengths above infrared with shorter wavelengths.
+  Mia: Microwaves are longer than infrared.
+  Ms. Reyes: Yes, their wavelengths are longer.
+--- panel 20 (Reader p. 25)
+  caption: Microwaves are used in kitchen appliances that  quickly heat food .
+  alt text: A bowl of soup steams inside a microwave oven with its light on.
+  Mia: My soup is hot already!
+  Ms. Reyes: Microwaves quickly heat food.
+--- panel 21 (Reader p. 25)
+  caption:  Radio waves  have the longest wavelengths and the lowest energy.
+  alt text: A long blue wave labeled radio waves: the longest wavelengths and the lowest energy.
+  Mia: Those waves are so long!
+  Ms. Reyes: The longest, and the lowest energy.
+--- panel 22 (Reader p. 25)
+  caption: Radio waves can carry signals over  long distances , so we use them for  communication .
+  alt text: A tall red and white radio tower on a green hill above a small town.
+  Mia: That tower sends signals far away?
+  Ms. Reyes: Radio waves carry signals over long distances.
+--- panel 23 (Reader p. 26)
+  caption: Engineers use electromagnetic energy to solve problems.  Cell phones  and  Wi-Fi  routers use  radio waves .
+  alt text: A girl video-chats on a tablet at her desk while a Wi-Fi router blinks on the shelf behind her.
+  Mia: My video chat uses radio waves?
+  Ms. Reyes: So does the Wi-Fi router.
+--- panel 24 (Reader p. 26)
+  caption:  Bluetooth  uses radio waves to connect devices  without wires .
+  alt text: Wireless headphones and a small round speaker sit beside a smartphone on a table, with no wires between them.
+  Mia: No wires at all!
+  Ms. Reyes: Bluetooth uses radio waves.
+--- panel 25 (Reader p. 26)
+  caption: Radio devices can talk to and from  ships at sea ,  airplanes in flight , and even  spacecraft .
+  alt text: A big ship with a tall radio mast sails across the sea while an airplane flies overhead.
+  Mia: Even spacecraft?
+  Ms. Reyes: Two-way radio can be very powerful.
+--- panel 26 (Reader p. 26)
+  caption: Radio waves are used in  radar  for tracking objects and  forecasting weather .
+  alt text: A large white radar dome on a tower beside a weather station, with dark rain clouds in the distance.
+  Mia: Is that how they know rain is coming?
+  Ms. Reyes: Radar uses radio waves to forecast weather.
+--- panel 27 (Reader p. 26)
+  caption:  GPS  uses  microwaves . A phone with GPS stays in contact with a network of satellites orbiting Earth.
+  alt text: A phone on Earth connected by dashed lines to three satellites above.
+  Mia: My phone talks to satellites?
+  Ms. Reyes: With GPS, using microwaves.
+--- panel 28 (Reader p. 26)
+  caption: Electromagnetic energy can be very useful, but some radiation can be  harmful . Too much exposure to X-rays can cause some types of cancer.
+  alt text: Three warnings: a sun labeled sunburn, an X-ray film labeled too much exposure to X-rays, and a tight wave labeled gamma rays can damage living tissue.
+  Mia: So we have to be careful.
+  Ms. Reyes: Useful, but some radiation can be harmful.
+--- panel 29 (Reader p. 26)
+  caption: Some materials are  radioactive : they give off radiation. This  hazard symbol  warns that a material could expose you to harmful radiation.
+  alt text: A yellow circle with a black three-bladed symbol: the radiation hazard symbol.
+  Mia: I have seen that sign before.
+  Ms. Reyes: It warns of harmful radiation.
+--- panel 30 (Reader p. 26)
+  caption: Gamma rays have so much energy they can be deadly and can damage living tissue. So radioactive materials must be  contained and handled very carefully .
+  alt text: Two workers in white protective suits carefully carry a sealed metal container in a clean laboratory.
+  Mia: They are being so careful.
+  Ms. Reyes: Radioactive materials must be contained and handled very carefully.
+--- vocabulary visiblelight: All the colors and all the wavelengths of light that humans can see are called visible light.
+--- vocabulary infrared: Some light has wavelengths that are longer than visible red light. This light is called infrared light.
+--- vocabulary ultraviolet: Some waves of light have wavelengths that are shorter than visible violet light. This light is called ultraviolet light.
+--- vocabulary electromagnetic: All these wavelengths, including visible light, are examples of light energy, also called electromagnetic energy.
+--- vocabulary radioactive: Certain materials that are called radioactive give off radiation.
+--- true/false 1: People can see infrared light. A fib. We can’t see infrared light, but special cameras can detect it (p. 24).
+--- true/false 2: Ultraviolet light waves can cause sunburn. Yes (p. 23).
+--- true/false 3: The color of an object is the reflection of the wavelength for that color. Yes. The other colors are absorbed (p. 23).
+--- true/false 4: Infrared light has wavelengths shorter than visible violet light. A fib. Infrared wavelengths are longer than visible red light (p. 24).
+--- true/false 5: A beam of infrared light goes from the remote to the TV. Yes. Changes occur when the energy hits the TV (p. 24).
+--- true/false 6: You can only get a sunburn on hot days. A fib. You can get a sunburn even on cold or cloudy days (p. 24).
+--- true/false 7: All of these forms of light are capable of causing changes. Yes. Energy causes changes (p. 24).
+--- true/false 8: Radio waves have the shortest wavelengths. A fib. Radio waves have the longest wavelengths (p. 25).
+--- true/false 9: Gamma rays are used in radiation therapy. Yes. They help kill certain cells in some types of cancer (p. 25).
+--- true/false 10: X-rays can be used to take medical images. Yes, such as pictures of leg bones (p. 25).
+--- true/false 11: Microwaves have wavelengths shorter than infrared light. A fib. Microwaves have wavelengths longer than infrared light (p. 25).
+--- true/false 12: Radio waves can carry signals over long distances. Yes. So they are used for communication (p. 25).
+--- true/false 13: Bluetooth uses X-rays to connect devices. A fib. Bluetooth uses radio waves (p. 26).
+--- true/false 14: Radio waves are used in radar for forecasting weather. Yes, and for tracking objects (p. 26).
+--- true/false 15: Every form of radiation is completely safe. A fib. Some forms of radiation can also be harmful (p. 26).
+--- true/false 16: Gamma rays can damage living tissue. Yes. Because of their high energy (p. 26).
+--- true/false 17: Radio devices can communicate with spacecraft. Yes, and with ships at sea and airplanes in flight (p. 26).
+--- true/false 18: Cell phones use radio waves. Yes. So do Wi-Fi routers (p. 26).
+--- true/false 19: Infrared light is the kind of light that heats matter. Yes (p. 24).
+--- big question: Light energy, also called electromagnetic energy, comes in many wavelengths. Only visible light can be seen. The others are invisible: radio waves, microwaves, infrared, ultraviolet, X-rays and gamma rays. All of them can cause changes, and some can be harmful.
+--- big question reason: Visible light All the colors humans can see, from red to violet.
+--- big question reason: Infrared and ultraviolet Infrared is longer than red and heats matter; ultraviolet is shorter than violet and causes sunburns.
+--- big question reason: Radio waves and microwaves Radio waves are the longest and carry signals; microwaves heat food and help GPS.
+--- big question reason: X-rays and gamma rays X-rays take medical images; gamma rays are the shortest and have a lot of energy.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  neg mc-18: "without wires" is part of what Bluetooth does, not a negation of the marked answer (radio waves)

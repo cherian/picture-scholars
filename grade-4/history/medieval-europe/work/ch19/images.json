@@ -1,0 +1,204 @@
+{
+ "01-two-languages": {
+  "note": "failed twice (see logs)",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T12:44:38"
+ },
+ "02-two-loyalties": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:47:27"
+ },
+ "03-earlier-grant": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:47:27"
+ },
+ "04-heirs-and-land": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:47:27"
+ },
+ "05-related-families": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:47:27"
+ },
+ "06-empty-throne": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:49:10"
+ },
+ "07-edwards-claim": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:49:10"
+ },
+ "08-philip-becomes-king": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:49:10"
+ },
+ "09-long-war": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:50:40"
+ },
+ "10-several-wars": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:50:40"
+ },
+ "11-long-truces": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:52:01"
+ },
+ "12-rich-france": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:50:40"
+ },
+ "13-smaller-england": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:50:40"
+ },
+ "14-sheep-and-wool": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:52:01"
+ },
+ "15-flanders-craft": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:52:01"
+ },
+ "16-home-territory": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:53:42"
+ },
+ "17-crossing-costs": {
+  "note": "Show a substantial medieval seagoing wooden transport vessel on open Channel sea, not a tiny river boat. Exactly two English armored knights and exactly two horses aboard, no crew or extras. Both knights wear plain muted russet or brown garments, no fleurs-de-lis, heraldic emblems, blue French surcoats or flags. No narrow river or opposite riverbanks. No modern ship features.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:01:59"
+ },
+ "18-longbow": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:53:42"
+ },
+ "19-cost-in-lives": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:53:42"
+ },
+ "20-agincourt": {
+  "note": "No crowns, circlets, jewels, royal headwear or named kings anywhere. Every commander wears a plain iron helmet or plain cloth cap. Show an intact larger French formation and smaller English formation on opposite sides of an empty field, no combat or projectiles, no bodies or injuries. No mounted monarchs. The only distinction between groups is period French versus English soldiers and relative formation size.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:03:33"
+ },
+ "21-unexpected-outcome": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:55:13"
+ },
+ "22-new-ideas": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:55:13"
+ },
+ "23-french-cannons": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:56:52"
+ },
+ "24-advantage": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:56:52"
+ },
+ "25-french-victory": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:56:52"
+ },
+ "26-weakened-france": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:35"
+ },
+ "27-poorer-france": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:35"
+ },
+ "28-english-cost": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:35"
+ },
+ "29-noble-families": {
+  "note": "These people are nobles, NOT a king and queen. Exactly one adult noblewoman and one adult nobleman in plain wool clothing and simple cloaks sit worried near an empty chair at a wooden table in a modest hall. Absolutely no crowns, circlets, headbands, gold headwear, royal ermine robes, throne, royal banners, court or royal regalia. Woman wears plain ivory veil; man is bareheaded. No corpse, death scene, funeral, bones or injury.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:05:22"
+ },
+ "30-stronger-kings": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:35"
+ },
+ "31-towns-grow": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:19"
+ },
+ "32-new-loyalty": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:19"
+ },
+ "33-shared-language": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:19"
+ }
+}

@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 10: How a Beggar Filled the Public Eye ==
+Reader text: 214 lines (pdf p130-140); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

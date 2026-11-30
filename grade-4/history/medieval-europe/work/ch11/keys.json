@@ -1,0 +1,64 @@
+{
+  "source": "Bundled CKHG Medieval Europe Teacher Guide: Unit Assessment Q12 on printed p.192/PDF p.198, Q13 on printed p.193/PDF p.199; official answer key on printed p.214/PDF p.220 gives b for both. Questions, options and keys visually verified. AP11.1 key also visually verified on printed p.214.",
+  "answers": {
+    "mc-unit-q12": 1
+  },
+  "vocab": [
+    "guild",
+    "apprentice",
+    "journeyman",
+    "masterpiece",
+    "charter"
+  ],
+  "bqPoints": 6,
+  "officialItems": [
+    {
+      "id": "unit-q13",
+      "q": "What would a person in medieval Europe see in a city but not on a manor estate?",
+      "options": [
+        "children playing",
+        "large crowds of people",
+        "herds of sheep",
+        "churches"
+      ],
+      "officialAnswer": "b",
+      "officialIndex": 1,
+      "scored": false,
+      "reason": "This comparison relies on manor details from earlier chapters. Preserve the exact official question, options and key here; the comic uses a separate Reader-only practice question about the crowds that shock Peter."
+    }
+  ],
+  "officialActivityPages": [
+    {
+      "id": "AP11.1",
+      "title": "Trade Networks in the Middle Ages",
+      "scored": false,
+      "reason": "This map-reading exercise depends on its printed activity map and scale. Preserve the official key; the comic does not reproduce or score that map exercise.",
+      "answers": {
+        "1": "Five",
+        "2": "Winchester",
+        "3": "These cities had access to ocean trading routes.",
+        "4": "Southwest",
+        "5": "Straight 1,500 miles; by trade route 2,300 miles."
+      }
+    }
+  ],
+  "officialVocabularyItems": [
+    {
+      "id": "unit-q33",
+      "word": "apprentice",
+      "officialAnswer": "i",
+      "definition": "a person who is learning a trade from a master craftsman",
+      "scored": false,
+      "reason": "The official matching-bank item is represented by the Reader vocabulary card and word-match game, not scored as a separate Unit Assessment item."
+    }
+  ],
+  "officialTimelineCards": [
+    {
+      "year": "1200s",
+      "text": "In the 1200s, trade and towns grew along with the guilds, which controlled craftsmen and apprentices. People moved from the countryside to start new lives in the towns.",
+      "source": "Chapter 11 Timeline Image Card as extracted in report.txt; TG places it in the 1200s section.",
+      "displayed": false,
+      "reason": "The Reader gives its own broad sequence but does not date guild growth to the 1200s. Preserve the official card separately without adding a date to the Reader lesson."
+    }
+  ]
+}

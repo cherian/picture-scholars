@@ -1,0 +1,199 @@
+{
+ "01-welcome-news": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:28:32"
+ },
+ "02-dinner-plan": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:31:42"
+ },
+ "03-beside-highway": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:33:00"
+ },
+ "04-watch-other-roads": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:33:34"
+ },
+ "05-seven-shepherds": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:35:18"
+ },
+ "06-ragged-disguise": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:35:18"
+ },
+ "07-bishop-approaches": {
+  "note": "The previous image had ELEVEN guards, but the Reader requires TEN. Show exactly eleven people TOTAL: one Bishop on a white horse in front, plus EXACTLY TEN helmeted guards on ten horses behind him. Arrange the guards as two clear staggered ranks of five so all ten heads can be counted without hidden or extra faces. No other rider, partial person, distant silhouette or reflected person. Keep the same medieval woodland highway, dust, costumes and full-bleed style.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T21:55:32"
+ },
+ "08-sharp-question": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:36:00"
+ },
+ "09-shepherd-answer": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:37:53"
+ },
+ "10-feast-day": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:37:53"
+ },
+ "11-guard-names-bishop": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:37:53"
+ },
+ "12-mind-own-flocks": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:39:22"
+ },
+ "13-sheriff-threat": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:39:22"
+ },
+ "14-robin-kneels": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:39:22"
+ },
+ "15-no-mercy": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:40:29"
+ },
+ "16-hidden-horn": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:40:29"
+ },
+ "17-escape-blocked": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:41:54"
+ },
+ "18-outlaws-emerge": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:42:36"
+ },
+ "19-begging-pardon": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:42:36"
+ },
+ "20-dinner-insistence": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:44:05"
+ },
+ "21-forest-journey": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:45:35"
+ },
+ "22-cooking-again": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:45:35"
+ },
+ "23-hungry-bishop": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:45:59"
+ },
+ "24-beside-robin": {
+  "note": "This moment is BEFORE grace and before any drinking. The Bishop has just taken his seat beside Robin and prepares to eat. Neither man raises a cup or makes a toast. Put the two horn tankards down beside the plain plates. Their hands rest near their own laps or dishes. Show only prepared boneless venison steaks as the food, untouched. Keep the correct two people, Robin in his ragged shepherd disguise on the left and Bishop seated on the right, in the woodland clearing.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T21:56:53"
+ },
+ "25-grace-first": {
+  "note": "The meal is venison, not poultry. Absolutely no whole chicken, bird, carcass, visible bones, fruit bowl, cakes, pastries or feast spread. Show only two plain dishes of prepared boneless browned venison steak, untouched, and simple horn tankards resting down. The Bishop sits on the right saying grace with hands joined; Robin sits on the left waiting quietly in his ragged shepherd disguise. No one eats, drinks or toasts. Only these two people in the woodland clearing.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T21:56:53"
+ },
+ "26-laughter-and-wine": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:48:58"
+ },
+ "27-dinner-cost": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:48:58"
+ },
+ "28-saddlebags": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:48:58"
+ },
+ "29-gold-returns": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:50:38"
+ },
+ "30-robin-accuses": {
+  "note": "The gold must not be on the Bishop\u2019s lap or on the robe he is wearing. Place a SEPARATE detached red-purple cloak flat on the ground BETWEEN the two men, with a heap of gold resting on that flat cloth. Leave a visible strip of bare grass between this detached cloak and the Bishop\u2019s own cream robe. Bishop sits at right in his cream robe without an outer cloak. Robin remains on the left in his dirty ragged shepherd disguise, speaking sternly without touching him. No gold touches either person\u2019s clothing or body.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T21:57:11"
+ },
+ "31-forced-dance": {
+  "note": "The previous picture incorrectly added a second man. There must be EXACTLY ONE PERSON in this entire illustration: Allan-a-Dale playing his harp alone. Robin does NOT appear. No listener, companion, Bishop, extra outlaw, partial figure, background person, portrait or reflection. Show Allan, the harp, woodland trees and ground only. Keep his established reddish-brown minstrel clothes and the same style. No violence or dance is visible.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T22:00:46"
+ },
+ "32-backward-ride": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T21:52:43"
+ }
+}

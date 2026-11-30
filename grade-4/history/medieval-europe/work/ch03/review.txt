@@ -1,0 +1,423 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-food] Where did food for people in Rome have to come from?
+   * Farming areas outside the city
+     The emperor’s throne
+     The sea around Constantinople
+     The Church’s stone walls
+   evidence: Food has to come from farming areas outside the city.
+   explanation shown to the child: Food had to come from farming areas outside the city. (p. 16)
+[mc-pope] Pope is another title for whom?
+     The emperor of the East
+   * The bishop of Rome
+     The king of the Germanic groups
+     The bishop of Alexandria
+   evidence: The term pope is another title given to the bishop of Rome.
+   explanation shown to the child: Pope is a title given to the bishop of Rome. (p. 16)
+[mc-leo] Who does the Reader say talked Attila out of attacking Rome?
+     Emperor Constantine
+     The bishop of Antioch
+   * Pope Leo I
+     Pope Gregory I
+   evidence: Remember when Attila the Hun almost attacked Rome? The person who talked him out of doing that was Pope Leo I, Rome’s bishop.
+   explanation shown to the child: The Reader names Pope Leo I, Rome’s bishop. (p. 16)
+[mc-conversion] What religion did many of the people who took Rome’s lands eventually adopt?
+     The Greek language
+     Roman law
+     Germanic customs
+   * Christianity
+   evidence: Rome was a Christian empire when it fell in 476, and many of the people who took Rome’s lands eventually converted to Christianity.
+   explanation shown to the child: Many of the people who took Rome’s lands eventually converted to Christianity. (p. 18)
+[mc-romance] From which language did French, Italian, and Spanish develop?
+   * The Latin language of Rome
+     The Greek language of Byzantium
+     The language of the Huns
+     The language of the Bulgarians
+   evidence: That is why modern French, Italian, and Spanish are called Romance languages. These languages developed from the Latin language of Rome over hundreds of years.
+   explanation shown to the child: The Romance languages developed from Latin over hundreds of years. (p. 18)
+[mc-customs] What did Rome’s conquerors respect and hold on to?
+     The emperor’s title for every leader
+   * Many Roman laws and customs
+     Only the traditions of Byzantium
+     The rule of Attila
+   evidence: Rome’s conquerors respected and held on to many Roman laws and customs.
+   explanation shown to the child: They kept many Roman laws and customs. (p. 18)
+[mc-unit-q4] What led to the increasing power of the bishop of Rome?
+     The German invaders made the bishop the new emperor.
+   * The fall of the Roman emperor increased the authority of Rome’s bishop.
+     The Eastern Church elected Rome’s bishop as the head of Christianity.
+     The bishop of Rome also controlled Jerusalem.
+   evidence: When there was no longer a western emperor, the bishop of Rome became the most important official in the city.
+   explanation shown to the child: Without a western emperor, the bishop of Rome became the city’s most important official. (p. 19)
+[mc-peter-claim] According to Leo’s claim, the bishop of Rome’s power came from Jesus through whom?
+     Attila
+     Constantine
+   * Saint Peter
+     Odoacer
+   evidence: He claimed that the power of the bishop of Rome came from Jesus himself, through Saint Peter.
+   explanation shown to the child: Leo claimed that this power came through Saint Peter. (p. 20)
+[mc-papa] What does papa mean in the Reader’s explanation of the word pope?
+     Winner
+     Emperor
+     Kingdom
+   * Father
+   evidence: Using this argument, Leo and those who followed him claimed that they were the papa (from which we get the word pope), or father, of the Christian Church.
+   explanation shown to the child: Papa means father. (p. 20)
+[mc-notre-dame] Which cathedral does the Reader give as a later example of Gothic architecture?
+   * Notre-Dame Cathedral in Paris
+     Hagia Sophia in Constantinople
+     The emperor’s palace in Rome
+     A farming area outside Rome
+   evidence: Notre-Dame Cathedral in Paris was built in the 1100s. It is a fine example of Gothic architecture, which became popular in the Western Church of the Middle Ages. It is also a symbol of the power of the Church in the Middle Ages.
+   explanation shown to the child: Notre-Dame Cathedral is the Reader’s example of Gothic architecture. (p. 20)
+[mc-four-cities] Which four cities had bishops who also saw themselves as Church leaders?
+     Rome, Paris, Byzantium, and France
+   * Constantinople, Alexandria, Antioch, and Jerusalem
+     Rome, Italy, Spain, and France
+     Paris, Rome, Alexandria, and Italy
+   evidence: These were the bishops of Constantinople, Alexandria, Antioch, and Jerusalem.
+   explanation shown to the child: The four cities were all in the Eastern Roman Empire. (p. 21)
+[mc-byzantine] What is another name for the Eastern Roman Empire?
+     The Romance Empire
+     The Western Church
+   * The Byzantine Empire
+     The Germanic Church
+   evidence: The other part was the Eastern Roman Empire, also known as the Byzantine Empire.
+   explanation shown to the child: The Eastern Roman Empire was also known as the Byzantine Empire. (p. 21)
+[mc-greek] The eastern part of the empire was more influenced by which culture?
+     The Huns
+     The Spanish
+     The French
+   * The Greek
+   evidence: The eastern part of the empire was more Greek than Roman.
+   explanation shown to the child: The eastern part was more Greek than Roman. (p. 21)
+[mc-western-bread] What bread did western Christians use in their holy ceremonies?
+   * Flat bread made without yeast
+     Round loaves made with yeast
+     Bread from Constantinople only
+     Bread made by an emperor
+   evidence: For example, Christians in the former Western Empire used flat bread made without yeast in their holy ceremonies.
+   explanation shown to the child: Western Christians used flat bread made without yeast. (p. 22)
+[mc-eastern-bread] What bread did eastern Christians use in their holy ceremonies?
+     Flat bread made without yeast
+   * Bread made with yeast
+     Bread from Rome only
+     Bread chosen by Attila
+   evidence: Christians in the Eastern Empire used bread made with yeast in their holy ceremonies.
+   explanation shown to the child: Eastern Christians used bread made with yeast. (p. 22)
+[mc-votes] How were eastern bishops used to ruling?
+     Only a king could decide Church matters
+     Each city’s farmers chose the pope
+   * In a cooperative manner, with each bishop having a vote
+     Only the bishop of Rome had the final word
+   evidence: They were used to ruling in a more cooperative manner, in which each bishop had a vote.
+   explanation shown to the child: Each bishop had a vote in their cooperative way of ruling. (p. 22)
+[mc-unit-q3] What led to the split of the Eastern and Western Churches?
+   * Church leaders in the Western and Eastern Empires had different ideas about who should be in charge.
+     The Western Church remained Christian, but the Eastern Church followed a new religion.
+     The Germanic invaders refused to convert to Christianity.
+     Pope Leo I and Emperor Constantine went to war.
+   evidence: More important was the larger issue of who was in charge of the Church. Bishops in the Eastern Empire did not like accepting the rule of the bishop of Rome as the final word on all Church matters. They were used to ruling in a more cooperative manner, in which each bishop had a vote.
+   explanation shown to the child: The larger issue was who was in charge of the Church. (p. 22)
+[mc-temporary] What did people on both sides expect about the division?
+     It would bring back the western emperor
+     It would change Greek into Latin
+     It would end all holy ceremonies
+   * It was just temporary
+   evidence: People on both sides of this argument expected that the division between the two parts of the Church was just temporary.
+   explanation shown to the child: People on both sides expected a temporary division. (p. 23)
+[mc-catholic] What is the Church headed by the bishop of Rome known as?
+   * The Roman Catholic Church
+     The Eastern Orthodox Church
+     The Byzantine Empire
+     The Church of the Holy Wisdom
+   evidence: Today, the Church that is headed by the bishop of Rome (the pope) is known as the Roman Catholic Church.
+   explanation shown to the child: The Church headed by the pope is the Roman Catholic Church. (p. 23)
+[mc-orthodox] What is the Church in the region once ruled from Constantinople generally known as?
+     The Roman Catholic Church
+   * The Eastern Orthodox Church
+     The Western Roman Empire
+     Notre-Dame Cathedral
+   evidence: The Church in the region that was ruled by Constantinople (now Istanbul, Turkey,) is generally known as the Eastern Orthodox Church.
+   explanation shown to the child: It is generally known as the Eastern Orthodox Church. (p. 23)
+
+== FACT OR FIB ==
+[tf-food] Food for Rome’s people had to come from farming areas outside the city.  -> True   evidence: Food has to come from farming areas outside the city.
+[tf-title] Pope is another title for the bishop of Constantinople.  -> False   evidence: The term pope is another title given to the bishop of Rome.
+[tf-conversion] Many people who took Rome’s lands eventually converted to Christianity.  -> True   evidence: Rome was a Christian empire when it fell in 476, and many of the people who took Rome’s lands eventually converted to Christianity.
+[tf-languages] The Romance languages developed from Greek.  -> False   evidence: These languages developed from the Latin language of Rome over hundreds of years.
+[tf-peter] Leo and his supporters believed that Peter became Rome’s first bishop.  -> True   evidence: Leo and his supporters believed that Peter became the first bishop of Rome.
+[tf-papa] The word papa meant emperor.  -> False   evidence: Using this argument, Leo and those who followed him claimed that they were the papa (from which we get the word pope), or father, of the Christian Church.
+[tf-votes] Eastern bishops were used to a cooperative system in which each bishop had a vote.  -> True   evidence: They were used to ruling in a more cooperative manner, in which each bishop had a vote.
+[tf-bread] Eastern Christians used flat bread made without yeast in their holy ceremonies.  -> False   evidence: Christians in the Eastern Empire used bread made with yeast in their holy ceremonies.
+[tf-temporary] People on both sides expected the division to be temporary.  -> True   evidence: People on both sides of this argument expected that the division between the two parts of the Church was just temporary.
+[tf-reunited] Over time, the two sides got back together.  -> False   evidence: Over time, however, the two sides did not get back together. In fact, they found more reasons to disagree.
+
+== ORDER ==
+  Constantine built a new eastern capital.
+     evidence: In the early 300s, Emperor Constantine, the first Christian emperor of the Roman Empire, built a new eastern capital at the site of the ancient Greek city of Byzantium.
+  The Christian Roman Empire fell in the West.
+     evidence: Rome was a Christian empire when it fell in 476, and many of the people who took Rome’s lands eventually converted to Christianity.
+  Hagia Sophia was built in Constantinople.
+     evidence: Hagia Sophia, the Church of the Holy Wisdom, was built in the 500s in Constantinople as the main cathedral for the Eastern Empire.
+  The bishops’ disagreements led to the separation of the two churches.
+     evidence: In 1054, the differences between the bishops of Rome and Constantinople came to a head. After some major disagreements, the two churches separated.
+
+== CAUSE -> EFFECT ==
+  There was no longer a western emperor.  =>  The bishop of Rome became the city’s most important official.
+     evidence: When there was no longer a western emperor, the bishop of Rome became the most important official in the city.
+  The Roman language developed into different but related languages.  =>  French, Italian, and Spanish are called Romance languages.
+     evidence: Over time, the Roman language in the different parts of the old empire began to develop into different but related languages. That is why modern French, Italian, and Spanish are called Romance languages.
+  The bishops had major disagreements.  =>  The two churches separated.
+     evidence: In 1054, the differences between the bishops of Rome and Constantinople came to a head. After some major disagreements, the two churches separated.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['Christianity', 'Latin', 'Peter', 'farming', 'papa', 'pope', 'temporary', 'yeast']
+[fill-farms] (book, p. 16) Food has to come from ____ areas outside the city.
+   -> ['farming']
+[fill-title] (book, p. 16) The term ____ is another title given to the bishop of Rome.
+   -> ['pope']
+[fill-religion] (book, p. 18) Rome was a Christian empire when it fell in 476, and many of the people who took Rome’s lands eventually converted to ____.
+   -> ['Christianity']
+[fill-language] (book, p. 18) These languages developed from the ____ language of Rome over hundreds of years.
+   -> ['Latin']
+[fill-peter] (book, p. 20) Leo said that Jesus chose ____ to be the head of the Church.
+   -> ['Peter']
+[fill-papa] (book, p. 20) Using this argument, Leo and those who followed him claimed that they were the ____ (from which we get the word pope), or father, of the Christian Church.
+   -> ['papa']
+[fill-bread] (book, p. 22) Christians in the Eastern Empire used bread made with ____ in their holy ceremonies.
+   -> ['yeast']
+[fill-division] (book, p. 23) People on both sides of this argument expected that the division between the two parts of the Church was just ____.
+   -> ['temporary']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-impact] CORE (tg) What was the impact of the conquest of Rome by Germanic groups from northern Europe?
+   model: They adopted the religion and customs of Rome. Many also adopted the language of Rome: Latin.
+   mention: They adopted Roman religion and customs. (p. 18)
+   mention: Many adopted Latin. (p. 18)
+[qa-power] CORE (tg) When did the bishop of Rome gain more power?
+   model: The bishop became more powerful when there was no longer a Western emperor.
+   mention: There was no longer a western emperor. (p. 19)
+   mention: The bishop became the city’s most important official. (p. 19)
+[qa-four-cities] CORE (tg) What are the four cities, besides Rome, whose bishops viewed themselves as leaders of the Christian Church?
+   model: Constantinople, Alexandria, Antioch, and Jerusalem.
+   mention: Name Constantinople and Alexandria. (p. 21)
+   mention: Name Antioch and Jerusalem. (p. 21)
+[qa-eastern-rule] CORE (tg) How did the bishops in the Eastern Empire react to the claim by the bishop of Rome that he was the supreme authority of the Christian Church?
+   model: The Eastern Empire bishops did not want to acknowledge the bishop of Rome’s supremacy because they were used to working together in a more cooperative fashion, in which each bishop was given one vote.
+   mention: They did not want Rome’s bishop to have the final word. (p. 22)
+   mention: Each bishop had a vote in their cooperative rule. (p. 22)
+[qa-1054] (tg) What happened in 1054?
+   model: After many years of disagreements between the bishops of Rome and Constantinople, the Church officially split in 1054 into the Roman Catholic Church in the West and the Eastern Orthodox Church in the East.
+   mention: The Churches separated after major disagreements. (p. 22)
+   mention: Name the Roman Catholic and Eastern Orthodox Churches. (p. 23)
+
+== DEEP QUESTIONS ==
+[why] Why did the end of western imperial rule help Rome’s bishop gain power?
+   premise: When there was no longer a western emperor, the bishop of Rome became the most important official in the city. (p. 19)
+   premise: Many of the people who took Rome’s lands eventually converted to Christianity. (p. 18)
+   starter: Rome’s bishop gained power because… Another part of the explanation is…
+   checklist: Explain what changed when there was no western emperor. (p. 19)
+   checklist: Connect the bishop’s Church leadership with Germanic conversions to Christianity. (p. 18)
+   talk: Why could a Church leader matter in more than one kingdom?
+[compare] How did the eastern bishops’ way of ruling differ from Rome’s claim to authority?
+   premise: Pope Leo said that the bishop of Rome was the most important official in the Christian Church. (p. 19)
+   premise: They were used to ruling in a more cooperative manner, in which each bishop had a vote. (p. 22)
+   starter: Rome’s bishop claimed… The eastern bishops were used to…
+   checklist: Describe Rome’s claim to the final word on Church matters. (p. 22)
+   checklist: Describe the eastern tradition of each bishop having a vote. (p. 22)
+   talk: Why might these different ideas make agreement difficult?
+[whatif] Suppose the bishops agreed about bread. What disagreement might still divide them?
+   premise: Christians in the former Western Empire used flat bread made without yeast in their holy ceremonies. (p. 22)
+   premise: More important was the larger issue of who was in charge of the Church. (p. 22)
+   starter: Even if they agreed about bread, they might still…
+   checklist: They might still disagree about Rome’s bishop having the final word. (p. 22)
+   checklist: The eastern bishops might still prefer a vote for each bishop. (p. 22)
+   talk: Would agreement on one custom necessarily settle a disagreement about authority?
+[judge] Was it reasonable for people to expect the split to be temporary? Support either view.
+   premise: People on both sides of this argument expected that the division between the two parts of the Church was just temporary. (p. 23)
+   premise: Even though both groups were Christians, they spoke different languages and had different cultures. (p. 21)
+   starter: I think their expectation was… because… Another fact is…
+   checklist: Use the fact that both groups were Christian to support your view. (p. 21)
+   checklist: Use a disagreement about government or customs. Either view can be supported. (p. 22)
+   talk: How does knowing that the Churches stayed apart affect your judgment of people’s hopes?
+
+== PANELS ==
+--- panel 1 (Reader p. 16)
+  caption: Rome was smaller after the empire fell, but its people still needed food and supplies.
+  alt text: Rome was smaller after the empire fell, but its people still needed food and supplies.
+  Guide: An empire had fallen. A city still needed food.
+--- panel 2 (Reader p. 16)
+  caption: Food for city people had to come from farming areas outside Rome.
+  alt text: Food for city people had to come from farming areas outside Rome.
+  Guide: City life depended on food from farms.
+--- panel 3 (Reader p. 16)
+  caption: After the empire fell, no one was in charge of arranging supplies for Rome.
+  alt text: After the empire fell, no one was in charge of arranging supplies for Rome.
+  Guide: Who would take charge now?
+--- panel 4 (Reader p. 16)
+  caption: The Reader recalls Pope Leo I, Rome’s bishop, talking Attila out of attacking Rome.
+  alt text: The Reader recalls Pope Leo I, Rome’s bishop, talking Attila out of attacking Rome.
+  Guide: Rome’s bishop was already an important figure.
+--- panel 5 (Reader p. 16)
+  caption: Pope means bishop of Rome. As the emperor’s power faded, the bishop’s power grew.
+  alt text: Pope means bishop of Rome. As the emperor’s power faded, the bishop’s power grew.
+  Guide: Two titles: pope and bishop of Rome.
+--- panel 6 (Reader p. 17)
+  caption: Pope Gregory I was one example of a powerful pope in the Middle Ages.
+  alt text: Pope Gregory I was one example of a powerful pope in the Middle Ages.
+  Guide: The Reader gives Gregory I as another example.
+--- panel 7 (Reader p. 18)
+  caption: Many Germanic groups conquered Roman lands.
+  alt text: Many Germanic groups conquered Roman lands.
+  Guide: The victors had taken Roman lands.
+--- panel 8 (Reader p. 18)
+  caption: Many people who took Rome’s lands eventually converted to Christianity.
+  alt text: Many people who took Rome’s lands eventually converted to Christianity.
+  Guide: Many conquerors adopted Rome’s religion.
+--- panel 9 (Reader p. 18)
+  caption: The newcomers also adopted Roman customs, or traditions.
+  alt text: The newcomers also adopted Roman customs, or traditions.
+  Guide: A custom is a way of doing something.
+--- panel 10 (Reader p. 18)
+  caption: Many newcomers began speaking Rome’s language, Latin.
+  alt text: Many newcomers began speaking Rome’s language, Latin.
+  Guide: Rome’s language lived on.
+--- panel 11 (Reader p. 18)
+  caption: Over hundreds of years, Latin developed into related languages, including French, Italian, and Spanish.
+  alt text: Over hundreds of years, Latin developed into related languages, including French, Italian, and Spanish.
+  Guide: Languages changed slowly over hundreds of years.
+--- panel 12 (Reader p. 18)
+  caption: The conquerors admired Rome and kept many Roman laws and customs.
+  alt text: The conquerors admired Rome and kept many Roman laws and customs.
+  Guide: Conquest did not erase everything Roman.
+--- panel 13 (Reader p. 19)
+  caption: Without a western emperor, the bishop of Rome became the city’s most important official.
+  alt text: Without a western emperor, the bishop of Rome became the city’s most important official.
+  Guide: The emperor was gone. The bishop’s importance grew.
+--- panel 14 (Reader p. 19)
+  caption: Leo claimed that the bishop of Rome’s power reached beyond the city.
+  alt text: Leo claimed that the bishop of Rome’s power reached beyond the city.
+  Guide: This was Leo’s claim about Church leadership.
+--- panel 15 (Reader p. 20)
+  caption: Leo said his authority came from Jesus through Saint Peter, whom Jesus chose to head the Church.
+  alt text: Leo said his authority came from Jesus through Saint Peter, whom Jesus chose to head the Church.
+  Guide: Leo’s argument rested on a religious belief.
+--- panel 16 (Reader p. 20)
+  caption: According to Christian belief, Peter went from Jerusalem to Rome. Leo’s supporters believed he became Rome’s first bishop.
+  alt text: According to Christian belief, Peter went from Jerusalem to Rome. Leo’s supporters believed he became Rome’s first bishop.
+  Guide: The Reader keeps these beliefs clearly attributed.
+--- panel 17 (Reader p. 20)
+  caption: Leo’s argument made later bishops heirs to Peter’s position. Papa, meaning father, gave us the word pope.
+  alt text: Leo’s argument made later bishops heirs to Peter’s position. Papa, meaning father, gave us the word pope.
+  Guide: Heir means someone who receives a position or property.
+--- panel 18 (Reader p. 20)
+  caption: The former empire broke into smaller kingdoms. Rome’s bishop claimed Church leadership across those regions.
+  alt text: The former empire broke into smaller kingdoms. Rome’s bishop claimed Church leadership across those regions.
+  Guide: Church leadership could reach across different kingdoms.
+--- panel 19 (Reader p. 20)
+  caption: Much later, Notre-Dame Cathedral in Paris was built in the 1100s. It symbolized the Church’s power.
+  alt text: Much later, Notre-Dame Cathedral in Paris was built in the 1100s. It symbolized the Church’s power.
+  Guide: This later cathedral shows the Church’s lasting power.
+--- panel 20 (Reader p. 21)
+  caption: Four other bishops also saw themselves as Church leaders: Constantinople, Alexandria, Antioch, and Jerusalem.
+  alt text: Four other bishops also saw themselves as Church leaders: Constantinople, Alexandria, Antioch, and Jerusalem.
+  Guide: Rome’s bishop was not the only leader.
+--- panel 21 (Reader p. 21)
+  caption: In the early 300s, Constantine built a new eastern capital at Byzantium and named it Constantinople.
+  alt text: In the early 300s, Constantine built a new eastern capital at Byzantium and named it Constantinople.
+  Guide: Byzantium became the site of a new capital.
+--- panel 22 (Reader p. 21)
+  caption: The Eastern Roman Empire, also called the Byzantine Empire, survived the fall of the western part.
+  alt text: The Eastern Roman Empire, also called the Byzantine Empire, survived the fall of the western part.
+  Guide: The eastern empire continued.
+--- panel 23 (Reader p. 21)
+  caption: The eastern region was more Greek than Roman. Eastern and western Christians had different languages and cultures.
+  alt text: The eastern region was more Greek than Roman. Eastern and western Christians had different languages and cultures.
+  Guide: Eastern culture was more Greek; western culture more Roman.
+--- panel 24 (Reader p. 21)
+  caption: The bishops of Alexandria, Antioch, and Jerusalem were more influenced by Constantinople than by Rome.
+  alt text: The bishops of Alexandria, Antioch, and Jerusalem were more influenced by Constantinople than by Rome.
+  Guide: The eastern bishops looked toward Constantinople.
+--- panel 25 (Reader p. 22)
+  caption: Western Christians used flat bread made without yeast in their holy ceremonies.
+  alt text: Western Christians used flat bread made without yeast in their holy ceremonies.
+  Guide: A holy ceremony follows a religious tradition.
+--- panel 26 (Reader p. 22)
+  caption: Eastern Christians used bread made with yeast in their holy ceremonies.
+  alt text: Eastern Christians used bread made with yeast in their holy ceremonies.
+  Guide: The two traditions used different kinds of bread.
+--- panel 27 (Reader p. 22)
+  caption: Eastern bishops preferred cooperative rule, with each bishop having a vote.
+  alt text: Eastern bishops preferred cooperative rule, with each bishop having a vote.
+  Guide: The bigger disagreement was about who should decide.
+--- panel 28 (Reader p. 22)
+  caption: Eastern bishops accepted the belief that Rome’s bishop was Peter’s heir, yet followed different traditions of government.
+  alt text: Eastern bishops accepted the belief that Rome’s bishop was Peter’s heir, yet followed different traditions of government.
+  Guide: A shared belief did not settle who had the final word.
+--- panel 29 (Reader p. 22)
+  caption: In 1054, disagreements between the bishops of Rome and Constantinople led to the Churches’ separation.
+  alt text: In 1054, disagreements between the bishops of Rome and Constantinople led to the Churches’ separation.
+  Guide: Their disagreements led to a split.
+--- panel 30 (Reader p. 22)
+  caption: Hagia Sophia, built in Constantinople in the 500s, was the Eastern Empire’s main cathedral.
+  alt text: Hagia Sophia, built in Constantinople in the 500s, was the Eastern Empire’s main cathedral.
+  Guide: Hagia Sophia means Church of the Holy Wisdom.
+--- panel 31 (Reader p. 23)
+  caption: Eastern bishops, including Bulgarians, Serbs, Russians, Syrians, and Egyptians, joined with the bishop of Constantinople.
+  alt text: Eastern bishops, including Bulgarians, Serbs, Russians, Syrians, and Egyptians, joined with the bishop of Constantinople.
+  Guide: Many eastern bishops chose Constantinople.
+--- panel 32 (Reader p. 23)
+  caption: People on both sides expected the division to be temporary.
+  alt text: People on both sides expected the division to be temporary.
+  Guide: They expected the disagreement to be resolved.
+--- panel 33 (Reader p. 23)
+  caption: The two sides did not get back together. They found more reasons to disagree.
+  alt text: The two sides did not get back together. They found more reasons to disagree.
+  Guide: The split lasted longer than people expected.
+--- panel 34 (Reader p. 23)
+  caption: The Church headed by Rome’s bishop is known as the Roman Catholic Church.
+  alt text: The Church headed by Rome’s bishop is known as the Roman Catholic Church.
+  Guide: Western Church: Latin-speaking and Catholic.
+--- panel 35 (Reader p. 23)
+  caption: The Church in the region once ruled from Constantinople is generally known as the Eastern Orthodox Church.
+  alt text: The Church in the region once ruled from Constantinople is generally known as the Eastern Orthodox Church.
+  Guide: Eastern Church: Greek-speaking and Orthodox.
+--- vocabulary bishop: a high-ranking member of the church in some Christian religions
+--- vocabulary victor: a person who defeats an opponent or enemy; winner
+--- vocabulary Christian: related to beliefs based on the teachings of Jesus of Nazareth
+--- vocabulary convert: to change religious beliefs; to switch from one religion to another
+--- vocabulary custom: a tradition, or way of doing something, that belongs to a particular society, place, or time
+--- vocabulary heir: a person who will legally receive the property of someone who dies; the person who will become king or queen after the current king or queen dies or steps down
+--- vocabulary holy ceremony: a religious act or ritual performed according to tradition
+--- map western title: Western Church, Latin-speaking and Catholic (Reader p. 23). Red shading follows the Reader’s approximate Church region, not an exact political boundary. Dashed country borders are modern reference lines.
+--- map western pin 1: Rome: the bishop of Rome is the pope, head of the Roman Catholic Church.
+--- map eastern title: Eastern Church, Greek-speaking and Orthodox (Reader p. 23). Red shading follows the Reader’s approximate Church region, not an exact political boundary. Dashed country borders are modern reference lines. Numbers locate cities whose bishops are named on p. 21.
+--- map eastern pin 1: Constantinople: eastern bishops joined with its bishop.
+--- map eastern pin 2: Alexandria: one of the four eastern cities whose bishop saw himself as a Church leader.
+--- map eastern pin 3: Antioch: one of the four eastern cities whose bishop saw himself as a Church leader.
+--- map eastern pin 4: Jerusalem: one of the four eastern cities whose bishop saw himself as a Church leader.
+--- true/false 1: Food for Rome’s people had to come from farming areas outside the city. True. Food had to come from outside the city. (p. 16)
+--- true/false 2: Pope is another title for the bishop of Constantinople. Fib. Pope is another title for the bishop of Rome. (p. 16)
+--- true/false 3: Many people who took Rome’s lands eventually converted to Christianity. True. Many of the conquerors converted to Christianity. (p. 18)
+--- true/false 4: The Romance languages developed from Greek. Fib. They developed from the Latin language of Rome. (p. 18)
+--- true/false 5: Leo and his supporters believed that Peter became Rome’s first bishop. True. Leo and his supporters believed this. (p. 20)
+--- true/false 6: The word papa meant emperor. Fib. Papa meant father. (p. 20)
+--- true/false 7: Eastern bishops were used to a cooperative system in which each bishop had a vote. True. Each bishop had a vote. (p. 22)
+--- true/false 8: Eastern Christians used flat bread made without yeast in their holy ceremonies. Fib. Eastern Christians used bread made with yeast. (p. 22)
+--- true/false 9: People on both sides expected the division to be temporary. True. They expected the conflict to be resolved. (p. 23)
+--- true/false 10: Over time, the two sides got back together. Fib. They did not get back together and found more reasons to disagree. (p. 23)
+--- big question: Imperial power faded while Church influence grew. Many conquerors became Christian, and Leo claimed wider authority through Peter.
+--- big question reason: Christianity’s influence Rome was Christian, and its Church influenced many conquerors.
+--- big question reason: Converts and Roman customs Many conquerors adopted Christianity and kept Roman customs.
+--- big question reason: Leo’s growing power Leo was an important leader as the emperor’s power faded.
+--- big question reason: The belief about Peter Leo claimed authority through Peter, whom he said Jesus chose to head the Church.
+--- big question reason: No western emperor Without an emperor, the bishop became Rome’s most important official.
+--- timeline: 500s Pope Gregory I was one of the powerful popes of the Middle Ages.
+--- timeline: 1054 After major disagreements, the Eastern and Western Churches separated.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

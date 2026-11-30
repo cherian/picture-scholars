@@ -1,0 +1,405 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What does Robin promise to forsake?
+   * The forest
+     His bow
+     His cap
+     His sword
+   evidence: Grant us forgiveness and royal protection, and we will forsake the forest and follow the King.
+   explanation shown to the child: The forest (p. 252).
+[mc-2] What does Richard give the band?
+     A royal prison
+   * Free pardon
+     A fishing boat
+     A new enemy
+   evidence: I give you all free pardon and will soon put your service to the test.
+   explanation shown to the child: Free pardon (p. 252).
+[mc-3] What role does the whole band receive?
+     Village farmers
+     Church singers
+   * Royal Archers and special bodyguard
+     Traveling merchants
+   evidence: Therefore, I now appoint you to be Royal Archers and my own special bodyguard.
+   explanation shown to the child: Royal Archers and special bodyguard (p. 252).
+[mc-4] What will half the men become afterward?
+     Court cooks
+     Town guards
+     Churchmen
+   * Royal Foresters
+   evidence: Thereafter, half of you shall come back to these woodlands as Royal Foresters.
+   explanation shown to the child: Royal Foresters (p. 252-253).
+[mc-5] What new job does Little John receive?
+   * Sheriff of Nottingham
+     Chief of the Royal Archers
+     Court minstrel
+     Keeper of the chapel
+   evidence: You are this day made Sheriff of Nottingham, and I trust you will make a better official than the man you relieve.
+   explanation shown to the child: Sheriff of Nottingham (p. 253).
+[mc-6] What may Scarlet resume possession of?
+     The Bishop’s palace
+   * His family estates
+     The King’s crown
+     Allan’s harp
+   evidence: Now, therefore, accept the royal pardon and resume possession of your family estates.
+   explanation shown to the child: His family estates (p. 253).
+[mc-7] Who becomes Chief of the Royal Archers?
+     Allan-a-Dale
+     Little John
+   * Will Stutely
+     Friar Tuck
+   evidence: Likewise the King called for Will Stutely and made him Chief of the Royal Archers.
+   explanation shown to the child: Will Stutely (p. 253).
+[mc-8] What does Tuck ask for?
+     A crown and throne
+     A castle and lands
+     A royal title
+   * A good meal, ale, and health
+   evidence: Give me a good meal, a cup of ale, and health, and I ask no more.
+   explanation shown to the child: A good meal, ale, and health (p. 254).
+[mc-9] What can Richard neither give nor deny?
+   * Contentment
+     Royal pardon
+     Land
+     A title
+   evidence: You ask the greatest thing in the world, brother—contentment. It is not mine to give or to deny.
+   explanation shown to the child: Contentment (p. 254).
+[mc-10] What reason does Allan give the King?
+     He wants the crown
+   * He loves her and she loves him
+     He wants a new bow
+     He has lost his harp
+   evidence: Only that I love her, sire, and she loves me,
+   explanation shown to the child: He loves her and she loves him (p. 254).
+[mc-11] How are the Huntingdon estates given?
+     To the Bishop
+     To the old Sheriff
+   * To Robin and Marian jointly
+     To the tinker
+   evidence: And to keep you two from your families’ ancient quarrel over them, I bestow them upon you jointly.
+   explanation shown to the child: To Robin and Marian jointly (p. 255).
+[mc-12] What does Richard touch with his sword?
+     Robin’s bow
+     Robin’s cap
+     Robin’s hand
+   * Robin’s shoulder
+   evidence: Robin came and knelt before his king. Richard drew his sword and touched him upon the shoulder.
+   explanation shown to the child: Robin’s shoulder (p. 256).
+[mc-13] What title does Robin receive?
+   * Earl of Huntingdon
+     Sheriff of Nottingham
+     Bishop of Hereford
+     King of England
+   evidence: Rise, Robin Fitzooth, Earl of Huntingdon!
+   explanation shown to the child: Earl of Huntingdon (p. 256).
+[mc-14] When does Robin propose the ceremony, if Marian is willing?
+     Next year
+   * Tomorrow
+     At winter’s end
+     After ten years
+   evidence: The ceremony shall take place tomorrow, if this maid is willing.
+   explanation shown to the child: Tomorrow (p. 256).
+[mc-15] Why does Robin feel sadness?
+     He has lost his bow
+     He must leave Marian
+   * It is their last night together in the greenwood
+     The King refuses pardon
+   evidence: Robin could not help feeling sadness that it was to be the last.
+   explanation shown to the child: It is their last night together in the greenwood (p. 256).
+[mc-16] Where does the King spend the night?
+     In Nottingham prison
+     In a tower
+     At the hermitage
+   * In the open under the stars
+   evidence: The King, at his own request, spent the night in the open, and thus they all slept out under the stars.
+   explanation shown to the child: In the open under the stars (p. 257).
+[mc-17] What must the old Sheriff turn over?
+   * The keys
+     His horse
+     His bow
+     His cloak
+   evidence: Little John is hereby created Sheriff of Nottingham, and you will turn over the keys to him forthwith.
+   explanation shown to the child: The keys (p. 258).
+[mc-18] What must the Bishop perform that afternoon?
+     A royal tournament
+   * A wedding in Nottingham Church
+     A forest hunt
+     An archery test
+   evidence: But first, this afternoon you must perform at the wedding of two of our company in Nottingham Church.
+   explanation shown to the child: A wedding in Nottingham Church (p. 258).
+[mc-19] What do the little maids scatter?
+     Coins
+     Grain
+   * Flowers
+     Leaves
+   evidence: Along the way, ahead of the King and the smiling bride and groom, ran little maids strewing flowers.
+   explanation shown to the child: Flowers (p. 259).
+[mc-20] Where does the party go after the wedding?
+     Fountain Abbey
+     Barnesdale caves
+     London
+   * Gamewell Lodge
+   evidence: Then the whole party went down to Gamewell Lodge,
+   explanation shown to the child: Gamewell Lodge (p. 260).
+
+== FACT OR FIB ==
+[tf-1] Richard gives the band free pardon.  -> True   evidence: I give you all free pardon and will soon put your service to the test.
+[tf-2] Little John becomes Bishop of Hereford.  -> False   evidence: You are this day made Sheriff of Nottingham, and I trust you will make a better official than the man you relieve.
+[tf-3] Will Stutely becomes Chief of the Royal Archers.  -> True   evidence: Likewise the King called for Will Stutely and made him Chief of the Royal Archers.
+[tf-4] Richard says he can give Tuck contentment.  -> False   evidence: You ask the greatest thing in the world, brother—contentment. It is not mine to give or to deny.
+[tf-5] Robin and Marian receive the estates jointly.  -> True   evidence: And to keep you two from your families’ ancient quarrel over them, I bestow them upon you jointly.
+[tf-6] Robin says the ceremony will take place next year.  -> False   evidence: The ceremony shall take place tomorrow, if this maid is willing.
+[tf-7] The King sleeps in the open.  -> True   evidence: The King, at his own request, spent the night in the open, and thus they all slept out under the stars.
+[tf-8] The old Sheriff must keep the keys.  -> False   evidence: Little John is hereby created Sheriff of Nottingham, and you will turn over the keys to him forthwith.
+
+== ORDER ==
+  The King gives everyone free pardon.
+     evidence: I give you all free pardon and will soon put your service to the test.
+  Richard makes Little John Sheriff of Nottingham.
+     evidence: You are this day made Sheriff of Nottingham, and I trust you will make a better official than the man you relieve.
+  Robin and Marian receive the estates jointly, ending the old family dispute over them.
+     evidence: And to keep you two from your families’ ancient quarrel over them, I bestow them upon you jointly.
+  Robin becomes Earl of Huntingdon.
+     evidence: Rise, Robin Fitzooth, Earl of Huntingdon!
+  Richard chooses to sleep in the open, and the whole company sleeps under the stars.
+     evidence: The King, at his own request, spent the night in the open, and thus they all slept out under the stars.
+  The next morning, Nottingham’s gates open for the King.
+     evidence: “Open to the King of England!” came back the clear answer, and the gates were opened and the bridge let down without delay.
+  Richard tells the old Sheriff to hand over the keys to Little John.
+     evidence: Little John is hereby created Sheriff of Nottingham, and you will turn over the keys to him forthwith.
+  The Bishop and Tuck conduct a Latin service, and Richard gives away the bride.
+     evidence: The service was said in Latin, while the organ pealed softly. The King gave away the bride,
+  Robin and Marian begin married life with feasting at Gamewell Lodge.
+     evidence: Then the whole party went down to Gamewell Lodge,
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-a: words = ['Archers', 'Sheriff', 'forest', 'pardon', 'slowly']
+bank reader-b: words = ['Chief', 'tomorrow', 'under']
+bank reader-c: words = ['jointly', 'meal', 'the']
+[fill-forest] (book, p. 252) Grant us forgiveness and royal protection, and we will forsake the ___ and follow the King.
+   -> ['forest']
+[fill-pardon] (book, p. 252) I give you all free ___ and will soon put your service to the test.
+   -> ['pardon']
+[fill-archers] (book, p. 252) Therefore, I now appoint you to be Royal ___ and my own special bodyguard.
+   -> ['Archers']
+[fill-sheriff] (book, p. 253) You are this day made ___ of Nottingham, and I trust you will make a better official than the man you relieve.
+   -> ['Sheriff']
+[fill-chief] (book, p. 253) Likewise the King called for Will Stutely and made him ___ of the Royal Archers.
+   -> ['Chief']
+[fill-tomorrow] (book, p. 256) The ceremony shall take place ___, if this maid is willing.
+   -> ['tomorrow']
+[fill-meal] (book, p. 254) Give me a good ___, a cup of ale, and health, and I ask no more.
+   -> ['meal']
+[fill-jointly] (book, p. 255) And to keep you two from your families’ ancient quarrel over them, I bestow them upon you ___.
+   -> ['jointly']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (sample) When Robin Hood and his men beg pardon from the King and swear loyalty to him, what is the King’s reply? What jobs are they now given? Note in particular what new job Little John will have.
+   model: Richard gives them free pardon. He makes them Royal Archers and his special bodyguard. After they help him settle matters with noblemen, half will return as Royal Foresters. Little John becomes Sheriff of Nottingham.
+   mention: The King gives everyone free pardon. (p. 252)
+   mention: They become Royal Archers and the King’s special bodyguard. (p. 252)
+   TEACHER GUIDE ORIGINAL: 1. When Robin Hood and his men beg pardon from the King and swear loyalty to him, what is the King’s reply? What jobs are they now given? Note in particular what new job Little John will have.
+[qa-2] CORE (sample) What does the King do for Will Scarlet? For Will Stutely? For Allan-a-Dale?
+   model: Scarlet receives pardon and his family estates; Richard invites him to London to see whether a knighthood is vacant. Stutely becomes Chief of the Royal Archers. Allan and his wife may return to her lands in peace and loyalty, ready to serve with his harp if called.
+   mention: Will Scarlet receives pardon and his family estates again. (p. 253)
+   mention: Richard tells Scarlet to come to London; there may be a knighthood vacant. (p. 253)
+   TEACHER GUIDE ORIGINAL: 2. What does the King do for Will Scarlet? For Will Stutely? For Allan-a-Dale?
+[qa-3] CORE (sample) Explain what the King tells Maid Marian about her father’s estate.
+   model: Richard restores the estates to Robin and Marian jointly, to keep them from continuing their families’ old quarrel over the property.
+   mention: The King promises to restore the Huntingdon estates. (p. 255)
+   mention: Robin and Marian receive the estates jointly, ending the old family dispute over them. (p. 255)
+   TEACHER GUIDE ORIGINAL: 3. Explain what the King tells Maid Marian about her father’s estate.
+[qa-4] CORE (sample) Finally, what does the King do for Robin himself? What is the first order Robin is given in his new position?
+   model: Richard makes Robin Fitzooth Earl of Huntingdon. His first command is to marry Marian without delay. Robin says tomorrow, if Marian is willing.
+   mention: Robin kneels while Richard touches his shoulder with a sword. (p. 256)
+   mention: Robin becomes Earl of Huntingdon. (p. 256)
+   TEACHER GUIDE ORIGINAL: 4. Finally, what does the King do for Robin himself? What is the first order Robin is given in his new position?
+[qa-5] (sample) Why does Robin Hood feel some sadness that night?
+   model: Robin knows this is their last night together under the greenwood tree. He feels sad about that ending, though he knows life with Marian and service to the King will bring joys.
+   mention: The company has a happy last night together in the greenwood. (p. 256)
+   mention: Robin feels sad that this is their last night together in the forest. (p. 256)
+   TEACHER GUIDE ORIGINAL: 5. Why does Robin Hood feel some sadness that night?
+[qa-6] (sample) The next day the King speaks to both the Sheriff and the Bishop. What does he say to each one?
+   model: Richard tells the Sheriff that the outlaws are now in royal service and orders him to hand the keys to Little John. He tells the Bishop he will demand an accounting for land seizures and oppression. First, the Bishop must perform the wedding that afternoon.
+   mention: Richard tells the old Sheriff to hand over the keys to Little John. (p. 258)
+   mention: Richard demands an accounting from the Bishop for land seizures and oppression. (p. 258)
+   TEACHER GUIDE ORIGINAL: 6. The next day the King speaks to both the Sheriff and the Bishop. What does he say to each one? QUESTIONS FOR FURTHER DISCUSSION 1. Do you think that Robin and his men will be happy in their new roles? Explain your answer. 2. This chapter ends very happily, with the marriage of Robin and Marian. Should the book end here also, or should the next chapter, which describes their deaths, be included?
+
+== DEEP QUESTIONS ==
+[why] Why does Richard want these men in his service?
+   premise: Richard’s eyes sparkled as he looked from one to another of this proud band, and he thought to himself that here, indeed, was a royal bodyguard worth having. (p. 252)
+   premise: Therefore, I now appoint you to be Royal Archers and my own special bodyguard. (p. 252)
+   starter: Richard sees...
+   checklist: Use: Richard has a band worth having as his bodyguard. (p. 252)
+   checklist: Use: They become Royal Archers and the King’s special bodyguard. (p. 252)
+   talk: Explain your reasoning. Different opinions can use the same book facts.
+[compare] Compare Robin’s old freedom with his new responsibilities.
+   premise: Grant us forgiveness and royal protection, and we will forsake the forest and follow the King. (p. 252)
+   premise: But, in truth, I cannot allow you to roam in the forest and shoot my deer. Nor to take the law of the land into your own hands. (p. 252)
+   starter: Before... Now...
+   checklist: Use: Robin promises to leave the forest and follow the King if they receive forgiveness and protection. (p. 252)
+   checklist: Use: Richard forbids hunting his deer and taking the law into their own hands. (p. 252)
+   talk: Explain your reasoning. Different opinions can use the same book facts.
+[whatif] What might make the move from the forest to royal service difficult?
+   premise: It was a happy, carefree night, this last one together under the greenwood tree. (p. 256)
+   premise: Robin could not help feeling sadness that it was to be the last. (p. 256)
+   starter: They might... because...
+   checklist: You might use: The company has a happy last night together in the greenwood. (p. 256)
+   checklist: You might use: Robin feels sad that this is their last night together in the forest. (p. 256)
+   talk: Explain your reasoning. Different opinions can use the same book facts.
+[judge] Is the King’s pardon a good decision? Use two details.
+   premise: I give you all free pardon and will soon put your service to the test. (p. 252)
+   premise: But, in truth, I cannot allow you to roam in the forest and shoot my deer. Nor to take the law of the land into your own hands. (p. 252)
+   starter: I think... because...
+   checklist: Use: The King gives everyone free pardon. (p. 252)
+   checklist: Use: Richard forbids hunting his deer and taking the law into their own hands. (p. 252)
+   talk: Explain your reasoning. Different opinions can use the same book facts.
+
+== PANELS ==
+--- panel 1 (Reader p. 251)
+  caption: Robin asks pardon for his men. King Richard looks over the kneeling band.
+  alt text: the Black Knight stands before kneeling Robin Hood and outlaws in green in woodland.
+--- panel 2 (Reader p. 252)
+  caption: The men agree that they are ready to serve the King.
+  alt text: Kneeling Little John, Will Stutely and outlaws in green answering in woodland.
+--- panel 3 (Reader p. 252)
+  caption: Robin promises to leave the forest and follow the King if they receive forgiveness and protection.
+  alt text: Robin Hood kneels before standing the Black Knight in woodland.
+  Robin Hood: We will forsake the forest and follow the King.
+--- panel 4 (Reader p. 252)
+  caption: Richard has a band worth having as his bodyguard.
+  alt text: Close view the Black Knight looking pleased in woodland.
+--- panel 5 (Reader p. 252)
+  caption: The band swears to serve the King from this day forward.
+  alt text: Robin Hood and Little John kneel and answer the King outside the crop in woodland.
+  The band: We swear!
+--- panel 6 (Reader p. 252)
+  caption: The King gives everyone free pardon.
+  alt text: the Black Knight speaking warmly to Robin Hood in woodland.
+  King Richard: I give you all free pardon.
+--- panel 7 (Reader p. 252)
+  caption: Richard forbids hunting his deer and taking the law into their own hands.
+  alt text: the Black Knight speaks seriously to Robin Hood in woodland
+--- panel 8 (Reader p. 252)
+  caption: They become Royal Archers and the King’s special bodyguard.
+  alt text: the Black Knight addresses outlaws in green carrying lowered bows in woodland.
+  King Richard: You shall be Royal Archers and my special bodyguard.
+--- panel 9 (Reader p. 252-253)
+  caption: After helping Richard settle matters with noblemen, half will return as Royal Foresters.
+  alt text: the Black Knight gestures toward forest trees while Will Stutely listens.
+--- panel 10 (Reader p. 253)
+  caption: Richard makes Little John Sheriff of Nottingham.
+  alt text: the Black Knight addresses astonished Little John who raises his cap in woodland.
+  King Richard: You are made Sheriff of Nottingham.
+--- panel 11 (Reader p. 253)
+  caption: Will Scarlet receives pardon and his family estates again.
+  alt text: Will Scarlet (clothing override: a new suit of Lincoln green, not scarlet silk) listening to the Black Knight in woodland.
+  King Richard: Resume possession of your family estates.
+--- panel 12 (Reader p. 253)
+  caption: Richard tells Scarlet to come to London; there may be a knighthood vacant.
+  alt text: Close view Will Scarlet (clothing override: a new suit of Lincoln green, not scarlet silk) listening attentively in woodland.
+--- panel 13 (Reader p. 253)
+  caption: Will Stutely becomes Chief of the Royal Archers.
+  alt text: Will Stutely steps forward to the Black Knight in woodland.
+--- panel 14 (Reader p. 253)
+  caption: Friar Tuck asks pardon for striking the King.
+  alt text: Friar Tuck bows humbly before the Black Knight in woodland.
+--- panel 15 (Reader p. 254)
+  caption: Tuck wants a good meal, ale, and health rather than court life.
+  alt text: Friar Tuck speaks with a gentle smile to the Black Knight in woodland.
+  Friar Tuck: Give me a good meal, ale, and health.
+--- panel 16 (Reader p. 254)
+  caption: Richard says contentment is beyond his power to grant.
+  alt text: Thoughtful the Black Knight talking with Friar Tuck in woodland.
+  King Richard: Contentment is not mine to give or deny.
+--- panel 17 (Reader p. 254)
+  caption: Allan explains that he and his wife love each other.
+  alt text: Allan-a-Dale (clothing override: a new suit of Lincoln green, not his usual scarlet clothes) stands answering the Black Knight in woodland.
+  Allan-a-Dale: I love her, and she loves me.
+--- panel 18 (Reader p. 254-255)
+  caption: Allan and his wife may return to her lands and live in peace.
+  alt text: Allan-a-Dale (clothing override: a new suit of Lincoln green, not his usual scarlet clothes) listening gratefully to the Black Knight in woodland.
+--- panel 19 (Reader p. 255)
+  caption: Marian comes forward, still dressed as a page.
+  alt text: Marian in page clothes steps forward blushing before the Black Knight
+  Maid Marian: Robin has not forgotten me!
+--- panel 20 (Reader p. 255)
+  caption: The King promises to restore the Huntingdon estates.
+  alt text: the Black Knight speaking firmly to Marian in page clothes and Robin Hood in woodland.
+--- panel 21 (Reader p. 255)
+  caption: Robin and Marian receive the estates jointly, ending the old family dispute over them.
+  alt text: the Black Knight gestures to Robin Hood and Marian in page clothes together in woodland.
+  King Richard: I bestow the estates upon you jointly.
+--- panel 22 (Reader p. 256)
+  caption: Robin kneels while Richard touches his shoulder with a sword.
+  alt text: Robin Hood KNEELS before standing the Black Knight
+--- panel 23 (Reader p. 256)
+  caption: Robin becomes Earl of Huntingdon.
+  alt text: Robin Hood rising before the Black Knight in woodland.
+  King Richard: Rise, Robin Fitzooth, Earl of Huntingdon!
+--- panel 24 (Reader p. 256)
+  caption: Richard’s first command is for Robin to marry Marian without delay.
+  alt text: the Black Knight smiles at standing Robin Hood and Marian in page clothes in woodland.
+--- panel 25 (Reader p. 256)
+  caption: Robin says the wedding can be tomorrow, if Marian is willing.
+  alt text: Robin Hood draws Marian in page clothes close to him in woodland, both happy.
+  Robin Hood: Tomorrow, if this maid is willing.
+--- panel 26 (Reader p. 256)
+  caption: The company has a happy last night together in the greenwood.
+  alt text: Allan-a-Dale (clothing override: a new suit of Lincoln green) plays harp beside a campfire with the Black Knight, Robin Hood, Marian in page clothes, Little John listening in woodland.
+--- panel 27 (Reader p. 256)
+  caption: Robin feels sad that this is their last night together in the forest.
+  alt text: Thoughtful Robin Hood by a low campfire in woodland, alone in crop.
+--- panel 28 (Reader p. 257)
+  caption: Richard chooses to sleep in the open, and the whole company sleeps under the stars.
+  alt text: Wide night woodland with the Black Knight, Robin Hood, Little John resting under blankets beside a low fire
+--- panel 29 (Reader p. 257)
+  caption: The next morning, Nottingham’s gates open for the King.
+  alt text: Nottingham’s gates with open gates and lowered drawbridge
+--- panel 30 (Reader p. 257)
+  caption: Townspeople cheer as Richard rides through the marketplace.
+  alt text: the Black Knight rides smiling through medieval Nottingham marketplace, cheering adult townspeople along sides
+--- panel 31 (Reader p. 258)
+  caption: Richard tells the old Sheriff to hand over the keys to Little John.
+  alt text: the Black Knight on horseback addresses standing the Sheriff
+  King Richard: Turn over the keys to Little John.
+--- panel 32 (Reader p. 258)
+  caption: Richard demands an accounting from the Bishop for land seizures and oppression.
+  alt text: the Black Knight sternly addresses the Bishop in Nottingham marketplace.
+--- panel 33 (Reader p. 258)
+  caption: Before that accounting, the Bishop must perform the wedding that afternoon.
+  alt text: the Bishop bows before the Black Knight in Nottingham marketplace.
+  King Richard: You must perform at the wedding this afternoon.
+--- panel 34 (Reader p. 259)
+  caption: Girls scatter flowers ahead of the wedding party.
+  alt text: Nottingham street, young girls scattering flower petals ahead of the Black Knight, Robin Hood and Marian in wedding procession
+--- panel 35 (Reader p. 259-260)
+  caption: The Bishop and Tuck conduct a Latin service, and Richard gives away the bride.
+  alt text: Interior Nottingham Church with rounded arches, the Bishop and Friar Tuck beside altar, the Black Knight presenting Marian beside Robin Hood. Peaceful wedding, no writing.
+--- panel 36 (Reader p. 260)
+  caption: Robin and Marian begin married life with feasting at Gamewell Lodge.
+  alt text: Robin Hood and Marian smiling at a feast table at medieval Gamewell Lodge, the Black Knight nearby
+--- vocabulary forsake: To leave or give up.
+--- vocabulary contentment: A feeling of being satisfied with what one has.
+--- vocabulary fripperies: Showy but foolish or useless things.
+--- vocabulary jointly: Together, sharing possession.
+--- true/false 1: Richard gives the band free pardon. Richard gives them all free pardon. (p. 252).
+--- true/false 2: Little John becomes Bishop of Hereford. He becomes Sheriff of Nottingham. (p. 253).
+--- true/false 3: Will Stutely becomes Chief of the Royal Archers. The King makes Stutely Chief of the Royal Archers. (p. 253).
+--- true/false 4: Richard says he can give Tuck contentment. Richard says it is not his to give or deny. (p. 254).
+--- true/false 5: Robin and Marian receive the estates jointly. The King bestows the estates upon them jointly. (p. 255).
+--- true/false 6: Robin says the ceremony will take place next year. He says tomorrow, if Marian is willing. (p. 256).
+--- true/false 7: The King sleeps in the open. At his request, the King sleeps under the stars. (p. 257).
+--- true/false 8: The old Sheriff must keep the keys. He must turn the keys over to Little John. (p. 258).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab forsake: Child-level definition authored for the word in Reader context.
+  vocab contentment: Child-level definition authored for the word in Reader context.
+  vocab jointly: Child-level definition authored for the word in Reader context.
+  neg mc-8: No more qualifies the amount Tuck asks, not the meal, ale and health.
+  neg mc-9: Question asks what Richard cannot give; evidence expressly names contentment.
+  neg mc-15: Could not help feeling sadness affirms sadness at the last night.
+  comicSays speakers (confirm each is one person): Allan-a-Dale, Friar Tuck, King Richard, Maid Marian, Robin Hood, The band

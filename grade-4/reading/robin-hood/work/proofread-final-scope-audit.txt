@@ -1,0 +1,2 @@
+PASS: 10 proofread changed files, all within four chapters and README; exactly five PNG replacements; Ch15 byte-identical to proofread baseline; other chapters/units unchanged; all six ready; indexes and links correct; clean status and correct branch.
+Original study17 did not pass six attempts; all failures were the two known initial-navigation assertions. Other chapters passed.

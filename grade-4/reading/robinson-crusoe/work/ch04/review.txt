@@ -1,0 +1,447 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did Crusoe have at first?
+   * A knife, a pipe, and a little tobacco in a box
+     A gun, a tent, and a dog
+     Food and fresh water
+     Three chests of tools
+   evidence: All I had was a knife, a pipe, and a little tobacco in a box.
+   explanation shown to the child: A knife, a pipe, and a little tobacco in a box (p. 30).
+[mc-2] Where did he sleep on his first night?
+   * Up in a tree
+     In a cave
+     In a sailcloth tent
+     In a boat
+   evidence: I put a little tobacco in my mouth to prevent hunger, cut a short stick for defense, got up in a tree near me, and fell fast asleep.
+   explanation shown to the child: Up in a tree (p. 30).
+[mc-3] What helped him climb aboard the ship?
+   * A small piece of rope hanging down low
+     A ladder on the beach
+     A staircase in the water
+     The captain pulled him up
+   evidence: I swam around twice, and the second time I spied a small piece of rope hanging down low. With great difficulty I got hold of it, and by that help I got up into the forecastle of the ship.
+   explanation shown to the child: He held the rope and got up into the forecastle (p. 31).
+[mc-4] What condition were the ship’s provisions in?
+   * Dry and untouched by the water
+     Soaked and spoiled
+     All eaten by animals
+     Burned in a fire
+   evidence: My first work was to see what was spoiled, and I found that all the ship’s provisions were dry and untouched by the water.
+   explanation shown to the child: Dry and untouched by the water (p. 31).
+[mc-5] How did he strengthen the raft?
+   * Cut a spare topmast into three lengths and added them
+     Added a sail and cabin
+     Built a second deck
+     Filled it with stones
+   evidence: So I went to work and cut a spare topmast into three lengths and added them to my raft.
+   explanation shown to the child: Cut a spare topmast into three lengths and added them (p. 33).
+[mc-6] What seemed more valuable than a shipload of gold?
+   * The carpenter’s chest
+     A bottle of rum
+     A pair of shoes
+     A gold coin
+   evidence: After long searching, I found the carpenter’s chest, which was more valuable to me than a shipload of gold would have been at that time.
+   explanation shown to the child: The carpenter’s chest (p. 34).
+[mc-7] What caused the cargo to slip?
+   * One end of the raft ran aground on a shoal
+     A sailor pushed the chests
+     The chests broke apart
+     A whale struck the raft
+   evidence: Knowing nothing of the coast, I ran one end of my raft aground on a shoal. All my cargo slipped towards the end that was still afloat.
+   explanation shown to the child: One end of the raft ran aground on a shoal (p. 36).
+[mc-8] What floated the raft off the shoal?
+   * The rising tide
+     A strong north wind
+     A rope from shore
+     The empty chests
+   evidence: I stood in that manner more than half an hour until the rising tide floated my raft again.
+   explanation shown to the child: The rising tide (p. 36).
+[mc-9] What did he learn from the hill?
+   * He was on an island
+     He was close to Brazil
+     The land was full of houses
+     A fleet was coming
+   evidence: I was on an island.
+   explanation shown to the child: He was on an island (p. 37).
+[mc-10] How did he first barricade himself?
+   * With the chests and boards
+     With a fence of tall stakes
+     With stone walls
+     With a cave door
+   evidence: I barricaded myself around with the chests and boards I had and made a kind of hut.
+   explanation shown to the child: With the chests and boards (p. 38).
+[mc-11] Which tool did he call most useful on his second trip?
+   * A grindstone
+     A hammer
+     A saw
+     A knife
+   evidence: I brought away from the carpenter’s stores three bags full of nails and spikes, a great screwjack, a dozen hatchets, and the most useful thing, a grindstone.
+   explanation shown to the child: A grindstone (p. 40).
+[mc-12] What did he put around his tent?
+   * The empty chests and casks in a circle
+     A stone wall
+     A hedge of trees
+     A ring of iron bars
+   evidence: I brought everything inside that I thought would spoil from either sun or rain, and I piled the empty chests and casks in a circle around the tent to fortify it.
+   explanation shown to the child: The empty chests and casks in a circle (p. 41).
+[mc-13] When did he go aboard each day?
+   * At low water
+     At midnight
+     At high water
+     Only when it rained
+   evidence: Every day at low water I went on board and brought away something or other.
+   explanation shown to the child: At low water (p. 41).
+[mc-14] What did he do with the money on second thought?
+   * Took it away, wrapped in a piece of canvas
+     Threw it into the sea
+     Buried it on the ship
+     Left it in the locker
+   evidence: However, on second thought, I took it away, wrapped in a piece of canvas.
+   explanation shown to the child: Took it away, wrapped in a piece of canvas (p. 42).
+[mc-15] What did he see after the storm?
+   * No more ship was to be seen
+     The ship was sailing away
+     The ship had landed on shore
+     A new boat had arrived
+   evidence: The storm blew very hard all night, and in the morning when I looked out, no more ship was to be seen.
+   explanation shown to the child: No more ship was to be seen (p. 42).
+
+== FACT OR FIB ==
+[tf-1] Crusoe had a gun on his first night ashore.  -> False   evidence: All I had was a knife, a pipe, and a little tobacco in a box.
+[tf-2] He slept comfortably in the tree.  -> True   evidence: I slept comfortably and found myself refreshed.
+[tf-3] The ship’s food was ruined by water.  -> False   evidence: My first work was to see what was spoiled, and I found that all the ship’s provisions were dry and untouched by the water.
+[tf-4] He thought tools were worth more than gold.  -> True   evidence: After long searching, I found the carpenter’s chest, which was more valuable to me than a shipload of gold would have been at that time.
+[tf-5] The rising tide floated his raft again.  -> True   evidence: I stood in that manner more than half an hour until the rising tide floated my raft again.
+[tf-6] He found a grindstone on the second trip.  -> True   evidence: I got on board in the same way and prepared a second raft. I brought away from the carpenter’s stores three bags full of nails and spikes, a great screwjack, a dozen hatchets, and the most useful thing, a grindstone.
+[tf-7] He made his tent with a sail and poles.  -> True   evidence: I went to work to make a little tent with the sail and some poles.
+[tf-8] He left the money on the ship.  -> False   evidence: However, on second thought, I took it away, wrapped in a piece of canvas.
+
+== ORDER ==
+  He slept in a tree on his first night.
+     evidence: I put a little tobacco in my mouth to prevent hunger, cut a short stick for defense, got up in a tree near me, and fell fast asleep.
+  When he awoke he saw the ship nearer shore.
+     evidence: When I awoke, the weather was clear. I was surprised to see that in the night the ship was lifted by the swelling of the tide and driven almost as far as the rock on which I had been so bruised.
+  He climbed aboard with a rope.
+     evidence: With great difficulty I got hold of it, and by that help I got up into the forecastle of the ship.
+  He prepared a second raft.
+     evidence: I got on board in the same way and prepared a second raft.
+  He made a tent with a sail and poles.
+     evidence: I went to work to make a little tent with the sail and some poles.
+  After the storm no ship could be seen.
+     evidence: The storm blew very hard all night, and in the morning when I looked out, no more ship was to be seen.
+
+== CAUSE -> EFFECT ==
+  He was very hungry.  =>  He filled his pockets with biscuits and ate them.
+     evidence: Being very hungry, I filled my pockets with biscuits and ate them as I went about other things, for I had no time to lose.
+  He ran one end of the raft aground on a shoal.  =>  All his cargo slipped toward the end still afloat.
+     evidence: Knowing nothing of the coast, I ran one end of my raft aground on a shoal. All my cargo slipped towards the end that was still afloat.
+  The storm blew very hard all night.  =>  In the morning no more ship was to be seen.
+     evidence: The storm blew very hard all night, and in the morning when I looked out, no more ship was to be seen.
+
+== BOOK QUOTES ("real words") ==
+[bq-knives] "One of those knives is worth all this heap to me." said by Crusoe (speaking aloud) (p. 42)
+   attribution sentence: “O drug!” I said aloud.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book-main: words = ['biscuits', 'canvas', 'clambered', 'fortify', 'prospect']
+bank book-stores: words = ['dismal', 'knife', 'nails', 'stow']
+bank book-secure: words = ['fortify', 'secure', 'stow']
+bank today-stow: words = ['biscuits', 'dismal', 'stow']
+bank today-salvage: words = ['biscuits', 'dismal', 'salvage']
+bank today-prospect: words = ['fortify', 'prospect', 'secure']
+bank today-fortify: words = ['biscuits', 'dismal', 'fortify']
+bank today-secure: words = ['fortify', 'secure', 'stow']
+[fill-l1e3-13] (book, TG List 1, Exercise 3, item 13, p. 30) I had no clothes, nothing to eat or drink, nor any ___ but perishing from hunger.
+   -> ['prospect']
+[fill-l2e3-1] (book, TG List 2, Exercise 3, item 1, p. 41) I brought everything inside that I thought would spoil from either sun or rain, and I piled the empty chests and casks in a circle around the tent to ___ it.
+   -> ['fortify']
+[fill-b-biscuits] (book, p. 31-33) Being very hungry, I filled my pockets with ___ and ate them as I went about other things, for I had no time to lose.
+   -> ['biscuits']
+[fill-b-canvas] (book, p. 42) However, on second thought, I took it away, wrapped in a piece of ___.
+   -> ['canvas']
+[fill-l1e3-15] (book, TG List 1, Exercise 3, item 15, p. 37) My next work was to view the country and seek a place for my dwelling, and a place to ___ my goods to secure them from whatever might happen.
+   -> ['stow']
+[fill-b-knife] (book, p. 30) All I had was a ___, a pipe, and a little tobacco in a box.
+   -> ['knife']
+[fill-b-nails] (book, p. 40) I brought away from the carpenter’s stores three bags full of ___ and spikes, a great screwjack, a dozen hatchets, and the most useful thing, a grindstone.
+   -> ['nails']
+[fill-l2e3-2] (book, TG List 2, Exercise 3, item 2, p. 42) I got home to my little tent, where I lay ___ with my wealth about me.
+   -> ['secure']
+[fill-l1e2-4] (tg, TG List 1, Exercise 2, item 4, p. 30) It takes a long time to board an airplane if people try to ___ all their luggage in the overhead compartments.
+   -> ['stow']
+[fill-l1e2-8] (tg, TG List 1, Exercise 2, item 8, p. 30) The cold water and strong currents made it hard to ___ the treasure from the wreck.
+   -> ['salvage']
+[fill-l1e2-11] (tg, TG List 1, Exercise 2, item 11, p. 30) After the house fire, the family faced the ___ of rebuilding from scratch but were grateful that no one was hurt.
+   -> ['prospect']
+[fill-l2e2-1] (tg, TG List 2, Exercise 2, item 1, p. 41) Vitamins ___ people's bodies by supplying elements that are often missing from regular diets.
+   -> ['fortify']
+[fill-l2e2-8] (tg, TG List 2, Exercise 2, item 8, p. 42) Once he was in the house with the windows shut, Jason felt ___ even in the middle of the terrible thunderstorm.
+   -> ['secure']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (tg) Why should the men have stayed on board the ship during the storm?
+   model: The tide brought the ship within a mile of shore. Crusoe saw that if they had all stayed on board, they would all have reached shore safely.
+   mention: The tide moved the ship nearer shore. (p. 30)
+   mention: He thought all would have reached shore safely. (p. 31)
+   TEACHER GUIDE ORIGINAL: 1. Why should the men have stayed on board the ship during the storm? The next morning Crusoe sees that the ship has stayed in one piece and has been lifted off the sandbar and brought within a mile of the island. Had they remained on the ship, all the men would have survived.
+[qa-2] (tg) How is Crusoe able to reach the ship easier than he would have expected when he first came on shore?
+   model: The tide had moved the ship nearer the shore. At low tide he could get within a quarter-mile and swim the rest of the way.
+   mention: The ship was within a mile of shore. (p. 30)
+   mention: Low tide let him come within a quarter-mile. (p. 31)
+   TEACHER GUIDE ORIGINAL: 2. How is Crusoe able to reach the ship easier than he would have expected when he first came on shore? When the tide is out Crusoe can wade to within a quarter of a mile of the ship. From there it is easy to swim out to the ship.
+[qa-3] CORE (tg) How does Crusoe solve the problem of getting the things he wants back on the island?
+   model: He tied four large poles together into a raft and made it stronger with three lengths of a spare topmast. He loaded it with chests and useful things.
+   mention: He tied large poles into a raft. (p. 33)
+   mention: He added pieces of topmast. (p. 33)
+   TEACHER GUIDE ORIGINAL: 3. How does Crusoe solve the problem of getting the things he wants back on the island? He makes a raft out of large poles and pieces of the mast, throwing them overboard tied together loosely so they won't drift away and then securing them to float together.
+[qa-4] CORE (tg) What is clever about the way Crusoe lands everything safely back on the island?
+   model: When the raft stuck on a shoal, he held the chests until the rising tide floated it. At the cove he fastened the raft over flat ground with broken oars and let the tide ebb and leave it safely on shore.
+   mention: He waited for the rising tide on the shoal. (p. 36)
+   mention: He let the water ebb and leave the cargo on shore. (p. 37)
+   TEACHER GUIDE ORIGINAL: 4. What is clever about the way Crusoe lands everything safely back on the island? He avoids capsizing on a shoal by waiting, stuck, until the tide rises enough to lift him off. Next he goes up a little creek into a cove but since the sides are steep he has to wait above a flat piece of land, anchored by his oars, until the tide goes out again and leaves him on drier ground. Both times he has the wit to use the tide to help him.
+[qa-5] (tg) From the order in which he takes things to the island, what can you tell Crusoe thinks is most important to have?
+   model: He valued useful things for survival: first food, then clothes, tools, weapons and ammunition. The carpenter’s chest was worth more to him than a shipload of gold.
+   mention: He first filled a chest with food. (p. 33-34)
+   mention: He valued clothes, tools and weapons. (p. 34)
+   TEACHER GUIDE ORIGINAL: 5. From the order in which he takes things to the island, what can you tell Crusoe thinks is most important to have? He takes food, a few clothes (because his left on the beach float away with the tide!), the carpenter's chest full of tools, weapons and ammunition. He is taking items based on how practical they are, especially in terms of his long-term survival. On later trips to the ship he adheres to this system, always taking first that which is most immediately useful to him.
+[qa-6] (tg) Why does Crusoe climb to the top of a steep hill?
+   model: He wanted to discover whether he was on an island or a continent, whether it was inhabited, and what other land was near.
+   mention: He needed to discover where he was. (p. 37)
+   mention: From the hill he saw an island and distant land. (p. 37)
+   TEACHER GUIDE ORIGINAL: 6. Why does Crusoe climb to the top of a steep hill? 39 He wants to find out if he is on an island, whether it is inhabited, and how close other land might be.
+[qa-7] CORE (tg) Show how the places Crusoe sleeps become increasingly secure by explaining all three.
+   model: First he slept in a tree because he feared beasts. Next he surrounded himself with chests and boards, making a kind of hut. Then he made a tent with a sail, surrounded it with chests and casks, and blocked the door with boards and a chest.
+   mention: The tree kept him above the ground. (p. 30)
+   mention: Chests and boards formed a kind of hut. (p. 38)
+   mention: The tent had a circle of chests and casks and a blocked door. (p. 41)
+   TEACHER GUIDE ORIGINAL: 7. Show how the places Crusoe sleeps become increasingly secure by explaining all three. The first night Crusoe climbs a tree and sleeps there because he is afraid that wild beasts would attack him on the ground. The second night he barricades himself with the chests he brought back from the ship, forming a kind of hut for protection against the beasts he still fears. The third night he makes a tent with a piece of a sail and barricades it with the chests. He puts planks over the door and barricades that so that he feels secure.
+[qa-8] CORE (tg) What is Crusoe’s attitude when he finds the money on the ship?
+   model: He called the money a drug and said one knife was worth the whole heap to him. Yet on second thought he took the money in a piece of canvas.
+   mention: He valued a knife more than the money. (p. 42)
+   mention: He still took the money. (p. 42)
+   TEACHER GUIDE ORIGINAL: 8. What is Crusoe's attitude when he finds the money on the ship? He calls it a drug, implying people get addicted to it. He also says one knife is worth more to him than all the money.
+[qa-9] (tg) How is this reaction a change from his earlier ambitions?
+   model: Earlier he had wanted to get rich quickly. Now he saw that a useful knife was worth more than money on the island, though he still took the money.
+   mention: You explained the change from his earlier ambitions. (p. 42)
+   mention: He valued a knife more than the money, but took it anyway. (p. 42)
+   TEACHER GUIDE ORIGINAL: 9. How is this reaction a change from his earlier ambitions? One of the reasons he made this voyage was to get rich quicker so this attitude seems to be an insight into how money is not that important. (Defoe has him take the money anyway, though, so he may be implying that Crusoe hasn't really had insight into his earlier materialism.)
+[qa-10] (tg) What eventually happens to the ship?
+   model: The storm blew hard all night, and in the morning no ship could be seen.
+   mention: A storm blew hard all night. (p. 42)
+   mention: The ship had disappeared by morning. (p. 42)
+   TEACHER GUIDE ORIGINAL: 10. What eventually happens to the ship? The storm that started while Crusoe was on the ship the twelfth time becomes strong and in the morning the ship has disappeared. 40
+
+== DEEP QUESTIONS ==
+[why] Why did the carpenter’s chest seem worth more than gold?
+   premise: After long searching, I found the carpenter’s chest, which was more valuable to me than a shipload of gold would have been at that time. (p. 34)
+   starter: The tools mattered because...
+   checklist: You used his need for useful things. (p. 34)
+   checklist: You explained how tools could help him. (p. 34)
+   talk: What makes something valuable?
+[compare] Compare his first tree shelter with his later tent.
+   premise: I went to work to make a little tent with the sail and some poles. (p. 41)
+   starter: The tree..., while the tent...
+   checklist: The tree kept him off the ground. (p. 30)
+   checklist: The tent protected goods from sun and rain. (p. 41)
+   checklist: Chests and casks strengthened the tent. (p. 41)
+   talk: How did each shelter meet a need?
+[whatif] What if he had tried to move while bracing the chests on the shoal?
+   premise: I did my utmost by setting my back against the chests to keep them in their places. (p. 36)
+   starter: If he had moved, the chests might...
+   checklist: You used the sliding cargo and his effort to hold it. (p. 36)
+   checklist: You explained what might have happened before the tide rose. (p. 36)
+   talk: When can waiting be the best action?
+[judge] Was taking the money a sensible choice? Use two facts. Either view is welcome.
+   premise: However, on second thought, I took it away, wrapped in a piece of canvas. (p. 42)
+   starter: I think taking it was / was not sensible because...
+   checklist: You stated your view. (p. 42)
+   checklist: You used one fact about the value of a knife. (p. 42)
+   checklist: You used a second fact about taking the money or the rough swim. (p. 42)
+   checklist: You explained how the facts support your view. (p. 42)
+   talk: Can something be valuable but not useful right now?
+
+== PANELS ==
+--- panel 1 (Reader p. 29)
+  caption: Safe on shore, Crusoe  thanks God  that he is alive. His shipmates have drowned; he sees only a few hats and shoes.
+  alt text: Safe on shore, Crusoe thanks God that he is alive. His shipmates have drowned; he sees only a few hats and shoes.
+  Crusoe: My life has been saved.
+--- panel 2 (Reader p. 30)
+  caption: He has no food or drink and fears hunger. All he has is a  knife, a pipe and a little tobacco .
+  alt text: He has no food or drink and fears hunger. All he has is a knife, a pipe and a little tobacco.
+  Crusoe: What can I do with so little?
+--- panel 3 (Reader p. 30)
+  caption: Fearing wild beasts, he cuts a short stick and sleeps in a thick, thorny  tree . He wakes refreshed.
+  alt text: Fearing wild beasts, he cuts a short stick and sleeps in a thick, thorny tree. He wakes refreshed.
+  Crusoe: I can rest up here.
+--- panel 4 (Reader p. 30)
+  caption: In the night, the tide has moved the  ship  much nearer shore. He hopes to save things from it.
+  alt text: In the night, the tide has moved the ship much nearer shore. He hopes to save things from it.
+  Crusoe: Perhaps I can save useful things.
+--- panel 5 (Reader p. 30-31)
+  caption: He finds the ship’s boat down the shore, but a broad  inlet  blocks his way. He turns back toward the ship.
+  alt text: He finds the ship’s boat down the shore, but a broad inlet blocks his way. He turns back toward the ship.
+  Crusoe: I cannot get to that boat.
+--- panel 6 (Reader p. 31)
+  caption: At low tide he gets closer, then swims out. A hanging  rope  helps him climb aboard. He grieves that the others might have lived if they had stayed on the ship.
+  alt text: At low tide he gets closer, then swims out. A hanging rope helps him climb aboard. He grieves that the others might have lived if they had stayed on the ship.
+  Crusoe: There is a rope I can reach.
+--- panel 7 (Reader p. 31)
+  caption: The ship has water inside, but its  food supplies  are dry.
+  alt text: The ship has water inside, but its food supplies are dry.
+  Crusoe: The food is still good!
+--- panel 8 (Reader p. 31-33)
+  caption: Very hungry, he fills his pockets with  biscuits  and eats while he works.
+  alt text: Very hungry, he fills his pockets with biscuits and eats while he works.
+  Crusoe: Eat, and keep working.
+--- panel 9 (Reader p. 33)
+  caption: He needs a way to carry useful things. He throws spare timbers overboard, tying each with  rope  so it will not drift away.
+  alt text: He needs a way to carry useful things. He throws spare timbers overboard, tying each with rope so it will not drift away.
+  Crusoe: I will make my own way to carry them.
+--- panel 10 (Reader p. 33)
+  caption: He ties four timbers together into a  raft , then strengthens it with three lengths cut from a spare topmast.
+  alt text: He ties four timbers together into a raft, then strengthens it with three lengths cut from a spare topmast.
+  Crusoe: This must carry more weight.
+--- panel 11 (Reader p. 33-34)
+  caption: He lays boards on the raft and lowers three chests. The first holds bread, rice, cheese, dried goat meat and a little  corn .
+  alt text: He lays boards on the raft and lowers three chests. The first holds bread, rice, cheese, dried goat meat and a little corn.
+  Crusoe: Food must come with me.
+--- panel 12 (Reader p. 34)
+  caption: His coat and shirt float away from the beach. He finds enough  clothes  on the ship.
+  alt text: His coat and shirt float away from the beach. He finds enough clothes on the ship.
+  Crusoe: I need clothes too.
+--- panel 13 (Reader p. 34)
+  caption: The  carpenter’s chest  seems worth more to him than a shipload of gold.
+  alt text: The carpenter’s chest seems worth more to him than a shipload of gold.
+  Crusoe: Tools are worth more than gold here.
+--- panel 14 (Reader p. 34)
+  caption: He collects guns, pistols, powder horns, two rusty swords and  gunpowder , including two dry barrels.
+  alt text: He collects guns, pistols, powder horns, two rusty swords and gunpowder, including two dry barrels.
+  Crusoe: These may help me hunt and defend myself.
+--- panel 15 (Reader p. 34-36)
+  caption: The sea is calm, the tide rises, and the light wind blows toward land. With tools and broken  oars , he sets off.
+  alt text: The sea is calm, the tide rises, and the light wind blows toward land. With tools and broken oars, he sets off.
+  Crusoe: The tide and wind can help.
+--- panel 16 (Reader p. 36)
+  caption: A current draws him into an opening. One end of the raft runs onto a  shoal , and the cargo slides toward the floating end.
+  alt text: A current draws him into an opening. One end of the raft runs onto a shoal, and the cargo slides toward the floating end.
+  Crusoe: The chests are slipping!
+--- panel 17 (Reader p. 36)
+  caption: He braces his  back against the chests  to keep them from falling.
+  alt text: He braces his back against the chests to keep them from falling.
+  Crusoe: Hold them steady.
+--- panel 18 (Reader p. 36)
+  caption: He holds still for more than half an hour. The rising  tide  floats the raft again.
+  alt text: He holds still for more than half an hour. The rising tide floats the raft again.
+  Crusoe: At last, the raft floats.
+--- panel 19 (Reader p. 36)
+  caption: He enters a little river and steers into a  cove . He wants to stay near the coast so he might see a ship.
+  alt text: He enters a little river and steers into a cove. He wants to stay near the coast so he might see a ship.
+  Crusoe: Stay near the coast.
+--- panel 20 (Reader p. 37)
+  caption: He fixes the raft over flat ground with two broken oars. When the water  ebbs , the raft and cargo rest safely ashore.
+  alt text: He fixes the raft over flat ground with two broken oars. When the water ebbs, the raft and cargo rest safely ashore.
+  Crusoe: Let the water carry the raft down safely.
+--- panel 21 (Reader p. 37)
+  caption: He needs a home and a place to  stow  his goods. Taking weapons, he climbs a steep hill to learn where he is.
+  alt text: He needs a home and a place to stow his goods. Taking weapons, he climbs a steep hill to learn where he is.
+  Crusoe: Is this a continent or an island?
+--- panel 22 (Reader p. 37)
+  caption: From the hill he sees that he is on an  island . He can see distant rocks and two smaller islands.
+  alt text: From the hill he sees that he is on an island. He can see distant rocks and two smaller islands.
+  Crusoe: I am on an island.
+--- panel 23 (Reader p. 37-38)
+  caption: He shoots a bird in a tree. Countless other  birds  rise from the woods, calling out; the bird he shot is not fit to eat.
+  alt text: He shoots a bird in a tree. Countless other birds rise from the woods, calling out; the bird he shot is not fit to eat.
+  Crusoe: So many birds in the woods!
+--- panel 24 (Reader p. 38)
+  caption: It takes the rest of the day to bring the  cargo  from the raft onto shore.
+  alt text: It takes the rest of the day to bring the cargo from the raft onto shore.
+  Crusoe: Everything must come ashore.
+--- panel 25 (Reader p. 38)
+  caption: Still afraid of beasts, he surrounds himself with  chests and boards , making a kind of hut. Later he learns those fears were needless.
+  alt text: Still afraid of beasts, he surrounds himself with chests and boards, making a kind of hut. Later he learns those fears were needless.
+  Crusoe: These chests can shelter me.
+--- panel 26 (Reader p. 38-40)
+  caption: He returns to the ship and makes a  second raft . He wants to save everything useful before a storm destroys it.
+  alt text: He returns to the ship and makes a second raft. He wants to save everything useful before a storm destroys it.
+  Crusoe: I must waste no time.
+--- panel 27 (Reader p. 40)
+  caption: He brings back more tools and weapons, clothes, a topsail, a hammock and bedding. A  grindstone  is especially useful.
+  alt text: He brings back more tools and weapons, clothes, a topsail, a hammock and bedding. A grindstone is especially useful.
+  Crusoe: More useful things saved.
+--- panel 28 (Reader p. 40)
+  caption: A creature like a  cat  has visited his supplies. He gives it a little biscuit; it eats, wants more, then leaves.
+  alt text: A creature like a cat has visited his supplies. He gives it a little biscuit; it eats, wants more, then leaves.
+  Crusoe: I can spare only a little.
+--- panel 29 (Reader p. 41)
+  caption: He makes a  tent  with a sail and poles. Chests and casks form a circle to  fortify  it.
+  alt text: He makes a tent with a sail and poles. Chests and casks form a circle to fortify it.
+  Crusoe: A stronger shelter.
+--- panel 30 (Reader p. 41)
+  caption: He blocks the door with boards and a chest. With a bed on the ground and weapons beside him, he sleeps quietly.
+  alt text: He blocks the door with boards and a chest. With a bed on the ground and weapons beside him, he sleeps quietly.
+  Crusoe: I am very weary.
+--- panel 31 (Reader p. 41)
+  caption: Every day at low water he goes aboard to  salvage  more. He saves ropes and cuts sails into useful canvas.
+  alt text: Every day at low water he goes aboard to salvage more. He saves ropes and cuts sails into useful canvas.
+  Crusoe: Each low tide is another chance.
+--- panel 32 (Reader p. 41)
+  caption: After six such voyages, he finds a large barrel of bread, three casks of rum, sugar and  flour . He had given up hoping for more food.
+  alt text: After six such voyages, he finds a large barrel of bread, three casks of rum, sugar and flour. He had given up hoping for more food.
+  Crusoe: More food, when I thought there was none!
+--- panel 33 (Reader p. 42)
+  caption: On his twelfth visit he finds razors, scissors, knives and forks—and  money . He says one knife is worth all the money, but takes it anyway.
+  alt text: On his twelfth visit he finds razors, scissors, knives and forks—and money. He says one knife is worth all the money, but takes it anyway.
+  Crusoe: One knife is worth more to me.
+--- panel 34 (Reader p. 42)
+  caption: A  gale  blows from shore. Making a raft would be useless, so he swims back with difficulty.
+  alt text: A gale blows from shore. Making a raft would be useless, so he swims back with difficulty.
+  Crusoe: I must get back before the storm.
+--- panel 35 (Reader p. 42)
+  caption: He reaches his little tent and lies  secure , his saved goods around him.
+  alt text: He reaches his little tent and lies secure, his saved goods around him.
+  Crusoe: Home again, with useful things.
+--- panel 36 (Reader p. 42)
+  caption: The storm blows all night. In the morning the  ship is gone . He comforts himself: he worked hard and saved everything useful he could.
+  alt text: The storm blows all night. In the morning the ship is gone. He comforts himself: he worked hard and saved everything useful he could.
+  Crusoe: I lost no time and spared no effort.
+--- vocabulary prospect: outlook for the future
+--- vocabulary salvage: to save from destruction
+--- vocabulary stow: to store supplies for safe-keeping
+--- vocabulary fortify: to make stronger, especially to prevent harm
+--- vocabulary secure: safe, protected
+--- vocabulary inlet: A narrow stretch of water reaching into the land.
+--- vocabulary raft: A flat floating platform made of pieces tied together.
+--- vocabulary ebbed: Flowed back or went down, as the tide does.
+--- vocabulary cove: A small sheltered bay.
+--- vocabulary grindstone: A stone used to sharpen tools.
+--- vocabulary barricaded: Blocked or surrounded with things for protection.
+--- vocabulary gale: A very strong wind.
+--- vocabulary shoal: A sandbar that makes the water very shallow.
+--- true/false 1: Crusoe had a gun on his first night ashore. All he had was a knife, a pipe, and tobacco (p. 30).
+--- true/false 2: He slept comfortably in the tree. He slept comfortably and felt refreshed (p. 30).
+--- true/false 3: The ship’s food was ruined by water. The provisions were dry and untouched (p. 31).
+--- true/false 4: He thought tools were worth more than gold. The carpenter chest was worth more to him than a shipload of gold (p. 34).
+--- true/false 5: The rising tide floated his raft again. He held the chests until the tide rose (p. 36).
+--- true/false 6: He found a grindstone on the second trip. He called it the most useful thing (p. 40).
+--- true/false 7: He made his tent with a sail and poles. He made a little tent (p. 41).
+--- true/false 8: He left the money on the ship. He took it away in canvas (p. 42).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book beingveryhungryifilledmy-89987be7: pp.31-33: ate them as / I went about other things is split by p.32 full-page illustration caption; complete main-text sentence copied.
+  book ididmyutmostbysettingmyb-25af396a: p.36 SHOAL sidebar interrupts I did my utmost / by setting my back ... keep them in their places; main text verified.
+  vocab inlet: Kid-level dictionary gloss for a book word, not a quotation.
+  vocab raft: Kid-level dictionary gloss for a book word, not a quotation.
+  vocab ebbed: Kid-level dictionary gloss for a book word, not a quotation.
+  vocab cove: Kid-level dictionary gloss for a book word, not a quotation.
+  vocab grindstone: Kid-level dictionary gloss for a book word, not a quotation.
+  vocab barricaded: Kid-level dictionary gloss for a book word, not a quotation.
+  vocab gale: Kid-level dictionary gloss for a book word, not a quotation.
+  vocab shoal: Book p.36 sidebar says A sandbar that makes the water very shallow; words are interleaved with main text by extraction, copied continuously from sidebar.
+  neg mc-7: Knowing nothing of the coast is an introductory clause, not a negation of running the raft aground on a shoal.
+  evidence beingveryhungryifilledmy-89987be7: Same pp.31-33 illustration-caption interruption; main-text sentence verified for the cause and biscuit blank.
+  evidence beingveryhungryifilledmy-89987be7: Same pp.31-33 illustration-caption interruption; main-text sentence verified for the cause and biscuit blank.

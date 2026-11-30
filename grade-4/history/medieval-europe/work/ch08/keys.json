@@ -1,0 +1,22 @@
+{
+  "source": "CKHG Medieval Europe bundled Teacher Guide. Unit Assessment Q10: printed p. 192 / PDF p. 198; vocabulary matching Q29: printed p. 195 / PDF p. 201; official key: printed p. 214 / PDF p. 220. Full applicable items/options and the key are copied into work/ch08/tg.txt in OFFICIAL SOURCE APPENDIX; independently checked against work/.cache/h1-teacher-raw.txt.",
+  "answers": {
+    "mc-unit-q10": 1
+  },
+  "vocab": [
+    "fortress",
+    "well",
+    "siege",
+    "tapestry",
+    "warfare"
+  ],
+  "bqPoints": 4,
+  "officialMatching": {
+    "unit-q29": {
+      "term": "tapestry",
+      "answerLetter": "f",
+      "definition": "a handwoven wall hanging that may depict people and/or a scene"
+    }
+  },
+  "notes": "Ch8 has no activity page or timeline card. The official tapestry matching key is preserved here; the interactive word-match game uses the five Reader vocabulary definitions."
+}

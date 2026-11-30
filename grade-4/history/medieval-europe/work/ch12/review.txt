@@ -1,0 +1,394 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-most-people] What were most men and women in the Middle Ages?
+   * Peasants and serfs
+     Popes and bishops
+     Nobles and kings
+     Composers and university teachers
+   evidence: Most men and women of this time were peasants and serfs.
+   explanation shown to the child: Most were peasants and serfs. (p. 86)
+[mc-girls-work] Which jobs did girls do when they were young?
+     Lead universities and write laws
+   * Haul water, tend crops, and care for animals
+     Arrange every peace agreement
+     Teach all the religious leaders
+   evidence: They had to haul water, tend to crops, and care for animals.
+   explanation shown to the child: Girls helped with water, crops, and animals. (p. 86)
+[mc-busy-times] What happened during really busy times on the farm?
+     Only the lord worked.
+     Everyone stopped growing food.
+   * Women and men worked together in the fields.
+     Every family moved into a convent.
+   evidence: During really busy times, women and men worked together in the fields.
+   explanation shown to the child: Women and men worked together in the fields. (p. 88)
+[mc-diet] Why were nobles and wealthy townspeople a little healthier than serfs?
+     They all lived in convents.
+     They had learned about viruses.
+     They did every farm job themselves.
+   * Their diet was better, and they had enough to eat.
+   evidence: Nobles and wealthy townspeople were a little healthier than serfs because their diet was better, and they certainly had enough to eat.
+   explanation shown to the child: A better diet and enough food helped them a little. (p. 88)
+[mc-hygiene] What does hygiene mean?
+   * Cleanliness
+     A school
+     A trade
+     A musical play
+   evidence: hygiene, n. cleanliness
+   explanation shown to the child: Hygiene means cleanliness. (p. 88)
+[mc-birth] What does the Reader say about giving birth in the Middle Ages?
+     It gave every mother a business.
+   * It could be dangerous.
+     It made all families wealthy.
+     It ended childhood illness.
+   evidence: As a result, natural occurrences such as giving birth could be dangerous.
+   explanation shown to the child: Giving birth could be dangerous. (p. 88)
+[mc-convent-members] Who lived a religious life in convents?
+     Only kings
+     Only male university teachers
+   * Women who devoted their lives to God
+     Nobles who fought each other
+   evidence: Convents were like monasteries, but for women; the members devoted their lives to God.
+   explanation shown to the child: Convents were religious communities for women. (p. 89)
+[mc-convent-work] Where did poorer girls work in a convent?
+     Only in universities
+     Only in glassmaking shops
+     Only in royal courts
+   * In the kitchens and fields
+   evidence: While everyone prayed together, the poorer girls worked in the kitchens and in the fields.
+   explanation shown to the child: Poorer girls worked in kitchens and fields. (p. 89)
+[mc-abbess] What was the leader of a convent called?
+   * An abbess
+     A university
+     A composer
+     A serf
+   evidence: The leader of a convent was called an abbess.
+   explanation shown to the child: An abbess led a convent. (p. 89)
+[mc-peace] What did some convent leaders arrange between warring nobles?
+     Musical plays
+   * Peace agreements
+     Farm tools
+     University lessons
+   evidence: They arranged peace agreements between warring nobles.
+   explanation shown to the child: Some convent leaders helped arrange peace agreements. (p. 89)
+[mc-hildegard-birth] Where was Hildegard born?
+     England
+     Italy
+   * Germany
+     France
+   evidence: Hildegard of Bingen was born in 1098 in Germany.
+   explanation shown to the child: Hildegard was born in Germany. (p. 90)
+[mc-jutta] Who taught Hildegard how to read and write?
+     A university professor
+     A wealthy brewer
+     The pope
+   * Jutta
+   evidence: Jutta taught Hildegard how to read and write.
+   explanation shown to the child: Jutta was Hildegard’s teacher. (p. 90)
+[mc-visions] When did Hildegard begin having religious visions?
+   * When she was a child
+     After she became a university teacher
+     After she opened a glassmaking shop
+     Only after she started her convent
+   evidence: She began having religious visions when she was a child.
+   explanation shown to the child: Her religious visions began when she was a child. (p. 90)
+[mc-works] What did Hildegard’s visions inspire her to write?
+     Plans for farm tools
+   * Music, poems, plays, and books
+     University rules against women
+     Lists of glassmaking prices
+   evidence: Her visions inspired her to write beautiful music, poems, plays, and books.
+   explanation shown to the child: Her visions inspired these creative works. (p. 90)
+[mc-bingen] What did Hildegard eventually start in Bingen?
+     A university for women
+     A brewing business
+   * A new convent
+     A royal court
+   evidence: Eventually, Hildegard started a new convent in the German town of Bingen.
+   explanation shown to the child: Hildegard started a new convent in Bingen. (p. 90)
+[mc-business] With whom could women go into business?
+     Only an abbess
+     Only a pope
+     Only a university teacher
+   * Their husbands
+   evidence: Although women had fewer options than men, it was possible for women to go into business with their husbands.
+   explanation shown to the child: Women could go into business with their husbands. (p. 91)
+[mc-trades] Which workers does the Reader say historians found records of?
+   * Women who were brewers, glassmakers, and weavers
+     Women who ruled every kingdom
+     Women who taught law at universities
+     Women who arranged every peace agreement
+   evidence: Historians have found records of women who worked as brewers, glassmakers, weavers, and in other trades.
+   explanation shown to the child: The records name brewers, glassmakers, and weavers. (p. 91)
+[mc-university-countries] Where did the first universities begin?
+     Germany alone
+   * Italy, England, and France
+     Only inside convents
+     Only on manor estates
+   evidence: The first ones were started in Italy, England, and France.
+   explanation shown to the child: The first universities began in Italy, England, and France. (p. 91)
+[mc-unit-q14] Which of the following actions would have been most unlikely for a woman in medieval Europe?
+     becoming a nun in a convent
+     leading a convent as an abbess
+   * attending a university as a student
+     selling food at a market
+   evidence: (official item)
+   explanation shown to the child: Women were not allowed to attend universities. (p. 91)
+[mc-convent-learning] What did certain convents train women to do?
+     Close every school
+     Become kings
+     Make all peace agreements
+   * Teach young children
+   evidence: Certain convents trained women to teach young children, and others trained women to provide health care and help families.
+   explanation shown to the child: Certain convents trained women to teach young children. (p. 91)
+
+== FACT OR FIB ==
+[tf-young-workers] Girls started farm work only after becoming adults.  -> False   evidence: Just like boys, girls did farm work when they were young.
+[tf-work-together] Women and men worked together in the fields during busy times.  -> True   evidence: During really busy times, women and men worked together in the fields.
+[tf-wealthy-diet] Wealthy townspeople had poorer diets than serfs.  -> False   evidence: Nobles and wealthy townspeople were a little healthier than serfs because their diet was better, and they certainly had enough to eat.
+[tf-birth-danger] Giving birth could be dangerous in the Middle Ages.  -> True   evidence: As a result, natural occurrences such as giving birth could be dangerous.
+[tf-abbess-university] An abbess was the leader of a university.  -> False   evidence: The leader of a convent was called an abbess.
+[tf-poor-girls] Girls from peasant and serf families could join a convent.  -> True   evidence: Even girls who were peasants or serfs could join a convent.
+[tf-hildegard-france] Hildegard was born in France.  -> False   evidence: Hildegard of Bingen was born in 1098 in Germany.
+[tf-jutta-teacher] Jutta taught Hildegard to read and write.  -> True   evidence: Jutta taught Hildegard how to read and write.
+[tf-university-open] Medieval universities allowed women to attend.  -> False   evidence: These universities advanced learning in many areas, but women were not allowed to attend.
+[tf-health-care] Some convents trained women to provide health care and help families.  -> True   evidence: Certain convents trained women to teach young children, and others trained women to provide health care and help families.
+
+== CAUSE -> EFFECT ==
+  Their diet was better, and they had enough to eat.  =>  Nobles and wealthy townspeople were a little healthier than serfs.
+     evidence: Nobles and wealthy townspeople were a little healthier than serfs because their diet was better, and they certainly had enough to eat.
+  Hildegard had inspiring visions.  =>  She wrote beautiful music, poems, plays, and books.
+     evidence: Her visions inspired her to write beautiful music, poems, plays, and books.
+  Women were not allowed to attend universities.  =>  They could not be officially trained for careers in law or medicine.
+     evidence: These universities advanced learning in many areas, but women were not allowed to attend. This made it impossible for women to be officially trained for careers in law or medicine.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['Bingen', 'Germany', 'Jutta', 'abbess', 'fields', 'knowledge', 'music', 'peace', 'peasants', 'religious']
+[fill-peasants] (book, p. 86) Most men and women of this time were ____ and serfs.
+   -> ['peasants']
+[fill-fields] (book, p. 88) During really busy times, women and men worked together in the ____.
+   -> ['fields']
+[fill-religious] (book, p. 88) One possibility was to choose a ____ life.
+   -> ['religious']
+[fill-abbess] (book, p. 89) The leader of a convent was called an ____.
+   -> ['abbess']
+[fill-peace] (book, p. 89) They arranged ____ agreements between warring nobles.
+   -> ['peace']
+[fill-germany] (book, p. 90) Hildegard of Bingen was born in 1098 in ____.
+   -> ['Germany']
+[fill-jutta] (book, p. 90) ____ taught Hildegard how to read and write.
+   -> ['Jutta']
+[fill-music] (book, p. 90) Her visions inspired her to write beautiful ____, poems, plays, and books.
+   -> ['music']
+[fill-bingen] (book, p. 90) Eventually, Hildegard started a new convent in the German town of ____.
+   -> ['Bingen']
+[fill-knowledge] (book, p. 91) Women in convents, though, continued to learn and share ____.
+   -> ['knowledge']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-hygiene] CORE (sample) Why was poor hygiene common during the Middle Ages?
+   model: People did not understand germs or viruses. They did not recognize the connection between good hygiene and good health.
+   mention: Mention the lack of understanding about germs and viruses. (p. 88)
+   mention: Explain the relationship between hygiene and health. (p. 88)
+[qa-hildegard] CORE (sample) Why do you think Hildegard of Bingen is one of the best-known women of the Middle Ages?
+   model: Hildegard wrote music, poems, plays, and books. Her works were admired by the pope and other religious and political leaders. We can listen to modern recordings of her music today.
+   mention: Name works Hildegard created. (p. 90)
+   mention: Explain how her music is still heard today. (p. 89)
+[qa-business] CORE (sample) How could a woman in the Middle Ages end up running her own business?
+   model: A woman could go into business with her husband. If he died, she was allowed to continue to work. Some women also started businesses of their own, although this was not typical.
+   mention: Explain how a woman could continue a business after her husband died. (p. 91)
+   mention: Mention that some women started their own businesses. (p. 91)
+[qa-universities] CORE (sample) Why did the development of universities not benefit women? What impact did this have on their career choices?
+   model: Women were not allowed to attend universities. This meant that they could not be officially trained for careers in law or medicine. Women in convents could still learn, and some convents trained them to teach young children or provide health care.
+   mention: Explain who was not allowed to attend universities. (p. 91)
+   mention: Explain why women could not get official training for law or medicine. (p. 91)
+   mention: Mention learning that continued in convents. (p. 91)
+
+== DEEP QUESTIONS ==
+[why] Why did being excluded from universities limit women’s career choices?
+   premise: Women were not allowed to attend universities. (p. 91)
+   premise: Women could not be officially trained for careers in law or medicine. (p. 91)
+   starter: Women could not… so…
+   checklist: Explain the rule about attending universities. (p. 91)
+   checklist: Connect that rule to official training for law or medicine. (p. 91)
+   talk: How was learning in a convent different from attending a university?
+[compare] How did joining a convent change a poor girl’s life, and what work stayed similar?
+   premise: Girls did farm work when they were young. (p. 86)
+   premise: Women in convents devoted their lives to prayer and helping people. (p. 89)
+   premise: Poorer girls in convents worked in kitchens and fields. (p. 89)
+   starter: In the convent she… but she still…
+   checklist: Describe the religious life she could join. (p. 89)
+   checklist: Compare her work with the jobs her family did outside the convent. (p. 89)
+   talk: Did joining a convent remove every difference between rich and poor girls?
+[whatif] Imagine Hildegard had never learned to read and write from Jutta. What might have been harder?
+   premise: Jutta taught Hildegard how to read and write. (p. 90)
+   premise: Hildegard wrote music, poems, plays, and books. (p. 90)
+   starter: Without that learning, she might…
+   checklist: Maybe writing down her poems or books would have been harder. (p. 90)
+   checklist: Explain how reading and writing might have helped her share her work. (p. 90)
+   talk: Which of her works might have depended most on that learning?
+[judge] Which Hildegard achievement would you most want to learn more about: her creative works or her new convent?
+   premise: Hildegard wrote music, poems, plays, and books. (p. 90)
+   premise: She started a new convent in Bingen. (p. 90)
+   starter: I would choose… because…
+   checklist: Use a fact about her creative works or her convent. (p. 90)
+   checklist: Give a reason for your choice. Either choice can be supported. (p. 90)
+   talk: What might someone who chose the other answer want to discover?
+
+== PANELS ==
+--- panel 1 (Reader p. 86)
+  caption: Most men and women were peasants and serfs. Women shared the hard lives of their families.
+  alt text: Most men and women were peasants and serfs. Women shared the hard lives of their families.
+  Guide: Most women had hard working lives.
+--- panel 2 (Reader p. 86)
+  caption: Girls began farm work while they were young. One of their jobs was hauling water.
+  alt text: Girls began farm work while they were young. One of their jobs was hauling water.
+  Guide: Farm work began in childhood.
+--- panel 3 (Reader p. 86)
+  caption: Girls also tended crops and cared for animals.
+  alt text: Girls also tended crops and cared for animals.
+  Guide: Crops and animals both needed care.
+--- panel 4 (Reader p. 88)
+  caption: Weaving was one of the jobs that filled adult women’s days.
+  alt text: Weaving was one of the jobs that filled adult women’s days.
+  Guide: Making cloth took work and time.
+--- panel 5 (Reader p. 88)
+  caption: Women spent much of their time cooking, feeding farm animals, and caring for children.
+  alt text: Women spent much of their time cooking, feeding farm animals, and caring for children.
+  Guide: Cooking and caring for children were daily work.
+--- panel 6 (Reader p. 88)
+  caption: At busy times, women and men worked together in the fields. They grew food for their families and the lord.
+  alt text: At busy times, women and men worked together in the fields. They grew food for their families and the lord.
+  Guide: The harvest had to feed more than one household.
+--- panel 7 (Reader p. 88)
+  caption: People’s ideas about health and medicine differed from ours. Many people died from diseases.
+  alt text: People’s ideas about health and medicine differed from ours. Many people died from diseases.
+  Guide: Disease made life difficult.
+--- panel 8 (Reader p. 88)
+  caption: Nobles and wealthy townspeople were a little healthier than serfs because they ate better and had enough food.
+  alt text: Nobles and wealthy townspeople were a little healthier than serfs because they ate better and had enough food.
+  Guide: A better diet helped a little.
+--- panel 9 (Reader p. 88)
+  caption: People did not understand germs or viruses. They did not connect good hygiene with good health.
+  alt text: People did not understand germs or viruses. They did not connect good hygiene with good health.
+  Guide: Hygiene means cleanliness.
+--- panel 10 (Reader p. 88)
+  caption: Giving birth could be dangerous. Mothers, babies, and young children faced serious risks from poor health.
+  alt text: Giving birth could be dangerous. Mothers, babies, and young children faced serious risks from poor health.
+  Guide: Many families faced sadness and tragedy.
+--- panel 11 (Reader p. 88)
+  caption: Women had few career choices. A religious life was one possibility.
+  alt text: Women had few career choices. A religious life was one possibility.
+  Guide: A convent offered one possible way of life.
+--- panel 12 (Reader p. 89)
+  caption: Convents were like monasteries, but for women. Their members devoted their lives to God.
+  alt text: Convents were like monasteries, but for women. Their members devoted their lives to God.
+  Guide: Devotion means strong loyalty to a cause or belief.
+--- panel 13 (Reader p. 89)
+  caption: Women in convents devoted their lives to prayer and helping people.
+  alt text: Women in convents devoted their lives to prayer and helping people.
+  Guide: Their lives included helping others.
+--- panel 14 (Reader p. 89)
+  caption: Even girls from peasant and serf families could join a convent.
+  alt text: Even girls from peasant and serf families could join a convent.
+  Guide: Girls from poor families could join, too.
+--- panel 15 (Reader p. 89)
+  caption: Everyone prayed together, but poorer girls worked in the convent’s kitchens and fields.
+  alt text: Everyone prayed together, but poorer girls worked in the convent’s kitchens and fields.
+  Guide: Joining a convent did not make every life the same.
+--- panel 16 (Reader p. 89)
+  caption: The leader of a convent was called an abbess.
+  alt text: The leader of a convent was called an abbess.
+  Guide: An abbess led the convent.
+--- panel 17 (Reader p. 89)
+  caption: Some convent leaders arranged peace agreements between nobles who were fighting.
+  alt text: Some convent leaders arranged peace agreements between nobles who were fighting.
+  Guide: Some leaders helped nobles make peace.
+--- panel 18 (Reader p. 89)
+  caption: Hildegard’s music can still be heard in modern recordings. She also wrote a musical drama.
+  alt text: Hildegard’s music can still be heard in modern recordings. She also wrote a musical drama.
+  Guide: Her work is remembered today.
+--- panel 19 (Reader p. 90)
+  caption: Hildegard of Bingen was born in Germany in 1098.
+  alt text: Hildegard of Bingen was born in Germany in 1098.
+  Guide: Her story began in Germany.
+--- panel 20 (Reader p. 90)
+  caption: Hildegard began having religious visions as a child. She had them throughout her life.
+  alt text: Hildegard began having religious visions as a child. She had them throughout her life.
+  Guide: A vision is an image others cannot see.
+--- panel 21 (Reader p. 90)
+  caption: Hildegard’s parents sent her to live with a holy woman named Jutta. Jutta taught her to read and write.
+  alt text: Hildegard’s parents sent her to live with a holy woman named Jutta. Jutta taught her to read and write.
+  Guide: Jutta helped Hildegard learn.
+--- panel 22 (Reader p. 90)
+  caption: Jutta also gave Hildegard her religious education.
+  alt text: Jutta also gave Hildegard her religious education.
+  Guide: Her learning included religion.
+--- panel 23 (Reader p. 90)
+  caption: Hildegard’s visions inspired her to write music, poems, plays, and books.
+  alt text: Hildegard’s visions inspired her to write music, poems, plays, and books.
+  Guide: She created many kinds of works.
+--- panel 24 (Reader p. 90)
+  caption: The pope and other religious and political leaders admired Hildegard’s works.
+  alt text: The pope and other religious and political leaders admired Hildegard’s works.
+  Guide: Important leaders admired her work.
+--- panel 25 (Reader p. 90)
+  caption: Eventually, Hildegard started a new convent in the German town of Bingen.
+  alt text: Eventually, Hildegard started a new convent in the German town of Bingen.
+  Guide: Hildegard started a convent of her own.
+--- panel 26 (Reader p. 91)
+  caption: Some women went into business with their husbands, although women had fewer options than men.
+  alt text: Some women went into business with their husbands, although women had fewer options than men.
+  Guide: A husband and wife could work in business together.
+--- panel 27 (Reader p. 91)
+  caption: If a woman’s husband died, she was allowed to continue working in their business.
+  alt text: If a woman’s husband died, she was allowed to continue working in their business.
+  Guide: A woman could continue the business.
+--- panel 28 (Reader p. 91)
+  caption: Some women started businesses of their own. The Reader says this was not typical.
+  alt text: Some women started businesses of their own. The Reader says this was not typical.
+  Guide: Some women started their own businesses.
+--- panel 29 (Reader p. 91)
+  caption: Records show women working as brewers, glassmakers, weavers, and in other trades.
+  alt text: Records show women working as brewers, glassmakers, weavers, and in other trades.
+  Guide: Women worked in several trades.
+--- panel 30 (Reader p. 91)
+  caption: The first universities began in Italy, England, and France. Women could not attend or receive official training there for law or medicine.
+  alt text: The first universities began in Italy, England, and France. Women could not attend or receive official training there for law or medicine.
+  Guide: Universities were closed to women.
+--- panel 31 (Reader p. 91)
+  caption: Women in convents kept learning and sharing knowledge. Certain convents trained women to teach young children.
+  alt text: Women in convents kept learning and sharing knowledge. Certain convents trained women to teach young children.
+  Guide: Some convents prepared women to teach.
+--- panel 32 (Reader p. 91)
+  caption: Other convents trained women to provide health care and help families.
+  alt text: Other convents trained women to provide health care and help families.
+  Guide: Convent learning could help other people.
+--- vocabulary hygiene: cleanliness
+--- vocabulary religious: relating to beliefs about God or several gods to explain how the world started, why things happen, and how people should live in the world
+--- vocabulary devotion: strong loyalty to a cause or belief
+--- vocabulary abbess: the leader of a convent
+--- vocabulary composer: a person who writes music
+--- vocabulary vision: an image in one’s mind or imagination that others cannot see
+--- vocabulary university: a school where advanced learning is taught
+--- true/false 1: Girls started farm work only after becoming adults. Fib. Girls did farm work when they were young. (p. 86)
+--- true/false 2: Women and men worked together in the fields during busy times. True. They needed food for their own families and the lord. (p. 88)
+--- true/false 3: Wealthy townspeople had poorer diets than serfs. Fib. Their diet was better, and they had enough to eat. (p. 88)
+--- true/false 4: Giving birth could be dangerous in the Middle Ages. True. Women and babies often died in childbirth. (p. 88)
+--- true/false 5: An abbess was the leader of a university. Fib. An abbess was the leader of a convent. (p. 89)
+--- true/false 6: Girls from peasant and serf families could join a convent. True. They could join, though their work differed from that of wealthier girls. (p. 89)
+--- true/false 7: Hildegard was born in France. Fib. Hildegard was born in Germany. (p. 90)
+--- true/false 8: Jutta taught Hildegard to read and write. True. Jutta also gave Hildegard her religious education. (p. 90)
+--- true/false 9: Medieval universities allowed women to attend. Fib. Women were not allowed to attend. (p. 91)
+--- true/false 10: Some convents trained women to provide health care and help families. True. Women in convents continued to learn and share knowledge. (p. 91)
+--- big question: Most women worked hard and faced poor health. They had fewer career choices than men. Convents, some businesses, and women such as Hildegard show several ways women learned, worked, and helped others.
+--- big question reason: Hard work Most women were peasants or serfs with much work to do.
+--- big question reason: Poor health Disease and childbirth could be dangerous.
+--- big question reason: Religious life Convents offered a life of prayer and helping others.
+--- big question reason: Remarkable achievements Hildegard created works and started a convent.
+--- big question reason: Limited choices Some women worked in businesses, but universities excluded women.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

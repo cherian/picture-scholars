@@ -1,0 +1,19 @@
+# Authored child-level definitions; exact words and senses checked in the Reader. No factual or missing-evidence waivers.
+vocab|hermitage|Authored definition for Tuck’s small home, Reader177; the Reader gives no definition.
+vocab|successor|Authored definition for Richard taking Henry’s place as king, Reader178.
+vocab|allegiance|Authored definition for the loyalty Robin’s band proposes to swear, Reader178.
+vocab|Crusade|Authored definition of the medieval religious military journey named on Reader178 and188.
+vocab|estate|Authored definition for the land/property seized from Marian, Reader178–179.
+vocab|glade|Authored definition for the woodland clearing on Reader179–180.
+vocab|impetuous|TG List2 word; the Reader183 uses impetuously for Robin’s sudden vow. TG46 supplies no definition; official ListII key60 was verified.
+vocab|squire|Authored definition for Sir Richard’s son’s training before the knightly games, Reader188.
+vocab|mortgage|Authored definition for promising the family castle as security for money, Reader188–189.
+vocab|interest|Authored definition for the additional charge on borrowed money, Reader188.
+vocab|gallant|TG List2 word; Sir Richard calls his host gallant on Reader189. TG46 supplies no definition; official ListII key60 was verified.
+vocab|loan|Authored definition for money to be repaid, as Robin explains on Reader191.
+vocab|creditor|Authored definition for the person owed money, Reader191; Robin says the knight is exchanging creditors.
+vocab|steadfast|TG List2 word; the knight pledges to be a steadfast friend on Reader191. TG46 supplies no definition; official ListII key60 was verified.
+neg|mc-3|The evidence’s negative says Robin dared not shoot; the marked answer gives the positive cause, Marian standing in line with the animal. Both agree with Reader180.
+neg|mc-5|The marked answer identifies Prince John’s promise to restore the lands. The evidence’s later no good describes Marian’s justified distrust, not a negation of that promise; Reader182–183.
+neg|mc-16|The marked answer gives the knight’s brighter mood. The later not enjoyed so good a dinner for nearly three weeks explains it and does not negate it; Reader186.
+neg|mc-17|The answer identifies the family castle that was mortgaged. The evidence’s not being enough explains why the knight also borrowed from Hereford; Reader188.

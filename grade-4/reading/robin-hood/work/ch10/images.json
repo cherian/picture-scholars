@@ -1,0 +1,238 @@
+{
+ "01-quiet-road": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:07:56"
+ },
+ "02-whistling-beggar": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:09:06"
+ },
+ "03-bulging-bag": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:09:06"
+ },
+ "04-three-hats": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:02:01"
+ },
+ "05-robin-guesses": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:09:06"
+ },
+ "06-blocking-path": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:13:16"
+ },
+ "07-keeps-walking": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:13:16"
+ },
+ "08-obey-no-man": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:13:16"
+ },
+ "09-lend-money": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:13:16"
+ },
+ "10-earn-supper": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:13:34"
+ },
+ "11-boast-for-boast": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:13:34"
+ },
+ "12-bow-knocked-away": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:13:34"
+ },
+ "13-guard-beaten": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:13:34"
+ },
+ "14-horn-retreat": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:13:34"
+ },
+ "15-catching-breath": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:14:41"
+ },
+ "16-serious-faces": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:14:41"
+ },
+ "17-fetch-beggar": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:15:49"
+ },
+ "18-following-road": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:15:49"
+ },
+ "19-surprise-plan": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:16:51"
+ },
+ "20-unfair-capture": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:17:42"
+ },
+ "21-starts-bargaining": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:17:42"
+ },
+ "22-hundred-pounds": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:17:42"
+ },
+ "23-outlaws-agree": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:19:38"
+ },
+ "24-facing-wind": {
+  "note": "Correct the action: all four people are standing still, with both feet planted; this is NOT an escape or chase. The beggar stands on the RIGHT, his body and face turned LEFT into a brisk breeze; a few leaves and loose tunic hems blow toward the RIGHT. Keep his single heavy bag CLOSED on his shoulder and all three hats tightly nested on his head. Much and the two widow sons stand together on the LEFT, watching quietly from a clear distance; Much may hold one palm open while asking for the gold. Nobody runs, lunges, reaches to catch anyone, or looks backward while fleeing. No money is visible. Exactly these four people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T14:30:52"
+ },
+ "25-cloak-on-ground": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:19:38"
+ },
+ "26-watching-bag": {
+  "note": "Show exactly ONE bag in the entire picture: the single closed bag lies on the cloak on the GROUND as the crouching beggar works at its leather buckle. The beggar has NO bag, sack, backpack, bundle, strap or bulging cloth on his shoulders or back; his back shows only his simple close-fitting rough tunic. His three soft hats remain tightly nested on his head. Exactly Much and the two widow sons bend over to watch him, for four people total. Contents are hidden, with no money or flour visible yet.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T14:30:52"
+ },
+ "27-flour-not-gold": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:21:06"
+ },
+ "28-blinding-cloud": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:21:06"
+ },
+ "29-stick-again": {
+  "note": "Continuity correction: ALL THREE outlaws have just been engulfed in flour. Much AND BOTH widow sons must each be visibly coated in white powder across face, hair or hood, shoulders, sleeves, chest and legs. Keep their original brown/apron or green garments recognizable beneath heavy irregular white flour patches. No outlaw remains clean. Do not add a fourth outlaw or Robin: exactly the beggar plus these three men. The beggar keeps his three nested soft hats and is not covered in flour. Preserve the scene-specific action, staff position and single-bag placement from the original scene; no weapon contact or injury.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T14:30:52"
+ },
+ "30-outlaws-flee": {
+  "note": "Continuity correction: ALL THREE outlaws have just been engulfed in flour. Much AND BOTH widow sons must each be visibly coated in white powder across face, hair or hood, shoulders, sleeves, chest and legs. Keep their original brown/apron or green garments recognizable beneath heavy irregular white flour patches. No outlaw remains clean. Do not add a fourth outlaw or Robin: exactly the beggar plus these three men. The beggar keeps his three nested soft hats and is not covered in flour. Preserve the scene-specific action, staff position and single-bag placement from the original scene; no weapon contact or injury.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T14:30:52"
+ },
+ "31-beggar-departs": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:23:13"
+ },
+ "32-robin-smiles": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:24:28"
+ },
+ "33-much-reports": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:24:29"
+ },
+ "34-sneeze": {
+  "note": "This is ONLY the four-outlaw conversation in the empty woodland after the beggar has gone. Remove every table, counter, barrel, sack, bowl, cup, ingredient, cooking utensil and cooking setup. Much is not cooking: his white apron is merely his familiar clothing. Much on the right forcefully sneezes into his raised forearm while Robin on the left watches. The two widow sons stand beside Much. Much and both sons each have obvious flour dust on their faces, hair or hoods and clothes; Robin is clean. Background only oak trees, ferns and bare woodland ground. No new flour cloud or source of flour; small dust on clothes is fine. Exactly four men, no beggar, no text or bodily fluids.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T14:33:30"
+ },
+ "35-same-wallet": {
+  "note": "Continuity correction for this immediate conversation after the flour trick: all THREE returning men must still be visibly covered with white flour, not just Much. Put obvious irregular flour powder on BOTH widow sons across their hair or hoods, faces, shoulders, green sleeves, tunic fronts and legs; Much also has flour on head, arms and brown tunic/apron. Keep green fabric visible underneath. ONLY Robin Hood on the left is clean. Exactly four men total: clean Robin, flour-covered Much and two flour-covered widow sons. Preserve each scene original conversation gesture and setting. No beggar, extra person, food props, washing or cleanup scene.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T14:33:30"
+ },
+ "36-four-outlaws": {
+  "note": "Continuity correction for this immediate conversation after the flour trick: all THREE returning men must still be visibly covered with white flour, not just Much. Put obvious irregular flour powder on BOTH widow sons across their hair or hoods, faces, shoulders, green sleeves, tunic fronts and legs; Much also has flour on head, arms and brown tunic/apron. Keep green fabric visible underneath. ONLY Robin Hood on the left is clean. Exactly four men total: clean Robin, flour-covered Much and two flour-covered widow sons. Preserve each scene original conversation gesture and setting. No beggar, extra person, food props, washing or cleanup scene.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T14:33:30"
+ },
+ "37-keep-secret": {
+  "note": "Continuity correction for this immediate conversation after the flour trick: all THREE returning men must still be visibly covered with white flour, not just Much. Put obvious irregular flour powder on BOTH widow sons across their hair or hoods, faces, shoulders, green sleeves, tunic fronts and legs; Much also has flour on head, arms and brown tunic/apron. Keep green fabric visible underneath. ONLY Robin Hood on the left is clean. Exactly four men total: clean Robin, flour-covered Much and two flour-covered widow sons. Preserve each scene original conversation gesture and setting. No beggar, extra person, food props, washing or cleanup scene.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T14:33:30"
+ },
+ "38-tale-spreads": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T14:26:43"
+ }
+}

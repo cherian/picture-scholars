@@ -1,0 +1,372 @@
+{
+  "initial_composites": "composites",
+  "initial_reviewed_panels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "widths": [
+    1280,
+    740
+  ],
+  "findings": [
+    {
+      "panel": 4,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 32
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 5,
+      "problem": "Bubble touches John\u2019s hair and tail misses his face.",
+      "likelihood": 5,
+      "impact": 2,
+      "action": "bubble-placement-only",
+      "fix": {
+        "y": 1,
+        "sx": 62
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 13,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 36
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 15,
+      "problem": "Marian\u2019s speech bubble and tail sit over empty stream space far from her.",
+      "likelihood": 5,
+      "impact": 2,
+      "action": "bubble-placement-only",
+      "fix": {
+        "x": 20,
+        "sx": 35
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 16,
+      "problem": "Speech bubble covers Marian\u2019s face.",
+      "likelihood": 5,
+      "impact": 3,
+      "action": "bubble-placement-only",
+      "fix": {
+        "x": 70,
+        "w": 27,
+        "notail": true
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 17,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 70
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 18,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 68
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 19,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 37
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 21,
+      "problem": "Thought bubble covers John\u2019s face.",
+      "likelihood": 5,
+      "impact": 3,
+      "action": "bubble-placement-only",
+      "fix": {
+        "x": 53
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 23,
+      "problem": "Bubble touches the knight\u2019s helmet; move upward and aim tail toward John.",
+      "likelihood": 5,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "y": 1,
+        "sx": 21
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 25,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 22
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 26,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 67
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 27,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 67
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 28,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 71
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 29,
+      "problem": "Bubble covers John\u2019s upper head and points toward Robin; move below the coins without a tail.",
+      "likelihood": 5,
+      "impact": 3,
+      "action": "bubble-placement-only",
+      "fix": {
+        "x": 39,
+        "y": 87,
+        "w": 48,
+        "notail": true
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 30,
+      "problem": "Robin\u2019s speech tail points toward Marian.",
+      "likelihood": 5,
+      "impact": 2,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 39
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 31,
+      "problem": "Sir Richard\u2019s speech tail points toward empty space above his gear.",
+      "likelihood": 5,
+      "impact": 2,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 59
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 32,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 65
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 33,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 65
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 34,
+      "problem": "Robin\u2019s speech tail points toward Marian.",
+      "likelihood": 5,
+      "impact": 2,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 34
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 36,
+      "problem": "Default speech tail does not line up with the speaker\u2019s face; align to the actual speaker.",
+      "likelihood": 4,
+      "impact": 1,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 65
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 39,
+      "problem": "Robin\u2019s speech bubble covers Marian\u2019s cap/upper forehead; move to open center space.",
+      "likelihood": 5,
+      "impact": 2,
+      "action": "bubble-placement-only",
+      "fix": {
+        "x": 30,
+        "sx": 32
+      },
+      "status": "resolved_visual_pass_1280_740"
+    },
+    {
+      "panel": 40,
+      "problem": "Sir Richard\u2019s speech tail points toward empty space above his gear.",
+      "likelihood": 5,
+      "impact": 2,
+      "action": "bubble-placement-only",
+      "fix": {
+        "sx": 59
+      },
+      "status": "resolved_visual_pass_1280_740"
+    }
+  ],
+  "source_and_art_changes": false,
+  "final_composites": "composites-final",
+  "final_reviewed_panels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "final_visual_status": "PASS: all 40 panels reviewed at 1280/740; P7 replacement and sheet 2 rechecked at both widths after rerender.",
+  "parent_independent_review": "All20 final sheets reviewed; layout PASS; P7 raw walking-posture mismatch L4/I2 queued separately.",
+  "reviewed_at": "2026-11-09T11:17:17.754434+00:00",
+  "post_p7_review": {
+    "result": "PASS",
+    "reviewed": [
+      "c07-1280.png",
+      "c07-740.png",
+      "sheet-1280-2.png",
+      "sheet-740-2.png"
+    ],
+    "note": "Robin remains clearly upright walking mid-stride; thought bubble clears head, face, body, feet and far-edge does at both widths. No placement adjustment needed. Other96composites byte-identical.",
+    "reviewed_at": "2026-11-09T11:21:00.968877+00:00",
+    "parent_independent_result": "PASS: refreshed sheet 2 at 1280 and 740, walking visible and thought bubble clears head, body and deer."
+  }
+}

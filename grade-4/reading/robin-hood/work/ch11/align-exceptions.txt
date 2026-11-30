@@ -1,0 +1,15 @@
+# Each authored definition is supported by the named Reader context; no factual evidence is waived.
+vocab|parrying|Child-level definition written for this comic; Reader p. 129 says Robin parries rather than using his greater strength.
+vocab|attire|TG List 2 word and Reader p. 131 boy’s attire; clothing is the context-appropriate meaning, authored for this comic.
+vocab|tournament|Child-level definition; Reader p. 132 describes archers shooting against King Henry’s picked men and p. 135 calls it a tourney.
+vocab|lieutenants|Child-level definition; Reader p. 134 names Little John and Will Stutely as Robin’s two lieutenants.
+vocab|minstrel|Child-level definition; Reader p. 134 calls Allan Robin’s minstrel and p. 139 shows him playing and singing.
+vocab|warrant|Child-level definition; Reader p. 134 says the Queen’s warrant and ring answer for the travelers at London’s gates.
+vocab|audience|Child-level definition of the formal meeting sense; Reader pp. 134–135 says they await an audience with the Queen.
+vocab|wager|Child-level definition; Reader p. 135 says the Queen resolves to win a wager from the King.
+vocab|uncouth|TG List 2 word; Reader p. 136 contrasts the Queen’s expectation from forest life with the visitors’ fine appearance and manners. Definition authored for this comic.
+vocab|gallant|TG List 2 word; Reader p. 136 describes the visitors as gallant and immediately describes Robin’s gentle manners. Definition authored for this comic.
+vocab|courtier|Child-level definition; Reader p. 136 describes Robin’s grace in the Queen’s court.
+neg|mc-7|The evidence’s “none other than Maid Marian” confirms her identity; it does not negate the golden arrow that proves it.
+neg|mc-15|The evidence says Robin did not forget his mother’s manners; the positive answer names the teacher of those manners.
+neg|tf-4|The evidence’s “never felt better” describes Robin’s happiness; it does not negate Marian’s bandage.

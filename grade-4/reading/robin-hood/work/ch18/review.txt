@@ -1,0 +1,377 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Whom did the Sheriff order to open the gates?
+   * A sentinel
+     A minstrel
+     A surgeon
+     A cook
+   evidence: “Open the gates!” shouted the Sheriff hoarsely to the sentinel upon the walls.
+   explanation shown to the child: A sentinel (p. 226).
+[mc-2] To whom would Sir Richard answer for his actions?
+     The Bishop
+   * Only to the King
+     The tinker
+     The Sheriff’s daughter
+   evidence: But I have done them upon mine own land, which you now trespass upon; and I shall answer only to the King for my actions.
+   explanation shown to the child: Only to the King (p. 227).
+[mc-3] What did Sir Richard ask the Sheriff to show?
+     His bow
+     His horse
+   * His warrants
+     His silver plate
+   evidence: “First show me your warrants,” said Sir Richard curtly.
+   explanation shown to the child: His warrants (p. 227).
+[mc-4] What was the Sheriff forced to do?
+     Enter the armory
+     Join the feast
+     Guard the wall
+   * Withdraw
+   evidence: The Sheriff, after lingering a few moments longer, was forced to withdraw, muttering fiercely:
+   explanation shown to the child: Withdraw (p. 227).
+[mc-5] Who did Robin say had repaid the money?
+   * The Bishop of Hereford
+     Queen Eleanor
+     Will Stutely
+     The Sheriff
+   evidence: “But it has all been repaid,” said Robin. “My lord Bishop of Hereford himself gave it to me.”
+   explanation shown to the child: The Bishop of Hereford (p. 228).
+[mc-6] Who cared for Robin’s hand?
+     A sentinel
+   * A surgeon
+     A minstrel
+     The King
+   evidence: Meanwhile a surgeon bound up his hand with ointment, promising him that he would soon be able to use it again.
+   explanation shown to the child: A surgeon (p. 228).
+[mc-7] How many men sat down at the feast?
+     A dozen men
+     A small company
+   * Two hundred men
+     A handful of men
+   evidence: There were two long tables, and two hundred men sat down at them and ate and drank and afterward sang songs.
+   explanation shown to the child: Two hundred men (p. 228).
+[mc-8] What did Robin tell Sir Richard to keep?
+     The Sheriff’s warrant
+     The King’s stirrup
+     The band’s cloaks
+   * The money
+   evidence: “Keep the money, for it is your own,” said Robin. “I only made the Bishop return that which he took unjustly.”
+   explanation shown to the child: The money (p. 229).
+[mc-9] What kind of bows did Sir Richard give the band?
+   * Yew bows with fine waxen silk strings
+     Broken bows with leather strings
+     Iron bows with silver strings
+     Elm bows without strings
+   evidence: There they saw, placed apart, a hundred and forty good yew bows with fine waxen silk strings and a hundred and forty sheaves of arrows.
+   explanation shown to the child: Yew bows with fine waxen silk strings (p. 229).
+[mc-10] What feathers were used on the arrows?
+     Swan feathers
+   * Peacocks’ feathers
+     Goose feathers
+     Owl feathers
+   evidence: Every shaft was set with peacocks’ feathers and notched with silver.
+   explanation shown to the child: Peacocks’ feathers (p. 229).
+[mc-11] Who had lately returned from the Crusades?
+     The Bishop
+     The surgeon
+   * King Richard the Lion Hearted
+     Much the miller’s son
+   evidence: He asked for an audience with King Richard the Lion Hearted himself. His Majesty had but lately returned from the Crusades and was just then looking into the state of his kingdom.
+   explanation shown to the child: King Richard the Lion Hearted (p. 230).
+[mc-12] What promise had the Sheriff proclaimed?
+     Everyone must leave
+     The feast was free
+     The fair would be cancelled
+   * All men could come safely
+   evidence: “For the good of the shire,” began the Sheriff, falteringly, “we proclaimed an amnesty, declaring that all men could come safely. But it was because these men had proved a menace that this trap was set.”
+   explanation shown to the child: All men could come safely (p. 231).
+[mc-13] Why did the Sheriff keep silent?
+   * Fear and shame
+     Hunger and thirst
+     Joy and pride
+     Sleepiness
+   evidence: The Sheriff kept silent from fear and shame.
+   explanation shown to the child: Fear and shame (p. 231).
+[mc-14] What did the King say he stood for?
+     The Sheriff’s trap
+   * The law
+     The Bishop’s gold
+     The tournament prize
+   evidence: Those outlaws must be taught that there is only one King in England, and that he stands for the law.
+   explanation shown to the child: The law (p. 231).
+[mc-15] Where did the King ride a fortnight later?
+     Finsbury Field
+     Hereford
+   * Lea Castle
+     A monastery
+   evidence: A fortnight later the King began to make good his word, by riding with a small party of knights to Lea Castle.
+   explanation shown to the child: Lea Castle (p. 231).
+[mc-16] What had the King and Sir Richard done together?
+     Run the Blue Boar Inn
+     Built Nottingham’s gates
+     Sailed to London’s fair
+   * Gone on many adventurous quests
+   evidence: Sir Richard had been with the King in the Holy Land, and they had gone on many adventurous quests together.
+   explanation shown to the child: Gone on many adventurous quests (p. 232).
+[mc-17] What had Sir Richard given the outlaws in return for their help?
+   * A knight’s protection
+     A royal title
+     A fine silver horn
+     A church office
+   evidence: Then Sir Richard of the Lea, perceiving that the Sheriff had been at the King’s ear with his story, told the whole truth as he knew it: how the outlaws had befriended him in sore need—as they had befriended others—and how he had given them only a knight’s protection in return.
+   explanation shown to the child: A knight’s protection (p. 232).
+[mc-18] How did the King plan to enter the greenwood?
+     With the Sheriff
+   * Alone
+     With the Bishop
+     With his whole army
+   evidence: “If you will entertain my little company and be ready to sally forth, upon the second day, in quest of me if need be, I shall go alone into the greenwood to seek an adventure with him.”
+   explanation shown to the child: Alone (p. 233).
+
+== FACT OR FIB ==
+[tf-1] Sir Richard demanded the Sheriff’s warrants.  -> True   evidence: “First show me your warrants,” said Sir Richard curtly.
+[tf-2] The Sheriff entered the castle after the argument.  -> False   evidence: The Sheriff, after lingering a few moments longer, was forced to withdraw, muttering fiercely:
+[tf-3] Robin accepted another payment from Sir Richard.  -> False   evidence: “Keep the money, for it is your own,” said Robin. “I only made the Bishop return that which he took unjustly.”
+[tf-4] The arrows had silver notches.  -> True   evidence: Every shaft was set with peacocks’ feathers and notched with silver.
+[tf-5] The Sheriff called his promise of safe entry a trap.  -> True   evidence: “For the good of the shire,” began the Sheriff, falteringly, “we proclaimed an amnesty, declaring that all men could come safely. But it was because these men had proved a menace that this trap was set.”
+[tf-6] The Sheriff kept silent from joy and pride.  -> False   evidence: The Sheriff kept silent from fear and shame.
+[tf-7] The King went into Lea Castle arm in arm with Sir Richard.  -> True   evidence: The King dismounted from his own horse to greet him as a brother-in-arms, and arm-in-arm they went into the castle, while bugles and trumpets sounded a joyous welcome in honor of the great occasion.
+[tf-8] The King decided to send the Sheriff alone to meet Robin.  -> False   evidence: “If you will entertain my little company and be ready to sally forth, upon the second day, in quest of me if need be, I shall go alone into the greenwood to seek an adventure with him.”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank b0: words = ['gladly', 'under', 'warrants']
+bank b1: words = ['often', 'silver', 'surgeon']
+bank b2: words = ['alone', 'kingly', 'menace']
+bank b3: words = ['again', 'feast', 'law']
+[fill-warrants] (book, p. 227) “First show me your ___,” said Sir Richard curtly.
+   -> ['warrants']
+[fill-gladly] (book, p. 228) Meanwhile the knight had gone back to Robin Hood, and the two men greeted each other ___.
+   -> ['gladly']
+[fill-surgeon] (book, p. 228) Meanwhile a ___ bound up his hand with ointment, promising him that he would soon be able to use it again.
+   -> ['surgeon']
+[fill-silver] (book, p. 229) Every shaft was set with peacocks’ feathers and notched with ___.
+   -> ['silver']
+[fill-menace] (book, p. 231) But it was because these men had proved a ___ that this trap was set.
+   -> ['menace']
+[fill-alone] (book, p. 233) If you will entertain my little company and be ready to sally forth, upon the second day, in quest of me if need be, I shall go ___ into the greenwood to seek an adventure with him.
+   -> ['alone']
+[fill-law] (book, p. 231) Those outlaws must be taught that there is only one King in England, and that he stands for the ___.
+   -> ['law']
+[fill-again] (book, p. 229) Sir Richard took Robin aside to his strong room and pressed him ___ to take the four hundred golden pounds.
+   -> ['again']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (sample) Describe the argument between the Sheriff and Sir Richard. Present both sides of the dispute. Who wins, at least for now?
+   model: The Sheriff says to give up the outlaws, calls Sir Richard a traitor, and threatens to lay siege to the castle and burn it. Sir Richard says the Sheriff is trespassing on his land and needs the King’s order to have authority there. He says to show his warrants and that he will answer only to the King. Sir Richard wins for now: the Sheriff withdraws.
+   mention: “Now give up the enemy of the King whom you have sheltered against the laws.” (p. 226)
+   mention: But I have done them upon mine own land, which you now trespass upon; and I shall answer only to the King for my actions. (p. 227)
+   mention: “I, also, serve the King; if these outlaws are not given up to me at once, I shall lay siege to the castle and burn it.” (p. 227)
+   mention: “First show me your warrants,” said Sir Richard curtly. (p. 227)
+   mention: “If you are,” retorted the knight, “you should know that you have no authority within my lands unless you bear the King’s order. In the meantime, go mend your manners.” (p. 227)
+   mention: The Sheriff, after lingering a few moments longer, was forced to withdraw, muttering fiercely: (p. 227)
+   TEACHER GUIDE ORIGINAL: 1. Describe the argument between the Sheriff and Sir Richard. Present both sides of the dispute. Who wins, at least for now?
+[qa-2] CORE (sample) Sir Richard offers to pay Robin Hood the money he owes him. Why does Robin refuse his offer? What does Sir Richard give him and his men instead?
+   model: Robin says the Bishop has repaid the exact sum. He says he only made the Bishop return what he took unjustly, so Sir Richard should keep his money. Sir Richard instead gives the band a hundred and forty yew bows with waxen silk strings and as many sheaves of arrows, with peacock feathers and silver notches.
+   mention: “But it has all been repaid,” said Robin. “My lord Bishop of Hereford himself gave it to me.” (p. 228)
+   mention: Sir Richard took Robin aside to his strong room and pressed him again to take the four hundred golden pounds. But his guest was firm. (p. 229)
+   mention: “Keep the money, for it is your own,” said Robin. “I only made the Bishop return that which he took unjustly.” (p. 229)
+   mention: There they saw, placed apart, a hundred and forty good yew bows with fine waxen silk strings and a hundred and forty sheaves of arrows. (p. 229)
+   mention: Every shaft was set with peacocks’ feathers and notched with silver. (p. 229)
+   TEACHER GUIDE ORIGINAL: 2. Sir Richard offers to pay Robin Hood the money he owes him. Why does Robin refuse his offer? What does Sir Richard give him and his men instead?
+[qa-3] CORE (sample) When the Sheriff tells King Richard about Robin Hood, what questions does the King ask him? Why does the King grow angry with the Sheriff?
+   model: The King questions whether the outlaws shot at Finsbury Field, went to Nottingham’s fair by stealth, and were forbidden to come. The Sheriff says he proclaimed that all men could come safely as a trap. The King is angry at this treachery and the Sheriff is silent from fear and shame.
+   mention: “They did, Your Majesty, under a royal amnesty.” (p. 230)
+   mention: “And did they come to the Fair at Nottingham by stealth?” (p. 230)
+   mention: “For the good of the shire,” began the Sheriff, falteringly, “we proclaimed an amnesty, declaring that all men could come safely. But it was because these men had proved a menace that this trap was set.” (p. 231)
+   mention: The Sheriff kept silent from fear and shame. (p. 231)
+   mention: Those outlaws must be taught that there is only one King in England, and that he stands for the law. (p. 231)
+   TEACHER GUIDE ORIGINAL: 3. When the Sheriff tells King Richard about Robin Hood, what questions does the King ask him? Why does the King grow angry with the Sheriff?
+[qa-4] CORE (sample) What does the King decide to do because of his visit with Sir Richard?
+   model: The King decides to go alone into the greenwood to meet Robin and seek an adventure. He tells Sir Richard to entertain his company of knights and be ready to sally forth in quest of him on the second day if needed.
+   mention: The King will go alone into the greenwood. (p. 233)
+   mention: Sir Richard should be ready on the second day, if need be. (p. 233)
+   TEACHER GUIDE ORIGINAL: 4. What does the King decide to do because of his visit with Sir Richard? QUESTIONS FOR FURTHER DISCUSSION 1. The King sides with Robin Hood and not the Sheriff because “his own soul was one of chivalry.” Look up the word chivalry. What does it mean? What can you find out about the knightly code of chivalry? Explain why the King would believe that Robin Hood, though an outlaw, understands and obeys this code.
+
+== DEEP QUESTIONS ==
+[why] Why is the King angry when the Sheriff explains the amnesty?
+   premise: “For the good of the shire,” began the Sheriff, falteringly, “we proclaimed an amnesty, declaring that all men could come safely. But it was because these men had proved a menace that this trap was set.” (p. 231)
+   premise: The Sheriff kept silent from fear and shame. (p. 231)
+   starter: The King is angry because...
+   checklist: You use both book details to support your answer. (p. 231)
+   checklist: You explain your reasoning. (p. 231)
+   talk: How does a promise of safety change the fairness of a trap?
+[compare] How do Sir Richard and Robin each understand repayment?
+   premise: Meanwhile the knight had gone back to Robin Hood, and the two men greeted each other gladly. (p. 228)
+   premise: “But it has all been repaid,” said Robin. “My lord Bishop of Hereford himself gave it to me.” (p. 228)
+   premise: “Keep the money, for it is your own,” said Robin. “I only made the Bishop return that which he took unjustly.” (p. 229)
+   starter: Sir Richard thinks of... Robin also thinks of...
+   checklist: You use both book details to support your answer. (p. 228)
+   checklist: You explain your reasoning. (p. 229)
+   talk: Can someone repay kindness in more than one way?
+[whatif] What might Sir Richard do if the King has not returned on the second day?
+   premise: “If you will entertain my little company and be ready to sally forth, upon the second day, in quest of me if need be, I shall go alone into the greenwood to seek an adventure with him.” (p. 233)
+   starter: He might... because...
+   checklist: You explain a possible result using might or could. (p. 233)
+   checklist: You connect that possibility to the King’s plan. (p. 233)
+   talk: Which words show this is a plan for something that might happen?
+[judge] Was Sir Richard right to protect the outlaws? Use two details.
+   premise: “If you are,” retorted the knight, “you should know that you have no authority within my lands unless you bear the King’s order. In the meantime, go mend your manners.” (p. 227)
+   premise: Then Sir Richard of the Lea, perceiving that the Sheriff had been at the King’s ear with his story, told the whole truth as he knew it: how the outlaws had befriended him in sore need—as they had befriended others—and how he had given them only a knight’s protection in return. (p. 232)
+   starter: I think he was / was not right because...
+   checklist: You use both book details to support your answer. (p. 227)
+   checklist: You explain your reasoning. (p. 232)
+   talk: How would the Sheriff answer? How would the King answer?
+
+== PANELS ==
+--- panel 1 (Reader p. 226)
+  caption: The Sheriff shouted to the sentinel on the walls to open the castle gates in the King’s name.
+  alt text: The Sheriff shouts up toward a sentinel on the castle wall.
+  The Sheriff: Open in the King’s name!
+--- panel 2 (Reader p. 226)
+  caption: Sir Richard himself stepped forward on the turret and challenged the Sheriff’s noisy arrival.
+  alt text: Sir Richard looks down from his castle turret.
+  Sir Richard: Who comes brawling upon my land?
+--- panel 3 (Reader p. 226)
+  caption: The Sheriff called Sir Richard a traitor and demanded that he hand over Robin.
+  alt text: The Sheriff speaks angrily upward from his horse.
+  The Sheriff: Give up the King’s enemy!
+--- panel 4 (Reader p. 227)
+  caption: Sir Richard said he had acted on his own land and would answer only to the King.
+  alt text: Sir Richard stands firm on his castle wall.
+  Sir Richard: I answer only to the King.
+--- panel 5 (Reader p. 227)
+  caption: The Sheriff threatened to besiege and burn the castle unless Sir Richard surrendered the outlaws.
+  alt text: The Sheriff threatens from outside the closed castle gate.
+  The Sheriff: I will lay siege to the castle!
+--- panel 6 (Reader p. 227)
+  caption: Sir Richard curtly asked the Sheriff to show his warrants. The Sheriff claimed his word was enough.
+  alt text: Sir Richard holds out a palm as he asks for proof.
+  Sir Richard: First show me your warrants.
+--- panel 7 (Reader p. 227)
+  caption: Sir Richard said the Sheriff had no authority on his lands without the King’s order.
+  alt text: Sir Richard addresses the mounted Sheriff from above.
+  Sir Richard: You need the King’s order here.
+--- panel 8 (Reader p. 227)
+  caption: The Sheriff had to withdraw. He planned to get the King’s order and Sir Richard’s estates.
+  alt text: The Sheriff rides away from the closed castle gate.
+  The Sheriff: I shall get the King’s order!
+--- panel 9 (Reader p. 228)
+  caption: Inside, Sir Richard gladly greeted Robin and said he could repay his debt. Robin counted the rescue as repayment.
+  alt text: Sir Richard embraces Robin inside the castle.
+  Sir Richard: Now I can repay my debt.
+--- panel 10 (Reader p. 228)
+  caption: Sir Richard meant the money. Robin answered that the Bishop had already repaid the exact sum.
+  alt text: Robin smiles as he speaks to Sir Richard.
+  Robin Hood: The Bishop himself repaid it!
+--- panel 11 (Reader p. 228)
+  caption: A surgeon bound Robin’s hand with ointment and said he would soon use it again. Ten other men had been hurt, but none seriously.
+  alt text: A surgeon sits beside Robin, whose hand is already cleanly bandaged.
+  Robin Hood: Soon I can use my hand again.
+--- panel 12 (Reader p. 228-229)
+  caption: Two hundred men feasted at two long tables. A hundred and forty wore Lincoln green and called Robin their chief.
+  alt text: Two long feast tables extend into the distance, with Robin and Sir Richard in front.
+  Robin Hood: A joyful feast among friends!
+--- panel 13 (Reader p. 229)
+  caption: The next day Sir Richard again offered four hundred golden pounds. Robin firmly refused.
+  alt text: Sir Richard offers gold while Robin gently declines.
+  Robin Hood: Keep the money. It is yours.
+--- panel 14 (Reader p. 229)
+  caption: Robin said he had only made the Bishop return what he took unjustly.
+  alt text: Robin speaks earnestly to Sir Richard in the strong room.
+  Robin Hood: He returned what he took unjustly.
+--- panel 15 (Reader p. 229)
+  caption: Sir Richard invited the band to the armory. Gifts awaited them: yew bows with waxen silk strings and sheaves of arrows.
+  alt text: Sir Richard shows Robin racks of yew bows and bundled arrows.
+  Sir Richard: These presents carry our gratitude.
+--- panel 16 (Reader p. 229)
+  caption: Every arrow had peacock feathers and a silver notch. Sir Richard said the gifts carried far more gratitude than their weight.
+  alt text: A yew bow and arrows with peacock feathers and silver notches.
+  Narrator: Peacock feathers and silver notches.
+--- panel 17 (Reader p. 229-230)
+  caption: The following week the Sheriff rode to London and sought an audience with King Richard, recently returned from the Crusades.
+  alt text: The Sheriff bows before King Richard in a royal hall.
+  The Sheriff: I ask to speak with the King.
+--- panel 18 (Reader p. 230)
+  caption: The Sheriff accused the outlaws of defying the King, killing royal deer, and gathering the best archers. He also accused Sir Richard of sheltering them.
+  alt text: The Sheriff speaks at length before the listening King.
+  The Sheriff: Sir Richard sheltered the outlaws.
+--- panel 19 (Reader p. 230)
+  caption: The King asked whether these outlaws had competed at Finsbury Field. The Sheriff admitted that they had, under a royal amnesty.
+  alt text: King Richard questions the Sheriff.
+  The Sheriff: They shot under a royal amnesty.
+--- panel 20 (Reader p. 230)
+  caption: The King asked if the outlaws had come secretly to Nottingham’s fair and whether the Sheriff had forbidden them to come.
+  alt text: The King leans forward attentively.
+  King Richard: Did you forbid them to come?
+--- panel 21 (Reader p. 231)
+  caption: The Sheriff falteringly admitted that he had promised safe entry as a trap. He called the outlaws a menace.
+  alt text: The uneasy Sheriff explains himself to the frowning King.
+  The Sheriff: We promised safety—but set a trap.
+--- panel 22 (Reader p. 231)
+  caption: The King condemned the treachery. The Sheriff stood silent in fear and shame.
+  alt text: The Sheriff lowers his head while the King speaks sternly.
+  King Richard: Such treachery shames us.
+--- panel 23 (Reader p. 231)
+  caption: The King promised to investigate. He said there was only one King in England, and that he stood for the law.
+  alt text: King Richard stands firmly before the Sheriff.
+  King Richard: There is one King, who stands for law.
+--- panel 24 (Reader p. 231)
+  caption: The Sheriff returned to Nottingham with mixed feelings. The King had heard his complaints and also condemned his trap.
+  alt text: The Sheriff rides home with an uncertain expression.
+  The Sheriff: What will the King decide?
+--- panel 25 (Reader p. 231)
+  caption: A fortnight later, the King rode with a small party of knights to Lea Castle.
+  alt text: King Richard leads mounted knights toward Lea Castle.
+  King Richard: We ride to Lea Castle.
+--- panel 26 (Reader p. 231-232)
+  caption: Sir Richard recognized his royal master, opened the gate, knelt on one knee, and kissed the King’s stirrup.
+  alt text: Sir Richard kneels beside the mounted King and leans toward his stirrup.
+  Sir Richard: Welcome, my royal master!
+--- panel 27 (Reader p. 232)
+  caption: Sir Richard and the King had shared adventures in the Holy Land. The King dismounted, and they entered arm in arm.
+  alt text: The King and Sir Richard walk arm in arm through the castle gateway.
+  King Richard: We shared adventures in the Holy Land.
+--- panel 28 (Reader p. 232)
+  caption: After resting and eating, the King asked why Sir Richard’s castle sheltered outlaws.
+  alt text: The King sits with Sir Richard and questions him.
+  King Richard: Why does your castle shelter outlaws?
+--- panel 29 (Reader p. 232)
+  caption: Sir Richard told how Robin had helped him in need and how he had returned that kindness with a knight’s protection.
+  alt text: Sir Richard speaks earnestly to the listening King.
+  Sir Richard: They helped me; I protected them.
+--- panel 30 (Reader p. 232)
+  caption: The King liked the story, for his own soul was one of chivalry. He asked about Robin’s father, enemies, and way of life.
+  alt text: The King listens with a pleased, thoughtful expression.
+  King Richard: Tell me more about Robin Hood.
+--- panel 31 (Reader p. 233)
+  caption: The King decided to seek Robin alone. He asked Sir Richard to host his knights and search for him on the second day if needed.
+  alt text: The King springs up while Sir Richard listens.
+  King Richard: I shall seek him alone!
+--- vocabulary sentinel: A person who stands guard.
+--- vocabulary curt: Brief and sharp in speech; the Reader uses curtly.
+--- vocabulary falter: To hesitate or speak uncertainly; the Reader uses falteringly.
+--- vocabulary menace: A danger or threat.
+--- vocabulary quest: A search or adventurous journey.
+--- vocabulary gallant: Brave and noble.
+--- vocabulary fortnight: Two weeks.
+--- vocabulary chivalry: The ideals of medieval knights that emphasized gallantry, honor and courtesy, especially toward women.
+--- true/false 1: Sir Richard demanded the Sheriff’s warrants. Fact. He said to show his warrants (p. 227).
+--- true/false 2: The Sheriff entered the castle after the argument. Fib. He was forced to withdraw (p. 227).
+--- true/false 3: Robin accepted another payment from Sir Richard. Fib. Robin told him to keep the money (p. 229).
+--- true/false 4: The arrows had silver notches. Fact. Every shaft was notched with silver (p. 229).
+--- true/false 5: The Sheriff called his promise of safe entry a trap. Fact. The promise was a trap (p. 231).
+--- true/false 6: The Sheriff kept silent from joy and pride. Fib. He was silent from fear and shame (p. 231).
+--- true/false 7: The King went into Lea Castle arm in arm with Sir Richard. Fact. He greeted him as a brother-in-arms (p. 232).
+--- true/false 8: The King decided to send the Sheriff alone to meet Robin. Fib. The King decided to go alone himself (p. 233).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab sentinel: Child-level meaning authored from the Reader context, p226; no definition supplied there.
+  vocab curt: Child-level meaning authored from the Reader context, p227; no definition supplied there.
+  vocab falter: Child-level meaning authored from the Reader context, p231; no definition supplied there.
+  vocab menace: Child-level meaning authored from the Reader context, p231; no definition supplied there.
+  vocab quest: Child-level meaning authored from the Reader context, p233; no definition supplied there.
+  vocab gallant: Child-level meaning authored from the Reader context, p229; no definition supplied there.
+  comicSays speakers (confirm each is one person): King Richard, Robin Hood, Sir Richard, The Sheriff

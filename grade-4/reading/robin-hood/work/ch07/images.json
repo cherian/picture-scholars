@@ -1,0 +1,281 @@
+{
+ "01-custom": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T20:56:34"
+ },
+ "02-test": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T20:56:34"
+ },
+ "03-stag": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T20:56:34"
+ },
+ "04-boast": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T20:56:34"
+ },
+ "05-friar-tale": {
+  "note": "Only deep forest all around and behind them: NO town, NO castle, NO buildings, no distant view of any settlement.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:12:10"
+ },
+ "06-vow": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T20:56:34"
+ },
+ "07-arming": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:04:18"
+ },
+ "08-sheaf": {
+  "note": "No buildings of any kind.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:12:10"
+ },
+ "09-stream": {
+  "note": "No buildings of any kind.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:12:10"
+ },
+ "10-wet-feet": {
+  "note": "No buildings of any kind.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:12:10"
+ },
+ "11-two-voices": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:04:18"
+ },
+ "12-pudding-pie": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:04:18"
+ },
+ "13-tantalizing": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:04:18"
+ },
+ "14-willows-part": {
+  "note": "The friar holds a huge meat pie on his lap (no flask, no cup).",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-10-29T21:52:27"
+ },
+ "15-helmet-pie": {
+  "note": "The friar is ALONE on the far bank of the stream: no other people anywhere in the picture (no outlaws, no Robin, no knight).",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:52:27"
+ },
+ "16-round-head": {
+  "note": "The friar is ALONE on the far bank of the stream: no other people anywhere in the picture (no outlaws, no Robin, no knight).",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-10-29T21:52:27"
+ },
+ "17-sword-buckler": {
+  "note": "The friar is ALONE on the far bank of the stream: no other people anywhere in the picture (no outlaws, no Robin).",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-10-29T21:52:27"
+ },
+ "18-hand-in-pie": {
+  "note": "The friar is ALONE on the far bank of the stream: no other people anywhere in the picture (no outlaws, no Robin). His right hand is deep inside the pie and his left hand touches his forehead making the sign of the cross.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:52:27"
+ },
+ "19-fitted-shaft": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:18:45"
+ },
+ "20-hey-friar": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:18:45"
+ },
+ "21-arrow-pointing": {
+  "note": "Robin wears his plain round STEEL CAP (no cloth hat, no feather).",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-10-29T22:03:58"
+ },
+ "22-first-carry": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:25:20"
+ },
+ "23-beholden": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:18:45"
+ },
+ "24-carry-back": {
+  "note": "Only Robin and the friar are in the picture, alone by the stream: no outlaws or anyone else.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:57:08"
+ },
+ "25-war-gear": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:25:20"
+ },
+ "26-stumbling": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:25:20"
+ },
+ "27-heels": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:25:20"
+ },
+ "28-seize-sword": {
+  "note": "Only Robin and the friar are in the picture, alone by the stream: no outlaws or anyone else.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:57:08"
+ },
+ "29-haughty": {
+  "note": "Only Robin and the friar are in the picture, alone by the stream: no outlaws or anyone else.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:57:08"
+ },
+ "30-splash": {
+  "note": "ROLES: ROBIN (young, green tunic, steel cap) is the one tumbling backward into the water with a big splash, his sword in his hand. The FAT FRIAR stands upright and steady, waist-deep, NOT falling, looking innocent.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T22:00:37"
+ },
+ "31-sink-or-swim": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:32:38"
+ },
+ "32-hailstones": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:32:38"
+ },
+ "33-half-way": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:32:38"
+ },
+ "34-battle": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:32:38"
+ },
+ "35-knees": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:32:38"
+ },
+ "36-best-swordsman": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:32:38"
+ },
+ "37-three-blasts": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:37:36"
+ },
+ "38-whistle": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:37:36"
+ },
+ "39-catch-arrows": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:37:36"
+ },
+ "40-witchcraft": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:37:36"
+ },
+ "41-take-off-dogs": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:37:36"
+ },
+ "42-anchorite": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:37:36"
+ },
+ "43-laughter": {
+  "note": "The friar (fat, bald on top) wears a plain brown friar's tunic with NO apron, holding his sides as he laughs; only Much wears a white cook's apron.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T22:03:58"
+ },
+ "44-join-band": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:42:09"
+ }
+}

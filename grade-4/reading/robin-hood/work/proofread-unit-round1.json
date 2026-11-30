@@ -1,0 +1,38 @@
+{
+ "complete": true,
+ "scope": "unit",
+ "fingerprint": "bc2422f9c4a3efe3c3c6cc96a5be37296c3d745de8a551c872e18ed8dc0b7d44",
+ "reviewed_at": "2026-11-15T15:48:18",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "unit.json: license.extraHtml",
+   "problem": "The explanation of authored definitions omits Vocabulary List 3, although README.md says List 3 words are taught and all three lists supply no definitions.",
+   "quote": "its Vocabulary Lists 1 and 2 give no definitions",
+   "page": "",
+   "fix": "Update the credit explanation to cover Vocabulary Lists 1, 2 and 3, consistent with README.md.",
+   "id": "F1",
+   "status": "open"
+  },
+  {
+   "severity": "medium",
+   "item": "README.md: Chapter 17 Q&A evidence, qa-6",
+   "problem": "The question asks for both Will’s request and the Sheriff’s reply, but the listed evidence supplies only Will’s request. This leaves part of the answer unsupported by the advertised evidence table.",
+   "quote": "What is it? What is the Sheriff’s reply?",
+   "page": "Reader printed p. 217",
+   "fix": "Add the exact Reader passage containing the Sheriff’s reply, with its page reference.",
+   "id": "F2",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "README.md: Where each kind of item comes from — Q&A paragraphs",
+   "problem": "The claim that every study question is reproduced word for word has an unacknowledged exception within README.md: Chapter 16 qa-9 includes an explanatory definition of mood, while unit.json’s speechNote only distinguishes authored bubbles from book quotations. The three reviewed files do not establish whether this explanatory wording belongs to the Guide.",
+   "quote": "every Teacher's Guide study question for the chapter, word for word",
+   "page": "Chapter 16, qa-9",
+   "fix": "Supply a Guide page citation for the complete question wording, including the mood explanation, or identify any added explanation as authored text and qualify the blanket verbatim claim.",
+   "id": "F3",
+   "status": "open"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "bac81d23efca101dc9a26525045b2d17af67efd08b3f0aaabecc5c665b255dd6",
+ "reviewed_at": "2026-11-15T14:34:47",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "timeline",
+   "problem": "The timeline dates the victory at Orléans to 1429, but the book does not state that year. The claim in keys.json cannot supply a fact under the book-only rule.",
+   "quote": "After three days of fighting, the English were finally driven out of Orléans.",
+   "page": "p. 150",
+   "fix": "Remove the timeline entry dated 1429.",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "Coordinator explicitly requires official Teacher Guide timeline cards and keys. Native extract.py report.txt lists Chapter20 Timeline Image Card with 1429; keys.json records that official source. This is Teacher Guide study material, not an invented Reader date. Prior approved Ch17 follows same official timeline practice."
+  }
+ ]
+}

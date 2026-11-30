@@ -1,0 +1,448 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did Crusoe’s father want him to become?
+   * A lawyer
+     A fisherman
+     A carpenter
+     A doctor
+   evidence: Being the third son, my head was filled early with rambling thoughts. My father, who was very ancient, intended me to be a lawyer, but I was satisfied with nothing but going to sea.
+   explanation shown to the child: A lawyer (p. 3).
+[mc-2] Which station did his father think best suited to happiness?
+   * The middle station in life
+     The wealthiest rulers
+     The poorest laborers
+     A traveling performer
+   evidence: He told me that mine was the middle station in life, which he had found by long experience was the best suited to happiness.
+   explanation shown to the child: The middle station in life (p. 3-4).
+[mc-3] What did Crusoe ask his mother to request?
+   * Let him go on one voyage
+     Buy him a fishing boat
+     Send him to Bremen
+     Find him a job in York
+   evidence: I took my mother aside and told her I was determined to see the world, but if she would speak to my father to let me go on one voyage, and I came back and did not like it, I would promise to go no more.
+   explanation shown to the child: Let him go on one voyage (p. 5).
+[mc-4] Who urged him to sail to London?
+   * One of his companions
+     His older brother
+     A stranger from Spain
+     His schoolteacher
+   evidence: One day in Hull, one of my companions who was going to London by sea in his father’s ship urged me to go with him.
+   explanation shown to the child: One of his companions (p. 5).
+[mc-5] When did Crusoe go aboard?
+   * The first of September, 1651
+     The tenth of June, 1640
+     The last of December, 1660
+     The fifth of May, 1655
+   evidence: Thus on the first of September, 1651, I went aboard a ship, and never, I believe, did any young adventurer’s misfortunes begin sooner or last longer than mine.
+   explanation shown to the child: The first of September, 1651 (p. 6).
+[mc-6] How did he feel on his first trip to sea?
+   * Sick in body and terrified in mind
+     Confident and sleepy
+     Angry and bored
+     Hungry and excited
+   evidence: As I had never been to sea before, I was most sick in body and terrified in my mind.
+   explanation shown to the child: Sick in body and terrified in mind (p. 6).
+[mc-7] What did he promise if his life was spared?
+   * Go directly home to his father
+     Buy another ship
+     Remain in London
+     Become a merchant in Spain
+   evidence: If it pleased God to spare my life, if ever I got my foot on dry land again, I would go directly home to my father like a true repenting prodigal.
+   explanation shown to the child: Go directly home to his father (p. 6).
+[mc-8] What did he forget after becoming drunk?
+   * All the promises he made in his distress
+     The route to Hull
+     His family name
+     Where he left his money
+   evidence: I was made drunk on it. And in one night’s wickedness I drowned all my repentance and I entirely forgot all the promises that I made in my distress.
+   explanation shown to the child: All the promises he made in his distress (p. 7).
+[mc-9] Why did they wait at Yarmouth Roads?
+   * For a wind that would take them up the river
+     For repairs to the mast
+     For a visit from his mother
+     For a new passenger
+   evidence: On the sixth day, we came into Yarmouth Roads and lay at anchor seven days waiting for a wind that would take us up the river.
+   explanation shown to the child: For a wind that would take them up the river (p. 7).
+[mc-10] How much water was in the hold when the leak was reported?
+   * Four feet of water
+     Two inches of water
+     Six yards of water
+     A few small puddles
+   evidence: In the middle of the night, one of the men cried out that we had sprung a leak, and there was four feet of water in the hold.
+   explanation shown to the child: Four feet of water (p. 8).
+[mc-11] What did Crusoe do at the pump?
+   * Worked very heartily
+     Hid in a cabin
+     Slept below deck
+     Wrote to his father
+   evidence: All hands were called to the pump. I went and worked very heartily. But the water increased in the hold and it was apparent the ship would sink.
+   explanation shown to the child: Worked very heartily (p. 8).
+[mc-12] How did the master try to bring help?
+   * Firing guns
+     Waving a coat
+     Lighting a bonfire
+     Ringing a church bell
+   evidence: The master continued firing guns to bring help and a ship nearby ventured a boat out to us.
+   explanation shown to the child: Firing guns (p. 8).
+[mc-13] How were the men treated in Yarmouth?
+   * With great humanity
+     With suspicion and anger
+     With complete silence
+     With a demand to leave
+   evidence: We got in,though not without difficulty,and walked to Yarmouth, where we were treated with great humanity.
+   explanation shown to the child: With great humanity (p. 9).
+[mc-14] How did the master’s son look after the wreck?
+   * Very melancholy
+     Very proud
+     Completely cheerful
+     Quite bored
+   evidence: My companion, who helped to harden me before, and who was the master’s son, was now looking very melancholy.
+   explanation shown to the child: Very melancholy (p. 9).
+[mc-15] Where did Crusoe travel instead of returning home?
+   * London
+     York
+     Bremen
+     Hull
+   evidence: Having some money in my pocket, I travelled to London.
+   explanation shown to the child: London (p. 10).
+
+== FACT OR FIB ==
+[tf-1] Crusoe was born in York.  -> True   evidence: I was born in the year 1632, in the city of York, of a good family.
+[tf-2] His father wanted him to become a sailor.  -> False   evidence: Being the third son, my head was filled early with rambling thoughts. My father, who was very ancient, intended me to be a lawyer, but I was satisfied with nothing but going to sea.
+[tf-3] Crusoe acted hastily as soon as the advice wore off.  -> False   evidence: But in a few days it all wore off, and to prevent my father from inﬂuencing me, I decided to run away. However, I did not act hastily.
+[tf-4] Crusoe left after asking his parents.  -> False   evidence: I asked neither my father nor mother, nor even sent them word of it, but left them to hear of it as they might.
+[tf-5] He had never been to sea before.  -> True   evidence: As I had never been to sea before, I was most sick in body and terrified in my mind.
+[tf-6] Crusoe remembered every promise after drinking punch.  -> False   evidence: I was made drunk on it. And in one night’s wickedness I drowned all my repentance and I entirely forgot all the promises that I made in my distress.
+[tf-7] The ship sprang a leak.  -> True   evidence: In the middle of the night, one of the men cried out that we had sprung a leak, and there was four feet of water in the hold.
+[tf-8] The master’s son looked very cheerful after the wreck.  -> False   evidence: My companion, who helped to harden me before, and who was the master’s son, was now looking very melancholy.
+
+== ORDER ==
+  He asks his mother for one voyage.
+     evidence: I took my mother aside and told her I was determined to see the world, but if she would speak to my father to let me go on one voyage, and I came back and did not like it, I would promise to go no more.
+  He boards the ship in September 1651.
+     evidence: Thus on the first of September, 1651, I went aboard a ship, and never, I believe, did any young adventurer’s misfortunes begin sooner or last longer than mine.
+  He forgets his promises after the first storm.
+     evidence: I was made drunk on it. And in one night’s wickedness I drowned all my repentance and I entirely forgot all the promises that I made in my distress.
+  The ship waits at Yarmouth Roads.
+     evidence: On the sixth day, we came into Yarmouth Roads and lay at anchor seven days waiting for a wind that would take us up the river.
+  The ship leaks and the men escape in a boat.
+     evidence: Our men cast them a rope, hauled them close under our stern and we got all into their boat.
+  Crusoe goes to London.
+     evidence: Having some money in my pocket, I travelled to London.
+
+== CAUSE -> EFFECT ==
+  He had never been to sea before.  =>  He felt sick and terrified.
+     evidence: As I had never been to sea before, I was most sick in body and terrified in my mind.
+  Water kept increasing in the hold.  =>  It was apparent the ship would sink.
+     evidence: But the water increased in the hold and it was apparent the ship would sink.
+  He feared being laughed at and felt ashamed to see his parents.  =>  He avoided going home.
+     evidence: As to going home, it occurred to me I would be laughed at by my neighbors and ashamed to see my mother and father.
+
+== BOOK QUOTES ("real words") ==
+[quote-1] "I’ll wager you were frightened last night when it blew but a cap full of wind." said by My companion (p. 7)
+   attribution sentence: And now my companion came to me. “Well, Bob,” said he, clapping me on the shoulder, “I’ll wager you were frightened last night when it blew but a cap full of wind.”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book-reflection: words = ['aboard', 'misery', 'reﬂect']
+bank book-conscience: words = ['moderation', 'reproached', 'seasick']
+bank book-middle: words = ['Temperance', 'sick']
+bank book-promise: words = ['aboard', 'repentance']
+bank book-sailor: words = ['aboard', 'calling', 'melancholy']
+bank today-work: words = ['calling', 'hold', 'melancholy', 'reflected', 'reproached', 'vow']
+bank today-balance: words = ['misery', 'moderation', 'reflected', 'reproached']
+bank today-habits: words = ['reflected', 'reproached', 'temperance']
+bank today-regret: words = ['reflected', 'repentance', 'reproached']
+[fill-l1e3-1] (book, TG List 1, Exercise 3, item 1, p. 3) There seemed to be something in my nature that led me directly into a life of ___.
+   -> ['misery']
+[fill-l1e3-4] (book, TG List 1, Exercise 3, item 4, p. 6) I began to ___ on what I had done and how justly I was treated by heaven for my wicked leaving of my father and abandoning my duty.
+   -> ['reﬂect']
+[fill-l1e3-2] (book, TG List 1, Exercise 3, item 2, p. 4) Temperance, ___, quietness, and health are the blessings of the middle way.
+   -> ['moderation']
+[fill-l1e3-5] (book, TG List 1, Exercise 3, item 5, p. 6) My conscience ___ me.
+   -> ['reproached']
+[fill-l1e3-3] (book, TG List 1, Exercise 3, item 3, p. 4) ___, moderation, quietness, and health are the blessings of the middle way.
+   -> ['Temperance']
+[fill-l1e3-6] (book, TG List 1, Exercise 3, item 6, p. 7) And in one night’s wickedness I drowned all my ___ and I entirely forgot all the promises that I made in my distress.
+   -> ['repentance']
+[fill-l1e3-7] (book, TG List 1, Exercise 3, item 7, p. 9) My companion, who helped to harden me before, and who was the master’s son, was now looking very ___.
+   -> ['melancholy']
+[fill-l1e3-8] (book, TG List 1, Exercise 3, item 8, p. 9-10) “It is my ___,” said he, “and therefore my duty.
+   -> ['calling']
+[fill-l1e2-1] (tg, TG List 1, Exercise 2, item 1, p. 9) In the depth of winter some people become ___ for weeks at a time because they find the cold, dark season so depressing.
+   -> ['melancholy']
+[fill-l1e2-2] (tg, TG List 1, Exercise 2, item 2, p. 9-10) Ever since she was seven and had mended a bird's broken wing, Anne knew her ___ was to be a veterinarian.
+   -> ['calling']
+[fill-l1e2-5] (tg, TG List 1, Exercise 2, item 5, p. 6) Before accepting a new job in a different state, Mr. Galvez ___ on what the move would mean for his family.
+   -> ['reflected']
+[fill-l1e2-15] (tg, TG List 1, Exercise 2, item 15, p. 6) The principal ___ the students who threw food in the cafeteria.
+   -> ['reproached']
+[fill-l1e2-3] (tg, TG List 1, Exercise 2, item 3, p. 3) The family trapped in the mountains by the surprise snow storm knew they faced great ___ if they weren't rescued soon.
+   -> ['misery']
+[fill-l1e2-9] (tg, TG List 1, Exercise 2, item 9, p. 4) The ancient Greeks believed people's best chance for happiness lay in living a life of ___ and thereby avoiding dangerous extremes.
+   -> ['moderation']
+[fill-l1e2-13] (tg, TG List 1, Exercise 2, item 13, p. 4) ___ societies were started early in this century to encourage people not to drink alcohol and to live simply in other ways.
+   -> ['temperance']
+[fill-l1e2-14] (tg, TG List 1, Exercise 2, item 14, p. 7) The drunk driver was full of ___ after the wreck, but his regret could not bring his victim back to life.
+   -> ['repentance']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) What kind of life would Robinson Crusoe have had if he had obeyed his father and remained at home?
+   model: His father wanted him to be a lawyer. He thought Crusoe could live a life of ease and pleasure by following the middle way, with moderation, temperance and quiet.
+   mention: His father wanted him to become a lawyer. (p. 3)
+   mention: His father expected ease and pleasure in the middle way. (p. 3-4)
+   TEACHER GUIDE ORIGINAL: 1. What kind of life would Robinson Crusoe have had if he had obeyed his father and remained at home? His father originally wanted Robinson to be a lawyer. When they have their conversation about "the middle way," he makes it clear that his son will lead a life of "ease and pleasure," especially if he pursues such qualities as moderation, temperance and quiet. (Because his father has given up trade and bought property in York, we can assume that the family has moved out of the merchant class and could be considered landed gentry.)
+[qa-2] (tg) What signs does Defoe give us that Crusoe is not suited for what his father calls “the middle way”?
+   model: His head was full of rambling thoughts. His father’s advice moved him at first, but its effect wore off in a few days and he decided to run away.
+   mention: He wanted to go to sea. (p. 3)
+   mention: The effect of his father’s advice wore off. (p. 5)
+   TEACHER GUIDE ORIGINAL: 2. What signs does Defoe give us that Crusoe is not suited for what his father calls "the middle way"? Crusoe says that his mind has always been full of "rambling thoughts." Even after their serious conversation, Crusoe says the good effects of it "wore off" in a few days. Throughout this chapter it is clear that Crusoe is not moderate because he makes decisions quickly.
+[qa-3] CORE (tg) How does Crusoe try to get his mother to help him fulfill his dreams?
+   model: He asked her to get his father to let him try one voyage. He promised that if he came home and did not like it, he would never go again. His mother was angry and refused.
+   mention: He wanted his father’s consent for one voyage. (p. 5)
+   mention: He promised to go no more if he did not like it. (p. 5)
+   TEACHER GUIDE ORIGINAL: 3. How does Crusoe try to get his mother to help him fulfill his dreams? He tries to get his mother to talk his father into letting him take one trip. Crusoe promises that if he does not like it he will never go again. His mother becomes angry and reports the conversation to her husband who says Crusoe will be "the most miserable wretch that ever was born" if he goes to sea.
+[qa-4] (tg) Who suggests Crusoe leave home and go on board the ship?
+   model: A companion in Hull, going to London by sea in his father’s ship, urged Crusoe to come along.
+   mention: His companion urged him. (p. 5)
+   mention: They were going to London in the companion’s father’s ship. (p. 5)
+   TEACHER GUIDE ORIGINAL: 4. Who suggests Crusoe leave home and go on board the ship? Crusoe has a friend who is going by sea to London in his father's own ship and asks Crusoe to come along.
+[qa-5] (tg) What makes Crusoe forget his vow to return home if God saves him from the first storm?
+   model: His friend said the storm was only a squall and suggested punch. Crusoe became drunk and forgot his vows. Later he pushed serious thoughts away with drink and company.
+   mention: His friend made little of the storm. (p. 7)
+   mention: He became drunk and forgot the promises. (p. 7)
+   TEACHER GUIDE ORIGINAL: 5. What makes Crusoe forget his vow to return home if God saves him from the first storm? After the storm, his friend says that it wasn't that bad and suggests that they drink some punch. Crusoe becomes drunk and forgets his vow. Whenever he thinks of it again, he distracts himself with drink and friends. 33
+[qa-6] CORE (tg) How does the second storm differ from the first one?
+   model: The first storm terrified Crusoe, but his friend said it was a squall. In the second, even the seamen and master feared they would be lost. Waves rose mountains high, the hold filled with water, and pumping did not save the ship.
+   mention: The friend said the first storm was a squall. (p. 7)
+   mention: Even the seamen feared the second storm. (p. 7-8)
+   mention: The ship leaked and sank despite pumping. (p. 8)
+   TEACHER GUIDE ORIGINAL: 6. How does the second storm differ from the first one? This is a serious storm that causes even the captain to fear they will all be lost. Crusoe describes the waves as "mountains high”; the hold fills with water and threatens to sink despite their efforts to pump it.
+[qa-7] (tg) How are the men finally saved when the boat sinks?
+   model: The master fired guns to ask for help. A nearby ship sent a boat, and all the men got into it. They pulled toward shore, reached land with difficulty, and were treated kindly in Yarmouth.
+   mention: A nearby ship sent a boat. (p. 8)
+   mention: They pulled toward shore and reached safety. (p. 8-9)
+   TEACHER GUIDE ORIGINAL: 7. How are the men finally saved when the boat sinks? The captain has been firing guns to signal their need of help and a nearby ship sends out a small boat to bring them off the sinking ship. Instead of trying to get back to the second ship, they row toward shore where people are waiting to help them as soon as they land.
+[qa-8] CORE (tg) How does the ship’s master contrast his reasons for going to sea with Crusoe’s reasons?
+   model: The master said going to sea was his calling and therefore his duty. Crusoe went only for a trial. The master thought the danger was a sign that Crusoe should go to sea no more.
+   mention: For the master it was a calling and duty. (p. 9-10)
+   mention: For Crusoe it was only a trial. (p. 9-10)
+   TEACHER GUIDE ORIGINAL: 8. How does the ship's master contrast his reasons for going to sea with Crusoe's reasons? He says this is his "calling," thus using a word that implies it is his destiny or vocation and therefore a duty. Crusoe was only making a "trial," and the captain interprets the storm as heaven's way of telling him it's a bad idea. The captain compares Crusoe to Jonah, whose presence on the ship bound away from Ninevah brings on a dangerous storm.
+[qa-9] (tg) What is the captain trying to convince Crusoe to do?
+   model: He tried to get Crusoe to go home. He warned that disasters would follow if Crusoe continued to go to sea.
+   mention: He urged Crusoe to go back. (p. 10)
+   mention: He warned of disasters. (p. 10)
+   TEACHER GUIDE ORIGINAL: 9. What is the captain trying to convince Crusoe to do? When he hears Crusoe's story, he tries to convince him that he will be ruined and his father's dire warnings will come true, if he continues in his desire to go to sea. He tries to convince him to go home.
+[qa-10] (sample) In your own words, analyze the last sentence of this chapter. What do you think it means? Do you agree?
+   model: I think he meant that people sometimes avoid a wise act because they fear looking foolish. Crusoe knew he should go home, but feared his neighbors’ laughter and felt ashamed to see his parents. I agree that shame can lead to an unwise decision.
+   mention: Explain the last sentence in your own words. (p. 10)
+   mention: Say if you agree and give a reason. (p. 10)
+   TEACHER GUIDE ORIGINAL: 10. What weakness in his own character does the older Crusoe who is narrating point out about his younger self? Throughout the chapter Crusoe has shown how his younger self refuses to listen to advice and acts rashly. At the end he explains that one reason he didn't go home was fear of being laughed at by his neighbors and shame at seeing his parents again. Defoe makes Crusoe's later insight clear in the chapter's final sentence, an early statement of the book's emphasis on moderation as the appropriate attitude in life.
+[qa-11] (sample) In this Chapter Crusoe’s father gives him advice. What piece of advice have you received from your parents or relatives? Was it good advice? Why or why not?
+   model: Someone in my family advised me to ask for help when I have a question. I think it was good advice because it helped me learn. Answers will vary: name advice you received and explain what you think.
+   mention: Name a piece of advice you received. (p. 5)
+   mention: Say if it was good advice and explain why. (p. 5)
+   TEACHER GUIDE ORIGINAL: 11. In this chapter, Crusoe’s father gives him advice. What advice have you ever received from your parents or relatives? Was it good advice? Why or why not? Answers will vary. 34
+
+== DEEP QUESTIONS ==
+[why] Why did the calm sea make it harder for Crusoe to keep his promise?
+   premise: These sober thoughts remained while the storm continued. (p. 6)
+   premise: I had slept well and was no longer seasick. (p. 7)
+   starter: I think the calm sea...
+   checklist: He promised to go home while afraid. (p. 6)
+   checklist: His friend made little of the storm and he forgot his promise. (p. 7)
+   talk: Have you ever changed your mind after receiving advice?
+[compare] Compare Crusoe’s reaction to the first storm with the sailors’ reaction to the second.
+   premise: As I had never been to sea before, I was most sick in body and terrified in my mind. (p. 6)
+   premise: When the master himself came by me and said we shall all be lost, I was dreadfully frightened. (p. 8)
+   starter: In the first storm... but in the second...
+   checklist: Crusoe felt sick and terrified in the first storm. (p. 6)
+   checklist: Even experienced seamen were terrified in the second. (p. 7-8)
+   talk: Have you ever changed your mind after receiving advice?
+[whatif] What might have changed if Crusoe had gone home after reaching Yarmouth?
+   premise: Having some money in my pocket, I travelled to London. (p. 10)
+   premise: As to going home, it occurred to me I would be laughed at by my neighbors and ashamed to see my mother and father. (p. 10)
+   starter: If he had gone home...
+   checklist: He had a chance to go home. (p. 9)
+   checklist: Instead he traveled to London and feared laughter. (p. 10)
+   talk: Have you ever changed your mind after receiving advice?
+[judge] Was Crusoe wise to go to London rather than home? Give what you think and two book facts.
+   premise: Having some money in my pocket, I travelled to London. (p. 10)
+   premise: As to going home, it occurred to me I would be laughed at by my neighbors and ashamed to see my mother and father. (p. 10)
+   starter: I think his decision was...
+   checklist: You said what you think. (p. 10)
+   checklist: You used one fact about his family’s advice. (p. 5)
+   checklist: You used a second fact about his decision. (p. 10)
+   checklist: You explained how the facts support what you think. Either view is accepted with reasons. (p. 10)
+   talk: Have you ever changed your mind after receiving advice?
+
+== PANELS ==
+--- panel 1 (Reader p. 1)
+  caption: Crusoe begins his story in  York , where he was born in 1632.
+  alt text: Crusoe begins his story in York, where he was born in 1632.
+  Crusoe: My story begins in York.
+--- panel 2 (Reader p. 1-3)
+  caption: His father came from Bremen. His mother’s family name was  Robinson . Neighbors said the family name as  Crusoe .
+  alt text: His father came from Bremen. His mother’s family name was Robinson. Neighbors said the family name as Crusoe.
+  Crusoe: They call me Robinson Crusoe.
+--- panel 3 (Reader p. 3)
+  caption: He had  two older brothers . One died in battle; he never knew what happened to the other.
+  alt text: He had two older brothers. One died in battle; he never knew what happened to the other.
+  Crusoe: I never learned where my second brother went.
+--- panel 4 (Reader p. 3)
+  caption: His head is full of  rambling thoughts . His father wants him to become a lawyer.
+  alt text: His head is full of rambling thoughts. His father wants him to become a lawyer.
+  Crusoe: I want to see the world.
+--- panel 5 (Reader p. 3)
+  caption: Crusoe wants the sea even though his parents and friends plead against it. Looking back, he sees the start of a life of  misery .
+  alt text: Crusoe wants the sea even though his parents and friends plead against it. Looking back, he sees the start of a life of misery.
+  Crusoe: Why does the sea draw me so strongly?
+--- panel 6 (Reader p. 3)
+  caption: His father calls him into his room and asks why he wants to leave a comfortable home.
+  alt text: His father calls him into his room and asks why he wants to leave a comfortable home.
+  Crusoe: Why leave a life of ease?
+--- panel 7 (Reader p. 3-4)
+  caption: His father praises the  middle way : neither poverty nor riches. He thinks it is best for happiness.
+  alt text: His father praises the middle way: neither poverty nor riches. He thinks it is best for happiness.
+  Crusoe: Father says the middle way is best.
+--- panel 8 (Reader p. 4-5)
+  caption: At first Crusoe is moved by the advice. He resolves to stay home.
+  alt text: At first Crusoe is moved by the advice. He resolves to stay home.
+  Crusoe: I will stay, as Father wishes.
+--- panel 9 (Reader p. 5)
+  caption: In a few days the good effect wears off. He decides to run away, but does not act hastily.
+  alt text: In a few days the good effect wears off. He decides to run away, but does not act hastily.
+  Crusoe: I still want to go.
+--- panel 10 (Reader p. 5)
+  caption: He asks his mother to help him get his father’s consent for  one voyage . He promises to stop if he dislikes it.
+  alt text: He asks his mother to help him get his father’s consent for one voyage. He promises to stop if he dislikes it.
+  Crusoe: Could I try just one voyage?
+--- panel 11 (Reader p. 5)
+  caption: His mother is angry. She says his father will not agree to something that could hurt him.
+  alt text: His mother is angry. She says his father will not agree to something that could hurt him.
+  Crusoe: Mother will not help me change his mind.
+--- panel 12 (Reader p. 5)
+  caption: His father warns that Crusoe could be happy at home, but miserable abroad.
+  alt text: His father warns that Crusoe could be happy at home, but miserable abroad.
+  Crusoe: Father fears I will ruin myself.
+--- panel 13 (Reader p. 5)
+  caption: Nearly a year later, a companion in  Hull  invites him to sail to London in his father’s ship.
+  alt text: Nearly a year later, a companion in Hull invites him to sail to London in his father’s ship.
+  Crusoe: A chance to go to sea!
+--- panel 14 (Reader p. 5)
+  caption: Crusoe leaves without asking his parents or even sending word.
+  alt text: Crusoe leaves without asking his parents or even sending word.
+  Crusoe: I am leaving without telling them.
+--- panel 15 (Reader p. 6)
+  caption: On  September 1, 1651 , he boards the ship.
+  alt text: On September 1, 1651, he boards the ship.
+  Crusoe: My first voyage begins.
+--- panel 16 (Reader p. 6)
+  caption: As soon as the ship leaves the river, wind and waves rise.
+  alt text: As soon as the ship leaves the river, wind and waves rise.
+  Crusoe: The waves are rising!
+--- panel 17 (Reader p. 6)
+  caption: He has never been to sea. He is  seasick  and terrified.
+  alt text: He has never been to sea. He is seasick and terrified.
+  Crusoe: I feel sick and frightened.
+--- panel 18 (Reader p. 6)
+  caption: He begins to  reflect  on leaving home. His conscience  reproaches  him.
+  alt text: He begins to reflect on leaving home. His conscience reproaches him.
+  Crusoe: Was I wrong to leave?
+--- panel 19 (Reader p. 6)
+  caption: He promises that if God saves his life, he will go straight home to his father.
+  alt text: He promises that if God saves his life, he will go straight home to his father.
+  Crusoe: If I reach land, I will go home.
+--- panel 20 (Reader p. 6-7)
+  caption: The next day the sea grows calm. Soon he feels well and admires the shining water.
+  alt text: The next day the sea grows calm. Soon he feels well and admires the shining water.
+  Crusoe: What a lovely sea!
+--- panel 21 (Reader p. 7)
+  caption: His friend laughs at his fear and suggests punch. Crusoe becomes drunk and forgets his  repentance  and promises.
+  alt text: His friend laughs at his fear and suggests punch. Crusoe becomes drunk and forgets his repentance and promises.
+  Crusoe: I have forgotten my promise.
+--- panel 22 (Reader p. 7)
+  caption: At  Yarmouth Roads , the ship waits at anchor for seven days.
+  alt text: At Yarmouth Roads, the ship waits at anchor for seven days.
+  Crusoe: We must wait for the right wind.
+--- panel 23 (Reader p. 7-8)
+  caption: On the eighth day a terrible storm comes. Even the seamen look terrified.
+  alt text: On the eighth day a terrible storm comes. Even the seamen look terrified.
+  Crusoe: Even the sailors are afraid.
+--- panel 24 (Reader p. 8)
+  caption: The ship springs a  leak . Four feet of water fill the hold.
+  alt text: The ship springs a leak. Four feet of water fill the hold.
+  Crusoe: Water is getting inside!
+--- panel 25 (Reader p. 8)
+  caption: Everyone works at the pump, including Crusoe. Still the water rises.
+  alt text: Everyone works at the pump, including Crusoe. Still the water rises.
+  Crusoe: Keep pumping!
+--- panel 26 (Reader p. 8)
+  caption: The master fires guns as a signal. A nearby ship sends a small boat to help.
+  alt text: The master fires guns as a signal. A nearby ship sends a small boat to help.
+  Crusoe: A boat is coming!
+--- panel 27 (Reader p. 8)
+  caption: The men throw a rope, pull the rescuers close, and climb into their boat.
+  alt text: The men throw a rope, pull the rescuers close, and climb into their boat.
+  Crusoe: Hold the boat close!
+--- panel 28 (Reader p. 8)
+  caption: They row toward shore. Within about a quarter-hour, the ship sinks.
+  alt text: They row toward shore. Within about a quarter-hour, the ship sinks.
+  Crusoe: We must reach the shore.
+--- panel 29 (Reader p. 8-9)
+  caption: Crusoe is  safe on land  after the rescue.
+  alt text: Crusoe is safe on land after the rescue.
+  Crusoe: Safe on land at last.
+--- panel 30 (Reader p. 9)
+  caption: His friend now looks  melancholy . He tells his father that Crusoe came only for a trial.
+  alt text: His friend now looks melancholy. He tells his father that Crusoe came only for a trial.
+  Crusoe: My friend looks so sad now.
+--- panel 31 (Reader p. 9-10)
+  caption: The master says the sea is his own  calling  and duty. Crusoe only came to try it. He urges Crusoe to go home.
+  alt text: The master says the sea is his own calling and duty. Crusoe only came to try it. He urges Crusoe to go home.
+  Crusoe: Should I listen this time?
+--- panel 32 (Reader p. 10)
+  caption: Crusoe goes to  London  instead. He fears being laughed at and feels ashamed to face his parents.
+  alt text: Crusoe goes to London instead. He fears being laughed at and feels ashamed to face his parents.
+  Crusoe: What would my neighbors say?
+--- panel 33 (Reader p. 10)
+  caption: The older storyteller sees a puzzle: people may feel ashamed of wise actions, yet not ashamed of foolish ones.
+  alt text: The older storyteller sees a puzzle: people may feel ashamed of wise actions, yet not ashamed of foolish ones.
+  Older Crusoe: Why was I ashamed to do the wise thing?
+--- vocabulary misery: great sorrow or pain
+--- vocabulary moderation: the quality of living carefully and avoiding extremes.
+--- vocabulary temperance: the habit of not eating or drinking to excess
+--- vocabulary reflect: to think about something seriously
+--- vocabulary reproach: to criticize someone’s actions
+--- vocabulary repentance: regret for one’s past deeds
+--- vocabulary melancholy: very sad
+--- vocabulary calling: a career one considers his destiny
+--- vocabulary prospect: outlook for the future
+--- vocabulary vow: A serious promise.
+--- vocabulary hold: The space inside a ship where goods are kept.
+--- vocabulary conscience: The feeling inside you that helps you judge right and wrong.
+--- true/false 1: Crusoe was born in York. Crusoe begins his story in York, where he was born in 1632. (p. 1).
+--- true/false 2: His father wanted him to become a sailor. Fib. His head is full of rambling thoughts. His father wants him to become a lawyer. (p. 3).
+--- true/false 3: Crusoe acted hastily as soon as the advice wore off. Fib. In a few days the good effect wore off. He decides to run away, but does not act hastily. (p. 5).
+--- true/false 4: Crusoe left after asking his parents. Fib. Crusoe leaves without asking his parents or even sending word. (p. 5).
+--- true/false 5: He had never been to sea before. He has never been to sea. He is seasick and terrified. (p. 6).
+--- true/false 6: Crusoe remembered every promise after drinking punch. Fib. His friend laughs at his fear and suggests punch. Crusoe becomes drunk and forgets his repentance and promises. (p. 7).
+--- true/false 7: The ship sprang a leak. The ship sprang a leak. Four feet of water fill the hold. (p. 8).
+--- true/false 8: The master’s son looked very cheerful after the wreck. Fib. His friend now looks melancholy. He tells his father that Crusoe came only for a trial. (p. 9).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book iwassincerelyaffectedbyt-f0ca1b69: pp.4-5: sentence is split after 'my' by the POVERTY NOR RICHES Bible sidebar before 'father desired'.
+  vocab vow: Kid-level definition of the book word vows, p.6; not defined in the Reader.
+  vocab hold: Kid-level meaning of hold on p.8; Reader does not define it.
+  vocab conscience: Kid-level definition; Reader uses conscience on pp.6-7 without a glossary definition.
+  neg mc-1: The evidence contrasts the father's lawyer plan with Crusoe being satisfied with nothing but the sea; 'nothing' does not negate the father's plan.
+  neg mc-3: The promise not to sail again is conditional on not liking the voyage; it does not negate asking to try one voyage.
+  neg mc-5: The narrator's 'never' concerns his misfortunes, not the September 1, 1651 departure.
+  neg mc-6: The evidence's 'never' explains inexperience, not whether he felt sick and terrified.
+  neg mc-13: The evidence's 'not without difficulty' concerns landing, not Yarmouth's kind treatment.
+  num 1640: Deliberately wrong date in mc-5.
+  num 1655: Deliberately wrong date in mc-5.
+  num 1660: Deliberately wrong date in mc-5.

@@ -1,0 +1,19 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "93fd0c3b066146fcf36dcf6838d6170f50b4d90717da80606f3e36ad03c04a38",
+ "reviewed_at": "2026-11-15T22:00:12",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "qa-7",
+   "problem": "The question says the boat sinks. The ship sinks; the rescue boat carries the men to shore. The Teacher’s Guide repeats this imprecision, but the book controls factual accuracy.",
+   "quote": "We were not much more than a quarter-hour off our ship when she sank.",
+   "page": "p. 8",
+   "fix": "Change the question to “How are the men finally saved when the ship sinks?”",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "User explicitly requires TG questions word for word. Added a visible factual correction note with exact Reader p8 sentence: the ship sank, rescue boat carried the men ashore. Model explains correctly. Rewriting TG question is not authorized."
+  }
+ ]
+}

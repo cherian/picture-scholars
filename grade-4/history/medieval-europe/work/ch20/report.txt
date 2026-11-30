@@ -1,0 +1,22 @@
+== Medieval Europe, Chapter 20: Joan of Arc ==
+Reader text: 241 lines (pdf p150-160); heading check: OK
+Teacher text: 557 lines (pdf p181-190)
+
+BIG QUESTION: WhydoyouthinkthestoryofJoanofArcisstillrememberedtoday?
+OBJECTIVES: ✓ ✓ Describe the events in the life of Joan of Arc and her role in the military. (RI.4.1, RI 4.2, RI.4.7) ✓ ✓ Evaluate the effects that Joan of Arc had on the Hundred Years’ War and why she is remembered today. (RI.4.1) ✓ ✓ Understand the meaning of the following domain-specific vocabulary: restore,dauphin,courtier,and revive; and of the idioms “turn the tide” and “stand trial.” (RI.4.4)
+
+CORE VOCABULARY (definitions may have lost their spaces in the PDF; check each against the Reader before using):
+  restore (v.): to return to the way things used to be
+  dauphin (n.): the oldest son of the king of France; the male heir to the throne
+  courtier (n.): a noble who was part of the royal court and advised the ruler (king, queen, or dauphin)
+  revive (v.): to return to strength; to “bring back to life”
+  [4 entries parsed, 4 with a Reader page number, 6 "Example" lines in the book: MISMATCH - some entries were missed or merged, read tg.txt]
+
+ACTIVITY PAGES: Activity Page 20.1
+  OFFICIAL ANSWER KEY for AP 20.1: 1. f 2. b 3. g 4. a 5. d 6. h 7. c 8. e | SeriesEditor-In-Chief | E.D.Hirsch,Jr. | SubjectMatterExpert | BradleyMollmann | IllustrationandPhotoCredits | “130118-D-BW835-782”byUSDepartmentofDefense/AshCarter:163 | “EleanorofAquitaine”(CCBY2.0)bymoria,onFlickr:11i,149 | ©TheBritishLibraryBoard:CoverA,65,104,117,140,153,154 | ACMEImagery/ACMEImagery:65 | Album/Oronoz/Album:118 | ArtArchive,The/ArtArchive,The:125 | BirminghamintheDomesdayBook,Cataloguereference:E31/2/2,f.243r(1086) | ContainspublicsectorinformationlicensedundertheOpenGovernmentLicence | v3.0.:125 | BridgemanArtLibrary,London/BridgemanArtLibrary,London:98 | Christie’sImagesLtd./Christie’sImagesLtd.:CoverD,55,106 | ClassicVision/agefotostock:75,154 | CraigEaston/CulturaLimited:206 | DeAgostini/DeAgostini:11m,11p,162,173,179 | DianeBrowning:99,148,149 | Heritage/Heritage:11k,11l,75,119,141,155,168,170,186 | Iberfoto/Iberfoto:11b,44,173,186 | imageBROKER/imageBROK
+
+TIMELINE CARDS: 1
+  - Big Question: Why do you think the story of Joan of Arc is still remembered today? In 1429, Joan of Arc and her soldiers defeated the English in the French city of Orléans.
+
+UNIT ASSESSMENT: 35 questions listed in work/ch20/assessment.txt, 35 official answers found. Likely about this chapter (title words in the question):
+  Q24 [OFFICIAL ANSWER: a] Given what we know about Joan of Arc, we can say that she

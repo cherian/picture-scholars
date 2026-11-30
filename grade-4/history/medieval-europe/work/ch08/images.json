@@ -1,0 +1,228 @@
+{
+ "01-real-castles": {
+  "note": "Remove the arched stone bridge or viaduct attached to the right-hand gateway. There must be no bridge, causeway, paved road, moat or extra approach structure anywhere. Show the single stone castle resting on uninterrupted grassy and rocky ground, with an ordinary doorway reached directly from that ground. Keep the landscape empty of people and animals.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T17:05:12"
+ },
+ "02-built-for-protection": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:47:01"
+ },
+ "03-high-ground": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:47:01"
+ },
+ "04-wooden-fort-and-moat": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:47:01"
+ },
+ "05-wood-could-burn": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:48:11"
+ },
+ "06-building-in-stone": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:48:11"
+ },
+ "07-watching-from-a-hill": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:48:11"
+ },
+ "08-walls-and-water": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:49:40"
+ },
+ "09-the-drawbridge": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:49:40"
+ },
+ "10-extra-lines-of-defense": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:49:40"
+ },
+ "11-underground-passages": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:50:52"
+ },
+ "12-walkways-on-the-walls": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:50:52"
+ },
+ "13-the-keep": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:50:52"
+ },
+ "14-holding-out": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:52:14"
+ },
+ "15-work-and-food": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:52:14"
+ },
+ "16-a-well-and-animal-stalls": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:52:14"
+ },
+ "17-storerooms": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:53:33"
+ },
+ "18-supplies-could-run-out": {
+  "note": "Show the food stores visibly dwindling. Exactly one healthy servant looks into the ONLY sack in the room: a limp nearly empty sack with just a few grains at its bottom. Exactly two visibly empty baskets sit on a bare shelf. Remove every other sack, full grain bin, food-filled basket, barrel and food pile. The room must look sparse, with empty floor and shelves; do not surround the nearly empty sack with abundant supplies.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T17:05:50"
+ },
+ "19-strong-but-not-unbeatable": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:54:55"
+ },
+ "20-the-battering-ram": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:54:55"
+ },
+ "21-fire-inside-stone-walls": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:54:55"
+ },
+ "22-undermining-the-walls": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:56:08"
+ },
+ "23-the-siege": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:57:25"
+ },
+ "24-waiting-out-the-defenders": {
+  "note": "The siege supplies must visibly be almost exhausted. Keep exactly two healthy defenders, one completely EMPTY grain bin and ONE limp nearly empty sack with only a few grains at the bottom. Remove every extra sack, basket of food, barrel, sheaf of grain and stored container from the room. Bare shelves and empty floor must dominate; no abundant reserve supplies in the background. No starvation, injury, text or extra people.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T17:05:50"
+ },
+ "25-siege-towers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:57:25"
+ },
+ "26-a-small-army-could-hold-out": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:57:25"
+ },
+ "27-help-from-other-vassals": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:58:55"
+ },
+ "28-expensive-but-uncomfortable": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:58:55"
+ },
+ "29-sleeping-in-the-great-hall": {
+  "note": "Show the plain, austere EARLY castle Great Hall. Keep exactly three healthy adults sleeping on the bare floor, with wool CLOTHING under and over them. Remove the candle chandelier, every candle, banner, coat of arms, tapestry and luxury decoration. Plain stone walls, simple timber ceiling and ordinary wooden tables/benches only. Any warm light comes from a low off-camera hearth fire; no other light fixtures. No mattresses, pillows, modern blankets, animals, writing or extra people.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T17:05:50"
+ },
+ "30-meals-and-benches": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:00:32"
+ },
+ "31-an-open-hearth": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:00:33"
+ },
+ "32-keeping-clean-was-hard": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:00:33"
+ },
+ "33-more-comfortable-rooms": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:02:00"
+ },
+ "34-tapestries-against-drafts": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:02:00"
+ },
+ "35-evening-entertainment": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:02:00"
+ },
+ "36-castles-that-still-stand": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:02:00"
+ },
+ "37-warfare-changed": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:02:00"
+ }
+}

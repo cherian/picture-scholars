@@ -1,0 +1,356 @@
+[
+  {
+    "bbox": [
+      -13,
+      26,
+      43,
+      58
+    ],
+    "parallels": [
+      30,
+      52
+    ],
+    "rotate": [
+      -14,
+      0
+    ],
+    "medallion": "church-symbol",
+    "medPos": [
+      130,
+      760,
+      58
+    ],
+    "labels": [
+      {
+        "t": "EUROPE",
+        "x": 740,
+        "y": 380,
+        "cls": "cty"
+      },
+      {
+        "t": "AFRICA",
+        "x": 720,
+        "y": 820,
+        "cls": "cty"
+      },
+      {
+        "t": "Mediterranean Sea",
+        "x": 900,
+        "y": 690,
+        "cls": "sea sm"
+      },
+      {
+        "t": "Atlantic Ocean",
+        "x": 260,
+        "y": 510,
+        "cls": "sea sm"
+      }
+    ],
+    "name": "34-western-church-map",
+    "key": "western",
+    "title": "Western Church, Latin-speaking and Catholic (Reader p. 23). Red shading follows the Reader’s approximate Church region, not an exact political boundary. Dashed country borders are modern reference lines.",
+    "outline": [
+      [
+        -8,
+        30
+      ],
+      [
+        -10,
+        32
+      ],
+      [
+        -6,
+        36
+      ],
+      [
+        -9,
+        37
+      ],
+      [
+        -9,
+        43
+      ],
+      [
+        -2,
+        44
+      ],
+      [
+        -5,
+        48
+      ],
+      [
+        -5,
+        50
+      ],
+      [
+        -3,
+        51
+      ],
+      [
+        -3,
+        55
+      ],
+      [
+        0,
+        55
+      ],
+      [
+        2,
+        52
+      ],
+      [
+        5,
+        51
+      ],
+      [
+        8,
+        50
+      ],
+      [
+        10,
+        49
+      ],
+      [
+        15,
+        48
+      ],
+      [
+        18,
+        48
+      ],
+      [
+        18,
+        45
+      ],
+      [
+        15,
+        44
+      ],
+      [
+        16,
+        41
+      ],
+      [
+        18,
+        40
+      ],
+      [
+        18,
+        36
+      ],
+      [
+        14,
+        36
+      ],
+      [
+        11,
+        37
+      ],
+      [
+        9,
+        34
+      ],
+      [
+        15,
+        32
+      ],
+      [
+        20,
+        31
+      ],
+      [
+        20,
+        30
+      ],
+      [
+        15,
+        31
+      ],
+      [
+        10,
+        33
+      ],
+      [
+        3,
+        35
+      ],
+      [
+        -3,
+        34
+      ],
+      [
+        -8,
+        30
+      ]
+    ],
+    "pins": [
+      {
+        "n": 1,
+        "lon": 12.5,
+        "lat": 41.9,
+        "text": "Rome: the bishop of Rome is the pope, head of the Roman Catholic Church.",
+        "cap": true
+      }
+    ]
+  },
+  {
+    "bbox": [
+      -13,
+      26,
+      43,
+      58
+    ],
+    "parallels": [
+      30,
+      52
+    ],
+    "rotate": [
+      -14,
+      0
+    ],
+    "medallion": "church-symbol",
+    "medPos": [
+      130,
+      760,
+      58
+    ],
+    "labels": [
+      {
+        "t": "EUROPE",
+        "x": 740,
+        "y": 380,
+        "cls": "cty"
+      },
+      {
+        "t": "AFRICA",
+        "x": 720,
+        "y": 820,
+        "cls": "cty"
+      },
+      {
+        "t": "Mediterranean Sea",
+        "x": 900,
+        "y": 690,
+        "cls": "sea sm"
+      },
+      {
+        "t": "Atlantic Ocean",
+        "x": 260,
+        "y": 510,
+        "cls": "sea sm"
+      }
+    ],
+    "name": "35-eastern-church-map",
+    "key": "eastern",
+    "title": "Eastern Church, Greek-speaking and Orthodox (Reader p. 23). Red shading follows the Reader’s approximate Church region, not an exact political boundary. Dashed country borders are modern reference lines. Numbers locate cities whose bishops are named on p. 21.",
+    "outline": [
+      [
+        18,
+        45
+      ],
+      [
+        23,
+        44
+      ],
+      [
+        29,
+        45
+      ],
+      [
+        31,
+        44
+      ],
+      [
+        34,
+        42
+      ],
+      [
+        42,
+        42
+      ],
+      [
+        43,
+        37
+      ],
+      [
+        40,
+        35
+      ],
+      [
+        36,
+        32
+      ],
+      [
+        35,
+        27
+      ],
+      [
+        30,
+        28
+      ],
+      [
+        25,
+        30
+      ],
+      [
+        20,
+        30
+      ],
+      [
+        20,
+        32
+      ],
+      [
+        25,
+        34
+      ],
+      [
+        24,
+        35
+      ],
+      [
+        21,
+        37
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        18,
+        43
+      ],
+      [
+        18,
+        45
+      ]
+    ],
+    "pins": [
+      {
+        "n": 1,
+        "lon": 28.97,
+        "lat": 41.01,
+        "text": "Constantinople: eastern bishops joined with its bishop.",
+        "cap": true
+      },
+      {
+        "n": 2,
+        "lon": 29.92,
+        "lat": 31.2,
+        "text": "Alexandria: one of the four eastern cities whose bishop saw himself as a Church leader."
+      },
+      {
+        "n": 3,
+        "lon": 36.16,
+        "lat": 36.2,
+        "text": "Antioch: one of the four eastern cities whose bishop saw himself as a Church leader."
+      },
+      {
+        "n": 4,
+        "lon": 35.23,
+        "lat": 31.78,
+        "text": "Jerusalem: one of the four eastern cities whose bishop saw himself as a Church leader."
+      }
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "f7ef42fc789574f50d9284a65fe104c95a6207c64817740b2549405afe5e879c",
+ "reviewed_at": "2026-10-25T21:54:28",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "panel 1",
+   "problem": "The caption says the stag was shot, but the book does not specify how it was struck down.",
+   "quote": "Three days later one of Will Stutely’s fellows struck down a fine stag.",
+   "page": "p. 31",
+   "fix": "Replace \"shot a fine <b>stag</b>\" with \"struck down a fine <b>stag</b>\".",
+   "id": "F1",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "panel 23",
+   "problem": "The Bishop's thought, \"A fine feast tonight,\" invents an assessment that the book does not give him.",
+   "quote": "Then the lord Bishop of Hereford came in, last of all, to say grace and take his seat on the other side of the Sheriff.",
+   "page": "p. 38",
+   "fix": "Set panel 23's bubbles array to [].",
+   "id": "F2",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "panel 7",
+   "problem": "The caption includes the men's request to accompany Robin and his refusal from page 32, but cites only page 33.",
+   "quote": "Others asked to go with him, but he would not let them.",
+   "page": "p. 32",
+   "fix": "Change panel 7's pg from 33 to \"32-33\".",
+   "id": "F3",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "panel 9",
+   "problem": "The caption includes Robin revealing his name on page 33 and the butcher's reaction on page 34, but cites only page 34.",
+   "quote": "“Men call me Robin Hood.”",
+   "page": "p. 33",
+   "fix": "Change panel 9's pg from 34 to \"33-34\".",
+   "id": "F4",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "tf-5",
+   "problem": "The explanation cites pages 34–35, but its supporting sentence is entirely on page 35.",
+   "quote": "He had no notion of the price to ask for his meat, but thus he called aloud:",
+   "page": "p. 35",
+   "fix": "Replace \"(pp. 34-35)\" with \"(p. 35)\" in the explanation.",
+   "id": "F5",
+   "status": "open"
+  }
+ ]
+}

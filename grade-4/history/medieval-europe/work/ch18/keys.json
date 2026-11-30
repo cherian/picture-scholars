@@ -1,0 +1,30 @@
+{
+  "source": "CKHG Medieval Europe Teacher Guide Unit Assessment Q22 and Q23 printed p194/PDF200; official answers b and c printed p214/PDF220. Timeline card in native extract report. No activity page.",
+  "answers": {
+    "mc-unit-q22": 1,
+    "mc-unit-q23": 2
+  },
+  "vocab": [
+    "council",
+    "circuit",
+    "citizen",
+    "representative",
+    "parliament",
+    "house",
+    "monarch"
+  ],
+  "bqPoints": 3,
+  "timelineYears": [
+    "1295"
+  ],
+  "officialWordingNotes": {
+    "mc-unit-q23": "Official stem says Henry III dismissed the first Parliament. Reader says it was disbanded without naming who dismissed it; displayed stem removes that unsupported premise. Four original options and official answer c unchanged."
+  },
+  "unscoredOfficialRecords": [
+    {
+      "question": "Why did King Edward I decide to reintroduce another Parliament after his father had dismissed the first one?",
+      "answer": "c",
+      "reason": "The Reader says Parliament was disbanded but does not name who dismissed it. This exact stem is preserved only here. Displayed item uses Reader-safe stem with original options and official key."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "source": "Bundled CKHG Medieval Europe Teacher Guide: Unit Assessment Q14 printed p. 193/PDF 199, answer c at printed p. 214/PDF 220. AP12.1 printed p. 211/PDF 217, official crossword key printed p. 214/PDF 220. All visually verified; exact resources appended to tg.txt. No timeline card for this chapter.",
+  "answers": {
+    "mc-unit-q14": 2
+  },
+  "vocab": [
+    "hygiene",
+    "religious",
+    "devotion",
+    "abbess",
+    "composer",
+    "vision",
+    "university"
+  ],
+  "bqPoints": 5,
+  "officialActivities": [
+    {
+      "id": "ap12.1",
+      "title": "Women in the Middle Ages",
+      "type": "crossword",
+      "scored": false,
+      "reason": "The official crossword is preserved as a source record. The page uses a separate, clearly labeled Reader sentence fill-in exercise.",
+      "across": {
+        "3": "childbirth",
+        "5": "weavers",
+        "7": "abbess",
+        "8": "visions"
+      },
+      "down": {
+        "1": "universities",
+        "2": "kitchens",
+        "3": "convent",
+        "4": "Hildegard",
+        "6": "nuns"
+      }
+    }
+  ]
+}

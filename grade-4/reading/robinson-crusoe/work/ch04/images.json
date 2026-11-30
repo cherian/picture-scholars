@@ -1,0 +1,248 @@
+{
+ "01-thanks": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:21:06"
+ },
+ "02-possessions": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:21:06"
+ },
+ "03-tree": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:21:06"
+ },
+ "04-closer": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:21:06"
+ },
+ "05-inlet": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:24:06"
+ },
+ "06-rope": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:23:57"
+ },
+ "07-dry-food": {
+  "note": "REJECTED: invented Crusoe plus an Indigenous helper. There is NO HELPER in this chapter and this scene has NO PEOPLE AT ALL. STILL LIFE OF FOOD STORES INSIDE A DAMAGED WOODEN SHIP: dry bread, sacks of food on high planks, water low in the hold. Absolutely no faces, heads, hands or human figures. No baskets, no hut, no island companion. Only ship interior and provisions.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:36:02"
+ },
+ "08-biscuits": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:23:57"
+ },
+ "09-wood": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:23:57"
+ },
+ "10-raft": {
+  "note": "REJECTED: invented two men working on the raft. This must be a RAFT-ONLY image: four long wooden timbers lashed together, with three shorter topmast lengths across them, floating beside a stranded wooden merchant ship. NO PEOPLE ANYWHERE, no Crusoe, no Indigenous companion, no helpers, no hands, no faces. Raft and ship hull only; no cargo yet.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:36:02"
+ },
+ "11-food-chest": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:23:57"
+ },
+ "12-clothes": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:24:06"
+ },
+ "13-tools": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:24:06"
+ },
+ "14-weapons": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:26:30"
+ },
+ "15-setting-out": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:24:06"
+ },
+ "16-shoal": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:24:06"
+ },
+ "17-holds-chests": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:24:06"
+ },
+ "18-floats": {
+  "note": "No wicker basket or woven container: baskets have not appeared yet. Cargo only three wooden chests, wooden casks, plain linen sacks, rope and named tools. Preserve CLEAN-SHAVEN young Crusoe, NO BEARD/MOUSTACHE.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 4,
+  "ts": "2026-11-15T22:35:20"
+ },
+ "19-cove": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:24:06"
+ },
+ "20-ebb": {
+  "note": "No wicker basket or woven container: baskets have not appeared yet. Cargo only three wooden chests, wooden casks, plain linen sacks, rope and named tools. Preserve CLEAN-SHAVEN young Crusoe, NO BEARD/MOUSTACHE.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:35:20"
+ },
+ "21-hill": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:25:54"
+ },
+ "22-island": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:25:54"
+ },
+ "23-birds": {
+  "note": "REJECTED: invented a companion and close-up shooting scene. WIDE VIEW OF TREETOPS AND MANY BIRDS FLYING UP, with faint gun smoke LOW among distant trees. NO PEOPLE AT ALL, no Crusoe, no companion, no Indigenous man, no faces, no hands, no visible gun, no dead bird or animal. Only forest, birds, sky, faint smoke.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:36:02"
+ },
+ "24-unload": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:28:00"
+ },
+ "25-hut": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:28:00"
+ },
+ "26-second-raft": {
+  "note": "REJECTED: invented two men on shore. ABSOLUTELY NO PEOPLE in this scene. One EMPTY timber raft FLOATS beside the stranded merchant ship, secured by a rope to its hull. Only raft, hull and water visible. No Crusoe, no companion, no Indigenous man, no figures, no heads, no faces, no hands. No shore spectators, no buildings.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:36:02"
+ },
+ "27-stores": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:28:53"
+ },
+ "28-cat": {
+  "note": "Rejected spotted ocelot: the animal is an ordinary small domestic TABBY HOUSE CAT, gray-brown stripes, never leopard/ocelot spots or wildcat rosettes. Familiar pet cat face and body. Crusoe clean-shaven youthful Englishman. Preserve scene.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:29:49"
+ },
+ "29-tent": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting. Empty chests and casks form a CLOSED tightly packed protective circular ring around the tent; containers touch, not scattered, and the entry is blocked by boards.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:28:01"
+ },
+ "30-sleep": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:28:01"
+ },
+ "31-daily": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting. He is ABOARD the offshore wreck collecting ropes and sails inside its wooden hull. Water is far below a gap; broad water separates wreck from shore. No beach or palms immediately beside the hull.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:28:01"
+ },
+ "32-bread": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:32:45"
+ },
+ "33-money": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:32:45"
+ },
+ "34-gale": {
+  "note": "Final overriding correction: ALL sails have already been removed by Crusoe. Completely BARE RIGGING with NO SAILS OR SAILCLOTH remaining. No furled sails or torn sail remnants. Immobile stranded tilted damaged wreck offshore in rising surf.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 4,
+  "ts": "2026-11-15T22:32:45"
+ },
+ "35-secure": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:32:45"
+ },
+ "36-empty-sea": {
+  "note": "OVERRIDE all earlier facial-hair instructions: Crusoe is the SAME youthful brown-haired Englishman in his twenties as Chapter 3, completely CLEAN-SHAVEN, NO BEARD and NO MOUSTACHE. Preserve the precise scene and its named objects, pose and setting.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:32:45"
+ }
+}

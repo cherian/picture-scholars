@@ -1,0 +1,30 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "d922a765b913ece272de7e29bd6cb39006104b6ba9a7868398e852ae6b117f01",
+ "reviewed_at": "2026-11-15T22:02:30",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "aside-language",
+   "problem": "The aside adds historical and present-day claims about language that the book does not state, including the absolute claim that the word is not used today.",
+   "quote": "My thoughts were now entirely about securing myself against either savages, should any appear, or wild beasts.",
+   "page": "p. 43",
+   "fix": "Replace the aside text with: \"Crusoe worries about people he calls ‘savages,’ should any appear. As you read, consider how his worries affect his decisions.\"",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "The parent explicitly approved this framing and requires it for the first use of savages. The adaptation records Crusoe imagining visitors, adds no identity claim, and uses the approved modern respectful-language note."
+  },
+  {
+   "severity": "medium",
+   "item": "scene:01-a-safer-place",
+   "problem": "The circle of salvaged casks and chests is not stated in the supplied book chapter. Its appearance in a Teacher’s Guide exercise does not establish it as a book fact.",
+   "quote": "The place I was in was not good for settlement because it was on marshy ground",
+   "page": "p. 43",
+   "fix": "Delete \"Salvaged casks and chests form a circle around it.\"",
+   "id": "R2",
+   "status": "rejected",
+   "reason": "This scene retains existing possessions from the immediately preceding book chapter. Reader Ch4 p41: I piled the empty chests and casks in a circle around the tent to fortify it. Verified against supplied work/ch04/read.txt; this is Reader continuity, not a TG-only claim."
+  }
+ ]
+}

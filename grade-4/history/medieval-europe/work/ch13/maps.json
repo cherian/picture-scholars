@@ -1,0 +1,120 @@
+[
+  {
+    "key": "channel",
+    "name": "06-english-channel-map",
+    "bbox": [
+      -6,
+      47,
+      4,
+      53
+    ],
+    "parallels": [
+      48,
+      52
+    ],
+    "rotate": [
+      1,
+      0
+    ],
+    "medallion": "compass",
+    "medPos": [
+      135,
+      765,
+      58
+    ],
+    "outline": [
+      [
+        -1.85,
+        48.65
+      ],
+      [
+        -1.9,
+        49.7
+      ],
+      [
+        -1.2,
+        49.7
+      ],
+      [
+        -0.2,
+        49.4
+      ],
+      [
+        0.8,
+        50.1
+      ],
+      [
+        1.8,
+        50.1
+      ],
+      [
+        1.8,
+        49.2
+      ],
+      [
+        1.2,
+        48.7
+      ],
+      [
+        0.8,
+        48.3
+      ],
+      [
+        -0.6,
+        48.4
+      ],
+      [
+        -1.85,
+        48.65
+      ]
+    ],
+    "labels": [
+      {
+        "t": "ENGLAND",
+        "x": 730,
+        "y": 360,
+        "cls": "cty"
+      },
+      {
+        "t": "FRANCE",
+        "x": 1000,
+        "y": 780,
+        "cls": "cty"
+      },
+      {
+        "t": "English Channel",
+        "x": 650,
+        "y": 565,
+        "cls": "sea"
+      },
+      {
+        "t": "Normandy",
+        "x": 890,
+        "y": 685,
+        "cls": "cty sm"
+      }
+    ],
+    "title": "England and Normandy across the English Channel (Reader pp. 94–95). Shading shows Normandy approximately, following the Reader map, not an exact boundary. Dashed country borders are modern reference lines.",
+    "pins": [
+      {
+        "n": 1,
+        "lon": 0.57,
+        "lat": 50.86,
+        "text": "Hastings: William and Harold’s armies met nearby in 1066.",
+        "cap": true
+      },
+      {
+        "n": 2,
+        "lon": -0.13,
+        "lat": 51.51,
+        "text": "London: William was crowned king here."
+      },
+      {
+        "n": 3,
+        "lon": -0.37,
+        "lat": 49.18,
+        "text": "Normandy: William’s duchy lay on the European side of the Channel."
+      }
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+# Reviewed 2026-10-11.
+neg|mc-2|the "cannot" is in the question premise (the vibration cannot be seen); the marked answer (we hear it as sound) is the positive claim of the same sentence

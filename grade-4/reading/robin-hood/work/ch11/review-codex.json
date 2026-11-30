@@ -1,0 +1,19 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "6e0774c5451a70202ae148a30f4d39f21838a397e5f34b2925c49a8b36046323",
+ "reviewed_at": "2026-11-08T22:37:01",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "deep-loyalty",
+   "problem": "Likelihood 5/5; impact 3/5. The premise that Robin mocks, tricks, and steals from the Sheriff is not stated in the supplied Reader chapter. The question genuinely comes from the Teacher’s Guide, but its attribution does not satisfy the book-only factual requirement.",
+   "quote": "Then Robin took the ring, bowed his head, and kissed it loyally.",
+   "page": "p. 133",
+   "fix": "Change the question to ‘Robin kisses the Queen’s ring and swears loyalty to her. Why do you think this is?’ Change its source to ‘Adapted from Teacher’s Guide, Chapter 11, Questions for Further Discussion 1.’ In qa.intro, replace the sentence claiming all three discussion questions appear word for word with ‘Two of its Questions for Further Discussion appear word for word in Think deep; Question 1 is adapted.’ Replace this item’s second look point with ‘You explained an idea about Robin’s loyalty and supported it with the book’s account of his actions.’",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "Likelihood 1/5, impact 2/5 after source check: this is the exact official TG Chapter 11 Further Discussion 1, and the approved plan explicitly preserves TG questions word for word. Its opening recalls earlier Reader chapters; it is not presented as a new Chapter 11 event or a scored answer. Every supplied premise and rubric point is sourced to Chapter 11, and the rubric already distinguishes interpretation from stated facts. Adapting the official question would violate the approved source-preservation requirement."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "complete": true,
+ "scope": "unit",
+ "fingerprint": "c7476fd053636713c8a201728176a0c66bc05950fd6ff72f9108bede33a1776e",
+ "reviewed_at": "2026-11-15T14:37:25",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "README.md: Vocabulary provenance and Chapters 19–20 exceptions",
+   "problem": "The README says every non-sidebar definition is recorded with the page where the book uses the word, but the Chapter 19 and 20 vocabulary exceptions omit page numbers.",
+   "quote": "every non-sidebar definition is a kid-level meaning written for this comic, recorded as a `vocab` exception with the page where the book uses the word.",
+   "page": "",
+   "fix": "Add the relevant Reader page numbers to the Chapter 19 and 20 vocabulary exceptions, or qualify the general claim.",
+   "id": "F1",
+   "status": "open"
+  }
+ ]
+}

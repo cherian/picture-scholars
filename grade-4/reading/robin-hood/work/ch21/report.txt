@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 21: How Robin Hood Met His Death ==
+Reader text: 204 lines (pdf p275-283); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

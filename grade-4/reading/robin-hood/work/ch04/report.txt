@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 4: How Little John Entered the Sheriff's Service ==
+Reader text: 246 lines (pdf p57-69); heading check: OK
+
+NO TEACHER'S GUIDE: no official keys or assessment. tg.txt is empty. Practice items need Reader evidence; keys.json gets "answers": {}.

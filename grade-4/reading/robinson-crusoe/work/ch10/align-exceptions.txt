@@ -1,0 +1,14 @@
+# kind|key|reason   (every line read by eye in sr.txt / read.txt, 2026-10-12)
+book|buttherewasexactlythepri-a1351d21|p. 107-109: "But there was exactly the print of toes, heel, and every part of a / foot." is split by the p. 108 illustration caption (I WAS EXTREMELY SURPRISED TO SEE THE PRINT OF A MAN'S NAKED FOOT ...).
+neg|mc-4|the evidence's "not" is in "I could not possibly have come on shore anywhere near there"; the answer is the other half of the same sentence ("my foot was a great deal smaller than the print").
+neg|mc-8|the evidence's "without" is in "Without delay" (= at once), not a negation of putting the goats in.
+neg|tf-4|same evidence as mc-8: "Without delay" means at once.
+vocab|thunderstruck|kid-level meaning; book p. 107 uses the word without defining it.
+vocab|mainland|kid-level meaning; book p. 109 uses the word without defining it.
+vocab|rack|first sentence is a kid-level meaning, the second restates the book's p. 109 sentence, the third quotes the TG List 3 definition (O) word for word.
+vocab|impassable|kid-level meaning; book p. 112 uses the word without defining it.
+vocab|spyglass|kid-level meaning; book p. 113 uses the word without defining it.
+vocab|inhuman|first sentence is a kid-level meaning; the second quotes the TG List 3 definition (A) word for word; the last two sentences (added after the Codex review) say the word describes cruelty, not that a group of people is less human.
+vocab|charcoal|kid-level meaning; book p. 118 says only that charcoal "had no danger from smoke".
+vocab|retreat|first sentence is a kid-level meaning; the second is the TG List 3 definition (E) with the TG's typo "hding" corrected to "hiding" (recorded in tg-edits.md).
+vocab|distress|kid-level meaning; book p. 122 ("a ship in distress") uses the word without defining it.

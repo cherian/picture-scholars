@@ -1,0 +1,542 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What does it mean to broadcast?
+   * To transmit, or transfer, a signal in some form of a wave
+     To turn a light off
+     To write a letter
+     To carve a symbol in rock
+   evidence: To broadcast means to transmit, or transfer, a signal in some form of a wave.
+   explanation shown to the child: To broadcast means to transmit, or transfer, a signal in some form of a wave.
+[mc-2] What do a car radio and a TV both receive?
+   * A signal that has been broadcast
+     A letter in the mail
+     A pattern of foghorn sounds
+     Nothing at all
+   evidence: Both a car radio and a TV receive a signal that has been broadcast.
+   explanation shown to the child: Both a car radio and a TV receive a signal that has been broadcast.
+[mc-3] Where do broadcast stations send their signals?
+   * To receivers in TVs and radios
+     To rocks in the desert
+     Only to other stations
+     Into glass windows
+   evidence: Broadcast stations such as radio and television stations send signals in the form of waves to receivers in TVs and radios.
+   explanation shown to the child: Broadcast stations send signals in the form of waves to receivers in TVs and radios.
+[mc-4] What happens to a wave signal when it reaches the receiving device?
+   * The device transforms it back to sounds or pictures
+     It disappears
+     It turns into a rock
+     It becomes a gesture
+   evidence: That device transforms the wave signal back to sounds or pictures.
+   explanation shown to the child: That device transforms the wave signal back to sounds or pictures.
+[mc-5] What are the two ways to send information in a wave signal?
+   * Analog signals or digital signals
+     Letters or stamps
+     Smiles or waves
+     Rocks or paper
+   evidence: You can use analog signals or digital signals.
+   explanation shown to the child: You can use analog signals or digital signals.
+[mc-6] How do analog signals send information?
+   * Using a continuous flow of electrical energy
+     Using separate bits of 0 and 1
+     Using flashes of a lighthouse
+     Using carved symbols
+   evidence: Analog signals send information using a continuous flow of electrical energy.
+   explanation shown to the child: Analog signals send information using a continuous flow of electrical energy.
+[mc-7] An old-style phonograph record makes a flow of electrical energy when what happens?
+   * The needle moves up and down on the record
+     The record is put in water
+     A light flashes on it
+     Someone claps
+   evidence: An old-style phonograph record uses an analog signal when the needle moves up and down on the record to create a flow of electrical energy.
+   explanation shown to the child: An old-style phonograph record uses an analog signal when the needle moves up and down on the record to create a flow of electrical energy.
+[mc-8] Which still mostly use analog signals?
+   * Radio broadcasts
+     Text messages
+     Computers
+     Tablets
+   evidence: Most radio broadcasts still do.
+   explanation shown to the child: TV broadcasts once used analog signals. Most radio broadcasts still do.
+[mc-9] What does digit mean?
+   * Number
+     Letter
+     Sound
+     Color
+   evidence: Digit means number.
+   explanation shown to the child: Digit means number.
+[mc-10] Digital signals often only include which numbers?
+   * 0 and 1
+     5 and 6
+     2 and 3
+     7 and 9
+   evidence: Digital signals exist in discrete bits and often only include the numbers 0 and 1.
+   explanation shown to the child: Digital signals exist in discrete bits and often only include the numbers 0 and 1.
+[mc-11] In common computers, what does 01000001 represent?
+   * The letter A
+     The number 1
+     A picture of a cat
+     A sound
+   evidence: For example, 01000001 represents the letter A.
+   explanation shown to the child: For example, 01000001 represents the letter A.
+[mc-12] You can think of a digital signal as what?
+   * A switch being turned on and off
+     A continuous smooth wave
+     A ringing bell
+     A rock carving
+   evidence: Think of a digital signal as a switch being turned on and off.
+   explanation shown to the child: Think of a digital signal as a switch being turned on and off.
+[mc-13] Which of these use digital signals to send and receive information?
+   * Tablets, computers, and cell phones
+     Phonograph records
+     Lighthouses
+     Foghorns
+   evidence: Tablets, computers, and cell phones use digital signals to send and receive information.
+   explanation shown to the child: Tablets, computers, and cell phones use digital signals to send and receive information.
+[mc-14] Digital signals can be recorded onto which of these?
+   * CDs, DVDs, and Blu-ray discs
+     Rocks
+     Leaves
+     Clouds
+   evidence: Digital signals can be recorded onto CDs, DVDs, and Blu-ray™ discs.
+   explanation shown to the child: Digital signals can be recorded onto CDs, DVDs, and Blu-ray discs.
+[mc-15] What does a cell phone turn your text message into?
+   * A digital pattern of 0s and 1s
+     A loud foghorn sound
+     A smooth analog wave
+     A flash of a lighthouse
+   evidence: A cell phone turns your message into a digital pattern of 0s and 1s.
+   explanation shown to the child: A cell phone turns your message into a digital pattern of 0s and 1s.
+[mc-16] How does a cell phone send the digital signal to a cell phone tower?
+   * By radio waves
+     By sound waves through the air
+     By a wire to the tower
+     By flashes of light
+   evidence: The cell phone then sends this digital signal by radio waves to a cell phone tower.
+   explanation shown to the child: The cell phone then sends this digital signal by radio waves to a cell phone tower.
+[mc-17] What does the cell phone tower do with the message?
+   * Sends the signal to another tower or directly to your friend’s phone
+     Keeps it forever
+     Turns it into music
+     Prints it on paper
+   evidence: The cell phone tower passes the message on by sending the signal to another tower or directly to your friend’s cell phone.
+   explanation shown to the child: The cell phone tower passes the message on by sending the signal to another tower or directly to your friend’s cell phone.
+[mc-18] What does your friend’s phone do with the code?
+   * Changes the pattern of numbers back into a text message
+     Sends it back to you
+     Turns it into a picture of a tower
+     Deletes it
+   evidence: Your friend’s phone receives the code and changes the pattern of numbers back into a text message that your friend can see.
+   explanation shown to the child: Your friend’s phone receives the code and changes the pattern of numbers back into a text message that your friend can see.
+[mc-19] What does GPS stand for?
+   * Global Positioning System
+     Great Phone Signal
+     Glass Picture Screen
+     Green Path Sign
+   evidence: GPS stands for Global Positioning System.
+   explanation shown to the child: GPS stands for Global Positioning System.
+[mc-20] GPS began as a tool for whom?
+   * People in the military
+     Fishermen only
+     Lighthouse keepers
+     Musicians
+   evidence: The system began as a tool for people in the military to know exactly where they were when in remote places.
+   explanation shown to the child: The system began as a tool for people in the military to know exactly where they were when in remote places.
+[mc-21] A phone using GPS broadcasts a signal of radio waves to how many satellites?
+   * Three different satellites
+     Only the moon
+     Just one tower
+     A hundred phones
+   evidence: A device such as a cell phone broadcasts a signal of radio waves to three different satellites.
+   explanation shown to the child: A device such as a cell phone broadcasts a signal of radio waves to three different satellites.
+[mc-22] Why do the radio waves take different amounts of time to reach each satellite and come back?
+   * Each satellite is a different distance from the phone
+     Some satellites are asleep
+     The waves change color
+     The phone is too loud
+   evidence: Each satellite is a different distance from the phone.
+   explanation shown to the child: Each satellite is a different distance from the phone. So it takes radio waves different amounts of time to travel to each satellite and back.
+[mc-23] How does your phone figure out your location with GPS?
+   * It measures how long the waves took and performs calculations
+     It asks a friend
+     It reads a paper map
+     It listens for a foghorn
+   evidence: It then performs calculations to determine your location.
+   explanation shown to the child: Your cell phone measures how long it took the waves to travel to and from the three satellites. It then performs calculations to determine your location.
+[mc-24] What is fiber optics?
+   * A process of transferring information via light waves using a special cable
+     A kind of radio tower
+     A way to record music on a phonograph
+     A type of satellite
+   evidence: Fiber optics is a process of transferring information via light waves using a special cable.
+   explanation shown to the child: Fiber optics is a process of transferring information via light waves using a special cable.
+[mc-25] In a fiber optic cable, light travels along bundles of what?
+   * Thin, flexible glass fibers
+     Thick metal pipes
+     Rubber bands
+     Wooden sticks
+   evidence: Light travels in waves along bundles of thin, flexible glass fibers.
+   explanation shown to the child: Light travels in waves along bundles of thin, flexible glass fibers.
+[mc-26] In fiber optics, the code is transformed from numbers to what?
+   * Flashes of light
+     Loud clicks
+     Carved symbols
+     Radio broadcasts
+   evidence: The code is then transformed from numbers to flashes of light.
+   explanation shown to the child: The code is then transformed from numbers to flashes of light.
+[mc-27] What is at the other end of a fiber optic cable?
+   * A receiver
+     A phonograph
+     A foghorn
+     A traffic light
+   evidence: The other end of the cable is attached to a receiver.
+   explanation shown to the child: The other end of the cable is attached to a receiver.
+[mc-28] If you have ever used cable TV, what have you used?
+   * Fiber optics
+     Morse code
+     A phonograph
+     A foghorn
+   evidence: If you have ever used cable TV, you have used fiber optics.
+   explanation shown to the child: If you have ever used cable TV, you have used fiber optics.
+
+== TRAPS ("Wait, is that true?"; confirm every marked answer) ==
+[trap-1] myth: Digital and analog are the same thing.
+   Sam says, “Digital and analog are the same thing.” What does the book say?
+   * An analog signal is always a continuous flow of information
+     Digital and analog are exactly the same
+   evidence: An analog signal is always a continuous flow of information. (p. 35, panel 15)
+   explanation shown to the child: Analog is a continuous wave. Digital is broken into separate bits, often 0s and 1s.
+[trap-2] myth: A text message flies straight to my friend with no help.
+   Ana says, “A text message flies straight to my friend with no help.” What does the book say?
+     Messages need no towers at all
+   * The cell phone tower passes the message on to another tower or directly to your friend’s cell phone
+   evidence: The cell phone tower passes the message on by sending the signal to another tower or directly to your friend’s cell phone. (p. 37, panel 19)
+   explanation shown to the child: Your phone sends the signal by radio waves to a tower, which passes it on.
+[trap-3] myth: GPS only uses one satellite.
+   Max says, “GPS only uses one satellite.” What does the book say?
+   * A cell phone broadcasts a signal of radio waves to three different satellites
+     GPS uses just one satellite
+   evidence: A device such as a cell phone broadcasts a signal of radio waves to three different satellites. (p. 38, panel 23)
+   explanation shown to the child: The phone uses three satellites at different distances to figure out where it is.
+[trap-4] myth: Fiber optic cables carry electricity, not light.
+   Zoe says, “Fiber optic cables carry electricity, not light.” What does the book say?
+     Fiber optic cables carry only electricity
+   * Fiber optics is a process of transferring information via light waves using a special cable
+   evidence: Fiber optics is a process of transferring information via light waves using a special cable. (p. 40, panel 27)
+   explanation shown to the child: Fiber optic cables carry light waves along thin glass fibers.
+[trap-5] myth: Digital signals can only be sent through wires.
+   Leo says, “Digital signals can only be sent through wires.” What does the book say?
+   * This code can be sent with or without wires
+     Digital signals always need wires
+   evidence: This code can be sent with or without wires. (p. 35, panel 12)
+   explanation shown to the child: A digital code can be sent with or without wires. Cell phones send it by radio waves.
+[trap-6] myth: All radio broadcasts are digital now.
+   Kim says, “All radio broadcasts are digital now.” What does the book say?
+     Every radio broadcast is digital
+   * Most radio broadcasts still use analog signals
+   evidence: Most radio broadcasts still do. (p. 34, panel 9)
+   explanation shown to the child: TV broadcasts once used analog signals, and most radio broadcasts still do.
+
+== TRY IT YOURSELF (safe to do alone? does the result match the Reader sentence?) ==
+[try-1] Light switch code
+   1. With a grown-up, agree that light on means 1 and light off means 0.
+   2. Flash the light in a pattern, like on, off, on, on.
+   3. Can the grown-up write down your pattern of 0s and 1s?
+   notice: Think of a digital signal as a switch being turned on and off.
+   evidence: Think of a digital signal as a switch being turned on and off. (p. 35)
+[try-2] Pass the message
+   1. Stand in a line with family members.
+   2. Whisper a message to the first person, who passes it on, like a tower relaying it.
+   3. Does the last person get the same message?
+   notice: The cell phone tower passes the message on by sending the signal to another tower or directly to your friend’s cell phone.
+   evidence: The cell phone tower passes the message on by sending the signal to another tower or directly to your friend’s cell phone. (p. 37)
+[try-3] Find it with GPS
+   1. Ask a grown-up to open a map app on a phone.
+   2. Find the dot that shows where you are.
+   3. Ask the app how far it is to your school.
+   notice: GPS can help people find their location or figure out where some other location is.
+   evidence: GPS can help people find their location or figure out where some other location is. (p. 38)
+
+== PROBES (grown-up page) ==
+[probe-1] ask: What is the difference between an analog signal and a digital signal?
+   listen for: Analog: a continuous flow (a smooth wave). Digital: separate bits, often only 0 and 1.
+   common wrong: "Digital is newer" with no description.
+   fix: Show the analog vs. digital diagram.
+   evidence: An analog signal is always a continuous flow of information. (p. 35, panel 15)
+[probe-2] ask: Tell me the steps a text message takes from your phone to your friend.
+   listen for: Message to 0s and 1s, sent by radio waves to a tower, passed to another tower or the friend’s phone, changed back to a message.
+   common wrong: Leaving out the tower.
+   fix: Play the order game together.
+   evidence: The cell phone then sends this digital signal by radio waves to a cell phone tower. (p. 37, panel 18)
+[probe-3] ask: How does GPS find where you are?
+   listen for: The phone sends radio waves to three satellites at different distances; it measures how long the waves take there and back and calculates its location.
+   common wrong: "A satellite takes a picture of you."
+   fix: Show the satellites diagrams.
+   evidence: Your cell phone measures how long it took the waves to travel to and from the three satellites. (p. 39, panel 25)
+[probe-4] ask: How does a fiber optic cable carry a TV show?
+   listen for: Information to digital code, to flashes of light, through glass fibers, to a receiver, back to information.
+   common wrong: "Electricity goes through the cable."
+   fix: Show the fiber steps diagram.
+   evidence: The code is then transformed from numbers to flashes of light. (p. 40, panel 29)
+
+== FACT OR FIB ==
+[tf-1] Broadcasting devices change sounds or pictures to signals in the form of waves.  -> True   evidence: Broadcasting devices use technology to change sounds or pictures to signals in the form of waves.
+[tf-2] Signals can transmit information such as symbols, pictures, and sounds.  -> True   evidence: The signals transmit information such as symbols, pictures, and sounds, and often they do so in the form of waves.
+[tf-3] An analog signal is always a continuous flow of information.  -> True   evidence: An analog signal is always a continuous flow of information.
+[tf-4] TV broadcasts once used analog signals.  -> True   evidence: TV broadcasts once used analog signals to send and receive information in the form of radio waves through the atmosphere.
+[tf-5] Information sent by digital signals is continuous.  -> False   evidence: Information sent by digital signals is not continuous—it is broken down into digits, or millions of individual bits of information.
+[tf-6] A digital code can be sent with or without wires.  -> True   evidence: This code can be sent with or without wires.
+[tf-7] It would take only one 0 to write your name in digital code.  -> False   evidence: It would take a lot of 0s and 1s to write your name on your paper using this code!
+[tf-8] Cell phones use digital signals to send messages.  -> True   evidence: Cell phones use digital signals to send messages.
+[tf-9] A cell phone sends your message to the tower using sound waves.  -> False   evidence: The cell phone then sends this digital signal by radio waves to a cell phone tower.
+[tf-10] GPS can help people find their location.  -> True   evidence: GPS can help people find their location or figure out where some other location is.
+[tf-11] GPS is used only by people in the military today.  -> False   evidence: It is now used by people everywhere.
+[tf-12] The satellites return the radio wave signals back to your cell phone.  -> True   evidence: The satellites return the radio wave signals back to your cell phone.
+[tf-13] In GPS, the signal is a simple one, a radio wave.  -> True   evidence: Notice that the signal is a simple one, a radio wave.
+[tf-14] In a fiber optic cable, light travels along thick metal wires.  -> False   evidence: Light travels in waves along bundles of thin, flexible glass fibers.
+[tf-15] The special cable allows light to move freely without disrupting the wave pattern.  -> True   evidence: It allows the light to move freely through it without disrupting the wave pattern.
+[tf-16] The receiver translates the light waves back to an electronic digital signal.  -> True   evidence: The receiver receives the light waves and translates them back to an electronic digital signal.
+[tf-17] Broadcast towers send both digital and analog signals across large areas.  -> True   evidence: Broadcast towers send the digital and analog signals across large areas.
+[tf-18] A phonograph record uses a digital signal.  -> False   evidence: An old-style phonograph record uses an analog signal when the needle moves up and down on the record to create a flow of electrical energy.
+[tf-19] With a digital signal, information can be sent anywhere.  -> True   evidence: With a digital signal, information can be sent anywhere.
+
+== ORDER ==
+  You type the message and press send.
+     evidence: You type the message and press send.
+  Your phone turns the message into a pattern of 0s and 1s.
+     evidence: A cell phone turns your message into a digital pattern of 0s and 1s.
+  The phone sends the signal by radio waves to a tower.
+     evidence: The cell phone then sends this digital signal by radio waves to a cell phone tower.
+  The tower passes it on to another tower or your friend’s phone.
+     evidence: The cell phone tower passes the message on by sending the signal to another tower or directly to your friend’s cell phone.
+  Your friend’s phone changes the numbers back into a text message.
+     evidence: Your friend’s phone receives the code and changes the pattern of numbers back into a text message that your friend can see.
+
+== CAUSE -> EFFECT ==
+  The needle moves up and down on the record  =>  A flow of electrical energy
+     evidence: An old-style phonograph record uses an analog signal when the needle moves up and down on the record to create a flow of electrical energy.
+  Each satellite is a different distance from the phone  =>  The radio waves take different amounts of time
+     evidence: Each satellite is a different distance from the phone. So it takes radio waves different amounts of time to travel from the phone to each satellite and back.
+  The phone measures how long the waves took  =>  It performs calculations to determine your location
+     evidence: Your cell phone measures how long it took the waves to travel to and from the three satellites. It then performs calculations to determine your location.
+  The receiver receives the light waves  =>  It translates them back to an electronic digital signal
+     evidence: The receiver receives the light waves and translates them back to an electronic digital signal.
+
+== DEEP QUESTIONS ==
+[why] Why does a GPS phone measure how long the radio waves take?
+   premise: A device such as a cell phone broadcasts a signal of radio waves to three different satellites. (p. 38)
+   premise: Each satellite is a different distance from the phone. (p. 38)
+   starter: The phone measures the time because...
+   checklist: Each satellite is a different distance from the phone. (p. 38)
+   checklist: The waves take different amounts of time to go there and back. (p. 38)
+   checklist: The phone uses those times to calculate its location. (p. 39)
+   talk: Explain to a grown-up how your phone knows where you are.
+[compare] How are analog and digital signals alike, and how are they different?
+   premise: An analog signal is always a continuous flow of information. (p. 35)
+   premise: Digital signals exist in discrete bits and often only include the numbers 0 and 1. (p. 35)
+   starter: They are alike because... They are different because...
+   checklist: Both are ways to send information in a wave signal. (p. 34)
+   checklist: Analog is a continuous flow. (p. 35)
+   checklist: Digital is separate bits, often 0s and 1s. (p. 35)
+   talk: Draw one of each and point out the difference.
+[whatif] What if a fiber optic cable disrupted the light’s wave pattern? What might happen to your TV show?
+   premise: It allows the light to move freely through it without disrupting the wave pattern. (p. 40)
+   premise: Finally, the electronic signal is translated back to information the device can understand. (p. 40)
+   starter: If the pattern were disrupted, my TV show might...
+   checklist: The receiver might not be able to translate the light waves back correctly. (p. 40)
+   checklist: The device might not understand the information. (p. 40)
+   checklist: The cable is special because it keeps the pattern. (p. 40)
+   talk: Why does keeping the pattern matter in every signal?
+[judge] Which invention in this chapter do you think is the most useful: cell phones, GPS, or fiber optics? Use facts from the book.
+   premise: Cell phones use digital signals to send messages. (p. 36)
+   premise: GPS can help people find their location or figure out where some other location is. (p. 38)
+   premise: If you have ever used cable TV, you have used fiber optics. (p. 40)
+   starter: I think ... is most useful because...
+   checklist: Cell phones send messages to friends. (p. 36)
+   checklist: GPS helps people find their location. (p. 38)
+   checklist: Fiber optics carries information with light, like cable TV. (p. 40)
+   talk: Which fact from the book is your best reason?
+
+== PANELS ==
+--- panel 1 (Reader p. 33)
+  caption: People listen to music on a  radio  in the car. How does the radio work?
+  alt text: A family sings along to the car radio on a sunny road trip.
+  Mia: I love this song!
+  Ms. Reyes: How does the music get into the car?
+--- panel 2 (Reader p. 33)
+  caption: A car radio and a TV both receive a signal that has been  broadcast .
+  alt text: A family watches television together on a sofa.
+  Mia: The TV gets a signal too?
+  Ms. Reyes: Both receive a broadcast signal.
+--- panel 3 (Reader p. 33)
+  caption:  To broadcast  means to transmit, or transfer, a signal in some form of a wave. Broadcast stations send signals to receivers in TVs and radios.
+  alt text: A tall broadcast tower with blinking red lights on a hill above a city at dusk.
+  Mia: That tower is a broadcast station?
+  Ms. Reyes: It sends signals in the form of waves.
+--- panel 4 (Reader p. 33)
+  caption: The signals carry  information : symbols, pictures and sounds.
+  alt text: A broadcast station sends waves to a radio and a TV, labeled receivers in TVs and radios.
+  Mia: Pictures and sounds travel as waves?
+  Ms. Reyes: Signals carry information.
+--- panel 5 (Reader p. 33)
+  caption: Broadcasting devices change sounds or pictures into wave signals with a  unique pattern . The receiving device changes the signal  back .
+  alt text: Sounds or pictures, then a wave signal in a unique pattern, then sounds or pictures again.
+  Mia: It changes, then changes back.
+  Ms. Reyes: Into a wave signal, and back again.
+--- panel 6 (Reader p. 34)
+  caption: There are two ways to send information in a wave signal:  analog  and  digital . Analog signals use a  continuous  flow of electrical energy.
+  alt text: A smooth, continuous blue wave. The words say analog: a continuous wave whose pattern varies as it travels.
+  Mia: Analog is one smooth wave.
+  Ms. Reyes: A continuous flow of energy.
+--- panel 7 (Reader p. 34)
+  caption: An old-style  phonograph record  uses an analog signal.
+  alt text: An old record player with a black record spinning and the needle resting on it.
+  Mia: This is so old!
+  Ms. Reyes: It uses an analog signal.
+--- panel 8 (Reader p. 34)
+  caption: The needle moves up and down on the record to make a flow of electrical energy. That energy powers speakers, and we hear the recording.
+  alt text: A record with a needle arm, and a wave labeled a flow of electrical energy.
+  Mia: The needle moves up and down.
+  Ms. Reyes: And that makes the sound we hear.
+--- panel 9 (Reader p. 34)
+  caption: TV broadcasts once used analog signals. Most  radio broadcasts still do . Broadcast towers send signals across large areas.
+  alt text: Several broadcast towers spread across distant hills under a big sky.
+  Mia: Is my car radio analog?
+  Ms. Reyes: Most radio broadcasts still are.
+--- panel 10 (Reader p. 35)
+  caption:  Digit  means number. Digital communication turns information into  number patterns .
+  alt text: The digits 0 to 9 in boxes. The words say digit means number.
+  Mia: Digital has digit in it!
+  Ms. Reyes: And digit means number.
+--- panel 11 (Reader p. 35)
+  caption: Digital information is  not continuous . It is broken into separate bits, often only the numbers  0 and 1 .
+  alt text: A blocky signal that jumps between 0 and 1, labeled digital: separate bits, not continuous.
+  Mia: It jumps instead of flowing.
+  Ms. Reyes: Separate bits, not continuous.
+--- panel 12 (Reader p. 35)
+  caption: Think of a digital signal as a  switch  being turned on and off. It can be sent with or without wires.
+  alt text: Two switches: one on, labeled on: 1, and one off, labeled off: 0.
+  Mia: On, off, on, off.
+  Ms. Reyes: Like a switch.
+--- panel 13 (Reader p. 35)
+  caption: In computers,  01000001  represents the letter A. It would take a lot of 0s and 1s to write your name! Digital signals can be recorded onto CDs, DVDs and Blu-ray discs.
+  alt text: Eight boxes reading 01000001 with an arrow to the letter A.
+  Mia: Eight digits for one letter!
+  Ms. Reyes: Imagine writing your whole name.
+--- panel 14 (Reader p. 35)
+  caption: Tablets, computers and cell phones use  digital signals .
+  alt text: A tablet, a laptop and a cell phone on a table in a bright room.
+  Mia: All of these use 0s and 1s?
+  Ms. Reyes: They use digital signals.
+--- panel 15 (Reader p. 35)
+  caption: Look closely at the analog and digital signals. How are they  similar ? How are they  different ?
+  alt text: A smooth analog wave above a blocky digital signal. The words ask how they are similar and different.
+  Mia: One is smooth, one is jumpy.
+  Ms. Reyes: Both carry information.
+--- panel 16 (Reader p. 36)
+  caption: Imagine sending a text message. You type it and press send. What is really happening?
+  alt text: A girl sits on her bed typing a message on a cell phone.
+  Mia: Sending a message to my friend!
+  Ms. Reyes: What happens after you press send?
+--- panel 17 (Reader p. 36)
+  caption: Cell phones use digital signals. Your phone turns your message into a  pattern of 0s and 1s .
+  alt text: A phone with a message bubble and an arrow to a pattern of 0s and 1s.
+  Mia: My message becomes numbers?
+  Ms. Reyes: A pattern of 0s and 1s.
+--- panel 18 (Reader p. 37)
+  caption: The phone sends the digital signal by  radio waves  to a cell phone tower.
+  alt text: A tall cell phone tower with panel antennas beside a road.
+  Mia: The tower catches my message?
+  Ms. Reyes: By radio waves.
+--- panel 19 (Reader p. 37)
+  caption: The tower passes the message on to  another tower  or directly to your friend's phone.
+  alt text: A phone, two towers and another phone, linked by dashed lines. The words say the tower relays the signal.
+  Mia: Tower to tower!
+  Ms. Reyes: Or straight to your friend's phone.
+--- panel 20 (Reader p. 37)
+  caption: Your friend's phone receives the code and changes the pattern of numbers  back into a text message .
+  alt text: A boy laughs at a message on his phone.
+  Mia: He got it!
+  Ms. Reyes: His phone changed the code back.
+--- panel 21 (Reader p. 37)
+  caption: The receiving phone changes the pattern back to a message.
+  alt text: A pattern of 0s and 1s with an arrow to a phone showing a message.
+  Mia: Numbers back to words.
+  Ms. Reyes: That is the end of the trip.
+--- panel 22 (Reader p. 38)
+  caption:  GPS  stands for Global Positioning System. It helps people find their location.
+  alt text: A girl and her father hike on a forest trail while he holds up a phone showing a map.
+  Mia: Where are we on the map?
+  Ms. Reyes: GPS can help you find your location.
+--- panel 23 (Reader p. 38)
+  caption: GPS began as a tool for the  military . Now it is used by people everywhere. A phone broadcasts radio waves to  three  different satellites.
+  alt text: A phone on Earth with dashed lines to three satellites.
+  Mia: Three satellites at once?
+  Ms. Reyes: Each one helps find where you are.
+--- panel 24 (Reader p. 38)
+  caption: Each satellite is a  different distance  from the phone, so the radio waves take  different amounts of time  to go there and back.
+  alt text: A phone with arrows to three satellites at different distances.
+  Mia: Each one takes a different time.
+  Ms. Reyes: That data shows where the phone is.
+--- panel 25 (Reader p. 39)
+  caption: Your phone measures how long the waves took, then  calculates  your location. The signal is a simple one: a radio wave.
+  alt text: Boxes: measures how long, then calculations, then your location.
+  Mia: My phone does math!
+  Ms. Reyes: To find your location.
+--- panel 26 (Reader p. 39)
+  caption: Want to find a fishing spot, or know how far it is to school? You can find out using GPS!
+  alt text: A family fishes at a calm lake with a phone showing a map pin on the dock.
+  Mia: GPS found our fishing spot!
+  Ms. Reyes: You can find out using GPS.
+--- panel 27 (Reader p. 40)
+  caption:  Fiber optics  sends information with  light waves  through a special cable full of thin, flexible  glass fibers .
+  alt text: A cable with many thin glass fibers inside, with dots of light moving along them.
+  Mia: Light inside a cable?
+  Ms. Reyes: Along bundles of thin glass fibers.
+--- panel 28 (Reader p. 40)
+  caption: If you have ever used  cable TV , you have used fiber optics.
+  alt text: The cut end of a bundle of many thin glass fibers.
+  Mia: So many thin fibers!
+  Ms. Reyes: Light travels along them.
+--- panel 29 (Reader p. 40)
+  caption: A transmitter changes information to  digital code , then to  flashes of light . A  receiver  at the other end changes the light back.
+  alt text: Boxes: information, digital code, flashes of light, the receiver, your device.
+  Mia: Code, then light, then back.
+  Ms. Reyes: So your device can understand it.
+--- panel 30 (Reader p. 40)
+  caption: Finally, the signal becomes information your device understands. You can watch your favorite TV show!
+  alt text: A girl and her little brother watch a show on TV under a blanket.
+  Mia: Our favorite show!
+  Ms. Reyes: Carried by light waves.
+--- vocabulary transfer: To move from one place to another.
+--- vocabulary information: Types of data such as pictures, sounds, and messages.
+--- vocabulary analog: Describing signals sent as continuous waves.
+--- vocabulary digital: Describing signals sent as separate bits and not continuous.
+--- true/false 1: Broadcasting devices change sounds or pictures to signals in the form of waves. Yes (p. 33).
+--- true/false 2: Signals can transmit information such as symbols, pictures, and sounds. Yes. Often in the form of waves (p. 33).
+--- true/false 3: An analog signal is always a continuous flow of information. Yes (p. 35).
+--- true/false 4: TV broadcasts once used analog signals. Yes, in the form of radio waves (p. 34).
+--- true/false 5: Information sent by digital signals is continuous. A fib. It is not continuous: it is broken into digits, or bits (p. 35).
+--- true/false 6: A digital code can be sent with or without wires. Yes (p. 35).
+--- true/false 7: It would take only one 0 to write your name in digital code. A fib. It would take a lot of 0s and 1s (p. 35).
+--- true/false 8: Cell phones use digital signals to send messages. Yes (p. 36).
+--- true/false 9: A cell phone sends your message to the tower using sound waves. A fib. It sends the digital signal by radio waves (p. 37).
+--- true/false 10: GPS can help people find their location. Yes, or figure out where some other location is (p. 38).
+--- true/false 11: GPS is used only by people in the military today. A fib. It began as a military tool, but it is now used by people everywhere (p. 38).
+--- true/false 12: The satellites return the radio wave signals back to your cell phone. Yes (p. 39).
+--- true/false 13: In GPS, the signal is a simple one, a radio wave. Yes (p. 39).
+--- true/false 14: In a fiber optic cable, light travels along thick metal wires. A fib. It travels along bundles of thin, flexible glass fibers (p. 40).
+--- true/false 15: The special cable allows light to move freely without disrupting the wave pattern. Yes (p. 40).
+--- true/false 16: The receiver translates the light waves back to an electronic digital signal. Yes (p. 40).
+--- true/false 17: Broadcast towers send both digital and analog signals across large areas. Yes (p. 34).
+--- true/false 18: A phonograph record uses a digital signal. A fib. An old-style phonograph record uses an analog signal (p. 34).
+--- true/false 19: With a digital signal, information can be sent anywhere. Yes (p. 35).
+--- big question: Waves carry signals from one device to another. Broadcast stations send radio and TV signals, phones send digital patterns, often of 0s and 1s, by radio waves, GPS measures how long radio waves take to reach satellites and come back, and fiber optics sends flashes of light through glass fibers.
+--- big question reason: Broadcasting Stations send signals as waves to receivers in radios and TVs.
+--- big question reason: Analog and digital Signals are a continuous wave, or separate bits of 0s and 1s.
+--- big question reason: Cell phones and GPS Phones send digital signals by radio waves to towers; GPS sends radio waves to three satellites.
+--- big question reason: Fiber optics Code becomes flashes of light that travel along glass fibers.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

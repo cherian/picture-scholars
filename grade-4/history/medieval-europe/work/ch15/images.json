@@ -1,0 +1,208 @@
+{
+ "01-a-trusted-advisor": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:41:00"
+ },
+ "02-a-merchants-son": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:42:39"
+ },
+ "03-the-kings-chancellor": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:42:39"
+ },
+ "04-a-grand-household": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:42:39"
+ },
+ "05-guests-at-the-feast": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:44:38"
+ },
+ "06-rich-peoples-meals": {
+  "note": "The rejected image invented seven diners. This replacement is a close-up STILL LIFE of food on a table with ZERO humans, ZERO human body parts, ZERO faces, and ZERO animals anywhere. Crop tightly to the bread, cooked boneless portions, covered dishes and bare wooden tabletop; the room behind is empty. References supply only paint texture and palette; never copy the people in them.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-10T10:04:47"
+ },
+ "07-a-devout-priest": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:44:38"
+ },
+ "08-working-for-order": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:47:12"
+ },
+ "09-good-friends": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:47:12"
+ },
+ "10-church-court-loopholes": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:47:12"
+ },
+ "11-henrys-choice": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:48:47"
+ },
+ "12-an-unwanted-honor": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:49:48"
+ },
+ "13-two-sides": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:49:48"
+ },
+ "14-a-simpler-life": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:49:48"
+ },
+ "15-prayer-and-study": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:51:25"
+ },
+ "16-power-over-courts": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:51:25"
+ },
+ "17-a-bitter-feud": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:51:25"
+ },
+ "18-becket-leaves-england": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:53:35"
+ },
+ "19-the-quarrel-continues": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:54:51"
+ },
+ "20-the-popes-warning": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:53:35"
+ },
+ "21-return-and-renewed-anger": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:56:04"
+ },
+ "22-angry-words-in-normandy": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:56:04"
+ },
+ "23-what-did-henry-mean": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:56:04"
+ },
+ "24-four-knights-hear": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:57:10"
+ },
+ "25-across-the-channel": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:57:10"
+ },
+ "26-a-service-in-canterbury": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:58:15"
+ },
+ "27-becket-does-not-run": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:59:03"
+ },
+ "28-murder-in-the-cathedral": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:59:03"
+ },
+ "29-henrys-sorrow": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:00:32"
+ },
+ "30-sackcloth-and-ashes": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:00:32"
+ },
+ "31-no-food-or-sleep": {
+  "note": "The rejected picture invented two men and a crown. Show exactly ONE person total: the older red-haired Henry himself wearing ONLY a plain rough brown sackcloth tunic, NO crown, NO green mantle, NO fine clothing, NO jewelry. He sits ALONE beside untouched bread. No other man, no Becket, no king in royal clothes, no person from any reference picture. The full Henry style description above supplies his face only; this scene overrides all clothing. Exactly one human figure in the entire image.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-10T10:06:50"
+ },
+ "32-barefoot-pilgrimage": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:01:47"
+ },
+ "33-becket-becomes-a-saint": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:01:47"
+ },
+ "34-a-shrine-and-a-loss": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:02:51"
+ }
+}

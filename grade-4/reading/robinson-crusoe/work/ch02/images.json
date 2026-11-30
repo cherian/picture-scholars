@@ -1,0 +1,220 @@
+{
+ "01-new-friend": {
+  "note": "The background must be ONLY open water and sky. Absolutely no skyline, cathedral, dome, bridge, houses, port buildings, towers or other ships. Show exactly Crusoe and the captain on a plain quay beside the single wooden merchant ship. The previous image incorrectly added a later London cathedral dome and bridge; remove all background architecture.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:02:24"
+ },
+ "02-integrity": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:05:17"
+ },
+ "03-navigation": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:05:47"
+ },
+ "04-gold-dust": {
+  "note": "Extreme close-up only: a SMALL pile of gold dust on a plain wooden shipboard surface, with only Crusoe hands and linen sleeve ends at the bottom edges. No head or full person visible. Absolutely NO island, shore, beach, rock, trees, palms, tropical plants or background scenery. He brought gold dust home as a merchant; he is NOT a castaway or gold miner.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:15:34"
+ },
+ "05-second-trip": {
+  "note": "This is England in the 1650s before Crusoe was shipwrecked. Plain English stone quay and one wooden merchant ship only; background open water and sky. NO tropical island, palm trees, jungle, mountains, huts or beach. Exactly one young clean-shaven Englishman boarding the ship; no sack or luggage is required.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:16:55"
+ },
+ "06-pirates": {
+  "note": "The entire illustration shows ONLY exactly TWO seventeenth-century wooden sailing ships on open sea; one has damaged rigging. ABSOLUTELY NO PEOPLE visible anywhere, no Crusoe, no Friday, no Indigenous man, no shore, island, tree, foliage, rock or beach. No land at all. Distant ships seen from sea level; no violence or bodies.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:16:55"
+ },
+ "07-enslaved": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:05:47"
+ },
+ "08-garden": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:06:26"
+ },
+ "09-cabin-work": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:07:43"
+ },
+ "10-two-years": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:07:43"
+ },
+ "11-fog": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:07:43"
+ },
+ "12-longboat": {
+  "note": "PROOFREAD LOCATION CORRECTION: this scene is near Sallee on the dry North African Atlantic coast, NOT a tropical island. Background only pale sand, bare ochre rocky slopes, sparse low scrub, and at most two DATE palms with narrow trunks. Absolutely no lush jungle, rainforest, coconut palms, banana plants or dense green vegetation. Preserve exactly the boat cabin, people count, roles and objects stated in the scene. In16/17/18 the coast is distant and the boat stays offshore. For13 exactly THREE muskets; for17 adult Moor calmly swimming to shore with Crusoe+Xury tiny in distant boat, no struggle or harm.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:02:48"
+ },
+ "13-supplies": {
+  "note": "PROOFREAD LOCATION CORRECTION: this scene is near Sallee on the dry North African Atlantic coast, NOT a tropical island. Background only pale sand, bare ochre rocky slopes, sparse low scrub, and at most two DATE palms with narrow trunks. Absolutely no lush jungle, rainforest, coconut palms, banana plants or dense green vegetation. Preserve exactly the boat cabin, people count, roles and objects stated in the scene. In16/17/18 the coast is distant and the boat stays offshore. For13 exactly THREE muskets; for17 adult Moor calmly swimming to shore with Crusoe+Xury tiny in distant boat, no struggle or harm.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:08"
+ },
+ "14-guests-cancel": {
+  "note": "Both the pirate captain and young Crusoe must be physically ABOARD the longboat, standing INSIDE its wooden hull on its deck, next to its small low central cabin. Neither person stands on shore, rocks or sand. The captain has just come aboard alone to speak. Exactly two people, no guests, no boy. Show a close view from inside the boat, with open water behind; no tropical island foreground.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:16:55"
+ },
+ "15-escape-plan": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:08:38"
+ },
+ "16-farther-out": {
+  "note": "PROOFREAD LOCATION CORRECTION: this scene is near Sallee on the dry North African Atlantic coast, NOT a tropical island. Background only pale sand, bare ochre rocky slopes, sparse low scrub, and at most two DATE palms with narrow trunks. Absolutely no lush jungle, rainforest, coconut palms, banana plants or dense green vegetation. Preserve exactly the boat cabin, people count, roles and objects stated in the scene. In16/17/18 the coast is distant and the boat stays offshore. For13 exactly THREE muskets; for17 adult Moor calmly swimming to shore with Crusoe+Xury tiny in distant boat, no struggle or harm.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:08"
+ },
+ "17-moor-swims": {
+  "note": "PROOFREAD LOCATION CORRECTION: this scene is near Sallee on the dry North African Atlantic coast, NOT a tropical island. Background only pale sand, bare ochre rocky slopes, sparse low scrub, and at most two DATE palms with narrow trunks. Absolutely no lush jungle, rainforest, coconut palms, banana plants or dense green vegetation. Preserve exactly the boat cabin, people count, roles and objects stated in the scene. In16/17/18 the coast is distant and the boat stays offshore. For13 exactly THREE muskets; for17 adult Moor calmly swimming to shore with Crusoe+Xury tiny in distant boat, no struggle or harm.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:08"
+ },
+ "18-xury": {
+  "note": "PROOFREAD LOCATION CORRECTION: this scene is near Sallee on the dry North African Atlantic coast, NOT a tropical island. Background only pale sand, bare ochre rocky slopes, sparse low scrub, and at most two DATE palms with narrow trunks. Absolutely no lush jungle, rainforest, coconut palms, banana plants or dense green vegetation. Preserve exactly the boat cabin, people count, roles and objects stated in the scene. In16/17/18 the coast is distant and the boat stays offshore. For13 exactly THREE muskets; for17 adult Moor calmly swimming to shore with Crusoe+Xury tiny in distant boat, no struggle or harm.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:08"
+ },
+ "19-false-course": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:09:55"
+ },
+ "20-turn-south": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:09:56"
+ },
+ "21-five-days": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:11:02"
+ },
+ "22-food-low": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:11:02"
+ },
+ "23-shore-people": {
+  "note": "PROOFREAD POSITION CORRECTION: the longboat floats clearly OFFSHORE with a wide visible gap of sea separating boat from dry sand. Exactly Crusoe and boy Xury remain fully INSIDE the boat. Exactly three modestly wrapped African adults stand well UP the beach away from water. Nobody touches the boat or is knee-deep at the shoreline; no grounding or landing. Crusoe communicates his request for food with hand signs, not speech. No text.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:08"
+ },
+ "24-corn-meat": {
+  "note": "Food lies ALONE in the foreground on empty beach. The THREE African adults must be a GREAT WAY OFF, at least thirty paces inland, small distant figures behind the food. Do not place them beside or near the food. Exactly young Crusoe and boy Xury remain aboard their single low-cabin longboat just offshore, looking toward the food. This demonstrates the people deliberately stand well back so the visitors can fetch it.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:16:55"
+ },
+ "25-beasts": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:11:02"
+ },
+ "26-leopard": {
+  "note": "Young Crusoe and boy Xury must BOTH be physically INSIDE the single longboat OFFSHORE, not standing on shore. Crusoe lowers his musket inside the boat; Xury sits beside him. Exactly THREE African adults in modest wraps remain on the beach looking toward them across water. Clear visible water gap between boat and beach. NO animal or body visible, no blood, injury, smoke or gun aimed at any person. Five people total: two in boat and three ashore.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:17:10"
+ },
+ "27-exchange": {
+  "note": "PROOFREAD EXCHANGE CORRECTION: NO direct hand-to-hand transfer. The rolled leopard skin and corn are already lying UNATTENDED on dry sand. Three modestly wrapped African adults have stepped well back inland, distant from the skin. Exactly young Crusoe and boy Xury remain physically INSIDE their single low-cabin longboat floating in shallow water, visibly separated from shore. Nobody from the boat stands on the beach or in the water. No reaching between people, no carcass, blood or harm. This correction supersedes any earlier prompt to show somebody holding or handing the skin.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:08"
+ },
+ "28-cape-verde": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:12:22"
+ },
+ "29-ship-sail": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:13:30"
+ },
+ "30-shortened-sail": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:13:30"
+ },
+ "31-scot": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:13:30"
+ },
+ "32-generous": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:14:03"
+ },
+ "33-xury-liberty": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:14:03"
+ },
+ "34-contract": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:14:03"
+ }
+}

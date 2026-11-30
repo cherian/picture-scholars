@@ -1,0 +1,126 @@
+{
+  "04-royal-foresters": {
+    "0": {
+      "sx": 32
+    }
+  },
+  "05-bad-tidings": {
+    "0": {
+      "y": 1,
+      "sx": 62
+    }
+  },
+  "13-down-marian": {
+    "0": {
+      "sx": 36
+    }
+  },
+  "15-recognition": {
+    "0": {
+      "x": 20,
+      "sx": 35
+    }
+  },
+  "16-on-her-feet": {
+    "0": {
+      "x": 70,
+      "w": 27,
+      "notail": true
+    }
+  },
+  "17-unwanted-proposal": {
+    "0": {
+      "sx": 70
+    }
+  },
+  "18-page-escape": {
+    "0": {
+      "sx": 68
+    }
+  },
+  "19-queens-sword": {
+    "0": {
+      "sx": 37
+    }
+  },
+  "21-watching-road": {
+    "0": {
+      "x": 53
+    }
+  },
+  "23-invitation": {
+    "0": {
+      "y": 1,
+      "sx": 21
+    }
+  },
+  "25-forest-dinner": {
+    "0": {
+      "sx": 22
+    }
+  },
+  "26-knight-brightens": {
+    "0": {
+      "sx": 67
+    }
+  },
+  "27-expected-payment": {
+    "0": {
+      "sx": 67
+    }
+  },
+  "28-ten-pennies": {
+    "0": {
+      "sx": 71
+    }
+  },
+  "29-counting-silver": {
+    "0": {
+      "x": 39,
+      "y": 87,
+      "w": 48,
+      "notail": true
+    }
+  },
+  "30-worn-armor": {
+    "0": {
+      "sx": 39
+    }
+  },
+  "31-saxon-family": {
+    "0": {
+      "sx": 59
+    }
+  },
+  "32-sons-accident": {
+    "0": {
+      "sx": 65
+    }
+  },
+  "33-castle-at-risk": {
+    "0": {
+      "sx": 65
+    }
+  },
+  "34-quiet-word": {
+    "0": {
+      "sx": 34
+    }
+  },
+  "36-gallant-robin": {
+    "0": {
+      "sx": 65
+    }
+  },
+  "39-loan-for-debt": {
+    "0": {
+      "x": 30,
+      "sx": 32
+    }
+  },
+  "40-steadfast-friend": {
+    "0": {
+      "sx": 59
+    }
+  }
+}

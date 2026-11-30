@@ -1,0 +1,15 @@
+# Each entry checked against Chapter6 read.txt and sr.txt.
+vocab|earthquake|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|hurricane|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|reluctant|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|grindstone|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|contrived|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|biscuit|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|fever|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|repentance|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|retreat|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|delivered|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|reckoning|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+vocab|captivity|Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+neg|mc-12|The casks and chests floated OUT; the negative says they did not reach shore, not that they did not float out.
+neg|tf-6|The negative is in cannot describe the impression; the sentence confirms it was only a dream.

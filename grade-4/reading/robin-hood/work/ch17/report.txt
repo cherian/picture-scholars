@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 17: How Will Stutely Was Rescued ==
+Reader text: 331 lines (pdf p225-239); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

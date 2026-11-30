@@ -1,0 +1,269 @@
+{
+ "01-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:45"
+ },
+ "02-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:51"
+ },
+ "03-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:30"
+ },
+ "04-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:30"
+ },
+ "05-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:30"
+ },
+ "06-scene": {
+  "note": "Tuck is seated INSIDE the hermitage after dark during cold rain. The wooden front door is firmly CLOSED and barred. No daylight or outdoor opening; firelight lights the warm room. Tuck has dry robe, pastry and tankard.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:26:15"
+ },
+ "07-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:04:11"
+ },
+ "08-scene": {
+  "note": "Tuck is INSIDE the hermitage, seated at his table, holding a tankard near his lips and looking toward the CLOSED barred wooden door on the interior wall. Do not show Tuck outside the house. It is after dark in cold rain outside; interior firelight only.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:27:51"
+ },
+ "09-scene": {
+  "note": "Exactly ONE person: Friar Tuck inside the hermitage, holding a torch and pulling the wooden door open. Camera from inside the room, looking toward Tuck and the interior side of the door. Visitor entirely OUTSIDE THE FRAME. No Robin Hood, no green-clothed archer, no second person, no horse. After dark; rain outside.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:27:51"
+ },
+ "10-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:05:49"
+ },
+ "11-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:05:49"
+ },
+ "12-scene": {
+  "note": "The entire scene takes place INSIDE the small hermitage. Friar Tuck and the Black Knight are the only two people, beside a hearth and plain wooden table. No outdoor forest scene. Closed wooden door, firelit interior after dark.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:27:51"
+ },
+ "13-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:07:19"
+ },
+ "14-scene": {
+  "note": "Exactly ONE person, the Black Knight alone seated inside the hermitage, helmet off and resting on the table. Bronzed bearded adult man, blue eyes, hair shot with gold. NO WOMAN, NO SERVANT, no extra person or food being offered. Close portrait showing face and removed helmet; room continues to every edge.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "15-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:08:50"
+ },
+ "16-scene": {
+  "note": "The entire meal and storytelling are INSIDE Friar Tuck\u2019s little hermitage, never outdoors. Exactly two men: helmetless Black Knight and Friar Tuck, seated on opposite sides of a plain table near a hearth, with pastry and tankards. Closed door, stone-and-timber walls, firelight after dark. No woodland picnic, no outdoor table, no extra people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "17-scene": {
+  "note": "The entire meal and storytelling are INSIDE Friar Tuck\u2019s little hermitage, never outdoors. Exactly two men: helmetless Black Knight and Friar Tuck, seated on opposite sides of a plain table near a hearth, with pastry and tankards. Closed door, stone-and-timber walls, firelight after dark. No woodland picnic, no outdoor table, no extra people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "18-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:10:29"
+ },
+ "19-scene": {
+  "note": "Exactly two men INSIDE the hermitage in morning: Black Knight helmet OFF, face and golden-streaked hair visible, standing stirring hot gruel in a pot over the indoor hearth. Tuck seated waking nearby. HELMET sits on table. Not outdoors. No woodland campfire.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "20-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:10:29"
+ },
+ "21-scene": {
+  "note": "Exactly two men INSIDE the hermitage at breakfast table: Friar Tuck offering to guide the Black Knight to Robin. Knight helmet OFF and placed on table. Stone-and-timber room and hearth fill the background. No outdoor woodland scene.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "22-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:10:29"
+ },
+ "23-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:12:09"
+ },
+ "24-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:12:09"
+ },
+ "25-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:12:09"
+ },
+ "26-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:12:09"
+ },
+ "27-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:13:38"
+ },
+ "28-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:15:00"
+ },
+ "29-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:13:38"
+ },
+ "30-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:15:00"
+ },
+ "31-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:15:00"
+ },
+ "32-scene": {
+  "note": "Exactly ONE person: Friar Tuck standing ALONE with arms folded in woodland glade. No archer, Robin, outlaw or extra person. Crop out target entirely. No straw target, no archery equipment except a distant simple branch if needed. No contact or striking.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "33-scene": {
+  "note": "David alone wearing Lincoln green, bow lowered after shooting. Far down the glade a CIRCULAR rose garland is BALANCED on the tip of an upright branch, like panel31: NO rope, string, hanging hoop, archway, ribbon or overhead branch. The flower ring is small with a clear open center. No extra person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:32:21"
+ },
+ "34-scene": {
+  "note": "Middle the tinker is a BIG BRAWNY adult workman wearing Lincoln green instead of his leather coat. He alone holds a lowered bow after missing. Distant target is a CIRCULAR rose garland BALANCED on the tip of an upright branch, like panel31: NO rope, string, ribbon, hanging garland, archway or overhead branch. No extra person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:32:21"
+ },
+ "35-scene": {
+  "note": "The target is a SMALL CIRCULAR ring of roses BALANCED precariously on the TIP OF ONE UPRIGHT BRANCH planted in the ground. Absolutely NO hanging rope, strings, overhead branch, horizontal supports, ribbons, archway or garland between trees. The ring must have an open center. Robin alone; no extra person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:32:21"
+ },
+ "36-scene": {
+  "note": "The target is a SMALL CIRCULAR ring of roses BALANCED precariously on the TIP OF ONE UPRIGHT BRANCH planted in the ground. Absolutely NO hanging rope, strings, overhead branch, horizontal supports, ribbons, archway or garland between trees. The ring must have an open center. Robin alone; no extra person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:34:52"
+ },
+ "37-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:18:00"
+ },
+ "38-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:19:35"
+ },
+ "39-scene": {
+  "note": "Exactly ONE person: the helmeted Black Knight alone standing firmly in the woodland glade after receiving a blow. Tuck is entirely outside the frame. NO FRIAR, NO ROBIN, no other person. No contact, bodies or injury.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:34:52"
+ },
+ "40-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:19:35"
+ },
+ "41-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:19:35"
+ },
+ "42-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:19:35"
+ }
+}

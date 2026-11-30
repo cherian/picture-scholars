@@ -1,0 +1,227 @@
+{
+ "01-roof-crumbles": {
+  "note": "PROOFREAD 35, p56: View from INSIDE THE CAVE looking OUT through its entrance. Crusoe is JUST INSIDE the cave entrance beneath a crumbling roof, looking up in alarm at falling dust/earth. Beyond him OUTSIDE the cave but STILL INSIDE the enclosure is his sailcloth tent, and FURTHER BEYOND the tent is the high continuous stake-and-turf wall enclosing BOTH tent and cave entrance. Order of depth: cave interior+Crusoe in foreground, tent in middle ground, enclosing wall in background. NO wall BETWEEN Crusoe/cave and tent; Crusoe is NOT outside his wall. No injuries, no added person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:19"
+ },
+ "02-escape": {
+  "note": "PROOFREAD 36, p57 direction of escape: view from OUTSIDE his continuous tall enclosure looking INWARD toward the hill. Crusoe climbs the ladder over the wall FROM INSIDE TO OUTSIDE and is stepping down TOWARD THE VIEWER onto open ground, away from his cave. Cave entrance and tent are BOTH INSIDE the enclosure BEHIND him; wall is BETWEEN viewer and cave. No cave mouth outside the wall, no gate or gap, no reversed movement inward.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:19"
+ },
+ "03-ground-shakes": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:21:38"
+ },
+ "04-sea-in-motion": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:21:38"
+ },
+ "05-sick-and-scared": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:21:38"
+ },
+ "06-waiting-outside": {
+  "note": "Close the wide walk-through opening in the wall. Crusoe\u2019s original stake-and-turf enclosure is CONTINUOUS and SIX FEET HIGH, with no gate, no doorway and no ground-level gap. He climbs over it using a ladder. Show him seated on open ground OUTSIDE the continuous wall, looking toward his cave/hill and the tent ROOF peeking above the wall. Do not show an unobstructed path through the wall to the tent. No fence gate or entrance gap.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:31:07"
+ },
+ "07-hurricane": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:21:38"
+ },
+ "08-dejected": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:21:38"
+ },
+ "09-back-in-cave": {
+  "note": "PROOFREAD 37 and minor6: NIGHT-LIKE DARK STORM CLOUDS and violent heavy rain everywhere beyond shelter; NO BLUE SKY, no sunshine, no sunlit sea. Crusoe moves from his sagging soaked tent into his cave in fear. Tent AND cave entrance are both INSIDE his FINISHED high stake-and-turf wall; a continuous section of the turf-topped wall is visible beyond the tent. No gate, no hut, no injury.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:19"
+ },
+ "10-thinking-of-moving": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:22:59"
+ },
+ "11-reluctant": {
+  "note": "PROOFREAD minor6: Keep the orderly cave shelves, one Crusoe, bottles/books/tools, table. Through the cave/tent entrance show a section of his finished high continuous stake-and-turf wall enclosing the tent and cave entrance, NOT an open unfenced beach. No candle or modern objects. No text.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:19"
+ },
+ "12-new-plan": {
+  "note": "Remove the low rustic rail fence. The OLD existing tent enclosure behind him is a TALL solid wall of six-foot sharpened stakes with thick turf piled against it, continuous with no gate/opening. The new wall/tent is only a PLAN and must NOT be pictured as built or under construction. Keep one Crusoe thinking beside a loose coil of rope and unworked poles on the ground OUTSIDE his old home. No low fence, no open gateway, no new circular fence, no second tent or hut.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:32:28"
+ },
+ "13-dull-tools": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:24:35"
+ },
+ "14-foot-wheel": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:24:35"
+ },
+ "15-sharp-tools": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:24:35"
+ },
+ "16-one-biscuit": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:24:35"
+ },
+ "17-barrel-on-shore": {
+  "note": "PROOFREAD minor6: In the opened barrel the wet gunpowder is one SOLID HARD CAKE/MASS, caked AS HARD AS STONE, not loose gravel, granules or black sand. Crusoe examines that solid hardened lump in one small wooden barrel on shore. No explosion, no flame, no text.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:19"
+ },
+ "18-walk-to-wreck": {
+  "note": "PROOFREAD 34, p61: the wreck is a LOW BROKEN WOODEN HULL, partly buried and CHOKED WITH SAND, cracked ribs and broken timbers exposed, shifted close enough to shore to walk to at low tide. ONLY short BROKEN MAST STUMPS. NO upright tall mast, rigging, sail, sail rags, intact deck, intact sterncastle or intact full ship silhouette. One Crusoe walks on wet exposed sand toward that one low wreck. No boat or other vessel.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:19"
+ },
+ "19-more-salvage": {
+  "note": "REMOVE THE PICKAXE: Crusoe explicitly lacked a pick-axe (previous chapter p50). Replace the tool in his hand with a SMALL HATCHET, a short wooden handle and a single broad axe blade, NOT a double-ended pick or pickaxe. Keep one Crusoe examining sand clogging the side of one broken wooden ship at low tide. No shovel, spade or pickaxe.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:32:28"
+ },
+ "20-fishing": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:26:26"
+ },
+ "21-beams-and-bolts": {
+  "note": "PROOFREAD 34: Keep Crusoe carrying salvaged iron bolts/ironwork. Background wreck is ONLY a low broken wooden hull with exposed ribs, partly buried in sand, broken mast STUMPS. REMOVE ALL sails, sail rags, standing masts, rigging and intact ship structure. Exactly one wreck and one Crusoe.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:19"
+ },
+ "22-chests-drift": {
+  "note": "PROOFREAD 34: Keep EXACTLY TWO floating seamen\u2019s chests and several casks offshore, not on shore. Background wreck is ONLY low broken wooden hull/ribs with broken mast STUMPS, partly sand-choked. REMOVE ALL sails, sail rags, tall masts, rigging and intact ship silhouette. One Crusoe watches from shore, no people in water.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:19"
+ },
+ "23-turtle": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:26:26"
+ },
+ "24-turtle-eggs": {
+  "note": "OBJECTS ONLY. Remove the man completely: no person, face, body, hands, arms or legs anywhere. Show many round pale turtle eggs ALREADY GATHERED and resting on a flat clean piece of sailcloth or flat board beside a small fire on the beach. NOT an egg nest, no hole in the sand, no digging or gathering from the ground: the book says Crusoe found the eggs inside the turtle. No turtle body, carcass, blood, cutting, cooking pot or readable text.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:32:28"
+ },
+ "25-illness": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:27:41"
+ },
+ "26-no-pot": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:27:41"
+ },
+ "27-too-weak": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:27:41"
+ },
+ "28-terrible-dream": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:27:41"
+ },
+ "29-water-nearby": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:27:41"
+ },
+ "30-small-supper": {
+  "note": "The prior replacement STILL had brown speckles. Show EXACTLY THREE PERFECTLY SMOOTH ROUND WHITE turtle eggs: spherical like clean white ping-pong balls, SOLID UNIFORM CREAM-WHITE shell color, no brown dots, no speckles, no spots, no mottling, no pointed oval shape. Set the three clean white spheres on pale ashes at the edge of the ember bed. Do not decorate the shells. One Crusoe by the fire, his musket leaning nearby.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T22:18:48"
+ },
+ "31-calm-sea": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:29:00"
+ },
+ "32-bible": {
+  "note": "PROOFREAD 38, p66: it is NIGHT, DARK outside the cave and DARK sea beyond. Light comes ONLY from one SHALLOW CLAY FAT LAMP on his plain table. NO DAYLIGHT, no sun, no blue daytime sky. One Crusoe sits in his chair taking a CLOSED BLANK-COVER Bible out of a chest. No printed title, lettering or words anywhere, no candle or lantern.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T22:15:19"
+ },
+ "33-words-and-strength": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:29:00"
+ },
+ "34-thanks": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:29:00"
+ },
+ "35-changed-hope": {
+  "note": "The open Bible pages must be COMPLETELY BLANK: plain smooth cream parchment with absolutely NO printed words, tiny text, glyphs, scribbles, lines of marks or lettering. Angle the book nearly edge-on so only blank page edges and a small blank page surface are visible. Keep Crusoe quietly reading at his simple wooden table, alone in his cave; no added person or supernatural figure.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:33:48"
+ }
+}

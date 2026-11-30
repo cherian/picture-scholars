@@ -1,0 +1,475 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Which two kinds of shelter did Crusoe decide to make?
+   * A cave and a tent
+     A boat and a cabin
+     A hut and a tower
+     A tree house and a shed
+   evidence: I had many thoughts of how to do this, whether I should make a cave or a tent, and, in the end, I decided on both.
+   explanation shown to the child: A cave and a tent (p. 43).
+[mc-2] Why was the first place bad for settlement?
+   * It was on marshy ground and had no fresh water near it
+     It was too far from the sea
+     It was on top of a steep hill
+     It had too many tame goats
+   evidence: The place I was in was not good for settlement because it was on marshy ground, which I believed would be unhealthy, and because there was no fresh water near it.
+   explanation shown to the child: It was on marshy ground and had no fresh water near it (p. 43).
+[mc-3] What did Crusoe put between the two rows of stakes?
+   * Lengths of chain cut from the ship
+     Loose sand and shells
+     Short boards from his table
+     A row of glass bottles
+   evidence: I took lengths of chain I had cut from the ship and laid them between the two rows of stakes, which were six inches from each other, up to the top.
+   explanation shown to the child: Lengths of chain cut from the ship (p. 44).
+[mc-4] How did Crusoe enter his fortress?
+   * By a short ladder over the top
+     Through a door in the fence
+     Through a gate in the chain
+     Over a wooden bridge
+   evidence: The entrance was not through a door, but by a short ladder over the top that, when I was in, I lifted over after me, so I was completely fenced in.
+   explanation shown to the child: By a short ladder over the top (p. 44-45).
+[mc-5] What did Crusoe fear might be destroyed in one blast?
+   * All his powder
+     All his paper
+     His calendar post
+     His table and chair
+   evidence: My heart sank when I thought that at one blast all my powder might be destroyed.
+   explanation shown to the child: All his powder (p. 45).
+[mc-6] What did he make to keep powder separate?
+   * 100 parcels
+     One large box
+     A clay pot
+     A single barrel
+   evidence: I made 100 parcels and placed them in my new cave, which I fancied to call my kitchen, and some I hid in holes in the rocks, marking them very carefully.
+   explanation shown to the child: 100 parcels (p. 45).
+[mc-7] How did he get a fair mark at the goats?
+   * He climbed to get above them
+     He waited in the sea
+     He called them to his tent
+     He set his cats against them
+   evidence: Afterwards I always climbed to get above them and then I had a fair mark.
+   explanation shown to the child: He climbed to get above them (p. 46).
+[mc-8] What did Crusoe call the island in his despair?
+   * The Island of Despair
+     The Island of Hope
+     The Island of Goats
+     The Island of Riches
+   evidence: I called it the Island of Despair.
+   explanation shown to the child: The Island of Despair (p. 46).
+[mc-9] Which supplies helped Crusoe think about the good in his situation?
+   * A gun, tools and clothes
+     A boat, sails and oars
+     A field, bread and a mill
+     A pick-axe, a shovel and needles
+   evidence: What would I have done without a gun or tools or clothes? I had these, and health.
+   explanation shown to the child: A gun, tools and clothes (p. 49).
+[mc-10] How did his calendar mark every seventh day?
+   * The notch was twice as long as the rest
+     The notch was painted red
+     He tied a chain around the post
+     He carved a picture of the moon
+   evidence: On the sides of this square post I cut a notch every day and every seventh day the notch was twice as long as the rest. Thus I kept my calendar.
+   explanation shown to the child: The notch was twice as long as the rest (p. 49).
+[mc-11] How did the ship’s dog get ashore?
+   * He jumped out of the ship and swam to shore
+     Crusoe carried him in a chest
+     He rode on a goat
+     Crusoe brought him on a ladder
+   evidence: The dog jumped out of the ship for himself and swam to shore.
+   explanation shown to the child: He jumped out of the ship and swam to shore (p. 50).
+[mc-12] Why did Crusoe write down his situation?
+   * To prevent his thoughts from afflicting his mind
+     To send a letter home
+     To tell the captain where to land
+     To keep a list of ships at sea
+   evidence: I drew up the state of my affairs in writing, not so much to leave them to anyone who would come after me, but to prevent my thoughts from afflicting my mind.
+   explanation shown to the child: To prevent his thoughts from afflicting his mind (p. 50).
+[mc-13] What did he use to make his table and chair?
+   * Short boards brought from the ship
+     A whole tree for each leg
+     Chains from his fence
+     Stones dug from the cave
+   evidence: However, I made my table and chair out of short boards that I had brought from the ship.
+   explanation shown to the child: Short boards brought from the ship (p. 52).
+[mc-14] Why did Crusoe first think of breeding tame creatures?
+   * To be his food when his ammunition was all gone
+     To help him pull a boat
+     To carry stones from the cave
+     To guard his calendar post
+   evidence: This was the first time I thought of breeding tame creatures to be my food when my ammunition was all gone.
+   explanation shown to the child: To be his food when his ammunition was all gone (p. 53).
+[mc-15] What did Crusoe use as a lamp wick?
+   * Oakum
+     Paper from his journal
+     A barley stalk
+     A sharpened stake
+   evidence: The only remedy I had was, when I killed a goat, I saved its fat, and in a little dish I made of clay, which I baked in the sun, I placed some oakum as a wick and made me a lamp.
+   explanation shown to the child: Oakum (p. 54).
+[mc-16] What did Crusoe remember after seeing barley grow?
+   * He had shaken out the bag of chicken feed there
+     He had planted a field on purpose
+     The dog had carried seeds there
+     A visitor had brought him grain
+   evidence: At last it occurred to me that I shook out the bag of chicken feed in that place, and then the wonder began to fade.
+   explanation shown to the child: He had shaken out the bag of chicken feed there (p. 55).
+[mc-17] Why did Crusoe lose his first sowing?
+   * He did not plant at the proper time
+     He fed it all to the dog
+     A ship took it away
+     He had no grain to sow
+   evidence: I lost all I sowed in the first season by not planting at the proper time.
+   explanation shown to the child: He did not plant at the proper time (p. 55).
+
+== FACT OR FIB ==
+[tf-1] Crusoe chose to make both a tent and a cave.  -> True   evidence: I had many thoughts of how to do this, whether I should make a cave or a tent, and, in the end, I decided on both.
+[tf-2] Crusoe made a door through his first fence.  -> False   evidence: The entrance was not through a door, but by a short ladder over the top that, when I was in, I lifted over after me, so I was completely fenced in.
+[tf-3] The goats were shy and swift of foot.  -> True   evidence: I presently discovered that there were goats on the island. But they were so shy, so subtle, so swift of foot, that it was the most difficult thing in the world to come at them.
+[tf-4] Crusoe brought three cats from the ship.  -> False   evidence: And I must not forget the ship’s dog and two cats.
+[tf-5] Crusoe wanted his dog to talk to him.  -> True   evidence: I only wanted him to talk to me, but that he would not do.
+[tf-6] Crusoe made his table from stone.  -> False   evidence: However, I made my table and chair out of short boards that I had brought from the ship.
+[tf-7] Crusoe’s dog rushed into the goats when they faced him.  -> False   evidence: I went out with the dog and set him against the goats, but I was mistaken. They all faced about on him. He knew his danger too well and would not come near them.
+[tf-8] Crusoe saved the grain to sow it again.  -> True   evidence: I carefully saved all the grain and resolved to sow it again.
+
+== ORDER ==
+  He shakes the old feed bag outside the fort.
+     evidence: I shook the bag out on the outside of my fort.
+  About a month later, green stalks appear.
+     evidence: About a month after, or thereabouts, I saw some few stalks of something green shooting out of the ground.
+  After longer, he sees ears of English barley.
+     evidence: I was perfectly astonished when, after a little longer time, I saw ten or twelve ears come out, which were our English barley.
+  At last he remembers shaking out the feed bag.
+     evidence: At last it occurred to me that I shook out the bag of chicken feed in that place, and then the wonder began to fade.
+  He saves the grain and decides to sow again.
+     evidence: I carefully saved all the grain and resolved to sow it again.
+
+== CAUSE -> EFFECT ==
+  The place was on marshy ground and there was no fresh water near it.  =>  The place was not good for settlement.
+     evidence: The place I was in was not good for settlement because it was on marshy ground, which I believed would be unhealthy, and because there was no fresh water near it.
+  He feared he would lose his reckoning of time.  =>  He set up a large post to prevent this.
+     evidence: After I had been on the island about twelve days, I began to worry I would lose my reckoning of time. To prevent this, I set up a large post on the shore where I first landed, and with my knife cut on it the words: I came on shore here on the 30th of sept. 1659.
+  He did not plant at the proper time.  =>  He lost all he sowed in the first season.
+     evidence: I lost all I sowed in the first season by not planting at the proper time.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['calendar', 'cellar', 'ladder', 'rational', 'reckoning', 'shelves', 'subtle']
+bank book-providence: words = ['Providence', 'ladder', 'shelves']
+bank book-health: words = ['health', 'rational', 'subtle']
+bank today: words = ['cellar', 'providence', 'rational', 'reckoning', 'shelves', 'subtle']
+[fill-l2e3-3] (book, TG List 2, Exercise 3, item 3, p. 46) But they were so shy, so ___, so swift of foot, that it was the most difficult thing in the world to come at them.
+   -> ['subtle']
+[fill-l2e3-5] (book, TG List 2, Exercise 3, item 5, p. 46-48) Sometimes I would wonder why Providence should so ruin his creatures, make them so absolutely miserable, that it could hardly be ___ to be thankful for such a life.
+   -> ['rational']
+[fill-l2e3-6] (book, TG List 2, Exercise 3, item 6, p. 49) After I had been on the island about twelve days, I began to worry I would lose my ___ of time.
+   -> ['reckoning']
+[fill-b-cellar] (book, p. 45) Thus I made a cave behind my tent that served as a ___.
+   -> ['cellar']
+[fill-b-ladder] (book, p. 44-45) The entrance was not through a door, but by a short ___ over the top that, when I was in, I lifted over after me, so I was completely fenced in.
+   -> ['ladder']
+[fill-b-shelves] (book, p. 52) I made large ___ along the side of my cave, to separate everything into their places, so that I might easily come at them.
+   -> ['shelves']
+[fill-l2e3-4] (book, TG List 2, Exercise 3, item 4, p. 46-48) Sometimes I would wonder why ___ should so ruin his creatures, make them so absolutely miserable, that it could hardly be rational to be thankful for such a life.
+   -> ['Providence']
+[fill-b-health] (book, p. 49) What would I have done without a gun or tools or clothes? I had these, and ___.
+   -> ['health']
+[fill-l2e2-5] (tg, TG List 2, Exercise 2, item 5, p. 46) Sara is a ___ checkers player; her opponent rarely realizes he is in trouble until Sara suddenly wins.
+   -> ['subtle']
+[fill-l2e2-13] (tg, TG List 2, Exercise 2, item 13, p. 46) The Pilgrims believed divine ___ led them off course to settle in Massachusetts in 1620.
+   -> ['providence']
+[fill-l2e2-4] (tg, TG List 2, Exercise 2, item 4, p. 46) Barry's arguments for his family adopting the stray dog were so ___ that his parents were thoroughly convinced to do so.
+   -> ['rational']
+[fill-l2e2-9] (tg, TG List 2, Exercise 2, item 9, p. 49) By his ___, Jared decided it would take him ten months to save up his allowance to buy the new baseball mitt he wanted.
+   -> ['reckoning']
+
+== ASIDES (our framing, not the book: is it fair, short, attributed to Crusoe, and recorded in tg-edits.md?) ==
+[aside-language] after panel 1: What Crusoe thinks, and what we know:  This story is told by Crusoe himself, in a book written long ago. He worries about people he calls “savages,” though none have appeared here. People used that word then to look down on others, and we do not use it today. The book tells only Crusoe’s side of the story. As you read, ask: what does Crusoe think, and how might other people see it? 
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) What features of the site cause Crusoe to build his home where he does?
+   model: The level plain was backed by a steep hill, so nothing could come down on him from above. There was a hollow in the rock, where he could pitch his tent in front. The plain descended to the sea and was sheltered from the heat until nearly sunset.
+   mention: A level plain backed by a steep hill. (p. 44)
+   mention: A hollow in the rock, with room for a tent in front. (p. 44)
+   mention: The plain led to the sea and was sheltered from the heat. (p. 44)
+   TEACHER GUIDE ORIGINAL: 1. What features of the site cause Crusoe to build his home where he does? There's a level plain that is backed by a steep hill that would prevent anything from attacking in that direction. There is a hollow in the hill in front of which Crusoe can pitch his tent, using the hollow for storage. The plain descends to the seaside and is sheltered from the heat of the sun until just before sunset.
+[qa-2] (tg) How does Crusoe make his home as safe as possible from the beginning?
+   model: He set up two rows of strong sharpened stakes in the ground and filled the space between them with chains from the ship. There was no door in the fence: he climbed over a short ladder and pulled it inside after him.
+   mention: Two rows of strong, sharpened stakes and lengths of chain. (p. 44)
+   mention: He climbed over a ladder and pulled it inside. (p. 44-45)
+   TEACHER GUIDE ORIGINAL: 2. How does Crusoe make his home as safe as possible from the beginning? He makes a fence of sharpened stakes pointing out from his compound and connected by lengths of chain. There is not an opening in the fence; instead, Crusoe climbs in over a ladder, which he pulls over the fence after him at night.
+[qa-3] (tg) What particularly worries Crusoe about lightning?
+   model: He feared one blast could destroy all his powder, which he needed for defense and food. He divided it into 100 parcels and stored them apart.
+   mention: One blast might destroy all his powder. (p. 45)
+   mention: He kept separate parcels so one would not set fire to another. (p. 45)
+   TEACHER GUIDE ORIGINAL: 3. What particularly worries Crusoe about lightning? He fears that it could ignite his ammunition, destroying it all with one strike. To solve this, he separates the powder into 100 parcels and stores them at some distance from each other.
+[qa-4] (tg) How does Crusoe get his first meat?
+   model: He learned to get above the goats so they would not easily see him. He shot a mother goat. He tried to raise her kid, but it would not eat, and the book says he killed and ate it too.
+   mention: He climbed above the goats. (p. 46)
+   mention: He shot a mother goat and ate the kid too. (p. 46)
+   TEACHER GUIDE ORIGINAL: 4. How does Crusoe get his first meat? He stalks a goat and finally gets a shot off by firing from above her. He tries to raise her kid but it won't eat, so he has to kill it as well.
+[qa-5] CORE (tg) When Crusoe is facing feelings of despair, how is he able to reason his way out of this mood?
+   model: He asked himself why he had been singled out to be saved. He thought about the good as well as the bad: he had a gun, tools, clothes and health to help him survive.
+   mention: He asked why he had been saved. (p. 49)
+   mention: He considered the good with the bad. (p. 49)
+   mention: He had supplies and health. (p. 49)
+   TEACHER GUIDE ORIGINAL: 5. When Crusoe is facing feelings of despair, how is he able to reason his way out of this mood? He asks himself why he was "singled out to be saved," implying that he believes there must be some reason behind his remaining alive. He also reminds himself that "evils must be considered with the good that is in them," proof of which is how well prepared he is to survive.
+[qa-6] (tg) Describe the calendar Crusoe creates to keep track of time.
+   model: He set up a large square post on the shore where he had landed. He carved the day he landed on it and cut a notch each day. Every seventh notch was twice as long as the others.
+   mention: A large square post on the shore. (p. 49)
+   mention: The day he landed and a notch each day. (p. 49)
+   mention: Every seventh notch was twice as long. (p. 49)
+   TEACHER GUIDE ORIGINAL: 6. Describe the calendar Crusoe creates to keep track of time. 41 He erects a large post and carves a notch for each day, making the seventh notch twice as large to keep track of the beginning of a new week. (You might point out the narrative shift that occurs at this point. Defoe draws attention to the fact that he will now take the story "from the beginning and continue in order." He has finished describing setting and summarizing Crusoe's mental state; he will now move on to more discreet episodes.
+[qa-7] CORE (tg) Why does Crusoe decide to write down his account of what is happening to him?
+   model: He decided to write down his situation for himself, to prevent his thoughts from afflicting his mind. Reasoning helped him find something to be thankful for.
+   mention: Writing was for his own mind. (p. 50)
+   mention: He tried to find something to be thankful for. (p. 50)
+   TEACHER GUIDE ORIGINAL: 7. Why does Crusoe decide to write down his account of what is happening to him? He is NOT leaving a record for others who might come after him. Instead, he is his own audience because he believes writing down his thoughts will keep them from "afflicting" his mind. He knows that he will thus be able to find something in his situation for which to be thankful. (Defoe is placing Crusoe in the tradition of Puritans who kept journals for the purpose of examining their consciences and reflecting on the states of their souls.)
+[qa-8] (tg) What improvements does Crusoe make to his cave?
+   model: He dug out loose sandy rock to make more room for his goods. He worked sideways to make a way out on the outside of the fence.
+   mention: More room and a way out on the outside of the fort. (p. 50-51)
+   mention: He dug the loose sandy rock. (p. 50-51)
+   TEACHER GUIDE ORIGINAL: 8. What improvements does Crusoe make to his cave? He digs out the loose, sandy rock, first to make storage room and then to create an alternative entrance to his compound.
+[qa-9] (tg) What does Crusoe learn about his – or any person’s – ability to make basic things?
+   model: He learned that careful, logical thinking, work and effort could help a person master every mechanical art. He had never handled tools before, but he learned to make what he needed.
+   mention: Careful thinking and effort helped him learn. (p. 51-52)
+   mention: He learned to make things despite never having handled tools before. (p. 52)
+   TEACHER GUIDE ORIGINAL: 9. What does Crusoe learn about his - or any person's - ability to make basic things? His success at making a table and chair despite never having used tools before makes him realize, "By making the most logical judgments of things, every man may master every mechanical art." (Such an insight is in keeping with the ideas of a century that came to be called The Age of Reason.)
+[qa-10] CORE (tg) How does Crusoe first react when he realizes barley is growing outside his house?
+   model: He was astonished. He thought God had miraculously made the barley grow without seed to provide food for him.
+   mention: He was astonished. (p. 54-55)
+   mention: He thought God had made it grow without seed. (p. 54-55)
+   TEACHER GUIDE ORIGINAL: 10. How does Crusoe first react when he realizes barley is growing outside his house? He thinks that God has miraculously caused this to happen so that he will have food.
+[qa-11] (tg) What does he realize is the real reason the barley sprouted?
+   model: He remembered that he shook out a bag of chicken feed in that place. Seeds in the bag had grown. His wonder and thankfulness lessened, though he thought he should still have seen Providence in the seeds surviving and landing at the right place and time.
+   mention: He remembered that he shook out the feed bag. (p. 55)
+   mention: A few grains had survived the rats. (p. 55)
+   TEACHER GUIDE ORIGINAL: 11. What does he realize is the real reason the barley sprouted? He remembers that he shook out a bag of chicken feed and that these sprouts must have come from seed that was still inside. (This causes Crusoe to be less thankful to God, a change that many critics say is indicative of his not yet having had the insight that everything is part of God's plan. They see his first reaction as 42 evidence of his original egocentricity and his comment that he "should have seen that it was the work of Providence" as the voice of post-insight Crusoe realizing that a more moderate interpretation exists. The mature Crusoe realizes that it was a bit of a miracle that a few seeds survived the rats and he just happened to throw them down in the right place at the right time for them to germinate!) 13. What do you think is the most important thing Crusoe does in this chapter. Answers will vary. 43
+[qa-12] (sample) What do you think is the most important thing Crusoe does in this chapter. Explain your choice.
+   model: I think writing down his situation was most important. It helped keep his thoughts from afflicting his mind. Once reason began to master his sadness, he worked to make his life easier. Another choice can work with facts from the book.
+   mention: You said which thing he did was most important. (p. 43-55)
+   mention: You used a fact and explained your choice. (p. 43-55)
+   TEACHER GUIDE ORIGINAL: 12. reproach (verb)
+
+== DEEP QUESTIONS ==
+[why] Why did Crusoe split his powder into many small parcels?
+   premise: He feared losing all his powder in one blast. (p. 45)
+   premise: His defense and food depended on powder. (p. 45)
+   starter: He split the powder because...
+   checklist: The lightning made him fear one blast could destroy it all. (p. 45)
+   checklist: Keeping parcels apart might stop one from setting fire to another. (p. 45)
+   talk: How can keeping supplies in separate places help when something goes wrong?
+[compare] Compare Crusoe’s first campsite with the place he chose for his fortress.
+   premise: The first place was marshy, with no fresh water near it. (p. 43)
+   premise: The new place had a steep hill and was sheltered from the heat until nearly sunset. (p. 44)
+   starter: The first place... but the new place...
+   checklist: The old campsite was marshy and he thought it unhealthy. (p. 43)
+   checklist: The steep hill protected his back at the new place. (p. 44)
+   checklist: The new plain was sheltered from the heat. (p. 44)
+   talk: Which feature would matter most to you?
+[whatif] What might have happened if Crusoe had burned all his gunpowder in one accident?
+   premise: He used his gun for defense and food. (p. 45)
+   premise: He thought of breeding tame creatures for food. (p. 53)
+   starter: If all his powder had burned, he might...
+   checklist: He might have found getting meat much harder. (p. 45)
+   checklist: He might have needed another source of food, such as tame creatures. (p. 53)
+   talk: Why is it useful to plan before a supply runs out?
+[judge] Which helped Crusoe more: making his home safer or learning to manage his sadness? Use two facts.
+   premise: He built a strong fence and kept his powder apart. (p. 44-45)
+   premise: Writing helped keep his thoughts from afflicting his mind. (p. 50)
+   starter: I think... helped him more because...
+   checklist: You chose a view; either view can work. (p. 43-55)
+   checklist: You used one fact about his home or his thoughts. (p. 45)
+   checklist: You used a second fact. (p. 50)
+   checklist: You explained how the facts support your view. (p. 43-55)
+   talk: Could either kind of work help the other?
+
+== PANELS ==
+--- panel 1 (Reader p. 43)
+  caption: Crusoe wants to make himself  safe . He decides to have both a tent and a cave.
+  alt text: Crusoe wants to make himself safe. He decides to have both a tent and a cave.
+  Crusoe: A tent and a cave: both!
+--- panel 2 (Reader p. 43)
+  caption: His first campsite is  marshy . He believes it is unhealthy, and there is no fresh water nearby.
+  alt text: His first campsite is marshy. He believes it is unhealthy, and there is no fresh water nearby.
+  Crusoe: I need a better place.
+--- panel 3 (Reader p. 44)
+  caption: He finds a little green  plain  beside a steep hill. He thinks nothing can come down on him from above.
+  alt text: He finds a little green plain beside a steep hill. He thinks nothing can come down on him from above.
+  Crusoe: This steep hill protects my back.
+--- panel 4 (Reader p. 44)
+  caption: A  hollow  in the rock looks like a cave doorway, but it does not lead inside. He will pitch his tent in front of it.
+  alt text: A hollow in the rock looks like a cave doorway, but it does not lead inside. He will pitch his tent in front of it.
+  Crusoe: My tent can go here.
+--- panel 5 (Reader p. 44)
+  caption: The plain slopes down to the sea. It is sheltered from the heat until nearly sunset.
+  alt text: The plain slopes down to the sea. It is sheltered from the heat until nearly sunset.
+  Crusoe: Shade for most of the day.
+--- panel 6 (Reader p. 44)
+  caption: Before pitching the tent, he makes a half circle of  two rows of strong stakes .
+  alt text: Before pitching the tent, he makes a half circle of two rows of strong stakes.
+  Crusoe: These stakes must stand firm.
+--- panel 7 (Reader p. 44)
+  caption: He fills the gap between the rows with  chains from the ship . Building this strong fence takes hard work.
+  alt text: He fills the gap between the rows with chains from the ship. Building this strong fence takes hard work.
+  Crusoe: A strong fence, after all this work!
+--- panel 8 (Reader p. 44-45)
+  caption: There is no door in the fence. He climbs over on a short  ladder , then pulls the ladder inside.
+  alt text: There is no door in the fence. He climbs over on a short ladder, then pulls the ladder inside.
+  Crusoe: The ladder comes in with me.
+--- panel 9 (Reader p. 45)
+  caption: Inside the fence he brings his food and  ammunition . He makes a large tent against the heavy rains.
+  alt text: Inside the fence he brings his food and ammunition. He makes a large tent against the heavy rains.
+  Crusoe: My supplies need shelter too.
+--- panel 10 (Reader p. 45)
+  caption: He digs into the rock behind the tent. This  cave  will be his cellar.
+  alt text: He digs into the rock behind the tent. This cave will be his cellar.
+  Crusoe: A cellar behind my tent.
+--- panel 11 (Reader p. 45)
+  caption: A flash of lightning makes him think of his  gunpowder . One blast could destroy it all.
+  alt text: A flash of lightning makes him think of his gunpowder. One blast could destroy it all.
+  Crusoe: My powder!
+--- panel 12 (Reader p. 45)
+  caption: After the storm he divides the powder into  100 separate parcels . Some go in the cave, others in holes in the rocks.
+  alt text: After the storm he divides the powder into 100 separate parcels. Some go in the cave, others in holes in the rocks.
+  Crusoe: One parcel must not set off another.
+--- panel 13 (Reader p. 45-46)
+  caption: He goes out with his gun every day. The island has goats, but they are shy,  subtle  and very fast.
+  alt text: He goes out with his gun every day. The island has goats, but they are shy, subtle and very fast.
+  Crusoe: How can I get near them?
+--- panel 14 (Reader p. 46)
+  caption: He notices that goats look  downward . From then on he climbs above them to get a clear shot.
+  alt text: He notices that goats look downward. From then on he climbs above them to get a clear shot.
+  Crusoe: They do not easily see me up here.
+--- panel 15 (Reader p. 46)
+  caption: His first shot kills a mother goat. Her kid follows him home, but will not eat. The book says he kills and eats the kid too.
+  alt text: His first shot kills a mother goat. Her kid follows him home, but will not eat. The book says he kills and eats the kid too.
+  Crusoe: I had hoped to raise the kid.
+--- panel 16 (Reader p. 46)
+  caption: He fears he will spend the rest of his life here. He calls the place the  Island of Despair , and cries.
+  alt text: He fears he will spend the rest of his life here. He calls the place the Island of Despair, and cries.
+  Crusoe: Will I always be alone here?
+--- panel 17 (Reader p. 46-48)
+  caption: In his sadness, he wonders why  Providence  would allow this misery. He finds it hard to feel thankful.
+  alt text: In his sadness, he wonders why Providence would allow this misery. He finds it hard to feel thankful.
+  Crusoe: How can I be thankful for this life?
+--- panel 18 (Reader p. 49)
+  caption: But another thought checks his sadness: why was he  singled out to be saved ? He considers the good with the bad.
+  alt text: But another thought checks his sadness: why was he singled out to be saved? He considers the good with the bad.
+  Crusoe: I survived when others did not.
+--- panel 19 (Reader p. 49)
+  caption: He has a gun, tools, clothes and  health . These give him reasons to be thankful.
+  alt text: He has a gun, tools, clothes and health. These give him reasons to be thankful.
+  Crusoe: I do have things to help me live.
+--- panel 20 (Reader p. 49)
+  caption: Now he goes back to the beginning of his island story. After about twelve days, he worried about losing his  reckoning  of time.
+  alt text: Now he goes back to the beginning of his island story. After about twelve days, he worried about losing his reckoning of time.
+  Crusoe: How will I keep track of the days?
+--- panel 21 (Reader p. 49)
+  caption: He cuts a notch in the post for each day. Every seventh notch is twice as long: his own  calendar .
+  alt text: He cuts a notch in the post for each day. Every seventh notch is twice as long: his own calendar.
+  Crusoe: A longer notch for every seventh day.
+--- panel 22 (Reader p. 49-50)
+  caption: He also saved pens, ink, paper, compasses, spyglasses, charts, Bibles and prayer books from the ship.
+  alt text: He also saved pens, ink, paper, compasses, spyglasses, charts, Bibles and prayer books from the ship.
+  Crusoe: Less valuable, but just as useful.
+--- panel 23 (Reader p. 50)
+  caption: He brought two cats ashore. The ship’s dog swam ashore by himself and became a trusty companion.
+  alt text: He brought two cats ashore. The ship’s dog swam ashore by himself and became a trusty companion.
+  Crusoe: If only my dog could talk!
+--- panel 24 (Reader p. 50)
+  caption: He writes down his situation to keep his thoughts from  afflicting  his mind. He looks for something to be thankful for.
+  alt text: He writes down his situation to keep his thoughts from afflicting his mind. He looks for something to be thankful for.
+  Crusoe: Writing may help me think clearly.
+--- panel 25 (Reader p. 50)
+  caption: He describes later improvements too. After about a year and a half, he adds a thick  turf  wall, rafters and branches.
+  alt text: He describes later improvements too. After about a year and a half, he adds a thick turf wall, rafters and branches.
+  Crusoe: More protection for my home.
+--- panel 26 (Reader p. 50-51)
+  caption: He enlarges the cave, digging sideways until he makes another way out beyond the fence.
+  alt text: He enlarges the cave, digging sideways until he makes another way out beyond the fence.
+  Crusoe: More room, and another way out.
+--- panel 27 (Reader p. 51-52)
+  caption: He learns that careful thinking, labor and practice can teach him to make things, even though he never handled tools before.
+  alt text: He learns that careful thinking, labor and practice can teach him to make things, even though he never handled tools before.
+  Crusoe: I can learn by thinking and trying.
+--- panel 28 (Reader p. 52)
+  caption: He makes a  table and chair  from short boards saved from the ship.
+  alt text: He makes a table and chair from short boards saved from the ship.
+  Crusoe: Now I can sit and write.
+--- panel 29 (Reader p. 52)
+  caption: Shelves put his goods in order. He begins a  journal , which he keeps until his ink runs out.
+  alt text: Shelves put his goods in order. He begins a journal, which he keeps until his ink runs out.
+  Crusoe: Everything has its place.
+--- panel 30 (Reader p. 53)
+  caption: His journal tells how he nurses a hurt goat until it becomes tame. He thinks of raising animals for when his ammunition is gone.
+  alt text: His journal tells how he nurses a hurt goat until it becomes tame. He thinks of raising animals for when his ammunition is gone.
+  Crusoe: Tame animals could help me later.
+--- panel 31 (Reader p. 53)
+  caption: He tries hunting goats with his dog. The goats turn to face the dog, who knows better than to approach them.
+  alt text: He tries hunting goats with his dog. The goats turn to face the dog, who knows better than to approach them.
+  Crusoe: My dog knows the danger.
+--- panel 32 (Reader p. 54)
+  caption: On April 14 he finishes the turf wall. He hopes people coming ashore would see nothing like a dwelling.
+  alt text: On April 14 he finishes the turf wall. He hopes people coming ashore would see nothing like a dwelling.
+  Crusoe: Perhaps my home will stay hidden.
+--- panel 33 (Reader p. 54)
+  caption: With no candle, he makes a dim  lamp : goat fat in a sun-baked clay dish, with loose rope fiber for a wick.
+  alt text: With no candle, he makes a dim lamp: goat fat in a sun-baked clay dish, with loose rope fiber for a wick.
+  Crusoe: A little light after dark.
+--- panel 34 (Reader p. 54)
+  caption: He shakes out an old bag that held feed for the ship’s poultry. A month or so later, green stalks appear.
+  alt text: He shakes out an old bag that held feed for the ship’s poultry. A month or so later, green stalks appear.
+  Crusoe: Something green is growing!
+--- panel 35 (Reader p. 54-55)
+  caption: He is astonished to recognize  barley , and rice nearby. At first he thinks God made the barley grow without seed.
+  alt text: He is astonished to recognize barley, and rice nearby. At first he thinks God made the barley grow without seed.
+  Crusoe: Barley, here beside my home!
+--- panel 36 (Reader p. 55)
+  caption: Then he remembers the bag of feed. He saves the grain to  sow  again, hoping one day to have bread. His first planting fails because he plants at the wrong time.
+  alt text: Then he remembers the bag of feed. He saves the grain to sow again, hoping one day to have bread. His first planting fails because he plants at the wrong time.
+  Crusoe: I must save this grain for seed.
+--- vocabulary subtle: clever, cunning
+--- vocabulary providence: fate, destiny considered to the working out of God’s will
+--- vocabulary rational: logical, well thought out
+--- vocabulary reckoning: a calculation
+--- vocabulary marshy: Wet and soft, like a swamp.
+--- vocabulary hollow: A dip or empty space in something.
+--- vocabulary stakes: Strong pointed sticks driven into the ground.
+--- vocabulary ammunition: Powder and shot used to fire guns.
+--- vocabulary despair: A feeling that there is no hope.
+--- vocabulary afflicting: Causing pain or worry.
+--- vocabulary turf: Earth with grass growing on it.
+--- vocabulary journal: A written record of daily events.
+--- vocabulary sow: To plant seeds.
+--- vocabulary adze: A short-handled, hoe-like cutting tool used to shape logs into timbers or planks.
+--- vocabulary oakum: Loose rope fiber, used for caulking seams in wooden ships.
+--- true/false 1: Crusoe chose to make both a tent and a cave. Fact. He decided on both (p. 43).
+--- true/false 2: Crusoe made a door through his first fence. Fib. He used a short ladder over the top (pp. 44-45).
+--- true/false 3: The goats were shy and swift of foot. Fact. They were also subtle (p. 46).
+--- true/false 4: Crusoe brought three cats from the ship. Fib. There were two cats (p. 50).
+--- true/false 5: Crusoe wanted his dog to talk to him. Fact. He only wanted him to talk, but the dog would not (p. 50).
+--- true/false 6: Crusoe made his table from stone. Fib. He used short boards from the ship (p. 52).
+--- true/false 7: Crusoe’s dog rushed into the goats when they faced him. Fib. He knew the danger and would not come near them (p. 53).
+--- true/false 8: Crusoe saved the grain to sow it again. Fact. He hoped to raise enough for bread (p. 55).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book sometimesiwouldwonderwhy-9af094a6: p.46 sentence continues on p.48, interrupted by the p.47 goat caption and p.48 calendar-post caption. The joined sentence has been read in full.
+  vocab marshy: Kid-level meaning for the book word, p.43, which is not defined there.
+  vocab hollow: Kid-level meaning for the book word, p.44, which is not defined there.
+  vocab stakes: Kid-level meaning for the book word, p.44, which is not defined there.
+  vocab ammunition: Kid-level meaning for the book word, p.45, which is not defined there.
+  vocab despair: Kid-level meaning for the book word, p.46, which is not defined there.
+  vocab afflicting: Kid-level meaning for the book word, p.50, which is not defined there.
+  vocab turf: Kid-level meaning for the book word, p.50, which is not defined there.
+  vocab journal: Kid-level meaning for the book word, p.52, which is not defined there.
+  vocab adze: Book sidebar definition p.52 copied verbatim; extraction inserts the main text inside the sidebar, so its words are not contiguous.
+  vocab oakum: Book sidebar definition p.54 copied verbatim; extraction interleaves the main text, so its words are not contiguous.
+  neg mc-2: The negative says the place was NOT good and had NO fresh water; the answer correctly states both reasons.
+  neg mc-4: The negative denies a door; the answer correctly names the ladder used instead.
+  neg mc-9: The rhetorical question asks what he would have done without supplies; the next sentence confirms he had them.
+  neg mc-12: Not so much to leave an account for others contrasts with his positive purpose: preventing afflicting thoughts.
+  neg tf-5: The first clause says he wanted the dog to talk; the negative says the dog would not do it, not that Crusoe did not want it.
+  evidence sometimesiwouldwonderwhy-9af094a6: Same p.46-48 sentence in both TG fill items; caption interruptions removed, wording retained.
+  evidence sometimesiwouldwonderwhy-9af094a6: Same p.46-48 sentence in both TG fill items; caption interruptions removed, wording retained.

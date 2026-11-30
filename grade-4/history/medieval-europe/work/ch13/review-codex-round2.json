@@ -1,0 +1,28 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "73ae7683a1d5b34ff1d0524f12bed226eb3c244ea5fd64b9f02936d5829986e7",
+ "reviewed_at": "2026-10-31T18:05:26",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "panel 21",
+   "problem": "Likelihood 4/5; impact 3/5. The bubble names “the Germanic language,” whereas the book names Anglo-Saxon (Old English) and describes cow as a Germanic word.",
+   "quote": "Before William arrived, most people in England spoke Anglo-Saxon (Old English). ... When we talk about cows, we are using a Germanic word that the Anglo-Saxon people used before William came to England.",
+   "page": "p. 97",
+   "fix": "Replace the bubble text with “Cow is a Germanic word used by the Anglo-Saxons.”",
+   "id": "F1",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "panel 23",
+   "problem": "Likelihood 5/5; impact 2/5. The caption cites only page 98, but its supporting sentence starts on page 97 and finishes on page 98.",
+   "quote": "But we know a good deal about England in the time of William the Conqueror because several important historical records have survived.",
+   "page": "pp. 97–98",
+   "fix": "Change panel 23’s \"pg\": 98 to \"pg\": \"97–98\".",
+   "id": "F2",
+   "status": "open"
+  }
+ ]
+}

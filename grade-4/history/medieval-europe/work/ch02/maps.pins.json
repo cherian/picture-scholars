@@ -1,0 +1,21 @@
+{
+ "ostrogoths": {
+  "title": "Central Europe: pins locate modern places named in the Reader. Dashed country borders are modern reference lines. No historical settlement boundary or migration route is shown.",
+  "pins": [
+   [
+    1,
+    78,
+    56.7,
+    "The Czech Republic: one modern place named to locate the Ostrogoths’ move.",
+    false
+   ],
+   [
+    2,
+    91.9,
+    70.2,
+    "Hungary: the other modern place named to locate the Ostrogoths’ move.",
+    false
+   ]
+  ]
+ }
+}

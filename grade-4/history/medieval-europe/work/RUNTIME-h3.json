@@ -1,0 +1,106 @@
+{
+  "branch": "codex/overnight-chapters/h3",
+  "root": "/private/tmp/codex-lanes/school-e8b52337/h3",
+  "deadline": "2026-11-01T00:45:22-0700",
+  "stopNewWork": "2026-10-31T23:45:22-0700",
+  "imageRetryCutoff": "2026-10-31T22:45:22-0700",
+  "readyCommitted": {
+    "3": "8f73048",
+    "10": "ee78b5e",
+    "11": "9f0b2b2",
+    "12": "2006f5e",
+    "13": "78f4d07",
+    "14": "063cfbe"
+  },
+  "activeImageBatch": null,
+  "activeReview": null,
+  "authorAgents": {
+    "ch11_layout_finish": "Complete; 64 composites inspected, geometry-only fixes on18/21",
+    "h3_final_review": "Complete: one Ch11 L5/I2 checkpoint-count finding; correction needs fifth review",
+    "ch11_checkpoint_verify": "Read-only five-tag audit passed; no findings",
+    "ch12_integration_audit": "Complete: checkpoint finding resolved; narrow correction verification clean"
+  },
+  "reviewRoundsUsed": {
+    "3": 4,
+    "10": 3,
+    "11": 5,
+    "12": 3,
+    "13": 4,
+    "14": 5
+  },
+  "pendingOrder": [],
+  "notes": [
+    "No characters.json change; chapter-local repeated descriptions.",
+    "Before each chapter commit restore root and other-unit indexes; stage only chapter + prior Next + unit.json/index.",
+    "Ch9 rebuild must change only Next. Ch5 no diff at all.",
+    "Final README regeneration draft only; coordinator owns merged README and unit review."
+  ],
+  "activeReady": null,
+  "scopeChange": {
+    "current": "All h3 chapters integrated; required final verification complete",
+    "chapters13to14": "Imported final h5 state; integration authorized"
+  },
+  "waitingFor": null,
+  "status": "done",
+  "blockedCommitted": {},
+  "extraReviewAuthorization": {
+    "chapter": 11,
+    "round": 5,
+    "scope": "Five approved checkpoint sec removals; full content review; no further fixes on high/medium findings",
+    "outcome": "Round 5 passed with zero findings; no further review round used"
+  },
+  "chapter11Commits": [
+    "e2b9ff1",
+    "9f0b2b2"
+  ],
+  "resolvedBlocker": {
+    "chapter": 11,
+    "finding": "Checkpoint counts 3/4/6/3/4; standard requires 2\u20133 each",
+    "likelihood": 5,
+    "impact": 2,
+    "reviewRoundsUsed": 4,
+    "proposedPatch": "work/ch11/checkpoint-fix-proposed.patch",
+    "patchApplied": true,
+    "readyManifestStillTrue": true,
+    "resolution": "Coordinator authorized round 5; five sec tags removed, full review zero findings, check and ready exit 0"
+  },
+  "chapter12Commits": [
+    "64e451d",
+    "2006f5e"
+  ],
+  "extraIntegrationReviewAuthorizations": {
+    "13": "Round5 only if checkpoint-tag correction needed; currently counts valid",
+    "14": "Round5 passed with zero findings; current check REVIEW OK"
+  },
+  "chapter13Commits": [
+    "734b158",
+    "78f4d07"
+  ],
+  "chapter14Commits": [
+    "66a4314",
+    "063cfbe"
+  ],
+  "activeFinalVerification": [],
+  "finalVerification": {
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "checks": 65,
+    "allExitZero": true,
+    "report": "work/h3-final-verification.json",
+    "handoff": "work/HANDOFF-h3.md",
+    "head": "063cfbee61f6305607276eb5113be2ef0b9bc8c1"
+  }
+}

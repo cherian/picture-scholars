@@ -1,0 +1,358 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-power] Who were important people in the Middle Ages?
+   * Those who controlled land
+     Those elected by every town
+     Those who traveled fastest
+     Those who owned the most books
+   evidence: The important people in the Middle Ages were those who controlled land.
+   explanation shown to the child: People who controlled land held power. (p. 42)
+[mc-jobs] Who held the most important jobs?
+     Travelers from distant places
+   * People close to the king, especially the nobility
+     Children learning to read
+     People who lived alone
+   evidence: Therefore, the people close to the king, especially the nobility, were the ones who had the most important jobs.
+   explanation shown to the child: The nobility were close to the king. (p. 42)
+[mc-unit-q7] What is the name of the system of government in which land is exchanged for loyalty and services?
+     fiefdom
+   * feudalism
+     medieval
+     vassalage
+   evidence: (official item)
+   explanation shown to the child: Feudalism exchanged land for loyalty and services. (p. 42)
+[mc-warriors] Why did feudalism arise?
+     Kings wanted more books.
+     Priests needed painters.
+   * Kings often needed warriors to fight for them.
+     Families wanted jewels.
+   evidence: Feudalism arose because kings often needed warriors to fight for them.
+   explanation shown to the child: Kings needed warriors to fight for them. (p. 44)
+[mc-fief] What did a king give his vassal?
+     A town election
+     A cathedral window
+     A written history
+   * A large amount of land, called a fief
+   evidence: The king would give him a large amount of land, called a fief.
+   explanation shown to the child: The land was called a fief. (p. 44)
+[mc-support] What did the king promise in return for loyal service?
+   * To protect and support the vassal
+     To give up his kingdom
+     To choose every crop
+     To build stained glass
+   evidence: In return, the king promised to protect and support the vassal.
+   explanation shown to the child: The king promised protection and support. (p. 44)
+[mc-oaths] What held the networks of lords and vassals together?
+     Roads and bridges
+   * The promises, or oaths, that vassals swore
+     Songs about jewels
+     Elections in every village
+   evidence: And, the promises, or oaths, that vassals swore were what held these networks together.
+   explanation shown to the child: Oaths held the networks together. (p. 44)
+[mc-ceremony] Where were the public ceremonies held?
+     At a market
+     On a ship
+   * In a church
+     In a forest
+   evidence: These agreements were made public with special ceremonies held in a church and arranged by kings and priests.
+   explanation shown to the child: Kings and priests arranged ceremonies in a church. (p. 44)
+[mc-altar] What was the altar made of?
+   * Carefully carved wood
+     Ice
+     Iron sheets
+     Woven cloth
+   evidence: The altar is made of carefully carved wood.
+   explanation shown to the child: The altar was made of carefully carved wood. (p. 45)
+[mc-oath-posture] What did the lord do when he reached the king?
+     He ran out of the cathedral.
+   * He fell to his knees and swore an oath.
+     He sat on the king’s chair.
+     He placed a crown on the king.
+   evidence: When he reaches the king, he falls to his knees and swears an oath.
+   explanation shown to the child: The lord falls to his knees and swears an oath. (p. 45)
+[mc-standing] What did the king do after the lord’s oath?
+     He left the church.
+     He took back all the land.
+   * He raised the kneeling man to his feet.
+     He asked the lord to crown him.
+   evidence: The king then raises the kneeling man to his feet and announces that he is giving land to the lord.
+   explanation shown to the child: The king raises the lord and announces that he is giving him land. (p. 46)
+[mc-peace] How did the king give the kiss of peace?
+     He kissed the lord’s hand.
+     He kissed the crown.
+     He kissed a sword.
+   * He kissed his new vassal on the cheek.
+   evidence: The king kisses his new vassal on the cheek in a “kiss of peace.”
+   explanation shown to the child: The kiss of peace was on the cheek. (p. 46)
+[mc-own-vassals] What could the king’s lords do with part of their land?
+   * Grant fiefs to vassals of their own
+     Choose a modern central government
+     Turn every field into a cathedral
+     End all services to the king
+   evidence: The king’s lords would also divide up part of their land and grant fiefs to vassals of their own.
+   explanation shown to the child: A lord could have vassals of his own. (p. 46)
+[mc-local-laws] Who made and enforced laws in individual fiefs?
+     All the children
+   * Individual lords
+     Traveling painters
+     The entire kingdom voting together
+   evidence: Individual lords made their own laws and enforced them in their own fiefs.
+   explanation shown to the child: Individual lords made and enforced laws in their fiefs. (p. 46)
+[mc-outlaw] What happened to a vassal who betrayed his lord?
+     He won an election.
+     He received more land automatically.
+   * He became an outlaw.
+     He became the new king.
+   evidence: If a vassal failed to serve his lord or betrayed his lord, he became an outlaw, shunned and persecuted by other lords.
+   explanation shown to the child: He became an outlaw, shunned and persecuted by other lords. (p. 46)
+[mc-inherited] What does inherited mean in this description?
+     Bought at a market
+     Chosen by a priest
+     Carved into wood
+   * Handed down from father to son
+   evidence: This means that they were handed down from father to son.
+   explanation shown to the child: Noble titles and arrangements were handed down from father to son. (p. 46)
+[mc-nobility] Which families became the nobility of central and western Europe?
+   * The families who held fiefs
+     The families who made stained glass
+     The families who moved every year
+     The families who carved altars
+   evidence: The families who held fiefs became the nobility of central and western Europe.
+   explanation shown to the child: Families who held fiefs became the nobility. (p. 46)
+
+== FACT OR FIB ==
+[tf-land] Land gave people power in the Middle Ages.  -> True   evidence: The important people in the Middle Ages were those who controlled land.
+[tf-beginning] Feudalism first appeared in Charlemagne’s time.  -> True   evidence: Feudalism appeared first in Charlemagne’s time.
+[tf-fief] A fief was a stained-glass window.  -> False   evidence: The king would give him a large amount of land, called a fief.
+[tf-king] The king promised to protect and support his vassal.  -> True   evidence: In return, the king promised to protect and support the vassal.
+[tf-altar] The cathedral’s altar was made of iron.  -> False   evidence: The altar is made of carefully carved wood.
+[tf-posture] The lord stood on a chair to swear his oath.  -> False   evidence: When he reaches the king, he falls to his knees and swears an oath.
+[tf-lords] The king’s lords could have vassals of their own.  -> True   evidence: The king’s lords would also divide up part of their land and grant fiefs to vassals of their own.
+[tf-laws] Individual lords made laws in their own fiefs.  -> True   evidence: Individual lords made their own laws and enforced them in their own fiefs.
+[tf-titles] Inherited titles were handed down from son to father.  -> False   evidence: This means that they were handed down from father to son.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book-words: words = ['feudalism', 'fief', 'knees', 'land', 'laws', 'son', 'support', 'vassal', 'wood']
+[fill-land] (book, p. 42) The important people in the Middle Ages were those who controlled ____.
+   -> ['land']
+[fill-feudalism] (book, p. 42) The system that developed around the most powerful people is called ____.
+   -> ['feudalism']
+[fill-vassal] (book, p. 44) A lord would become a king’s ____.
+   -> ['vassal']
+[fill-fief] (book, p. 44) The king would give him a large amount of land, called a ____.
+   -> ['fief']
+[fill-support] (book, p. 44) In return, the king promised to protect and ____ the vassal.
+   -> ['support']
+[fill-wood] (book, p. 45) The altar is made of carefully carved ____.
+   -> ['wood']
+[fill-knees] (book, p. 45) When he reaches the king, he falls to his ____ and swears an oath.
+   -> ['knees']
+[fill-laws] (book, p. 46) Individual lords made their own ____ and enforced them in their own fiefs.
+   -> ['laws']
+[fill-son] (book, p. 46) This means that they were handed down from father to ____.
+   -> ['son']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-work] CORE (sample) How did feudalism work?
+   model: A lord became the king’s vassal. The king gave him land called a fief. The vassal promised to fight loyally for the king. In return, the king promised to protect and support the vassal.
+   mention: Name what the king gave the vassal. (p. 44)
+   mention: Describe the promises of the king and vassal. (p. 44)
+[qa-loyal] CORE (tg) How did a vassal show that he was loyal to a king?
+   model: The vassal went through the ceremony of homage, swearing an oath to the king and receiving the “kiss of peace.”
+   mention: Describe the oath and the ceremony. (p. 45)
+   mention: Include the kiss of peace. (p. 46)
+[qa-both] CORE (sample) How could someone be a vassal and a lord at the same time?
+   model: A lord could be the king’s vassal and receive a fief from him. That lord could divide part of his land and grant fiefs to vassals of his own, including lesser lords and knights.
+   mention: Explain how the lord served the king. (p. 44)
+   mention: Explain how he could have vassals of his own. (p. 46)
+[qa-promises] CORE (sample) How big of a role did promises and loyalty play in feudalism?
+   model: Promises and loyalty held the networks together. The vassal promised to fight loyally for the king, and the king promised protection and support. The oath of loyalty linked lords and vassals.
+   mention: Describe how promises held the networks together. (p. 44)
+   mention: Give the promises of the vassal and king. (p. 44)
+
+== DEEP QUESTIONS ==
+[why] Why were promises so important in feudal government?
+   premise: Networks of lords and vassals were under the rule of a king. (p. 44)
+   premise: Promises, or oaths, held these networks together. (p. 44)
+   starter: Promises mattered because…
+   checklist: Explain what each side promised. (p. 44)
+   checklist: Connect those promises with the networks of lords and vassals. (p. 44)
+   talk: What might happen if neither side kept its promises?
+[compare] Compare what a king promised with what his vassal promised.
+   premise: The vassal swore to fight loyally for the king. (p. 44)
+   premise: The king promised to protect and support the vassal. (p. 44)
+   starter: The vassal promised… The king promised…
+   checklist: Describe the vassal’s service. (p. 44)
+   checklist: Describe the king’s protection and support. (p. 44)
+   talk: How did each promise help the other person?
+[whatif] Imagine a vassal stopped serving his lord. How might that affect the other lords?
+   premise: Promises held networks of lords and vassals together. (p. 44)
+   premise: A vassal who betrayed his lord became an outlaw, shunned by other lords. (p. 46)
+   starter: The other lords might…
+   checklist: Maybe other lords would refuse to support him. (p. 46)
+   checklist: Maybe they would worry about promises in the network. Explain your idea. (p. 44)
+   talk: Which part of your answer is a book fact, and which is your own reasoning?
+[judge] Which seems more important to keeping a feudal agreement: the public ceremony or keeping the promises afterward?
+   premise: Special ceremonies made the agreements public. (p. 44)
+   premise: A vassal who failed to serve his lord became an outlaw. (p. 46)
+   starter: I think… mattered more because…
+   checklist: Use a fact about the public ceremony. (p. 44)
+   checklist: Use a fact about loyalty and service. Either choice can be supported. (p. 46)
+   talk: How might someone support the other choice?
+
+== PANELS ==
+--- panel 1 (Reader p. 42)
+  caption: In the Middle Ages, the people who controlled land held great power.
+  alt text: In the Middle Ages, the people who controlled land held great power.
+  Guide: Land was a source of power.
+--- panel 2 (Reader p. 42)
+  caption: Kings, lords, and knights were important people in medieval society.
+  alt text: Kings, lords, and knights were important people in medieval society.
+  Guide: Knights fought for kings.
+--- panel 3 (Reader p. 42)
+  caption: Nobles close to the king held the most important jobs.
+  alt text: Nobles close to the king held the most important jobs.
+  Guide: The nobility were close to power.
+--- panel 4 (Reader p. 42)
+  caption: This system around powerful people was called feudalism.
+  alt text: This system around powerful people was called feudalism.
+  Guide: Feudalism joined land, loyalty, and service.
+--- panel 5 (Reader p. 43)
+  caption: The Reader describes a society based on loyalty.
+  alt text: The Reader describes a society based on loyalty.
+  Guide: Loyalty connected people in the kingdom.
+--- panel 6 (Reader p. 44)
+  caption: Kings often needed warriors to fight for them.
+  alt text: Kings often needed warriors to fight for them.
+  Guide: Kings needed warriors.
+--- panel 7 (Reader p. 44)
+  caption: Kings made deals with powerful leaders called lords.
+  alt text: Kings made deals with powerful leaders called lords.
+  Guide: A deal carried promises on both sides.
+--- panel 8 (Reader p. 44)
+  caption: A lord became the king’s vassal and received land called a fief.
+  alt text: A lord became the king’s vassal and received land called a fief.
+  Guide: The land was called a fief.
+--- panel 9 (Reader p. 44)
+  caption: The vassal promised to fight loyally for the king.
+  alt text: The vassal promised to fight loyally for the king.
+  Guide: The vassal promised loyal service.
+--- panel 10 (Reader p. 44)
+  caption: In return, the king promised protection and support.
+  alt text: In return, the king promised protection and support.
+  Guide: The king made a promise too.
+--- panel 11 (Reader p. 44)
+  caption: Networks of lords and vassals lived under a king’s rule.
+  alt text: Networks of lords and vassals lived under a king’s rule.
+  Guide: These networks differed from modern governments.
+--- panel 12 (Reader p. 44)
+  caption: Promises, or oaths, held these networks together.
+  alt text: Promises, or oaths, held these networks together.
+  Guide: An oath was a serious promise.
+--- panel 13 (Reader p. 44)
+  caption: The links encouraged people to think of themselves as part of a larger whole.
+  alt text: The links encouraged people to think of themselves as part of a larger whole.
+  Guide: Lords and vassals were linked to one another.
+--- panel 14 (Reader p. 44)
+  caption: Kings and priests arranged public ceremonies. A man became a vassal in an act of homage.
+  alt text: Kings and priests arranged public ceremonies. A man became a vassal in an act of homage.
+  Guide: This public ceremony was called an act of homage.
+--- panel 15 (Reader p. 45)
+  caption: The Reader asks us to imagine a cathedral lit by hundreds of candles.
+  alt text: The Reader asks us to imagine a cathedral lit by hundreds of candles.
+  Guide: Picture the candlelight.
+--- panel 16 (Reader p. 45)
+  caption: The cathedral had stained glass, paintings, and sculptures.
+  alt text: The cathedral had stained glass, paintings, and sculptures.
+  Guide: Color and art filled the cathedral.
+--- panel 17 (Reader p. 45)
+  caption: The altar was made of carefully carved wood.
+  alt text: The altar was made of carefully carved wood.
+  Guide: Look at the carved wood.
+--- panel 18 (Reader p. 45)
+  caption: Great lords and their families sat in their finest robes and jewels.
+  alt text: Great lords and their families sat in their finest robes and jewels.
+  Guide: Families witnessed the ceremony.
+--- panel 19 (Reader p. 45)
+  caption: At the front, the king stood waiting for his vassal.
+  alt text: At the front, the king stood waiting for his vassal.
+  Guide: The king waited at the front.
+--- panel 20 (Reader p. 45)
+  caption: A lord walked slowly down the center aisle toward the king.
+  alt text: A lord walked slowly down the center aisle toward the king.
+  Guide: The lord approached the king.
+--- panel 21 (Reader p. 45)
+  caption: The lord knelt and promised to love and serve the king forever.
+  alt text: The lord knelt and promised to love and serve the king forever.
+  Guide: Kneeling, the lord swore his oath.
+--- panel 22 (Reader p. 46)
+  caption: The king raised the kneeling lord to his feet and announced the gift of land.
+  alt text: The king raised the kneeling lord to his feet and announced the gift of land.
+  Guide: Now the king helped him stand.
+--- panel 23 (Reader p. 46)
+  caption: The land was given in exchange for loyalty and other services.
+  alt text: The land was given in exchange for loyalty and other services.
+  Guide: Land and service were part of the agreement.
+--- panel 24 (Reader p. 46)
+  caption: The king kissed his new vassal on the cheek.
+  alt text: The king kissed his new vassal on the cheek.
+  Guide: The ceremony ended with a kiss of peace.
+--- panel 25 (Reader p. 46)
+  caption: The king’s lords divided part of their land into fiefs for their own vassals.
+  alt text: The king’s lords divided part of their land into fiefs for their own vassals.
+  Guide: A king’s vassal could have vassals too.
+--- panel 26 (Reader p. 46)
+  caption: Lesser lords could receive portions of a lord’s land.
+  alt text: Lesser lords could receive portions of a lord’s land.
+  Guide: Land could pass to a lesser lord.
+--- panel 27 (Reader p. 46)
+  caption: Knights could receive land from a lord too.
+  alt text: Knights could receive land from a lord too.
+  Guide: Knights also served as vassals.
+--- panel 28 (Reader p. 46)
+  caption: Individual lords made and enforced laws within their own fiefs.
+  alt text: Individual lords made and enforced laws within their own fiefs.
+  Guide: Each lord ruled within his own fief.
+--- panel 29 (Reader p. 46)
+  caption: The Reader says the sacred oath of loyalty extended across Europe.
+  alt text: The Reader says the sacred oath of loyalty extended across Europe.
+  Guide: Loyalty was the shared promise.
+--- panel 30 (Reader p. 46)
+  caption: A vassal who failed or betrayed his lord became an outlaw.
+  alt text: A vassal who failed or betrayed his lord became an outlaw.
+  Guide: Breaking the oath had serious consequences.
+--- panel 31 (Reader p. 46)
+  caption: Titles and arrangements were handed down from father to son.
+  alt text: Titles and arrangements were handed down from father to son.
+  Guide: A son might inherit his father’s title.
+--- panel 32 (Reader p. 46)
+  caption: Families holding fiefs became the nobility and had special privileges.
+  alt text: Families holding fiefs became the nobility and had special privileges.
+  Guide: Land, titles, and privilege stayed in families.
+--- vocabulary lord: a person with power and influence who controls land given to him by a king
+--- vocabulary knight: a soldier on horseback who serves a king or other ruler
+--- vocabulary nobility: powerful families that held fiefs and titles
+--- vocabulary feudalism: a system of government in which land is exchanged for loyalty and services
+--- vocabulary medieval: relating to the Middle Ages in Europe
+--- vocabulary vassal: a person who receives land from a ruler and in return promises to fight for the ruler
+--- vocabulary fief: a plot of land exchanged for loyalty to a ruler
+--- true/false 1: Land gave people power in the Middle Ages. True. The important people were those who controlled land. (p. 42)
+--- true/false 2: Feudalism first appeared in Charlemagne’s time. True. Feudalism appeared first in Charlemagne’s time. (p. 44)
+--- true/false 3: A fief was a stained-glass window. Fib. A fief was land given by the king. (p. 44)
+--- true/false 4: The king promised to protect and support his vassal. True. The king and vassal made promises. (p. 44)
+--- true/false 5: The cathedral’s altar was made of iron. Fib. It was made of carefully carved wood. (p. 45)
+--- true/false 6: The lord stood on a chair to swear his oath. Fib. The lord falls to his knees. (p. 45)
+--- true/false 7: The king’s lords could have vassals of their own. True. They would divide part of their land and grant fiefs. (p. 46)
+--- true/false 8: Individual lords made laws in their own fiefs. True. They made and enforced laws in their fiefs. (p. 46)
+--- true/false 9: Inherited titles were handed down from son to father. Fib. They were handed down from father to son. (p. 46)
+--- big question: Land, loyalty, and service connected kings, lords, and vassals. Public oaths held the networks together.
+--- big question reason: Land The king gave a fief to his vassal.
+--- big question reason: Service and support The vassal promised to fight; the king promised protection.
+--- big question reason: Public oaths Ceremonies made the promises public.
+--- big question reason: More connections Lords gave fiefs to vassals of their own.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

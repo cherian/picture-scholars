@@ -1,0 +1,18 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "9215258e65b8a5bc2e51084495ac75fdb6fc20aded554b4e6a80858884c8be9f",
+ "reviewed_at": "2026-10-25T21:52:30",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "panel 36",
+   "problem": "The caption says the herald read the rules, adding an action the book does not state.",
+   "quote": "Then the trumpet sounded, and the crowd became silent while the herald announced the rules of the contest.",
+   "page": "p. 14",
+   "fix": "Replace \"the <b>herald</b> read the rules\" with \"the <b>herald</b> announced the rules\".",
+   "id": "F1",
+   "status": "open"
+  }
+ ]
+}

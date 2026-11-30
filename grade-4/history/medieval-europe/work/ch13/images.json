@@ -1,0 +1,219 @@
+{
+ "01-young-william": {
+  "note": "Show only the eight-year-old William and his father standing beside each other in the plain round-arched stone chamber. ABSOLUTELY NO MAPS, parchment, documents, paper, books, writing, heraldic banners, teaching gestures or table in this picture. Keep both heads below the upper quarter, with plain stone wall continuing above them. This is a quiet father-and-son portrait, not a geography lesson.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:36:50"
+ },
+ "02-a-young-duke": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:09:26"
+ },
+ "03-falaise-castle": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:10:01"
+ },
+ "04-dangerous-politics": {
+  "note": "The two adult nobles converse in a PLAIN eleventh-century stone chamber with a simple ROUND-HEADED opening. Absolutely no pointed arches, Gothic lancet windows, tracery, heraldic banners or ornate carved furniture. A plain wall and a simple rounded opening are enough. Keep only the two standing nobles, with empty hands and heads below the upper quarter.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:36:50"
+ },
+ "05-help-from-france": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:10:44"
+ },
+ "07-a-duchy": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:11:52"
+ },
+ "08-empty-english-throne": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:11:21"
+ },
+ "09-harold-crowned": {
+  "note": "Show a full-length portrait of Harold standing ALONE in his green wool tunic, brown mantle and simple gold circlet in a PLAIN eleventh-century stone hall. No table, MAP, parchment, paper, documents, scrolls, books, writing or heraldic banners anywhere. No invented planning activity. Give Harold sandy-brown hair and a short mustache, without a beard. All window/door openings must be simple round-headed openings, never pointed Gothic shapes. Keep head below the upper quarter.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:36:50"
+ },
+ "10-williams-claim": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:13:19"
+ },
+ "11-crossing-the-channel": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:14:07"
+ },
+ "12-line-on-a-hillside": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:14:07"
+ },
+ "13-first-charge-repelled": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:15:00"
+ },
+ "14-english-chase": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:15:00"
+ },
+ "15-william-turns": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:17:02"
+ },
+ "16-king-william": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:17:02"
+ },
+ "17-old-english": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:17:02"
+ },
+ "18-norman-french": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:18:37"
+ },
+ "19-two-languages": {
+  "note": "Keep exactly four adults: two common people in coarse wool conversing at left, two nobles in finer wool conversing at right, in ONE continuous eleventh-century courtyard. The background must be a PLAIN Norman stone wall with one simple ROUND-HEADED doorway. No Gothic pointed arches, tracery, mullioned windows, later manor facade, decorative chimneys or Tudor features. Clothing must be simple long wool tunics or plain long wool gowns with modest round necklines; no late-medieval court fashion. No divider, text, symbols or extra people. Heads below the upper quarter.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:36:50"
+ },
+ "20-languages-blend": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:18:37"
+ },
+ "21-the-word-cow": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:19:57"
+ },
+ "22-the-word-beef": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:19:57"
+ },
+ "23-surviving-records": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:19:57"
+ },
+ "24-embroidered-record": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:22:09"
+ },
+ "25-norman-lords": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:22:09"
+ },
+ "26-agents-travel": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:22:09"
+ },
+ "27-lords-and-land": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:23:22"
+ },
+ "28-livestock-and-forests": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:23:22"
+ },
+ "29-mills-and-businesses": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:23:22"
+ },
+ "30-even-beehives": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:29:25"
+ },
+ "31-domesday-book": {
+  "note": "This picture is ONLY an object still life: exactly ONE closed unlettered leather ledger on a plain wooden table in an EMPTY stone room. ABSOLUTELY ZERO PEOPLE: no king, monk, agent, faces, hands, bodies, portraits, statues or human shadows. No animals. No text, titles, markings, open pages, maps, parchment, documents or scrolls. Put the single closed book in the lower half, leaving the same empty stone wall above.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:38:49"
+ },
+ "32-years-and-money": {
+  "note": "This picture is ONLY an object still life: exactly TWO closed plain leather ledgers and one small closed leather money pouch on a plain wooden table in an EMPTY stone room. ABSOLUTELY ZERO PEOPLE: no monk, king, noble, agent, faces, hands, bodies, portraits, statues or human shadows. No animals. No visible coins, writing, inscriptions, open pages, maps, parchment, scrolls or time symbols. Keep all three objects in the lower half and the same empty stone wall above.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:38:49"
+ },
+ "33-rent-and-taxes": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:29:25"
+ },
+ "34-oaths-of-loyalty": {
+  "note": "Show exactly TWO standing people, full length: clean-shaven adult William in muted blue wool, brown mantle and a simple gold circlet LISTENS to one green-clad lord who is speaking solemnly. EMPTY-HANDED CONVERSATION in a PLAIN eleventh-century stone hall with a simple ROUND-HEADED opening. ABSOLUTELY NO TABLE, MAPS, parchment, documents, scrolls, books, paper, lettering or heraldic banners. No pointed Gothic arches or tracery. No punishment, chains, weapons or extra people. Heads below the upper quarter.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:38:49"
+ },
+ "35-historians-treasure": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:29:26"
+ },
+ "36-judgment-and-accounting": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:29:26"
+ }
+}

@@ -1,0 +1,1 @@
+36 panels: A10 B8 C7 D3 E8. Fourteen core. Twenty Boss, eight Fact/Fib, eight exact Reader fill-ins, six exact TG questions (four core), four deep questions; order and word match games. No pictures yet.

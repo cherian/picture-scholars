@@ -1,0 +1,66 @@
+{
+  "qa-role": [
+    [
+      64,
+      "Knights were highly trained soldiers who served a particular noble, or lord, as well as the king."
+    ],
+    [
+      64,
+      "They defended land, castles, and people."
+    ],
+    [
+      64,
+      "Knights rode on horses and were usually in positions of leadership on the battlefield."
+    ],
+    [
+      64,
+      "Over time, stories about knights, good and bad, became the subject of many songs of the Middle Ages."
+    ]
+  ],
+  "qa-squire": [
+    [
+      66,
+      "A squire was a personal servant to a particular knight. He went everywhere with the knight."
+    ],
+    [
+      67,
+      "One of his most important jobs was to help the knight get into his heavy armor."
+    ]
+  ],
+  "qa-armor": [
+    [
+      68,
+      "In the early Middle Ages, armor was made of sheets of chain mail—metal rings— reinforced with plates of steel in key areas."
+    ],
+    [
+      68,
+      "Under the mail, the knight wore a shell of thick, hard leather."
+    ],
+    [
+      68,
+      "By 1400, chain mail was replaced by hinged and fitted steel plates that covered a knight from head to foot."
+    ]
+  ],
+  "qa-code": [
+    [
+      70,
+      "To control the knights and their potentially dangerous behavior, lords created a set of rules that knights should follow. These rules were called the Code of Chivalry."
+    ],
+    [
+      70,
+      "Knights were supposed to be generous, courteous, loyal, and honorable."
+    ],
+    [
+      70,
+      "The Code of Chivalry required knights to follow certain rules of fighting."
+    ],
+    [
+      70,
+      "He had to fight fairly. He could not cheat."
+    ],
+    [
+      70,
+      "Chivalry also required knights to be kind and thoughtful to women."
+    ]
+  ]
+}

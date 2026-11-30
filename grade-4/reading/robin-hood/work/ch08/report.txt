@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 8: How Allan-a-Dale’s Courting Was Aided ==
+Reader text: 290 lines (pdf p106-118); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

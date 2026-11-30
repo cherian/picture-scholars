@@ -1,0 +1,510 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What was the cook's name?
+   * Much, the miller's son
+     Will Scarlet
+     Eric of Lincoln
+     Reynold Greenleaf
+   evidence: “Then Little John, I like you well, on my honor as Much, the miller’s son.
+   explanation shown to the child: He said, "on my honor as Much, the miller's son" (p. 56).
+[mc-2] Why did the noise of the fight bring nobody besides Robin?
+   * Wine flowed freely in the house that day
+     They fought outside in the yard
+     The Sheriff was away hunting
+     The kitchen was underground
+   evidence: Lucky for us, wine flowed freely in this house today, or else the noise of your combat would have brought others besides me.
+   explanation shown to the child: Robin said, "Lucky for us, wine flowed freely in this house today" (p. 57).
+[mc-3] How did the cook say he could get them out of Nottingham?
+   * He knew the warden at the west gate
+     He had a key to the town wall
+     He knew a secret tunnel
+     He would hide them in a cart
+   evidence: The Sheriff has set a strict watch on all the gates, but I know the warden at the west gate and can get us through safely.
+   explanation shown to the child: He said, "I know the warden at the west gate and can get us through safely" (p. 57).
+[mc-4] How did Robin say he would leave Nottingham?
+   * He would go through with the Sheriff himself
+     He would climb over the wall at night
+     He would hide in the butchers' cart
+     He would swim across the moat
+   evidence: “Nay, I will not,” laughed Robin. “I shall go through with the Sheriff himself.
+   explanation shown to the child: Robin laughed: "I shall go through with the Sheriff himself" (p. 57).
+[mc-5] What did Robin tell the merry men to get for tomorrow's supper?
+   * Two fine stags
+     A dozen loaves of bread
+     A barrel of fish
+     Five fat geese
+   evidence: Tell them to kill two fine stags for tomorrow’s supper, for we shall have great company.”
+   explanation shown to the child: He said, "Tell them to kill two fine stags for tomorrow's supper" (p. 57).
+[mc-6] What did Little John and Much take from the Sheriff's shelves?
+   * Silver plate
+     Gold coins
+     Fine clothes
+     Bows and arrows
+   evidence: So they got a large sack and filled it with silver plate from the shelves, taken so that it would not be noticed as missing, swung the sack between them, and went into the friendly shelter of Sherwood Forest.
+   explanation shown to the child: They filled a large sack with silver plate from the shelves (p. 58).
+[mc-7] Why was the theft not discovered the next morning?
+   * The steward's cracked head was still in a whirl
+     The Sheriff was away from home
+     The silver was put back
+     The servants were in on the plan
+   evidence: The steward’s cracked head was still in such a whirl that the theft went undiscovered for the time being.
+   explanation shown to the child: The steward's cracked head was still in such a whirl that the theft went undiscovered (p. 58).
+[mc-8] How did Robin travel into the forest with the Sheriff?
+   * In his little butcher's cart, pulled by the lean mare
+     On a big black horse
+     On foot, carrying his bow
+     In the Sheriff's carriage
+   evidence: So they set forth, Robin in his little butcher’s cart, pulled by the lean mare, and the Sheriff mounted on a horse.
+   explanation shown to the child: Robin was in his little butcher's cart, pulled by the lean mare (p. 59).
+[mc-9] What was making the Sheriff uneasy in the forest?
+   * The silence of the woods
+     The rain and the cold
+     The loud songs of birds
+     A strange smell of smoke
+   evidence: To tell the truth, the silence of the woods was making him uneasy.
+   explanation shown to the child: The silence of the woods was making him uneasy (p. 59).
+[mc-10] Why did Robin say he was whistling?
+   * To keep his courage up
+     To call his horse
+     To warn the deer
+     To practice a new tune
+   evidence: “I am whistling to keep my courage up!” replied Robin.
+   explanation shown to the child: He replied, "I am whistling to keep my courage up!" (p. 59).
+[mc-11] What made the Sheriff jump on the forest road?
+   * The crackling of a twig
+     A wolf howling
+     A sudden clap of thunder
+     An arrow hitting a tree
+   evidence: The Sheriff jumped at the crackling of a twig under his horse’s feet and looked around.
+   explanation shown to the child: The Sheriff jumped at the crackling of a twig under his horse's feet (p. 59).
+[mc-12] What was Robin's "herd of cattle" really?
+   * A herd of the King's deer
+     Five hundred cows near Gamewell
+     The Sheriff's own sheep
+     A flock of geese
+   evidence: As he spoke he came to a turn in the road, and before them stood a herd of the King’s deer, grazing.
+   explanation shown to the child: Before them stood a herd of the King's deer, grazing, and Robin called them his herd (p. 60).
+[mc-13] How many men came out when Robin blew his horn?
+   * Forty men
+     Twelve men
+     Two hundred men
+     Three men
+   evidence: The deer bounded away, there came a rustling, and out from behind cover came forty men, clad in Lincoln green and bearing bows in their hands and short swords at their sides.
+   explanation shown to the child: Out from behind cover came forty men, clad in Lincoln green (pp. 60-61).
+[mc-14] Why did Little John say the Sheriff was to blame?
+   * He was denied his dinner at the Sheriff's house
+     The Sheriff never paid him
+     The Sheriff hit him
+     The Sheriff made him sleep outside
+   evidence: I was denied my dinner when I was at your house.
+   explanation shown to the child: Little John said, "I was denied my dinner when I was at your house" (p. 61).
+[mc-15] What did the archers shoot through in their game?
+   * A wreath tied to a pole
+     A golden ring on a string
+     An apple on a stick
+     A hole in a board
+   evidence: The best archers of the band set up a small pole a hundred paces away and tied a wreath to it.
+   explanation shown to the child: They set up a small pole a hundred paces away and tied a wreath to it (p. 62).
+[mc-16] What happened to an archer who touched the leaves of the garland?
+   * He got a sound rap from Little John
+     He had to sing a song
+     He lost his supper
+     He had to leave the band
+   evidence: The archers began to shoot, and anyone who did not shoot through the garland without touching its leaves was given a good sound rap by Little John.
+   explanation shown to the child: He was given a good sound rap by Little John (p. 62).
+[mc-17] What was the food served on at the feast in Sherwood?
+   * The Sheriff's own silverware
+     Wooden plates
+     Big green leaves
+     Plates of clay
+   evidence: It was his own silverware!
+   explanation shown to the child: It was his own silverware (p. 63).
+[mc-18] Whom did the Sheriff see serving the food?
+   * His own cook
+     His own wife
+     The Bishop
+     The herald
+   evidence: The cook came forward to serve the food, and the Sheriff saw his own servant, whom he supposed was at that moment in the kitchen at Nottingham.
+   explanation shown to the child: The Sheriff saw his own servant, whom he supposed was in the kitchen at Nottingham (p. 63).
+[mc-19] Robin said that he who dines at the Greenwood Inn must do what?
+   * Pay the landlord
+     Sing a song
+     Shoot an arrow
+     Wash the plates
+   evidence: And he who dines at the Greenwood Inn must pay the landlord.”
+   explanation shown to the child: He said, "he who dines at the Greenwood Inn must pay the landlord" (p. 64).
+[mc-20] How much money did the Sheriff say he had with him?
+   * Twenty pieces of gold, and twenty others
+     Only one silver penny
+     Five hundred pounds
+     Five gold pieces
+   evidence: “I have only these twenty pieces of gold, and twenty others,” said the Sheriff; and it was well that he told the truth, for Robin said: “Count it, Little John.”
+   explanation shown to the child: He said, "I have only these twenty pieces of gold, and twenty others" (p. 65).
+[mc-21] How much did Robin say the Sheriff must pay for his entertainment?
+   * No more than twenty pieces
+     Every coin he had
+     Five hundred head of cattle
+     Nothing at all
+   evidence: “Then you shall pay no more than twenty pieces for your entertainment,” decreed Robin.
+   explanation shown to the child: Robin decreed, "you shall pay no more than twenty pieces for your entertainment" (p. 65).
+[mc-22] By whom did the Sheriff swear?
+   * St. George
+     St. Patrick
+     King Harry
+     Maid Marian
+   evidence: “I swear by St. George,” said the Sheriff vigorously, “that I will never disturb the outlaws in Sherwood.”
+   explanation shown to the child: He said, "I swear by St. George" (p. 66).
+
+== FACT OR FIB ==
+[tf-1] The cook said he would enter Robin's service right gladly.  -> True   evidence: If you’ll take me, I’ll enter your service right gladly.”
+[tf-2] Robin left Nottingham that same night with Little John and Much.  -> False   evidence: “Nay, I will not,” laughed Robin. “I shall go through with the Sheriff himself.
+[tf-3] The servants in the Sheriff's house woke late the next morning.  -> True   evidence: The next morning the servants awoke late in the Sheriff’s house.
+[tf-4] The Sheriff rode into the forest in the butcher's cart.  -> False   evidence: So they set forth, Robin in his little butcher’s cart, pulled by the lean mare, and the Sheriff mounted on a horse.
+[tf-5] When Robin blew his horn, the deer stayed still.  -> False   evidence: The deer bounded away, there came a rustling, and out from behind cover came forty men, clad in Lincoln green and bearing bows in their hands and short swords at their sides.
+[tf-6] Robin placed the Sheriff beneath the largest oak.  -> True   evidence: Robin Hood placed the Sheriff beneath the largest oak and sat down by him.
+[tf-7] The Sheriff gave a hearty guffaw at the games.  -> True   evidence: And a hearty guffaw even came from the Sheriff’s own throat, for the spirit of Sherwood Forest was upon him.
+[tf-8] The Sheriff told a lie about how much money he had.  -> False   evidence: “I have only these twenty pieces of gold, and twenty others,” said the Sheriff; and it was well that he told the truth, for Robin said: “Count it, Little John.”
+[tf-9] The Sheriff swore he would never disturb the outlaws in Sherwood.  -> True   evidence: “I swear by St. George,” said the Sheriff vigorously, “that I will never disturb the outlaws in Sherwood.”
+[tf-10] Robin led the Sheriff's horse through many thickets to the main road.  -> True   evidence: And he took the Sheriff’s horse by the bridle and led him through many thickets until they reached the main road.
+
+== ORDER ==
+  Much, the cook, asks to join Robin's service.
+     evidence: If you’ll take me, I’ll enter your service right gladly.”
+  Little John and Much carry the silver plate into Sherwood.
+     evidence: So they got a large sack and filled it with silver plate from the shelves, taken so that it would not be noticed as missing, swung the sack between them, and went into the friendly shelter of Sherwood Forest.
+  Robin and the Sheriff set out for "the herd."
+     evidence: So they set forth, Robin in his little butcher’s cart, pulled by the lean mare, and the Sheriff mounted on a horse.
+  Robin shows the Sheriff a herd of the King's deer.
+     evidence: “There is my herd of cattle, good Sheriff! How do you like them? Are they not fat?”
+  The archers shoot through the garland.
+     evidence: The archers began to shoot, and anyone who did not shoot through the garland without touching its leaves was given a good sound rap by Little John.
+  The Sheriff pays twenty pieces of gold.
+     evidence: Then the twenty pieces of gold were paid, and the Sheriff prepared to depart.
+
+== CAUSE -> EFFECT ==
+  Wine flowed freely in the house that day.  =>  The noise of the combat brought no one besides Robin.
+     evidence: Lucky for us, wine flowed freely in this house today, or else the noise of your combat would have brought others besides me.
+  The steward's cracked head was still in a whirl.  =>  The theft went undiscovered for the time being.
+     evidence: The steward’s cracked head was still in such a whirl that the theft went undiscovered for the time being.
+  The men practiced daily.  =>  The shooting was expert.
+     evidence: But the shooting was expert, for the men practiced daily, and many shafts sped cleanly through the circle.
+  The spirit of Sherwood Forest was upon him.  =>  A hearty guffaw came from the Sheriff's throat.
+     evidence: And a hearty guffaw even came from the Sheriff’s own throat, for the spirit of Sherwood Forest was upon him.
+
+== BOOK QUOTES ("real words") ==
+[quote-courage] "I am whistling to keep my courage up!" said by Robin (p. 59)
+   attribution sentence: “I am whistling to keep my courage up!” replied Robin.
+[quote-betrayed] "you have betrayed me!" said by the Sheriff (p. 61)
+   attribution sentence: The Sheriff glared.
+[quote-dinner] "I was denied my dinner when I was at your house." said by Little John (p. 61)
+   attribution sentence: “I swear,” said Little John, “that you are to blame, master.
+[quote-patron] "The Sheriff should swear by his patron saint that he will not molest us" said by Will Stutely (p. 65)
+   attribution sentence: “The Sheriff should swear by his patron saint that he will not molest us,” said Will Stutely.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['amazement', 'bridle', 'courage', 'fidgeted', 'sack', 'silverware', 'twig', 'uneasy', 'wallet', 'watch', 'wreath']
+[fill-amazement] (book, p. 56) The cook gasped in ___.
+   -> ['amazement']
+[fill-watch] (book, p. 57) The Sheriff has set a strict ___ on all the gates, but I know the warden at the west gate and can get us through safely.
+   -> ['watch']
+[fill-sack] (book, p. 58) So they got a large ___ and filled it with silver plate from the shelves, taken so that it would not be noticed as missing, swung the sack between them, and went into the friendly shelter of Sherwood Forest.
+   -> ['sack']
+[fill-uneasy] (book, p. 59) To tell the truth, the silence of the woods was making him ___.
+   -> ['uneasy']
+[fill-courage] (book, p. 59) “I am whistling to keep my ___ up!” replied Robin.
+   -> ['courage']
+[fill-twig] (book, p. 59) The Sheriff jumped at the crackling of a ___ under his horse’s feet and looked around.
+   -> ['twig']
+[fill-wreath] (book, p. 62) The best archers of the band set up a small pole a hundred paces away and tied a ___ to it.
+   -> ['wreath']
+[fill-silverware] (book, p. 63) It was his own ___!
+   -> ['silverware']
+[fill-fidgeted] (book, p. 64) The Sheriff ___ like a boy who has forgotten his lesson.
+   -> ['fidgeted']
+[fill-wallet] (book, p. 65) Little John turned the Sheriff’s ___ inside out.
+   -> ['wallet']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (sample) What instructions does Robin give Little John and Much, the miller’s son?
+   model: Robin told them to flee the house tonight, and he would join them in the forest tomorrow. They should find his merry men in the borders of the wood and tell them to kill two fine stags for tomorrow’s supper, for they would have great company.
+   mention: Flee the house tonight (p. 57)
+   mention: Find the merry men in the borders of the wood (p. 57)
+   mention: Tell them to kill two fine stags for supper (p. 57)
+   TEACHER GUIDE ORIGINAL: 1. Hospitality refers to the way someone receives and treats a guest and conveys a positive sense. Describe the hospitality of the men of Sherwood. What do they do for their guests? How do you feel about the fact that they take money and silver from the Sheriff while he is their guest? What seems to govern whether or not they take everything or leave their guest some of the money he has brought?
+[qa-2] (sample) What do Little John and Much take with them to remember the Sheriff?
+   model: They filled a large sack with the Sheriff’s silver plate from the shelves, swung it between them, and went into Sherwood Forest.
+   mention: A large sack of the Sheriff’s silver plate (p. 58)
+   mention: They took it into Sherwood Forest (p. 58)
+   TEACHER GUIDE ORIGINAL: 2. What do Little John and Much take with them to remember the Sheriff?
+[qa-3] CORE (sample) What turns out to be Robin’s “herd of cattle”?
+   model: At a turn in the road there was a herd of the King’s deer, grazing. Robin pointed to them and said, "There is my herd of cattle, good Sheriff!"
+   mention: A herd of the King’s deer (p. 60)
+   mention: Robin called them his herd of cattle (p. 60)
+   TEACHER GUIDE ORIGINAL: 3. What turns out to be Robin’s “herd of cattle”?
+[qa-4] CORE (sample) Explain what happens when Robin blows three notes on his horn.
+   model: The deer bounded away. Then forty men came out from behind cover, clad in Lincoln green, with bows in their hands and short swords at their sides. They lifted their caps to Robin Hood, while the Sheriff sat still from amazement.
+   mention: The deer bounded away (p. 60-61)
+   mention: Forty men in Lincoln green came out (p. 60-61)
+   mention: They lifted their caps to Robin, and the Sheriff sat amazed (p. 61)
+   TEACHER GUIDE ORIGINAL: 4. Explain what happens when Robin blows three notes on his horn.
+[qa-5] (sample) Describe the games held in the Sheriff’s honor.
+   model: The best archers set up a small pole a hundred paces away and tied a wreath to it. Anyone who did not shoot through the garland without touching its leaves was given a good sound rap by Little John. The men practiced daily, so many shafts sped through, and the glade echoed with laughter. Even the Sheriff gave a hearty guffaw.
+   mention: A wreath on a pole a hundred paces away (p. 62)
+   mention: Anyone who missed got a rap from Little John (p. 62)
+   mention: Even the Sheriff laughed (p. 62)
+   TEACHER GUIDE ORIGINAL: 5. Describe the games held in the Sheriff’s honor.
+[qa-6] CORE (sample) What two things does the Sheriff notice which spoil the feast for him?
+   model: The cook who came to serve the food was his own servant, whom he supposed was in his kitchen at Nottingham. And the food was served on his own silverware! He nearly choked with rage.
+   mention: The cook was his own servant (p. 63)
+   mention: The food was on his own silverware (p. 63)
+   TEACHER GUIDE ORIGINAL: 6. What two things does the Sheriff notice which spoil the feast for him?
+[qa-7] (sample) How much money does the Sheriff have in his purse? How much does Robin take from him?
+   model: The Sheriff said, "I have only these twenty pieces of gold, and twenty others," and it was true. Robin said he should pay no more than twenty pieces for his entertainment, so the Sheriff still had the other twenty.
+   mention: Twenty pieces of gold, and twenty others (p. 65)
+   mention: Robin took twenty pieces (p. 66)
+   TEACHER GUIDE ORIGINAL: 7. How much money does the Sheriff have in his purse? How much does Robin take from him?
+[qa-8] CORE (sample) What promise does the Sheriff make at the end of the chapter? What does he think as he makes it?
+   model: He swore by St. George that he would never disturb the outlaws in Sherwood. But he thought to himself, "But let me catch any of you out of Sherwood!"
+   mention: He swore by St. George not to disturb the outlaws in Sherwood (p. 66)
+   mention: He thought he would catch them out of Sherwood (p. 66)
+   TEACHER GUIDE ORIGINAL: 8. What promise does the Sheriff make at the end of the chapter? What does he think as he makes it? QUESTIONS FOR FURTHER DISCUSSION 1. Hospitality refers to the way someone receives and treats a guest and conveys a positive sense. Describe the hospitality of the men of Sherwood. What do they do for their guests? How do you feel about the fact that they take money and silver from the Sheriff while he is their guest? What seems to govern whether or not they take everything or leave their guest some of the money he has brought? 2. Do you think that the Sheriff deserves the treatment he receives in this chapter? Why or why not?
+
+== DEEP QUESTIONS ==
+[why] Why did Robin tell the Sheriff to "remember the cattle you tried to buy at Gamewell"?
+   premise: Robin said, "next time you think of cheating a poor man, remember the cattle you tried to buy at Gamewell." (p. 66)
+   premise: Robin's "herd of cattle" turned out to be the King's deer. (p. 60)
+   starter: Robin said this because...
+   checklist: Robin connected the cattle trick with a warning about cheating a poor man. (p. 66)
+   checklist: The "herd" was really the King's deer, so the trick was on the Sheriff. (p. 60)
+   checklist: Robin wanted the Sheriff to learn a lesson about cheating. (p. 66)
+   talk: What lesson do you think the Sheriff learned, if any?
+[compare] Compare how the Sheriff felt on the forest road with how he felt during the archery games.
+   premise: The silence of the woods was making him uneasy, and he jumped at the crackling of a twig. (p. 59)
+   premise: A hearty guffaw came from the Sheriff's own throat, for the spirit of Sherwood Forest was upon him. (p. 62)
+   starter: On the road the Sheriff felt... but at the games he felt...
+   checklist: On the road he was uneasy and jumped at a twig. (p. 59)
+   checklist: At the games he laughed heartily. (p. 62)
+   checklist: You said why his feelings changed: the spirit of Sherwood. (p. 62)
+   talk: Has a place ever changed your mood? What was it about the place?
+[whatif] What if the Sheriff had lied about how much money he had?
+   premise: It was well that he told the truth, for Robin said, "Count it, Little John." (p. 65)
+   premise: Robin said the Sheriff should pay no more than twenty pieces. (p. 65)
+   starter: If the Sheriff had lied, maybe...
+   checklist: You remembered Little John counted the money in the wallet. (p. 65)
+   checklist: You thought about whether Robin would still let him pay only twenty pieces. (p. 65)
+   checklist: You said why telling the truth helped the Sheriff. (p. 65)
+   talk: Why do you think Robin cared whether the Sheriff told the truth?
+[judge] Little John and Much took the Sheriff's silver plate, and Robin called it their "back wages." Was taking it fair? Use two facts from the book.
+   premise: They filled a sack with silver plate so that it would not be noticed as missing. (p. 58)
+   premise: Robin said the three rascally servants would settle their back wages for those plates. (p. 65)
+   starter: I think taking the silver was / was not fair, because...
+   checklist: You said what you think. (p. 65)
+   checklist: You used one fact, such as how they took the silver from the shelves. (p. 58)
+   checklist: You used a second fact, such as Robin calling it their back wages. (p. 65)
+   checklist: You explained how your facts support what you think. Either side can be a good answer. (p. 56-66)
+   talk: Is taking something ever fair if you were not paid for your work?
+
+== PANELS ==
+--- panel 1 (Reader p. 56)
+  caption: The cook gasped in  amazement . Robin Hood! Under the Sheriff's very roof! He had heard great tales of Robin's skill.
+  alt text: The cook stares in amazement at Robin in the kitchen doorway.
+  The cook: Robin Hood! Under the Sheriff's very roof!
+--- panel 2 (Reader p. 56-57)
+  caption: The cook liked Little John, and Robin too. His name was  Much, the miller's son . If they would take him, he would gladly join Robin's service!
+  alt text: The cook shakes hands with Robin Hood.
+  Much: I'll enter your service right gladly!
+--- panel 3 (Reader p. 57)
+  caption: Luckily the wine had flowed freely that day, or the noise of their fight would have brought others! Robin told them to  flee  the house that night. He would join them in the forest tomorrow.
+  alt text: Robin talks quietly with his two friends by candlelight.
+  Robin Hood: Flee the house tonight!
+--- panel 4 (Reader p. 57)
+  caption: Much said Robin should not stay. He knew the  warden  of the west gate and could get them out safely. But Robin laughed. He would go through the gate  with the Sheriff himself !
+  alt text: Robin laughs and shakes his head.
+  Robin Hood: I shall go through with the Sheriff himself!
+--- panel 5 (Reader p. 57)
+  caption: Robin told them to find his merry men in the edge of the wood. The men must get  two fine stags  for tomorrow's supper, for they would have great company!
+  alt text: Robin points toward the forest, giving his orders.
+  Robin Hood: We shall have great company!
+--- panel 6 (Reader p. 57-58)
+  caption: When Robin left, Little John had an idea. It seemed a true pity not to take some of the Sheriff's  silver plate  to remember him by! “Indeed,” said the cook.
+  alt text: Little John looks slyly at shelves of shining silver plates.
+  Little John: Something to remember him by!
+--- panel 7 (Reader p. 58)
+  caption: They filled a big  sack  with silver plate, taking it so it would not be noticed. They swung the sack between them and went into the friendly shelter of  Sherwood Forest .
+  alt text: Little John and Much carry a heavy sack between them into the forest.
+  Much: Into Sherwood!
+--- panel 8 (Reader p. 58)
+  caption: Next morning the servants woke up late. The steward's cracked head was still in such a  whirl  that no one noticed the  theft  yet.
+  alt text: The steward sits holding his head in a whirl.
+  The steward: My head is spinning...
+--- panel 9 (Reader p. 58)
+  caption: At breakfast, the Sheriff talked about what he wanted most: that fine herd of cattle near Gamewell! He had been dreaming about it. Robin still seemed so  silly  that the Sheriff did not hide his thoughts.
+  alt text: At breakfast, the Sheriff dreams of a big herd of cattle.
+  The Sheriff: That fine herd of cattle near Gamewell...
+--- panel 10 (Reader p. 59)
+  caption: So they set out. Robin drove his little  butcher's cart , pulled by the lean mare. The Sheriff rode a  horse . They took the road through Sherwood Forest.
+  alt text: Robin drives a little cart and the Sheriff rides a horse into the forest.
+  Robin Hood: Into my forest, Sheriff!
+--- panel 11 (Reader p. 59)
+  caption: Deeper in the forest, Robin whistled and sang. Why so happy? asked the Sheriff. The  silence  of the woods was making him uneasy.
+  alt text: Deep in the forest, Robin whistles while the Sheriff looks around nervously.
+  The Sheriff: Why are you so happy?
+--- panel 12 (Reader p. 59)
+  caption: Robin said he was whistling to keep up his  courage . The Sheriff asked what he had to fear, with the Sheriff of Nottingham beside him!
+  alt text: Robin grins and puts a finger to his lips as he whistles.
+  Robin Hood: I am whistling to keep my courage up!
+--- panel 13 (Reader p. 59)
+  caption: Robin said people say Robin Hood's men care nothing for the Sheriff. “Pooh!” said the Sheriff, and snapped his fingers. That was what their lives were worth, if he could catch them!
+  alt text: The Sheriff snaps his fingers angrily.
+  The Sheriff: Pooh!
+--- panel 14 (Reader p. 59-60)
+  caption: Robin said Robin Hood was on this very road the last time he came to town. Just then a  twig  cracked under the horse's feet, and the Sheriff  jumped !
+  alt text: The Sheriff jumps in his saddle as a twig cracks under his horse.
+  The Sheriff: Did you see him?
+--- panel 15 (Reader p. 60)
+  caption: Yes, Robin had seen him! “He wanted the use of this mare and cart,” said Robin. “He said he would like to be a  butcher .” (He was talking about himself!)
+  alt text: Robin points down the road with a twinkle in his eye.
+  Robin Hood: He said he would like to be a butcher!
+--- panel 16 (Reader p. 60)
+  caption: At a turn in the road stood a herd of the  King's deer , grazing. Robin pointed: “There is my herd of cattle, good Sheriff! Are they not fat?”
+  alt text: A herd of the King's deer grazes at a bend in the road.
+  Robin Hood: There is my herd of cattle!
+--- panel 17 (Reader p. 60)
+  caption: The Sheriff pulled up his horse. He wished he were out of this forest! He told Robin to go his own way and let him go his. But Robin grabbed the Sheriff's  bridle .
+  alt text: The Sheriff pulls his horse back, wanting to leave.
+  The Sheriff: Let me go mine!
+--- panel 18 (Reader p. 60-61)
+  caption: Robin said the Sheriff must meet his friends and dine with him, since the Sheriff had fed him so well. He blew  three notes  on his horn. The deer bounded away!
+  alt text: Robin blows three notes on his horn as the deer run away.
+  The horn: Toot! Toot! Toot!
+--- panel 19 (Reader p. 60-61)
+  caption: Out from the trees came  forty men  in Lincoln green, with bows and short swords. They lifted their caps to Robin. The Sheriff sat still in amazement.
+  alt text: Forty men in green come out of the trees and lift their caps to Robin.
+  The Sheriff: Robin Hood's men!
+--- panel 20 (Reader p. 61)
+  caption: One man knelt before the Sheriff in  mock reverence  (pretend respect): “Welcome to the greenwood!” It was Little John! He said the Sheriff was to blame: he had been  denied his dinner !
+  alt text: Little John bows low before the Sheriff in mock respect.
+  The Sheriff: Reynold Greenleaf, you have betrayed me!
+--- panel 21 (Reader p. 61)
+  caption: They twisted and turned through the trees until the Sheriff's head was  dizzy . They came to an open space under wide-spreading  oaks . A fire crackled, and the two stags were ready for cooking.
+  alt text: A big fire crackles under huge oaks in an open glade.
+  The Sheriff: Where are they taking me?
+--- panel 22 (Reader p. 62)
+  caption: Robin said they would have  games  to honor their guest while the new cook made a feast. Robin sat the Sheriff under the largest oak and sat down by him. The glade smelled of roasting venison.
+  alt text: Robin sits beside the Sheriff under the largest oak.
+  Robin Hood: Let us have a few games!
+--- panel 23 (Reader p. 62)
+  caption: The best archers tied a  wreath  to a pole a hundred paces away. Each archer had to shoot through the  garland  without touching its leaves.
+  alt text: Archers shoot at a wreath tied to a pole far away.
+  An archer: Right through the garland!
+--- panel 24 (Reader p. 62)
+  caption: Anyone who missed got a sound  rap  from Little John! But the men  practiced daily , so many arrows sped cleanly through. Now and then an unlucky fellow went spinning, and the glade echoed with laughter.
+  alt text: An archer who missed tumbles over as Little John gives him a rap.
+  Little John: Missed it!
+--- panel 25 (Reader p. 62)
+  caption: Even the Sheriff gave a hearty  guffaw  (a big laugh)! The spirit of Sherwood Forest was upon him.
+  alt text: The Sheriff laughs heartily at the games.
+  The Sheriff: Ha! Ha! Ha!
+--- panel 26 (Reader p. 62-63)
+  caption: Then came two more surprises. The cook came to serve the food, and the Sheriff saw his  own servant , who should have been in his kitchen at Nottingham!
+  alt text: The Sheriff stares at the cook serving the food.
+  The Sheriff: My own cook!
+--- panel 27 (Reader p. 63)
+  caption: Much grinned and served the plates. The Sheriff nearly choked with rage. It was his  own silverware ! “You rascals!” he sputtered. He would not touch their food!
+  alt text: The Sheriff sputters with rage at the silver plates.
+  The Sheriff: You rascals! My best silver!
+--- panel 28 (Reader p. 63)
+  caption: “ Grammercy! ” said Robin. The platters were only used to honor him. And as for his life, for the love of Little John, his life was  granted  (given to him)!
+  alt text: Robin smiles and raises a hand to calm the Sheriff.
+  Robin Hood: For the love of Little John your life is granted you!
+--- panel 29 (Reader p. 63)
+  caption: So the Sheriff sat down again. Soon the cook's dishes disappeared down his throat as fast as anyone's! They  feasted royally  until the sun went low.
+  alt text: The Sheriff eats heartily with the outlaws.
+  The Sheriff: This is very good...
+--- panel 30 (Reader p. 63-64)
+  caption: The Sheriff stood and thanked Robin, once a butcher, Little John, once a beggar, and Much, once a cook. But he made  no promises  for when they came to Nottingham, for he followed the  King's commands .
+  alt text: The Sheriff stands to thank his hosts.
+  The Sheriff: I follow the King's commands.
+--- panel 31 (Reader p. 64)
+  caption: Robin said the Sheriff had forgotten  two things . He came to buy a herd of cattle. And whoever dines at the  Greenwood Inn  must pay the  landlord !
+  alt text: Robin holds up two fingers, smiling.
+  Robin Hood: He who dines at the Greenwood Inn must pay the landlord!
+--- panel 32 (Reader p. 64)
+  caption: The Sheriff fidgeted like a boy who had forgotten his lesson. He had only a small sum, he said. Then Little John, Much and Robin each wanted their  wages  too!
+  alt text: Little John, Much and Robin each point to themselves.
+  Much: And mine!
+  Robin Hood: And mine!
+--- panel 33 (Reader p. 65)
+  caption: The Sheriff asked if the silver dishes were worth anything. Robin said the three “rascally servants” would take the plates as their  back wages . They would keep the herd for their own use, and the King's.
+  alt text: Robin gestures at the pile of silver plates.
+  Robin Hood: Those plates will settle our back wages!
+--- panel 34 (Reader p. 65)
+  caption: The Sheriff said he had twenty pieces of gold, and twenty others. It was good that he told the  truth , because Robin said, “Count it, Little John.” Little John turned the wallet inside out. True enough!
+  alt text: Little John turns the Sheriff's wallet inside out.
+  Little John: 'Tis true enough!
+--- panel 35 (Reader p. 65)
+  caption: Robin  decreed  (made a rule) that the Sheriff would pay no more than  twenty pieces  of gold. Was it fair, men of the greenwood? “Good!” said the others.
+  alt text: Robin raises his hand to give his ruling to the outlaws.
+  Robin Hood: Is it fair, men of the greenwood?
+--- panel 36 (Reader p. 65-66)
+  caption: Will Stutely said the Sheriff must swear by his  patron saint . “I swear by  St. George  that I will never disturb the outlaws in Sherwood,” said the Sheriff. But secretly he thought: let me catch any of you  out of  Sherwood!
+  alt text: The Sheriff swears an oath with his hand raised.
+  The Sheriff: I swear by St. George!
+  The Sheriff: But let me catch any of you out of Sherwood!
+--- panel 37 (Reader p. 66)
+  caption: Robin led the Sheriff's horse to the main road. “Farewell, Sheriff,” he said. Next time he thought of  cheating a poor man , he should remember the cattle he tried to buy at Gamewell! Then Robin slapped the horse, and off went the Sheriff.
+  alt text: Robin slaps the Sheriff's horse, sending him off down the road.
+  Robin Hood: Remember the cattle you tried to buy at Gamewell!
+--- vocabulary grammercy: A word once used to express astonishment or gratitude.
+--- vocabulary patron: A saint one prays to for help and protection.
+--- vocabulary flee: To run away from danger.
+--- vocabulary warden: A guard in charge of a place, like a town gate.
+--- vocabulary plate: Plates, dishes and cups made of silver.
+--- vocabulary theft: Stealing.
+--- vocabulary vision: A picture in your mind, like a dream.
+--- vocabulary courage: Being brave.
+--- vocabulary bridle: The straps on a horse's head, used to guide it.
+--- vocabulary reverence: Pretend respect, done as a joke.
+--- vocabulary garland: A ring of leaves or flowers; the book also calls it a wreath.
+--- vocabulary lieutenant: The leader's right-hand man. The book calls Little John "the tall lieutenant."
+--- vocabulary guffaw: A loud, hearty laugh.
+--- vocabulary rascals: People who play tricks or behave badly.
+--- vocabulary landlord: The owner of an inn, who charges guests for meals.
+--- vocabulary wages: Money paid to a worker for his work.
+--- vocabulary decreed: Made an official ruling.
+--- true/false 1: The cook said he would enter Robin's service right gladly. True. He said, "I'll enter your service right gladly" (p. 57).
+--- true/false 2: Robin left Nottingham that same night with Little John and Much. Fib. He said, "Nay, I will not," and stayed to go with the Sheriff (p. 57).
+--- true/false 3: The servants in the Sheriff's house woke late the next morning. True. The servants awoke late (p. 58).
+--- true/false 4: The Sheriff rode into the forest in the butcher's cart. Fib. Robin rode in the cart; the Sheriff was mounted on a horse (p. 59).
+--- true/false 5: When Robin blew his horn, the deer stayed still. Fib. The deer bounded away (pp. 60-61).
+--- true/false 6: Robin placed the Sheriff beneath the largest oak. True. Robin Hood placed the Sheriff beneath the largest oak and sat down by him (p. 62).
+--- true/false 7: The Sheriff gave a hearty guffaw at the games. True. A hearty guffaw came from the Sheriff's own throat (p. 62).
+--- true/false 8: The Sheriff told a lie about how much money he had. Fib. It was well that he told the truth (p. 65).
+--- true/false 9: The Sheriff swore he would never disturb the outlaws in Sherwood. True. He swore by St. George that he would never disturb the outlaws in Sherwood (p. 66).
+--- true/false 10: Robin led the Sheriff's horse through many thickets to the main road. True. He led him through many thickets until they reached the main road (p. 66).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab flee: kid-level meaning (not a Teacher's Guide word); book p. 57 ("flee the house tonight") uses it without a definition.
+  vocab warden: kid-level meaning; book p. 57 ("I know the warden at the west gate") uses it without a definition.
+  vocab plate: kid-level meaning; book p. 57-58 ("the Sheriff's silver plate", later "his own silverware") uses it without a definition.
+  vocab theft: kid-level meaning; book p. 58 ("the theft went undiscovered") uses it without a definition.
+  vocab vision: kid-level meaning; book p. 58 ("a vision of them had been in his dreams") uses it without a definition.
+  vocab courage: kid-level meaning; book p. 59 ("to keep my courage up") uses it without a definition.
+  vocab bridle: kid-level meaning; book p. 60 ("seizing the Sheriff's bridle") uses it without a definition.
+  vocab reverence: kid-level meaning; book p. 61 ("bending his knee in mock reverence") uses it without a definition.
+  vocab garland: kid-level meaning; book p. 62 calls it "a wreath" and then "the garland".
+  vocab lieutenant: kid-level meaning; book p. 62 ("a blow from the tall lieutenant", meaning Little John) uses it without a definition.
+  vocab lieutenant: kid-level meaning; book p. 62 ("a blow from the tall lieutenant", meaning Little John) uses it without a definition.
+  vocab guffaw: kid-level meaning; book p. 62 ("a hearty guffaw") uses it without a definition.
+  vocab rascals: kid-level meaning; book p. 63 ("You rascals!") uses it without a definition.
+  vocab landlord: kid-level meaning; book p. 64 ("he who dines at the Greenwood Inn must pay the landlord") uses it without a definition.
+  vocab wages: kid-level meaning; book pp. 64-65 ("my own wages", "our back wages") uses it without a definition.
+  vocab decreed: kid-level meaning; book p. 65 ("decreed Robin") uses it without a definition.
+  neg mc-4: the evidence's "Nay, I will not" refuses the cook's offer; "I shall go through with the Sheriff himself" is stated positively.
+  neg mc-6: the evidence's "would not be noticed as missing" is about how they took it; "filled it with silver plate from the shelves" is stated positively.
+  neg mc-16: the question asks what happened to an archer who missed; the evidence "anyone who did not shoot through the garland ... was given a good sound rap" states it.
+  neg mc-22: the evidence's "never disturb the outlaws" is the oath; "I swear by St. George" is stated positively.

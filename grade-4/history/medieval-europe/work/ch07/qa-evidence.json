@@ -1,0 +1,82 @@
+{
+  "qa-lord": [
+    [
+      51,
+      "The serfs grew food on the land, kept animals that grazed on the land, and used the wood from the forests."
+    ],
+    [
+      51,
+      "The lord provided a mill to grind the grain grown on the manor, and large community ovens for baking the grain into bread."
+    ],
+    [
+      51,
+      "The lord also provided farming equipment such as plows and wagons, and teams of oxen to pull the plows and wagons."
+    ],
+    [
+      51,
+      "The lord provided the serfs with law and order. The lord had the authority to make important decisions."
+    ],
+    [
+      51,
+      "If an enemy were to attack, the lord’s army would protect his people."
+    ]
+  ],
+  "qa-serfs": [
+    [
+      51,
+      "The serfs had to spend most of their time working in the fields, producing food for the lord of the manor and his household."
+    ],
+    [
+      51,
+      "Serfs also had to give part of everything they grew or produced to the lord of the manor."
+    ],
+    [
+      51,
+      "They gave him some of the firewood they collected in the forest."
+    ],
+    [
+      51,
+      "And if they used the lord’s mill to grind their grain into flour, they had to give the lord some of that, too."
+    ],
+    [
+      52,
+      "For example, the serfs had to keep the walls of the lord’s manor repaired. If heavy barrels needed to be stacked or moved, the serfs had to do it."
+    ]
+  ],
+  "qa-fields": [
+    [
+      53,
+      "In this system, all the cropland on an estate was divided into three fields."
+    ],
+    [
+      53,
+      "Each year, one field was planted in the spring, one field was planted in the fall, and one field was left fallow, or unplanted."
+    ],
+    [
+      53,
+      "The next year, each field would be used differently."
+    ],
+    [
+      53,
+      "The third year the field would be left unplanted. This gave the soil a chance to recover."
+    ],
+    [
+      54,
+      "The fields that were not planted had a chance to recover nutrients as old matter broke down and replenished the soil."
+    ]
+  ],
+  "qa-cooperation": [
+    [
+      54,
+      "People on a manor estate lived closely together. They had to cooperate with one another. They had to share pastureland."
+    ],
+    [
+      55,
+      "People had to work together to create or produce goods for trade."
+    ],
+    [
+      55,
+      "Cooperation was essential to survival. It wasn’t really a choice."
+    ]
+  ]
+}

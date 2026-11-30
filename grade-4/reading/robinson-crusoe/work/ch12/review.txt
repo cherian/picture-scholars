@@ -1,0 +1,587 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did Crusoe send Friday to the shore to find?
+   * Turtle eggs
+     Fresh water
+     Firewood
+     Sea shells
+   evidence: I was busy with such things one morning when I sent Friday to the shore to find turtle eggs.
+   explanation shown to the child: He sent Friday to the shore to find turtle eggs (p. 148).
+[mc-2] Why was Friday so terribly scared when he saw the canoes?
+   * He thought they had come to look for him and eat him
+     He thought a great storm was coming
+     He had hurt his foot on the fence
+     He had dropped all the turtle eggs
+   evidence: He thought the savages had come to look for him and eat him.
+   explanation shown to the child: He thought they had come to look for him and eat him (p. 149).
+[mc-3] What did Crusoe tell Friday about the danger they were in?
+   * He was in as much danger as Friday, and they must fight
+     They should hide in the cave until night
+     They should sail away in the big boat
+     Friday should run into the woods alone
+   evidence: I told him I was in as much danger as he was and that we must fight.
+   explanation shown to the child: He told Friday he was in as much danger as Friday was, and that they must fight (p. 149).
+[mc-4] Through his spyglass, how many canoes did Crusoe see?
+   * Three canoes
+     Five canoes
+     Two canoes
+     Eight canoes
+   evidence: I saw 21 savages, three prisoners, and three canoes.
+   explanation shown to the child: He saw 21 of them, three prisoners and three canoes (p. 149).
+[mc-5] How did Crusoe enter the woods?
+   * With all possible wariness and silence
+     Running and shouting loudly
+     Singing to keep up his courage
+     Along the open beach in plain sight
+   evidence: I entered the woods with all possible wariness and silence.
+   explanation shown to the child: He entered the woods with all possible wariness and silence (pp. 150-151).
+[mc-6] What did Friday tell Crusoe about the prisoner lying on the sand?
+   * He was one of the bearded men
+     He was Friday's brother
+     He was a sailor from England
+     He was fast asleep
+   evidence: This fired my soul, for he told me this prisoner was one of the bearded men.
+   explanation shown to the child: Friday told him this prisoner was one of the bearded men (p. 151).
+[mc-7] What did Crusoe see plainly in his spyglass?
+   * A white man on the beach with his hands and feet tied
+     A tall ship with its sails up, close to the shore
+     A herd of wild goats running along the hill
+     A woman and a child sitting in a canoe
+   evidence: I saw plainly in my spyglass a white man on the beach, with his hands and feet tied.
+   explanation shown to the child: He saw a white man on the beach, with his hands and feet tied (p. 151).
+[mc-8] How much nearer was the little thicket?
+   * 50 yards nearer
+     Ten yards nearer
+     Two hundred yards nearer
+     A thousand yards nearer
+   evidence: There was a little thicket 50 yards nearer them than the place I was.
+   explanation shown to the child: The little thicket was 50 yards nearer them (p. 151).
+[mc-9] What did Crusoe say to Friday just before they fired?
+   * “Do exactly what you see me do.”
+     “Run home and hide in the cave.”
+     “Wait here until dark.”
+     “Go and fetch the canoe.”
+   evidence: As they stooped to untie the vines at his feet, I said to Friday, “Do exactly what you see me do.”
+   explanation shown to the child: He said to Friday, "Do exactly what you see me do" (p. 151).
+[mc-10] In what language did Crusoe first ask the freed prisoner who he was?
+   * Portuguese
+     English
+     Spanish
+     Friday's language
+   evidence: I lifted him up and asked him in Portuguese who he was.
+   explanation shown to the child: He lifted him up and asked him in Portuguese who he was (pp. 152-153).
+[mc-11] What did Crusoe give the Spaniard right after he cut him free?
+   * A drink from the bottle in his pocket
+     A hat to keep off the hot sun
+     His goat-skin cap to wear
+     A ride home on his back
+   evidence: I took the bottle out of my pocket and gave him a drink.
+   explanation shown to the child: He took the bottle out of his pocket and gave him a drink (p. 153).
+[mc-12] Why did Crusoe decide to chase the canoe by sea?
+   * He was anxious they would bring back two or three hundred more
+     He wanted the canoe for himself
+     He wanted to go to the mainland that day
+     Friday asked him to
+   evidence: I was very anxious about their escape, lest they bring back two or three hundred more upon us.
+   explanation shown to the child: He was afraid they would bring back two or three hundred more upon them (p. 154).
+[mc-13] What did Crusoe do right away for the prisoner he found in the canoe?
+   * He cut the twisted vines that bound him
+     He gave him a gun
+     He paddled him out to sea
+     He carried him to the cave
+   evidence: I immediately cut the twisted vines that bound him.
+   explanation shown to the child: He immediately cut the twisted vines that bound him (p. 154).
+[mc-14] Who was the prisoner in the canoe?
+   * Friday's father
+     Friday's brother
+     The Spaniard's son
+     A sailor from a wreck
+   evidence: When he calmed himself, he told me this was his father.
+   explanation shown to the child: When Friday calmed himself, he told Crusoe this was his father (p. 154).
+[mc-15] What did Friday run home to get for his father?
+   * An earthen jug of fresh water
+     His hatchet from the woods
+     A warm blanket for the night
+     More bullets for the guns
+   evidence: He had been home for an earthen jug to bring his father fresh water.
+   explanation shown to the child: He had been home for an earthen jug to bring his father fresh water (p. 156).
+[mc-16] What did Crusoe give his two weak, rescued prisoners at home?
+   * Shelter and beds of rice straw
+     A hammock in the trees
+     A room in the big boat
+     Blankets on the beach
+   evidence: As soon as I had given my weak, rescued prisoners shelter and beds of rice straw, I began to think of how to provide for them.
+   explanation shown to the child: He gave them shelter and beds of rice straw (p. 157).
+[mc-17] How did Crusoe talk with the men he called his "new subjects"?
+   * With Friday acting as interpreter
+     With drawings in the sand
+     With his own Spanish only
+     By writing notes to each other
+   evidence: I entered into a conversation with my new subjects, with Friday acting as interpreter, for the Spaniard spoke the language of the savages pretty well.
+   explanation shown to the child: Friday acted as interpreter, because the Spaniard spoke the language of Friday's people pretty well (p. 157).
+[mc-18] Years later, what did Crusoe learn the four escaped men told their people?
+   * That the island was enchanted
+     That the island had many goats
+     That Crusoe was their friend
+     That a ship was coming
+   evidence: They told their people the island was enchanted and that whoever went there would be destroyed by fire from the gods.
+   explanation shown to the child: They told their people the island was enchanted, and that fire from the gods would destroy anyone who went there (pp. 157-158).
+[mc-19] How many of the Spaniard's countrymen were living at peace on the mainland?
+   * Sixteen
+     Five
+     Twenty
+     Two
+   evidence: The sixteen of his countrymen were indeed at peace with the savages, but lacked so many necessities that they were barely alive.
+   explanation shown to the child: Sixteen of his countrymen were at peace there, but barely alive (p. 158).
+[mc-20] What was the Spaniards' ship carrying?
+   * Chiefly hides and silver
+     Sugar and tobacco
+     Gold and spices
+     Guns and gunpowder
+   evidence: Their ship had been bound from Rio de la Plata to Havana, carrying chiefly hides and silver.
+   explanation shown to the child: Their ship was carrying chiefly hides and silver (p. 158).
+[mc-21] Why did the Spaniard advise waiting half a year?
+   * To grow more food
+     To wait for the rains to stop
+     To build a stronger fence
+     To learn to sail the big boat
+   evidence: The Spaniard advised that we delay half a year in order to grow more food.
+   explanation shown to the child: He advised that they delay half a year in order to grow more food (p. 159).
+[mc-22] Why did they agree on a signal?
+   * So Crusoe would know them before they came ashore
+     So they could call for help in a storm
+     So Friday could find his way home
+     So the Spaniards could find the island
+   evidence: We agreed on a signal they would hang out on their return, so that I would know them before they came ashore.
+   explanation shown to the child: They agreed on a signal so that Crusoe would know them before they came ashore (p. 160).
+
+== FACT OR FIB ==
+[tf-1] Crusoe saw five canoes on the beach.  -> False   evidence: I saw 21 savages, three prisoners, and three canoes.
+[tf-2] Friday followed close at Crusoe's heels in the woods.  -> True   evidence: Friday followed close at my heels.
+[tf-3] The prisoner Crusoe cut free on the beach was English.  -> False   evidence: He answered, faintly, that he was Spanish.
+[tf-4] Friday came close behind Crusoe with a great deal of courage.  -> True   evidence: Friday, with a great deal of courage, came close behind me.
+[tf-5] When Friday saw his father, he kissed him, hugged him, laughed and danced.  -> True   evidence: When Friday looked in his face it would have moved anyone to tears to see how he kissed him, hugged him, cried, laughed, hollered, sang, danced, and jumped like a crazy creature.
+[tf-6] Friday brought his father goat's milk in an earthen jug.  -> False   evidence: He had been home for an earthen jug to bring his father fresh water.
+[tf-7] Friday did his work at the place of the fight so well that Crusoe hardly knew the place.  -> True   evidence: He performed this so well that I hardly knew the place the next time I came to it.
+[tf-8] Friday's father thought the four who escaped would soon come back with a great army.  -> False   evidence: His opinion was that they were so frightened by the manner of the attack, the noise and the fire, that they would tell their people the others had been killed by thunder and lightning, not by men.
+[tf-9] In a month, the four of them planted 22 bushels of barley.  -> True   evidence: His advice was so good that all four of us fell to digging and in a month we planted 22 bushels of barley and sixteen of rice.
+[tf-10] Crusoe gave the Spaniard and Friday's father a musket each.  -> True   evidence: I gave each of them a musket, about eight rounds of ammunition, and provisions of bread and grapes sufficient for many days.
+
+== ORDER ==
+  Friday comes running back over the fence.
+     evidence: He had not been long gone when he came running back and flew over the fence as if he could not feel the ground.
+  Crusoe looks from the hill with his spyglass.
+     evidence: Thus prepared, I took my spyglass up the hill to see what I could see.
+  Crusoe and Friday creep through the woods.
+     evidence: I entered the woods with all possible wariness and silence.
+  Crusoe cuts the Spaniard free.
+     evidence: While Friday fired, I took my knife and cut the bonds from the poor victim.
+  Friday recognizes his father in a canoe.
+     evidence: When he calmed himself, he told me this was his father.
+  The Spaniard and Friday's father leave for the mainland.
+     evidence: He and Friday’s father left in one of the canoes that they came in as prisoners.
+
+== CAUSE -> EFFECT ==
+  Crusoe was anxious the men in the canoe would bring back hundreds more.  =>  He decided to pursue them by sea.
+     evidence: I was very anxious about their escape, lest they bring back two or three hundred more upon us. So I decided to pursue them by sea.
+  Friday was so busy with his father.  =>  Crusoe did not have the heart to call him.
+     evidence: Friday was so busy with his father that I did not have the heart to call him.
+  In the opinion of Friday's father, the four who escaped were so frightened by the noise and the fire...  =>  ...that they would say it was thunder and lightning, not men.
+     evidence: His opinion was that they were so frightened by the manner of the attack, the noise and the fire, that they would tell their people the others had been killed by thunder and lightning, not by men.
+  His stock of grain would not be enough for everyone.  =>  The Spaniard advised they delay half a year to grow more food.
+     evidence: The Spaniard advised that we delay half a year in order to grow more food. My stock of grain would not be enough for the four of us as well as all his countrymen to make a voyage to the American colonies.
+
+== BOOK QUOTES ("real words") ==
+[quote-die] "Me die when you say die, master." said by Friday (p. 149)
+   attribution sentence: “Can you fight, Friday?” I asked. “ Me shoot,” he said, “but there many great number.” “No matter,” I said. “Our guns will frighten the ones we do not kill.” I asked him if he would stand by me and do just as I told him. He said, “Me die when you say die, master.”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['bushels', 'despair', 'earthen', 'enchanted', 'interpreter', 'necessities', 'nimble', 'provisions', 'spyglass', 'thicket', 'wariness']
+bank today: words = ['despair', 'enchanted', 'nimble', 'wariness']
+[fill-l4e3-2] (book, TG List 4, Exercise 3, item 2, p. 150-151) I entered the woods with all possible ___ and silence.
+   -> ['wariness']
+[fill-l4e3-3] (book, TG List 4, Exercise 3, item 3, p. 153-154) ...the other, who was too ___, reached the shore and swam out to the canoe.
+   -> ['nimble']
+[fill-b-provisions] (book, p. 148) During the season when the rain kept me indoors, I prepared ___ for our voyage.
+   -> ['provisions']
+[fill-b-spyglass] (book, p. 149) Thus prepared, I took my ___ up the hill to see what I could see.
+   -> ['spyglass']
+[fill-b-thicket] (book, p. 151) There was a little ___ 50 yards nearer them than the place I was.
+   -> ['thicket']
+[fill-b-earthen] (book, p. 156) He had been home for an ___ jug to bring his father fresh water.
+   -> ['earthen']
+[fill-b-interpreter] (book, p. 157) I entered into a conversation with my new subjects, with Friday acting as ___, for the Spaniard spoke the language of the savages pretty well.
+   -> ['interpreter']
+[fill-b-enchanted] (book, p. 157-158) They told their people the island was ___ and that whoever went there would be destroyed by fire from the gods.
+   -> ['enchanted']
+[fill-b-necessities] (book, p. 158) The sixteen of his countrymen were indeed at peace with the savages, but lacked so many ___ that they were barely alive.
+   -> ['necessities']
+[fill-b-despair] (book, p. 158) He told me they often talked of escape, but because they had no vessel and no tools to make one, their talks always ended in ___.
+   -> ['despair']
+[fill-l4e2-1] (tg, TG List 4, Exercise 2, item 1, p. 150-151) By nature full of ___, Rachel tested the water for 15 minutes before she was convinced it was warm enough to jump in.
+   -> ['wariness']
+[fill-l4e2-12] (tg, TG List 4, Exercise 2, item 12, p. 153-154) Mountain goats are so ___ they can jump from rock to rock on steep mountain slopes.
+   -> ['nimble']
+
+== ASIDES (our framing, not the book: is it fair, short, attributed to Crusoe, and recorded in tg-edits.md?) ==
+[savages] after panel 1: What Crusoe thinks, and what we know:  This story is told by Crusoe himself, in a book written long ago. He calls the people who come to the island “savages.” People used that word then to look down on others, and we do not use it today. The visitors were Indigenous people of the Caribbean, and the book tells only Crusoe’s side of the story. As you read, ask: what does Crusoe think, and how might the other people see it? 
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-2] CORE (tg) What does Friday say before the fight that proves his loyalty to Crusoe?
+   model: He said, "I die when you say die," meaning that he would follow Crusoe's orders absolutely.
+   mention: Friday said, "I die when you say die" (or "Me die when you say die, master") (p. 149-150)
+   mention: It means he would do whatever Crusoe told him (p. 149)
+   TEACHER GUIDE ORIGINAL: 2. What does Friday say before the fight that proves his loyalty to Crusoe? He says, "I die when you say die," meaning that he will follow Crusoe's orders absolutely.
+[qa-4] CORE (tg) Describe Friday’s role in the ambush of the cannibals.
+   model: He did just what Crusoe did when they fired their guns, just as Crusoe told him to. His aim was much better than Crusoe's, so on the first shot he hit more of the men than Crusoe did. He also looked out from the great tree, ran back to fetch the guns, and chased the men who ran. The plan was Crusoe's, but Friday did at least as much of the work.
+   mention: He did just what Crusoe did when they fired (p. 151)
+   mention: His aim was much better than Crusoe's (p. 152)
+   mention: He looked out from the great tree, fetched the guns, or chased the men who ran (p. 151-153)
+   TEACHER GUIDE ORIGINAL: 4. Describe Friday's role in the ambush of the cannibals. He does everything that Crusoe does but, since he is a better shot, he seems to kill more of the savages. The plan is Crusoe's but its execution rests at least as much on Friday.
+[qa-7] CORE (tg) Who does the prisoner in the boat turn out to be?
+   model: He was Friday's father.
+   mention: The prisoner was Friday's father (p. 154)
+   mention: Also good: Friday kissed him, hugged him, laughed and danced for joy (p. 154)
+   TEACHER GUIDE ORIGINAL: 7. Who does the prisoner in the boat turn out to be? He is Friday's father.
+[qa-12] CORE (tg) How does this information change Crusoe’s plans for the future?
+   model: His thoughts of sailing to the mainland cooled. Instead, he decided to help the Spaniards: the Spaniard and Friday's father would go to the mainland and bring them to Crusoe's island, if they would make a solemn vow to accept him as their commander. The Spaniard was sure they would agree because they were so out of hope.
+   mention: He became less eager to sail to the mainland himself, and decided to send for the Spaniards instead (p. 158)
+   mention: The Spaniard and Friday's father would bring them to him (p. 158-159)
+   mention: They had to vow to accept him as their commander (p. 158-159)
+   TEACHER GUIDE ORIGINAL: 12. How does this information change Crusoe's plans for the future? Instead of trying to join the Spaniards in Friday's tribe, he decides to bring them to his island if they will accept him as their commander. The Spaniard thinks they will agree because they are so desperate.
+[qa-1] (tg) Why is Friday afraid at the sight of the canoes?
+   model: He thought they had come to look for him and eat him.
+   mention: He thought they had come to look for him (p. 149)
+   mention: He was afraid they would eat him (p. 149)
+   TEACHER GUIDE ORIGINAL: 1. Why is Friday so afraid at the sight of the canoes? He thinks his enemies have come back looking for him to eat him.
+[qa-3] (tg) What is different about the prisoner who is bound and next to be eaten?
+   model: He was a European, a white man with clothes on, one of the "bearded men." This made Crusoe even more determined to attack and save him.
+   mention: He was a European, a white man with clothes on (p. 151)
+   mention: Also good: this made Crusoe even more determined to save him (p. 151)
+   TEACHER GUIDE ORIGINAL: 3. What is different about the prisoner who is bound and next to be eaten? He is a European, which makes Crusoe even more determined to attack and save him.
+[qa-5] (tg) What does Friday’s behavior reveal about his personality?
+   model: He was very brave, loyal and obedient, doing whatever Crusoe asked without questioning.
+   mention: He was brave: he came close behind Crusoe "with a great deal of courage" (p. 152)
+   mention: He was loyal and obedient: he did just as Crusoe told him (p. 149-151)
+   TEACHER GUIDE ORIGINAL: 5. What does Friday's behavior reveal about his personality? He is very brave, loyal and obedient, doing whatever Crusoe asks without questioning.
+[qa-6] (tg) Why does Crusoe want to chase the cannibals by boat?
+   model: He was afraid that if any of them made it back home, they would bring back larger numbers, "two or three hundred more," to destroy Crusoe and Friday.
+   mention: Also good: Four men got away in a canoe (p. 154)
+   mention: They might bring back two or three hundred more (p. 154)
+   TEACHER GUIDE ORIGINAL: 6. Why does Crusoe want to chase the cannibals by boat? He's afraid if any make it back home they will bring larger numbers back to destroy Crusoe and Friday.
+[qa-8] (tg) What is the physical condition of the Spaniard? How do they try to help him?
+   model: He was weak and very thirsty, and he could not stand because his ankles were so swollen from the vines he had been tied with. They gave him water, bread and raisins. Then Friday carried the Spaniard to the canoe and paddled both rescued men home, where Crusoe gave them shelter and beds of rice straw to rest on.
+   mention: He was weak and thirsty and could not stand: his ankles were swollen from the vines (p. 156)
+   mention: They gave him water, bread and raisins (p. 156)
+   mention: Friday took him home in the boat, and Crusoe gave them shelter and beds of rice straw (p. 156-157)
+   TEACHER GUIDE ORIGINAL: 8. What is the physical condition of the Spaniard? How do they try to help him? 59 He is very thirsty and cannot stand well because his ankles are swollen from having been tied. They give him food and drink then take him and the father back to the compound to rest.
+[qa-9] (tg) Crusoe refers to the two men as his “new subjects.” What does this reveal about Crusoe’s attitudes?
+   model: It showed that Crusoe saw himself as the commander of the island, with control over the people on it, even over another European.
+   mention: Calling them "subjects" is how a king talks, so Crusoe saw himself as having control of the island (p. 157)
+   mention: He said this even about the Spaniard, another European (p. 157)
+   TEACHER GUIDE ORIGINAL: 9. Crusoe refers to the two men as his "new subjects." What might this reveal about Crusoe's attitudes? He is asserting the control he has on the island, even in the presence of another European. (There may be less irony than in the scene when he described his dinner.)
+[qa-10] (tg) Why do the savages never return for revenge?
+   model: Crusoe learned years later that the four who escaped told their people the island was enchanted and that fire from the gods would destroy anyone who went there.
+   mention: They said the island was enchanted (p. 157-158)
+   mention: They said fire from the gods would destroy anyone who went there (p. 158)
+   TEACHER GUIDE ORIGINAL: 10. Why do the savages never return for revenge? Crusoe learns later that they told their people the island was enchanted and that the fire of the gods would destroy anyone who went there.
+[qa-11] (tg) What does the Spaniard tell Crusoe about his fellow Europeans’ situation with Friday’s tribe?
+   model: He said they were at peace with Friday's people but miserable and barely alive, because they lacked things they needed, and that they still expected to be eaten every minute. They often talked of escape, but they had no ship and no tools to make one.
+   mention: They were at peace, but barely alive because they lacked things they needed (p. 158)
+   mention: They had no ship and no tools to make one (p. 158)
+   mention: They still expected to be eaten every minute (p. 158)
+   TEACHER GUIDE ORIGINAL: 11. What does the Spaniard tell Crusoe about his fellow Europeans' situation with Friday's tribe? He says they are miserable, barely alive for want of necessities, and living in fear that the tribe will change their minds and eat them.
+[qa-13] (tg) Why does the Spaniard suggest that they wait six months to send for the other Spaniards?
+   model: That would give them time to grow enough grain to feed more people. Crusoe's grain would not be enough for the four of them and all the Spaniards on a voyage to the American colonies. It also gave them time for other preparations, like cutting down trees for building a ship.
+   mention: To grow more food (p. 159)
+   mention: Crusoe's grain was not enough for so many people (p. 159)
+   mention: Also good: they also used the time to cut trees for a ship (p. 159)
+   TEACHER GUIDE ORIGINAL: 13. Why does the Spaniard suggest that they wait six months to send for the other Spaniards? That will give them enough time to grow grain to feed more people and make other necessary preparations. 60
+
+== DEEP QUESTIONS ==
+[why] Why did Crusoe stop chasing the canoe that got away?
+   premise: Crusoe was anxious the four in the canoe would bring back two or three hundred more (p. 154). (p. 154)
+   premise: In one of the canoes he found another prisoner, and Friday found that it was his father (p. 154). (p. 154)
+   starter: Crusoe stopped chasing the canoe because...
+   checklist: He found a prisoner tied up in the canoe he jumped into. (p. 154)
+   checklist: The prisoner was Friday's father. Friday was so busy caring for him that Crusoe did not have the heart to call him. (p. 154-156)
+   checklist: By then the other canoe was almost out of sight. (p. 156)
+   talk: Was it right to let the canoe go and care for Friday's father? What would you have done?
+[compare] Compare how Friday acted in the fight with how he acted when he found his father.
+   premise: In the fight, Friday did just as Crusoe told him and came close behind him with a great deal of courage (pp. 149-152). (p. 149-152)
+   premise: When he saw his father, he kissed him, hugged him, cried, laughed, sang and danced (p. 154). (p. 154)
+   starter: In the fight Friday was..., but with his father he was...
+   checklist: In the fight he was brave and obeyed Crusoe exactly. (p. 149-152)
+   checklist: With his father he was full of joy and love. (p. 154)
+   checklist: He took care of his father: he rubbed his arms and ran home for water. (p. 156)
+   talk: Which side of Friday did you like reading about more? Why?
+[whatif] What might have happened if the four men who escaped had understood that men with guns, not thunder and lightning, had attacked them?
+   premise: They told their people the island was enchanted and that fire from the gods would destroy anyone who went there (pp. 157-158). (p. 157-158)
+   premise: Crusoe was anxious they would bring back two or three hundred more (p. 154). (p. 154)
+   starter: If they had understood what really happened, then maybe...
+   checklist: Maybe many more men would have come back to the island. (p. 154)
+   checklist: Crusoe and the others might not have felt safe enough to go freely all over the island. (p. 159)
+   checklist: The plan to send for the Spaniards might have been harder. (p. 158-160)
+   talk: These are only examples: what else might have happened? Why do you think the men believed it was thunder and lightning?
+[judge] Crusoe and Friday attacked the visitors to save their prisoners. Do you think Crusoe made the right choice? Use two facts from the book.
+   premise: Crusoe saw a European tied up on the beach, about to be killed next (p. 151). (p. 151)
+   premise: In his anger, Crusoe told Friday he intended to kill them all (pp. 149-150). (p. 149-150)
+   starter: I think Crusoe was / was not right, because...
+   checklist: You said what you think. (p. 148-160)
+   checklist: You used one fact, such as the two prisoners whose lives they saved. (p. 152-154)
+   checklist: You used a second fact, such as Crusoe's anger: he said he intended to "kill them all." (p. 149-150)
+   checklist: You explained how your two facts support what you think. Either side can be a good answer. (p. 148-160)
+   talk: Can you think of a better way the prisoners could have been saved?
+
+== PANELS ==
+--- panel 1 (Reader p. 148)
+  caption: It is the rainy season. Crusoe is getting  provisions  (food and supplies) ready for the voyage he and Friday plan. One morning he sends Friday to the shore to find  turtle eggs .
+  alt text: In the rainy season Crusoe packs food for a voyage while Friday sets off toward the shore.
+  Crusoe: Turtle eggs would be good for our voyage.
+--- panel 2 (Reader p. 148)
+  caption: Friday is not gone long. He comes running back so fast that he flies over the fence, as if his feet do not touch the ground!
+  alt text: Friday leaps over the fence, running back in alarm and pointing behind him.
+  Friday: Three canoes! Over there!
+--- panel 3 (Reader p. 149)
+  caption: Crusoe tells him not to be frightened, but Friday is terribly scared. He thinks the visitors have come to look for him and eat him. He trembles all over.
+  alt text: Friday trembles while Crusoe puts a calming hand on his shoulder.
+  Crusoe: Friday, do not be frightened.
+--- panel 4 (Reader p. 149)
+  caption: Crusoe tells Friday they are both in danger, so they  must fight . He asks if Friday can fight. Friday says he can shoot, but there are so many of them.
+  alt text: Crusoe and Friday face each other seriously, deciding to fight.
+  Friday: I can shoot. But there are so many of them.
+--- panel 5 (Reader p. 149)
+  caption: Crusoe asks if Friday will stand by him and do just as he says. Friday answers in his own words: "Me die when you say die, master." He means he will obey Crusoe completely, even if it costs his life.
+  alt text: Friday puts his hand on his heart and promises to stand by Crusoe.
+  Friday: I will stand by you.
+--- panel 6 (Reader p. 149)
+  caption: They get ready. Friday takes two  fowling pieces  (bird guns) loaded with large shot. Crusoe takes four muskets, two pistols and his sword. Friday has his hatchet.
+  alt text: Crusoe and Friday load up with guns, pistols, a sword and a hatchet.
+  Crusoe: Now we are ready.
+--- panel 7 (Reader p. 149)
+  caption: Crusoe takes his  spyglass  up the hill. He sees 21 visitors, three prisoners and three canoes.
+  alt text: From a hilltop, Crusoe looks through his spyglass at canoes and a crowd far below on the beach.
+  Crusoe: Twenty-one of them, and three prisoners.
+--- panel 8 (Reader p. 149)
+  caption: They have landed near Crusoe's  creek , next to a  thick wood , not where they landed when Friday escaped.
+  alt text: A wide view of a beach beside a creek and a thick wood, with three canoes and smoke.
+  Crusoe: They have landed close to my creek.
+--- panel 9 (Reader p. 149-150)
+  caption: Crusoe hates what they have come to do. He is so angry that he tells Friday he means to kill them all.
+  alt text: Crusoe grips his musket, his face full of anger, as Friday stands beside him.
+  Crusoe: I cannot let this happen.
+--- panel 10 (Reader p. 150)
+  caption: Crusoe puts a small bottle of rum in his pocket. Friday carries a big bag of powder and bullets. Crusoe orders Friday to stay close, and not to shoot or speak until he is told.
+  alt text: Friday shoulders a big bag while Crusoe holds up a hand, giving orders.
+  Crusoe: Stay close beside me. Do nothing until I tell you.
+--- panel 11 (Reader p. 150-151)
+  caption: They go a long way around so no one sees them. Crusoe enters the woods with great  wariness  (care) and silence.
+  alt text: Crusoe and Friday creep silently through a thick wood.
+  Crusoe: Quietly now. Not a sound.
+--- panel 12 (Reader p. 151)
+  caption: Friday follows close at his heels. When only one corner of the wood is left between them and the visitors, Crusoe points to a  great tree . He sends Friday to look from it and come back with news.
+  alt text: Friday peeks around the trunk of a great tree while Crusoe waits in the bushes.
+  Crusoe: Go to that tree. Tell me what you see.
+--- panel 13 (Reader p. 151)
+  caption: Friday comes back at once. He reports that the visitors are around their fire, eating one of the prisoners. Another prisoner lies tied up on the sand, the one they will kill next. Friday says this prisoner is one of the  "bearded men" !
+  alt text: Friday hurries back to Crusoe and whispers urgent news.
+  Friday: The prisoner on the sand is one of the bearded men!
+--- panel 14 (Reader p. 151)
+  caption: Crusoe is filled with horror. Through his spyglass he sees a white man on the beach with his hands and feet tied. He is a  European  and has clothes on.
+  alt text: Crusoe, hidden by a tree, looks through his spyglass with a horrified face.
+  Crusoe: A European, tied up on the beach!
+--- panel 15 (Reader p. 151)
+  caption: There is a little  thicket  (a clump of bushes and small trees) 50 yards nearer. Crusoe slips behind some bushes, reaches it without being seen, and hides behind another tree.
+  alt text: Crusoe and Friday slip through bushes to a small thicket closer to the beach.
+  Crusoe: Closer, without being seen.
+--- panel 16 (Reader p. 151)
+  caption: There is not a moment to lose. Two men go to the prisoner and stoop to untie the vines at his feet. Crusoe whispers to Friday. This will be an  ambush : a surprise attack from hiding.
+  alt text: Hidden behind a tree, Crusoe and Friday raise their guns, about to fire.
+  Crusoe: Do exactly what you see me do.
+--- panel 17 (Reader p. 151-152)
+  caption: Crusoe and Friday fire at the same moment. Friday's aim is much better than Crusoe's. The book says some of the visitors are killed and others are hurt.
+  alt text: Two puffs of gun smoke burst from the edge of the woods.
+  Crusoe: Now!
+--- panel 18 (Reader p. 152)
+  caption: The visitors who are not hurt jump to their feet. They do not know which way to run, or where the shots are coming from.
+  alt text: Far away on the beach, small figures jump up in confusion.
+  Crusoe: They do not know where we are.
+--- panel 19 (Reader p. 152)
+  caption: Crusoe grabs a loaded musket and rushes out of the woods. Friday, full of  courage , comes close behind. They both shout as loud as they can.
+  alt text: Crusoe charges out of the woods shouting, with Friday close behind.
+  Crusoe: Now, Friday, follow me!
+--- panel 20 (Reader p. 152)
+  caption: Crusoe runs as fast as he can to the prisoner. The two men beside him run off to a canoe. Crusoe takes his knife and  cuts the prisoner free .
+  alt text: Crusoe kneels on the sand and cuts the vines from a bearded European man.
+  Crusoe: Hold still. You are free.
+--- panel 21 (Reader p. 153)
+  caption: Crusoe lifts him up and asks him in  Portuguese  who he is. The man answers faintly that he is  Spanish . Crusoe gives him a drink from the bottle in his pocket.
+  alt text: Crusoe helps the man sit up and gives him a drink from a small bottle.
+  The Spaniard: I am Spanish.
+--- panel 22 (Reader p. 153)
+  caption: The Spaniard makes signs to say thank you for saving him. Crusoe uses what Spanish he knows. Then the Spaniard takes a pistol and a sword and bravely joins the fight, though he is weak.
+  alt text: Crusoe hands a pistol and a sword to the Spaniard, who gets up to help.
+  Crusoe: We will talk later. We must fight now.
+--- panel 23 (Reader p. 153)
+  caption: Crusoe sends Friday back to the tree to fetch the guns they left there. Friday is very quick. Crusoe sits down to  reload . Meanwhile the brave Spaniard, though weak, wins a fierce fight with a strong man.
+  alt text: Crusoe sits reloading his musket while Friday runs up carrying guns.
+  Crusoe: Quick, reload!
+--- panel 24 (Reader p. 153-154)
+  caption: Some of the visitors run. One is too  nimble  (quick) for Friday: he reaches the shore and swims out to the canoe.
+  alt text: Far out in the water, a man swims toward a canoe while Friday watches from the shore.
+  Crusoe: One got away to the canoe.
+--- panel 25 (Reader p. 154)
+  caption: Four men paddle hard away in a canoe. Crusoe is worried: they might bring back two or three hundred more! So he decides to  chase them by sea .
+  alt text: Crusoe runs to a canoe on the sand as another canoe paddles far away.
+  Crusoe: If they escape, they may bring hundreds more!
+--- panel 26 (Reader p. 154)
+  caption: Crusoe jumps into one of the canoes and is surprised: another prisoner lies there, tied hand and foot and almost dead with fear. Crusoe cuts the twisted  vines  at once.
+  alt text: Crusoe kneels in a canoe and cuts vines from a frightened older man lying in it.
+  Crusoe: Another prisoner!
+--- panel 27 (Reader p. 154)
+  caption: The man cannot speak or stand. He seems to believe he is about to be killed. Friday comes up, and Crusoe asks him to tell the man he is  safe .
+  alt text: Friday leans into the canoe to speak to the frightened man.
+  Crusoe: Friday, tell him he is safe.
+--- panel 28 (Reader p. 154)
+  caption: When Friday looks in the man's face, he kisses him, hugs him, cries, laughs, hollers, sings, dances and jumps! Crusoe says it would have moved anyone to tears.
+  alt text: Friday hugs the older man in the canoe, laughing and crying with joy.
+  Crusoe: What is happening to Friday?
+--- panel 29 (Reader p. 154)
+  caption: It is a while before Friday can speak. When he calms down, he tells Crusoe: this man is his  father !
+  alt text: Friday, calmer, holds the older man's hand and tells Crusoe who he is.
+  Friday: This is my father!
+--- panel 30 (Reader p. 154)
+  caption: Crusoe is deeply moved to see Friday's love for his father, who has been saved from death. He says it is hard to put into words.
+  alt text: Crusoe stands by the canoe, deeply moved, watching Friday with his father.
+  Crusoe: I can hardly find words for how this moves me.
+--- panel 31 (Reader p. 154-156)
+  caption: Friday sits in the boat, holds his father's head close and rubs his numb arms and ankles. Crusoe does not have the heart to call him away, so they stop the chase. The other canoe is almost out of sight.
+  alt text: In the canoe, Friday holds his father's head and rubs his numb arms.
+  Crusoe: The chase is over. Friday must stay with his father.
+--- panel 32 (Reader p. 156)
+  caption: Crusoe asks if Friday has bread for his father. Friday shakes his head: he ate it all himself. So Crusoe gives him  bread and raisins  from a little pouch.
+  alt text: Crusoe hands Friday a small pouch of bread and raisins.
+  Friday: I have none. I ate it all myself.
+--- panel 33 (Reader p. 156)
+  caption: Friday is the fastest runner Crusoe has ever seen. He dashes home and comes back with an  earthen  jug of fresh water for his father, and more cakes of bread.
+  alt text: Friday runs back along the beach carrying a clay jug and cakes of bread.
+  Crusoe: He is the swiftest fellow I ever saw.
+--- panel 34 (Reader p. 156)
+  caption: Friday gives water to the Spaniard too, who needs it just as much. The Spaniard sits in the shade of a tree, eats bread and raisins, and looks at Crusoe  thankfully . He is too weak to stand.
+  alt text: The Spaniard sits in the shade of a tree and drinks from the jug Friday holds out.
+  The Spaniard: Thank you.
+--- panel 35 (Reader p. 156-157)
+  caption: Friday carries the Spaniard down to the boat where his father is. Then he paddles them both along the shore toward home, faster than Crusoe can walk.
+  alt text: Friday paddles a canoe along the shore with the two rescued men in it.
+  Crusoe: He paddles faster than I can walk!
+--- panel 36 (Reader p. 157)
+  caption: At home, Crusoe gives the two weak men  shelter  and beds of rice straw. Friday makes a stew of goat meat with rice and barley.
+  alt text: The two rescued men rest on beds of straw while Friday stirs a pot over a fire.
+  Crusoe: Now, how shall I provide for them?
+--- panel 37 (Reader p. 157)
+  caption: Friday fetches the guns from the place of the fight. The next day Crusoe orders him to bury the dead and what is left of the feast. He does it so well that Crusoe hardly knows the place afterward.
+  alt text: Crusoe looks around a quiet, empty beach that has been cleaned up.
+  Crusoe: I hardly know this place.
+--- panel 38 (Reader p. 157)
+  caption: Crusoe calls the two men his  "new subjects."  Friday acts as  interpreter : the Spaniard speaks the visitors' language well, so Friday passes the words between them and Crusoe.
+  alt text: Crusoe, Friday, the Spaniard and Friday's father sit together talking.
+  Crusoe: Friday, ask them what they think.
+--- panel 39 (Reader p. 157)
+  caption: Will the four who escaped come back with more men? Friday's father thinks not. They were so frightened by the noise and the fire that they will say it was  thunder and lightning , not men. They do not think men can kill from far away.
+  alt text: Friday's father explains something while the others listen.
+  Friday's father: They will say it was thunder and lightning.
+--- panel 40 (Reader p. 157-158)
+  caption: He was right. Years later, Crusoe learns that the four men lived. They told their people the island was  enchanted , and that fire from the gods would destroy anyone who went there.
+  alt text: A lone canoe paddles across the sea toward a distant coast at dusk.
+  Crusoe: They thought my island was enchanted!
+--- panel 41 (Reader p. 158)
+  caption: But Crusoe does not know this yet, so he always stays on guard. No canoes come, and he starts to think again about sailing to the  mainland .
+  alt text: Crusoe watches the empty sea from his hill with his spyglass.
+  Crusoe: No canoes. Maybe we can sail to the mainland after all.
+--- panel 42 (Reader p. 158)
+  caption: Then Crusoe has a serious talk with the Spaniard. Sixteen of his countrymen live on the mainland with Friday's people. They are at peace, but they lack so many  necessities  that they are barely alive.
+  alt text: Crusoe and the Spaniard sit on a log having a serious talk.
+  The Spaniard: My countrymen are barely alive.
+--- panel 43 (Reader p. 158)
+  caption: Their ship had been sailing from  Rio de la Plata  to  Havana , carrying mostly  hides  (animal skins) and silver. Five men drowned in the wreck, and the rest almost starved before they reached the coast where Friday's people lived.
+  alt text: A memory: a Spanish sailing ship on the open sea.
+  The Spaniard: We carried hides and silver.
+--- panel 44 (Reader p. 158)
+  caption: They often talk of escaping. But they have no ship and no tools to make one, so their talks always end in  despair .
+  alt text: A memory: thin, ragged men sit on a beach looking hopeless.
+  The Spaniard: We have no ship and no tools.
+--- panel 45 (Reader p. 158-159)
+  caption: Would they join Crusoe's plan? The Spaniard says they are so miserable they would welcome anyone who helps. He offers to go with Friday's father and bring them back, with a  solemn vow  (a serious promise) to accept Crusoe as their  commander .
+  alt text: The Spaniard raises his right hand as if making a promise to Crusoe.
+  The Spaniard: I will be the first to swear it.
+--- panel 46 (Reader p. 159)
+  caption: The Spaniard gives good advice: wait  half a year  and grow more food first. Crusoe's grain would not be enough for all of them on a voyage to the American colonies.
+  alt text: The Spaniard points at a small heap of grain, explaining.
+  The Spaniard: Let us wait half a year and grow more food.
+--- panel 47 (Reader p. 159)
+  caption: All four of them start digging. In a month they plant 22  bushels  of barley and sixteen of rice.
+  alt text: Four men dig and sow a large field together.
+  Crusoe: Four of us dig much faster than one.
+--- panel 48 (Reader p. 159)
+  caption: While the crop grows, they go freely all over the island, no longer afraid. Crusoe finds trees good for building a ship, and Friday and his father cut them down.
+  alt text: Friday and his father chop down a tall tree with axes.
+  Crusoe: These trees will do for our ship.
+--- panel 49 (Reader p. 159)
+  caption: They hunt every day and add about twenty  kids  (young goats) to the tame flock. Crusoe also dries enough raisins to fill, he believes, 80 barrels.
+  alt text: Crusoe stands among many young goats beside bunches of drying grapes.
+  Crusoe: More goats, and plenty of raisins!
+--- panel 50 (Reader p. 159-160)
+  caption: When the crop is stored safely in baskets, the Spaniard and Friday's father set off for the mainland, in one of the canoes they came in as prisoners. Each has a musket, some ammunition, and bread and grapes.
+  alt text: Two men paddle a canoe away from the beach while Crusoe and Friday wave.
+  Crusoe: Good luck, and come back safely.
+--- panel 51 (Reader p. 160)
+  caption: They agree on a  signal  to hang out when they come back, so Crusoe will know them before they land. Crusoe waits eight days. Then something strange happens...
+  alt text: Crusoe and Friday stand on the hill watching the sea.
+  Crusoe: Eight days, and no sign of them yet.
+--- vocabulary wariness: caution; being careful
+--- vocabulary nimble: able to move quickly and well, agile
+--- vocabulary provisions: Food and other supplies you get ready for a trip.
+--- vocabulary fowling piece: A long gun for shooting birds.
+--- vocabulary spyglass: A small telescope you hold up to your eye to see things far away.
+--- vocabulary thicket: A thick clump of bushes and small trees growing close together.
+--- vocabulary earthen: Made of baked clay.
+--- vocabulary interpreter: A person who helps people who speak different languages understand each other.
+--- vocabulary subjects: People who are ruled by a king or another leader.
+--- vocabulary enchanted: Under a magic spell.
+--- vocabulary necessities: Things people need to live, like food and clothes.
+--- vocabulary despair: The feeling that there is no hope at all.
+--- vocabulary commander: The leader who gives the orders.
+--- vocabulary bushels: A bushel is a large basket-sized measure for grain.
+--- vocabulary ambush: a surprise attack
+--- vocabulary hides: Animal skins.
+--- true/false 1: Crusoe saw five canoes on the beach. Fib. He saw three canoes, with 21 men and three prisoners (p. 149).
+--- true/false 2: Friday followed close at Crusoe's heels in the woods. Fact. Friday followed close at his heels (p. 151).
+--- true/false 3: The prisoner Crusoe cut free on the beach was English. Fib. He answered, faintly, that he was Spanish (p. 153).
+--- true/false 4: Friday came close behind Crusoe with a great deal of courage. Fact. Friday, with a great deal of courage, came close behind him (p. 152).
+--- true/false 5: When Friday saw his father, he kissed him, hugged him, laughed and danced. Fact. He kissed him, hugged him, cried, laughed, hollered, sang, danced, and jumped (p. 154).
+--- true/false 6: Friday brought his father goat's milk in an earthen jug. Fib. He brought an earthen jug of fresh water, and more cakes of bread (p. 156).
+--- true/false 7: Friday did his work at the place of the fight so well that Crusoe hardly knew the place. Fact. He performed it so well that Crusoe hardly knew the place the next time he came to it (p. 157).
+--- true/false 8: Friday's father thought the four who escaped would soon come back with a great army. Fib. He thought they were so frightened they would say the others had been killed by thunder and lightning, not by men (p. 157).
+--- true/false 9: In a month, the four of them planted 22 bushels of barley. Fact. In a month they planted 22 bushels of barley and sixteen of rice (p. 159).
+--- true/false 10: Crusoe gave the Spaniard and Friday's father a musket each. Fact. He gave each of them a musket, ammunition, and bread and grapes (p. 160).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book despisingthebusinessthey-a7c3a575: p. 149-150: "Despising the business they came on, I was / filled with such anger..." is split by the p. 150 illustration caption (I PUT DOWN ONE MUSKET AND TOOK AIM WITH THE OTHER.).
+  book hewentintheboatandheldhi-070ec2b0: p. 154-156: "He / went in the boat and held his father's head..." is split by the p. 155 full-page illustration caption (FRIDAY LOOKED INTO THE PRISONER'S FACE ... HIS FATHER.).
+  vocab provisions: kid-level meaning; book p. 148 uses the word without defining it.
+  vocab fowling piece: kid-level meaning; book p. 149 uses "fowling pieces" without defining it.
+  vocab spyglass: kid-level meaning; book p. 149 uses the word without defining it.
+  vocab thicket: kid-level meaning; book p. 151 uses the word without defining it.
+  vocab earthen: kid-level meaning; book p. 156 ("an earthen jug") uses the word without defining it.
+  vocab interpreter: kid-level meaning; book p. 157 uses the word without defining it.
+  vocab subjects: kid-level meaning; book p. 157 ("my new subjects") uses the word without defining it.
+  vocab enchanted: kid-level meaning; book p. 158 uses the word without defining it.
+  vocab necessities: kid-level meaning; book p. 158 uses the word without defining it.
+  vocab despair: kid-level meaning; book p. 158 uses the word without defining it.
+  vocab commander: kid-level meaning; book p. 159 uses the word without defining it.
+  vocab bushels: kid-level meaning; book p. 159 uses the word without defining it.
+  vocab hides: kid-level meaning; book p. 158 ("chiefly hides and silver") uses the word without defining it.

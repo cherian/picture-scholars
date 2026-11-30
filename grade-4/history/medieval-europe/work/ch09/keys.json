@@ -1,0 +1,38 @@
+{
+  "source": "Bundled CKHG Medieval Europe Teacher Guide: Unit Assessment Q11, printed p. 192/PDF p. 198; answer key c, printed p. 214/PDF p. 220. Exact question/options/key visually verified and appended to tg.txt. Chapter 9 timeline and vocabulary are in report.txt; no chapter activity page exists.",
+  "answers": {},
+  "vocab": [
+    "armor",
+    "lance",
+    "tournament",
+    "jousting",
+    "chivalry",
+    "troubadour"
+  ],
+  "bqPoints": 5,
+  "officialItems": [
+    {
+      "id": "unit-q11",
+      "q": "What was the Code of Chivalry?",
+      "options": [
+        "the rules that knights used during tournaments",
+        "the rules that forced nobles to respect knights",
+        "the rules of behavior that knights had to live by",
+        "the rules that kept serfs working in the fields and producing"
+      ],
+      "officialAnswer": "c",
+      "officialIndex": 2,
+      "scored": false,
+      "reason": "The first option partly overlaps the code’s fighting rules, so this exact official item is retained unscored. The lesson uses a separately labeled Reader practice item with a plainly false distractor."
+    }
+  ],
+  "officialTimelineCards": [
+    {
+      "year": "1100s",
+      "text": "In the 1100s, a set of rules called the Code of Chivalry was created. Knights had to promise to be loyal and honorable.",
+      "source": "Chapter 9 Timeline Image Card, extract.py report.txt; TG printed p.102 places the card in the 1100s.",
+      "displayed": false,
+      "reason": "The Reader does not state this date or require a promise; preserve the official card as a source record without teaching or scoring it."
+    }
+  ]
+}

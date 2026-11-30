@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<rect x="90" y="500" width="240" height="140" rx="18" fill="#fff" stroke="#1f2f3d" stroke-width="5"/><text x="210" y="581.5" class="t tm mid" style="font-size:32px">information</text>
+<line class="dim" x1="335" y1="570" x2="369" y2="570"/><path class="dimh" d="M395,570L369,585.6L369,554.4z"/>
+<rect x="400" y="500" width="240" height="140" rx="18" fill="#fff" stroke="#1f2f3d" stroke-width="5"/><text x="520" y="581.5" class="t tm mid" style="font-size:32px">digital code</text>
+<line class="dim" x1="645" y1="570" x2="679" y2="570"/><path class="dimh" d="M705,570L679,585.6L679,554.4z"/>
+<rect x="710" y="500" width="240" height="140" rx="18" fill="#fff6d6" stroke="#1f2f3d" stroke-width="5"/><text x="830" y="581.5" class="t tm mid" style="font-size:32px">flashes of light</text>
+<line class="dim" x1="955" y1="570" x2="989" y2="570"/><path class="dimh" d="M1015,570L989,585.6L989,554.4z"/>
+<rect x="1020" y="500" width="240" height="140" rx="18" fill="#fff" stroke="#1f2f3d" stroke-width="5"/><text x="1140" y="581.5" class="t tm mid" style="font-size:32px">the receiver</text>
+<line class="dim" x1="1265" y1="570" x2="1299" y2="570"/><path class="dimh" d="M1325,570L1299,585.6L1299,554.4z"/>
+<rect x="1330" y="500" width="240" height="140" rx="18" fill="#fff" stroke="#1f2f3d" stroke-width="5"/><text x="1450" y="581.5" class="t tm mid" style="font-size:32px">your device</text>
+<text x="800" y="330" class="t tr mid" style="font-size:50px">how a fiber optic cable sends a signal</text>
+<text x="800" y="760" class="t tm mid" style="font-size:36px">a transmitter changes it to code, then to light waves in the cable</text>
+</svg>

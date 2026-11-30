@@ -1,0 +1,23 @@
+== Medieval Europe, Chapter 9: Days of a Knight ==
+Reader text: 183 lines (pdf p70-78); heading check: OK
+Teacher text: 394 lines (pdf p102-109)
+
+BIG QUESTION: What was the life of a knight like?
+OBJECTIVES: ✓ ✓ Understand the role of knights in the Middle Ages. (RI.4.1, RI. 4.2, RI.4.7) ✓ ✓ Describe the Code of Chivalry and how it changed life in the Middle Ages. (RI.4.1) ✓ ✓ Understand the meaning of the following domain-specific vocabulary: armor,lance,tournament, jousting, andtroubadour;and of the phrase “Code of Chivalry.”(RI.4.4)
+
+CORE VOCABULARY (definitions may have lost their spaces in the PDF; check each against the Reader before using):
+  armor (n.): metal outer covering worn to protect the body in battle
+  lance (n.): a long weapon with a pointed metal tip, used by horsemen when charging an opponent
+  tournament (n.): a series of contests among more than two people competing for an overall prize
+  jousting (n.): a tournament in which two opponents on horseback fight with lances
+  Code of Chivalry (phrase.): a set of rules of behavior for knights
+  troubadour (n.): a person who writes and performs poetry set to music
+  [6 entries parsed, 6 with a Reader page number, 6 "Example" lines in the book: match]
+
+ACTIVITY PAGES: none for this chapter
+
+TIMELINE CARDS: 1
+  - Big Question: What was the life of a knight like? In the 1100s, a set of rules called the Code of Chivalry was created. Knights had to promise to be loyal and honorable.
+
+UNIT ASSESSMENT: 35 questions listed in work/ch09/assessment.txt, 35 official answers found. Likely about this chapter (title words in the question):
+  (none by title words; read assessment.txt and the Big Question)

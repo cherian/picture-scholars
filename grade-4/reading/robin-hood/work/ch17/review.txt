@@ -1,0 +1,456 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] When was Will Stutely to be hanged?
+   * At noon
+     At dawn
+     At midnight
+     At sunset
+   evidence: Will Stutely is to be hung at noon
+   explanation shown to the child: At noon (p. 214).
+[mc-2] What made the rescuers look like friars?
+     Fine velvet hats
+   * A rough cloak
+     Silver armor
+     Wedding gowns
+   evidence: Over their greenwood dress, each man had thrown a rough cloak that made him look like a friar.
+   explanation shown to the child: A rough cloak (p. 212).
+[mc-3] Who noticed the palmer’s small feet?
+     Middle the tinker
+     Will Stutely
+   * David of Doncaster
+     Sir Richard
+   evidence: David of Doncaster noticed idly that the feet were very small and white, but gave no second thought to the matter.
+   explanation shown to the child: David of Doncaster (p. 214).
+[mc-4] Where did the palmer say no attack was expected?
+     At the first gate
+     In the marketplace
+     At the prison
+   * On the far side
+   evidence: “If I may make so bold, I would not try to enter the city from this gate. ‘Tis closely guarded since yesterday. But on the far side, no attack is looked for.”
+   explanation shown to the child: On the far side (p. 215).
+[mc-5] What helped Arthur climb to the upper window?
+   * A stout ivy vine
+     A rope ladder
+     A bridge chain
+     A fallen tree
+   evidence: The moat was dry on this side, as this was a time of peace, and Arthur was further aided by a stout ivy vine which grew out from an upper window.
+   explanation shown to the child: A stout ivy vine (p. 215).
+[mc-6] What did Arthur get from the guard?
+     His silver plate
+   * His uniform and keys
+     His horse and saddle
+     His purse and harp
+   evidence: The guard had no chance to utter the slightest sound and soon lay bound and gagged upon the floor, while Arthur-a-Bland changed into his uniform and got hold of his keys.
+   explanation shown to the child: His uniform and keys (p. 216).
+[mc-7] How did Stutely feel as he came out of prison?
+     Joyful
+     Proud
+   * Dejected
+     Sleepy
+   evidence: Out came Will Stutely with firm steps but a dejected air.
+   explanation shown to the child: Dejected (p. 216).
+[mc-8] What did Stutely ask the Sheriff to give him?
+     A golden purse
+     A harp
+     A horse
+   * A sword
+   evidence: “My lord Sheriff,” said he, “since I must die, grant me one request: Give me a sword and let me fight till I lie dead on the ground.”
+   explanation shown to the child: A sword (p. 217).
+[mc-9] To whom did the palmer appeal after the Sheriff refused?
+   * The Bishop
+     Queen Eleanor
+     Sir Richard
+     Friar Tuck
+   evidence: “You, my lord Bishop, cannot stand by and see this wrong done.”
+   explanation shown to the child: The Bishop (p. 218).
+[mc-10] What does the book explicitly say the palmer did not touch while speaking to Stutely?
+     The Sheriff’s saddle
+   * The ropes binding Stutely’s hands
+     The Bishop’s purse
+     The gate keys
+   evidence: He began to tell his beads quickly and to speak in a low voice to the condemned man. But he did not touch the ropes binding his hands.
+   explanation shown to the child: The ropes binding Stutely’s hands (p. 218).
+[mc-11] Who cut Stutely’s bonds?
+     The Bishop
+     Arthur-a-Bland
+   * Much
+     Maid Marian
+   evidence: “Not so fast, Sheriff,” retorted Much. “First catch your man, then hang him. But meanwhile I would like to borrow my friend awhile.” And with one stroke of his keen hunting knife he cut the bonds that fastened the prisoner’s arms, and Stutely leaped lightly from the cart.
+   explanation shown to the child: Much (p. 219).
+[mc-12] Whose sword did Much snatch?
+     Robin’s
+     Will Scarlet’s
+     The Bishop’s
+   * The Sheriff’s
+   evidence: “Nay, Sir Sheriff!” he cried,“ I must borrow your sword for my friend.” Then he snatched the weapon deftly from the Sheriff’s hand.
+   explanation shown to the child: The Sheriff’s (p. 220).
+[mc-13] Whose rallying note did the bugle sound?
+   * Robin’s men
+     The King’s knights
+     The Bishop’s guards
+     Sir Richard’s household
+   evidence: A clear bugle note had also sounded—the one that the soldiers had learned to dread. It was the rallying note of Robin’s men.
+   explanation shown to the child: Robin’s men (p. 220).
+[mc-14] Who joined the rescuers during the fighting?
+     The Bishop’s servants
+   * Many of the onlookers
+     The King’s company
+     The Sheriff’s daughter
+   evidence: Many of the onlookers, who had long hated the Sheriff and felt sympathy for Robin’s men, also plunged into the conflict and aided the rescuers.
+   explanation shown to the child: Many of the onlookers (p. 221).
+[mc-15] Which gate did the outlaws turn toward to escape?
+     The east gate
+     The prison gate
+   * The west gate
+     Lea Castle’s gate
+   evidence: They started heading in that direction, in order to mislead the soldiers, then abruptly turned and headed for the west gate, which was still guarded by Arthur-a-Bland.
+   explanation shown to the child: The west gate (p. 221).
+[mc-16] What did Arthur throw away before joining the retreat?
+     His bow
+     His cap
+     His cloak
+   * His key
+   evidence: So he threw away his key and joined with the yeomen in their retreat up the long hill to the woods.
+   explanation shown to the child: His key (p. 222).
+[mc-17] What was Robin lifting when the enemy arrow struck his hand?
+   * His horn
+     His sword
+     His cap
+     His quiver
+   evidence: Robin put his horn to his lips to sound a rally, when a flying arrow from the enemy pierced his hand.
+   explanation shown to the child: His horn (p. 222).
+[mc-18] Whom did Robin recognize when he pushed back the hood?
+     The Sheriff’s daughter
+   * Maid Marian
+     Queen Eleanor
+     The Bishop
+   evidence: It was indeed Maid Marian, who had helped save Will and been in the battle from the first.
+   explanation shown to the child: Maid Marian (p. 223).
+[mc-19] Who led the rescuers from the grey castle?
+     The King
+     The Sheriff
+   * Sir Richard of the Lea
+     David of Doncaster
+   evidence: Then—oh joyful sight!— he recognized at the head of those coming from the castle Sir Richard of the Lea. He was smiling now and greatly excited.
+   explanation shown to the child: Sir Richard of the Lea (p. 224).
+[mc-20] Who was shut outside the castle doors?
+     Maid Marian
+     Will Stutely
+     Robin Hood
+   * The Sheriff
+   evidence: Bang! went the bridge as it swung back up, with great clanking of chains. Clash! went one heavy door upon the other as they shut out the Sheriff, who dashed up at the head of his men, his face streaked with blood and inflamed with rage.
+   explanation shown to the child: The Sheriff (p. 225).
+
+== FACT OR FIB ==
+[tf-1] Robin wore a bright scarlet tunic for the rescue.  -> True   evidence: He was clad in a bright scarlet tunic, while his men wore their suits of Lincoln green. They were armed with broadswords, and each man carried his bow and a full quiver of new arrows, straightened and sharpened keenly. Over their greenwood dress, each man had thrown a rough cloak that made him look like a friar.
+[tf-2] David gave a second thought to the palmer’s small feet.  -> False   evidence: David of Doncaster noticed idly that the feet were very small and white, but gave no second thought to the matter.
+[tf-3] The moat by the western gate was full of water.  -> False   evidence: The moat was dry on this side, as this was a time of peace, and Arthur was further aided by a stout ivy vine which grew out from an upper window.
+[tf-4] Arthur took the guard’s keys.  -> True   evidence: The guard had no chance to utter the slightest sound and soon lay bound and gagged upon the floor, while Arthur-a-Bland changed into his uniform and got hold of his keys.
+[tf-5] The palmer cut the ropes binding Stutely’s hands.  -> False   evidence: He began to tell his beads quickly and to speak in a low voice to the condemned man. But he did not touch the ropes binding his hands.
+[tf-6] Much cut the bonds around Stutely’s arms.  -> True   evidence: And with one stroke of his keen hunting knife he cut the bonds that fastened the prisoner’s arms, and Stutely leaped lightly from the cart.
+[tf-7] The band escaped by the east gate.  -> False   evidence: They started heading in that direction, in order to mislead the soldiers, then abruptly turned and headed for the west gate, which was still guarded by Arthur-a-Bland.
+[tf-8] Arthur had time to raise the bridge after the band crossed.  -> False   evidence: Close upon their heels came the soldiers—so close that Arthur had no time to close the gate again or raise the bridge.
+[tf-9] The palmer was really Maid Marian.  -> True   evidence: It was indeed Maid Marian, who had helped save Will and been in the battle from the first.
+[tf-10] Sir Richard led the men coming from the grey castle.  -> True   evidence: Then—oh joyful sight!— he recognized at the head of those coming from the castle Sir Richard of the Lea. He was smiling now and greatly excited.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank b0: words = ['cloak', 'often', 'scarlet']
+bank b1: words = ['beads', 'dry', 'sing']
+bank b2: words = ['dejected', 'key', 'quickly']
+bank b3: words = ['eagerly', 'horn', 'merry']
+[fill-scarlet] (book, p. 212) He was clad in a bright ___ tunic, while his men wore their suits of Lincoln green.
+   -> ['scarlet']
+[fill-cloak] (book, p. 215) So the palmer pulled his ___ still closer about him and was brought before Robin Hood, to whom he told all he knew of the situation.
+   -> ['cloak']
+[fill-dry] (book, p. 215) The moat was ___ on this side, as this was a time of peace, and Arthur was further aided by a stout ivy vine which grew out from an upper window.
+   -> ['dry']
+[fill-beads] (book, p. 218) He began to tell his ___ quickly and to speak in a low voice to the condemned man.
+   -> ['beads']
+[fill-key] (book, p. 222) So he threw away his ___ and joined with the yeomen in their retreat up the long hill to the woods.
+   -> ['key']
+[fill-dejected] (book, p. 216) Out came Will Stutely with firm steps but a ___ air.
+   -> ['dejected']
+[fill-horn] (book, p. 222) Robin put his ___ to his lips to sound a rally, when a flying arrow from the enemy pierced his hand.
+   -> ['horn']
+[fill-eagerly] (book, p. 216) He looked ___ to the right and left, but saw none of the band.
+   -> ['eagerly']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (sample) How are Robin’s men disguised in preparation for the rescue?
+   model: Each man had thrown a rough cloak over his greenwood dress so that he looks like a friar. Robin has a bright scarlet tunic, while his men wore Lincoln green. Their bows, arrows, and broadswords are with them.
+   mention: He was clad in a bright scarlet tunic, while his men wore their suits of Lincoln green. They were armed with broadswords, and each man carried his bow and a full quiver of new arrows, straightened and sharpened keenly. Over their greenwood dress, each man had thrown a rough cloak that made him look like a friar. (p. 212)
+   mention: Use the details from the book in your answer. (p. 212)
+   TEACHER GUIDE ORIGINAL: 1. How are Robin’s men disguised in preparation for the rescue?
+[qa-2] (sample) What news does the palmer tell David of Doncaster?
+   model: The palmer says Will Stutely is to be hanged at noon near the Sheriff’s castle. The palmer has seen the place where the gallowstree is going up and could not bear the sight and went away.
+   mention: Will Stutely is to be hung at noon, and I could not bear the sight, so I came away. (p. 214)
+   mention: Use the details from the book in your answer. (p. 214)
+   TEACHER GUIDE ORIGINAL: 2. What news does the palmer tell David of Doncaster?
+[qa-3] (sample) Explain what David notices about the palmer’s feet.
+   model: David notices that the palmer’s sandalled feet are very small and white, but gives no second thought to them. This is a hint about who the palmer is; Robin then discovers that the palmer is Marian.
+   mention: David of Doncaster noticed idly that the feet were very small and white, but gave no second thought to the matter. (p. 214)
+   mention: At sight of the palmer’s hand, Robin turned and pushed back the other’s hood. (p. 223)
+   TEACHER GUIDE ORIGINAL: 3. Explain what David notices about the palmer’s feet.
+[qa-4] CORE (sample) What question does Will ask the palmer angrily? What does the palmer agree to do? What advice does this palmer give Robin and his men?
+   model: The Reader names David of Doncaster, not Will, as the speaker of this question. David angrily questions who will hear Stutely’s last confession. The palmer agrees to go, and advises Robin to use the gate on the far side because no attack is expected there.
+   mention: “Who will hear the poor soul’s last confession if you have left him?” he asked angrily. (p. 214)
+   mention: “If I may make so bold, I would not try to enter the city from this gate. ‘Tis closely guarded since yesterday. But on the far side, no attack is looked for.” (p. 215)
+   TEACHER GUIDE ORIGINAL: 4. What question does Will ask the palmer angrily? What does the palmer agree to do? What advice does this palmer give Robin and his men?
+[qa-5] (sample) Describe what Arthur-a-Bland does to the guard.
+   model: Arthur crept through an upper window after swinging up by the ivy. He sprung upon the guard from behind and gripped his throat so he could not utter a sound. The guard was bound and gagged; Arthur changed into his uniform and got hold of his keys.
+   mention: The moat was dry on this side, as this was a time of peace, and Arthur was further aided by a stout ivy vine which grew out from an upper window. (p. 215)
+   mention: Swinging himself up boldly by means of this friendly vine, he crept through the window and sprung upon the guard from behind and gripped him hard about the throat. (p. 216)
+   mention: The guard had no chance to utter the slightest sound and soon lay bound and gagged upon the floor, while Arthur-a-Bland changed into his uniform and got hold of his keys. (p. 216)
+   TEACHER GUIDE ORIGINAL: 5. Describe what Arthur-a-Bland does to the guard.
+[qa-6] (sample) As he is being led to the scaffold, Will makes a request of the Sheriff. What is it? What is the Sheriff’s reply?
+   model: Stutely requests a sword so that he can die fighting. The Sheriff refuses. He says Will must be hanged and not die valiantly.
+   mention: “My lord Sheriff,” said he, “since I must die, grant me one request: Give me a sword and let me fight till I lie dead on the ground.” (p. 217)
+   mention: Use the details from the book in your answer. (p. 217)
+   TEACHER GUIDE ORIGINAL: 6. As he is being led to the scaffold, Will makes a request of the Sheriff. What is it? What is the Sheriff’s reply?
+[qa-7] (sample) Just before Will is to be hanged, the palmer interrupts. What request does he make of the Sheriff and the Bishop?
+   model: The palmer requests to shrive Stutely before his death, meaning to hear his confession. When the Sheriff refuses, the palmer tells the Bishop that he cannot stand by and see this wrong done. The Sheriff then agrees but tells his soldiers to watch closely.
+   mention: “Your Excellency, let me at least shrive this poor wretch’s soul before it is hurled into eternity.” (p. 218)
+   mention: “You, my lord Bishop, cannot stand by and see this wrong done.” (p. 218)
+   mention: The Bishop hesitated. Like the Sheriff, he wanted no delay; but the people were beginning to mutter among themselves and move about uneasily. (p. 218)
+   mention: He began to tell his beads quickly and to speak in a low voice to the condemned man. But he did not touch the ropes binding his hands. (p. 218)
+   TEACHER GUIDE ORIGINAL: 7. Just before Will is to be hanged, the palmer interrupts. What request does he make of the Sheriff and the Bishop?
+[qa-8] CORE (sample) How is Will rescued? Give details. Who helps Robin and his men while they are still in the town?
+   model: Much cuts Stutely’s bonds and takes the Sheriff’s sword for him. The band’s rallying note sounds, the men throw off their cloaks, and the band fights to save Stutely. Robin comes to him and the palmer in time to save them from two soldiers. Many onlookers who hate the Sheriff and feel sympathy for the outlaws also aid the rescuers. The band misleads the soldiers and escapes by the west gate.
+   mention: And with one stroke of his keen hunting knife he cut the bonds that fastened the prisoner’s arms, and Stutely leaped lightly from the cart. (p. 219)
+   mention: Then he snatched the weapon deftly from the Sheriff’s hand. (p. 220)
+   mention: A clear bugle note had also sounded—the one that the soldiers had learned to dread. It was the rallying note of Robin’s men. (p. 220)
+   mention: Many of the onlookers, who had long hated the Sheriff and felt sympathy for Robin’s men, also plunged into the conflict and aided the rescuers. (p. 221)
+   mention: At last, Robin cut a way through the fighting to the scaffold itself, and not a second too soon. (p. 221)
+   mention: They started heading in that direction, in order to mislead the soldiers, then abruptly turned and headed for the west gate, which was still guarded by Arthur-a-Bland. (p. 221)
+   TEACHER GUIDE ORIGINAL: 8. How is Will rescued? Give details. Who helps Robin and his men while they are still in the town?
+[qa-9] (sample) How is Robin wounded? How does he wound the Sheriff?
+   model: An enemy arrow pierces Robin’s hand as he raises his horn. Robin takes out the arrow and shoots that same arrow toward the Sheriff’s head. The Sheriff falls forward on his horse, but the point cuts a deep gash across his scalp.
+   mention: Robin put his horn to his lips to sound a rally, when a flying arrow from the enemy pierced his hand. (p. 222)
+   mention: And he fitted the same arrow that had wounded him upon the string of his bow and let it fly toward the Sheriff’s head. (p. 223)
+   TEACHER GUIDE ORIGINAL: 9. How is Robin wounded? How does he wound the Sheriff?
+[qa-10] (sample) What does Robin Hood discover about the palmer?
+   model: Robin pushes back the hood and discovers that the palmer is Maid Marian. She had to come and knew Robin would not let her come otherwise.
+   mention: At sight of the palmer’s hand, Robin turned and pushed back the other’s hood. (p. 223)
+   mention: “I had to come, Robin,” she said simply, “and I knew you would not let me otherwise.” (p. 224)
+   TEACHER GUIDE ORIGINAL: 10. What does Robin Hood discover about the palmer?
+[qa-11] CORE (sample) What promise had Sir Richard of the Lea made Robin Hood? How does he keep his promise in this chapter?
+   model: Sir Richard had promised to be a steadfast friend (Chapter14, p. 191). Here he leads his men out from his castle to help them, shelters the band inside, and shuts out the Sheriff.
+   mention: Then—oh joyful sight!— he recognized at the head of those coming from the castle Sir Richard of the Lea. He was smiling now and greatly excited. (p. 224)
+   mention: Bang! went the bridge as it swung back up, with great clanking of chains. Clash! went one heavy door upon the other as they shut out the Sheriff, who dashed up at the head of his men, his face streaked with blood and inflamed with rage. (p. 225)
+   TEACHER GUIDE ORIGINAL: 11. What promise had Sir Richard of the Lea made Robin Hood? How does he keep his promise in this chapter? QUESTIONS FOR FURTHER DISCUSSION 1. What hints did you notice that make it clear that the palmer was really Maid Marian? 2. The Sheriff and the Bishop seem to suspect that the palmer is up to no good when he asks to shrive the prisoner, yet they agree. Why do you think they do so? What makes this a request they cannot refuse?
+
+== DEEP QUESTIONS ==
+[why] Why do Robin and his men enter by the western gate?
+   premise: “If I may make so bold, I would not try to enter the city from this gate. ‘Tis closely guarded since yesterday. But on the far side, no attack is looked for.” (p. 215)
+   premise: The moat was dry on this side, as this was a time of peace, and Arthur was further aided by a stout ivy vine which grew out from an upper window. (p. 215)
+   starter: They choose that gate because...
+   checklist: You use the palmer’s advice about the far side. (p. 215)
+   checklist: You explain how Arthur uses the ivy and opens the gate. (p. 215-216)
+   talk: How does finding out first help a difficult rescue?
+[compare] Compare the Sheriff’s confidence with what Arthur has actually done.
+   premise: In a few moments more the gates were open, the drawbridge let down, and the rest of the band got inside the town so quietly that no one knew of their coming. (p. 216)
+   premise: He knew that the gates were tightly fastened, and further he believed that the outlaws would hardly dare to come within the walls again, even if the gates were open. (p. 217)
+   starter: The Sheriff believes... but Arthur has...
+   checklist: You compare the Sheriff’s belief about the locked gates with the open gates. (p. 216-217)
+   checklist: You explain why the Sheriff’s belief is wrong. (p. 216-217)
+   talk: What does the reader know that the Sheriff does not?
+[whatif] What might have happened if Arthur had not stayed at the western gate?
+   premise: They started heading in that direction, in order to mislead the soldiers, then abruptly turned and headed for the west gate, which was still guarded by Arthur-a-Bland. (p. 221)
+   premise: They charged after them, but the outlaws soon got through the gate and over the bridge that had been let down by Arthur-a-Bland. (p. 222)
+   starter: The outlaws might... because...
+   checklist: You use might or could for your idea. (p. 222)
+   checklist: You connect your possible result to the bridge and escape. (p. 222)
+   talk: Which part is a prediction, and which part is stated in the book?
+[judge] Was Marian right to join the rescue in disguise? Support either view.
+   premise: He began to tell his beads quickly and to speak in a low voice to the condemned man. But he did not touch the ropes binding his hands. (p. 218)
+   premise: At sight of the palmer’s hand, Robin turned and pushed back the other’s hood. (p. 223)
+   premise: “I had to come, Robin,” she said simply, “and I knew you would not let me otherwise.” (p. 224)
+   starter: I think Marian was / was not right because...
+   checklist: You use something Marian did to help. (p. 218-223)
+   checklist: You consider her words about why she came. (p. 224)
+   talk: Can a brave choice also be dangerous?
+
+== PANELS ==
+--- panel 1 (Reader p. 211)
+  caption: The Sheriff meant to hang Will Stutely at noon. He closed Nottingham’s gates to anyone coming in until afterward.
+  alt text: Closed Nottingham gates with two guards outside.
+  Narrator: The gates are closed to those entering.
+--- panel 2 (Reader p. 212)
+  caption: Robin wore scarlet; his men wore Lincoln green. Rough cloaks made the armed rescuers look like friars.
+  alt text: Robin and three companions hide in the woods under rough cloaks.
+  Robin Hood: We will wait in hiding for news.
+--- panel 3 (Reader p. 212-214)
+  caption: David of Doncaster saw a slight, youngish-looking palmer coming from town. With Robin’s permission, David went to ask for news.
+  alt text: David lifts his cap to the hooded palmer.
+  David of Doncaster: Can you tell me news of Nottingham?
+--- panel 4 (Reader p. 214)
+  caption: The palmer confirmed that Stutely would be hanged at noon near the Sheriff’s castle. The palmer had left rather than watch.
+  alt text: The palmer speaks sadly to David on the road.
+  The palmer: Stutely is to be hanged at noon.
+--- panel 5 (Reader p. 214)
+  caption: The palmer spoke through a deep hood and carried a staff. David noticed very small, white feet in sandals but thought no more about them.
+  alt text: A staff and small sandalled feet beneath the pilgrim cloak.
+  David of Doncaster: A palmer with very small feet.
+--- panel 6 (Reader p. 214-215)
+  caption: David angrily asked who would hear Stutely’s last confession. The palmer agreed to go, though the gates were locked to people entering.
+  alt text: David asks the palmer an earnest question.
+  David of Doncaster: Who will hear his last confession?
+--- panel 7 (Reader p. 215)
+  caption: Brought to Robin, the palmer advised using the far gate: the first gate was closely guarded, but no attack was expected on the far side.
+  alt text: The palmer points along the road while Robin listens.
+  The palmer: No attack is expected on the far side.
+--- panel 8 (Reader p. 215)
+  caption: The men went quickly to the western gate. Arthur-a-Bland went ahead to scout; a dry moat and stout ivy vine helped him.
+  alt text: Arthur studies ivy growing toward a gate tower window.
+  Arthur-a-Bland: This ivy gives me a way up.
+--- panel 9 (Reader p. 216)
+  caption: Arthur climbed the ivy and entered through the window. He overpowered the guard, then bound and gagged him.
+  alt text: Arthur climbs the ivy toward the upper window.
+  Arthur-a-Bland: Up the ivy and through the window.
+--- panel 10 (Reader p. 216)
+  caption: With the guard secured, Arthur changed into his uniform and took the keys.
+  alt text: Arthur, dressed as a guard, holds the keys.
+  Arthur-a-Bland: The keys are mine now.
+--- panel 11 (Reader p. 216)
+  caption: Arthur opened the gates and lowered the drawbridge. The band slipped inside unnoticed while the soldiers gathered to see Stutely pass.
+  alt text: Robin and an unnamed yeoman cross the lowered drawbridge as Arthur watches.
+  Robin Hood: Quietly—we are inside.
+--- panel 12 (Reader p. 216)
+  caption: Stutely walked firmly but looked dejected. His hands were tied behind him; he searched for friends and saw none of the band.
+  alt text: Stutely walks sadly between two soldiers.
+  Will Stutely: Where are my friends?
+--- panel 13 (Reader p. 216-217)
+  caption: The Sheriff and Bishop followed on horseback. The Sheriff thought the gates were still locked and the outlaws would not dare enter.
+  alt text: The Sheriff and Bishop ride together, looking satisfied.
+  The Sheriff: They would hardly dare come inside!
+--- panel 14 (Reader p. 217)
+  caption: Stutely asked for a sword so he could die fighting. The Sheriff refused and insisted on hanging him.
+  alt text: Stutely speaks firmly to the mounted Sheriff.
+  Will Stutely: Give me a sword and let me fight.
+--- panel 15 (Reader p. 217-218)
+  caption: As Stutely stood in the cart, the palmer stepped forward and asked to hear his confession before his death.
+  alt text: The palmer speaks earnestly to the Sheriff.
+  The palmer: Let me hear his confession.
+--- panel 16 (Reader p. 218)
+  caption: The Sheriff refused at first. The palmer then appealed to the Bishop, saying he could not stand by and allow this wrong.
+  alt text: The palmer appeals to the mounted Bishop.
+  The palmer: You cannot stand by and allow this.
+--- panel 17 (Reader p. 218)
+  caption: The crowd grew uneasy. The Bishop spoke to the Sheriff, who finally allowed the palmer to proceed—but ordered the soldiers to watch closely.
+  alt text: The Bishop speaks to the Sheriff while townspeople murmur nearby.
+  The Sheriff: Perform your duty—and be quick!
+--- panel 18 (Reader p. 218)
+  caption: The palmer prayed with beads and spoke quietly to Stutely, leaving his bonds untouched.
+  alt text: The palmer prays with beads beside Stutely.
+  The palmer: I am here beside you.
+--- panel 19 (Reader p. 219)
+  caption: Much pushed through the crowd and called out a farewell to his friend. The Sheriff recognized his former cook and ordered him seized.
+  alt text: Much calls out amid townspeople.
+  Much: Say goodbye to all your friends!
+--- panel 20 (Reader p. 219)
+  caption: Much cut the bonds around Stutely’s arms with his hunting knife. Stutely jumped from the cart.
+  alt text: Stutely lands beside the cart with his hands free, while Much holds a lowered knife.
+  Much: I will borrow my friend awhile.
+--- panel 21 (Reader p. 219-220)
+  caption: The Sheriff swung his sword at Much’s head. Much slipped under the horse and came up safely on the other side.
+  alt text: Much stands safely on the far side of the Sheriff’s horse.
+  Much: Your sword missed me!
+--- panel 22 (Reader p. 220)
+  caption: Much snatched the Sheriff’s sword and gave it to Stutely. He told his friend to stand back to back with him.
+  alt text: Much offers a sword hilt-first to Stutely.
+  Much: The Sheriff has lent you his sword!
+--- panel 23 (Reader p. 220)
+  caption: The rallying note of Robin’s men sounded. The rescuers cast off their cloaks and rushed forward, crying for Stutely’s rescue.
+  alt text: Robin and an unnamed yeoman cast off their cloaks.
+  Robin Hood: A rescue! A rescue!
+--- panel 24 (Reader p. 221)
+  caption: Fierce fighting followed. Many onlookers hated the Sheriff and sympathized with Robin’s band; they joined the rescuers.
+  alt text: Townspeople gather beside an unnamed yeoman with supportive expressions.
+  Narrator: Many onlookers helped the rescuers.
+--- panel 25 (Reader p. 221)
+  caption: Robin reached Stutely and the palmer just as two soldiers threatened them. Robin knocked one soldier’s sword away; an archer’s arrow stopped the other.
+  alt text: Robin reaches the cart where Stutely and the palmer stand, looking relieved.
+  Will Stutely: I feared I would not see you again!
+--- panel 26 (Reader p. 221)
+  caption: Soldiers moved toward the east gate to trap the outlaws. Robin’s band first headed that way, then abruptly turned toward Arthur at the west gate.
+  alt text: Robin points while Stutely and Much change direction.
+  Robin Hood: Turn! We leave by the west gate.
+--- panel 27 (Reader p. 222)
+  caption: The outlaws got through the west gate and across Arthur’s lowered bridge. The soldiers followed too closely for him to close it again.
+  alt text: Robin and Stutely run over the lowered drawbridge.
+  Arthur-a-Bland: Over the bridge—quickly!
+--- panel 28 (Reader p. 222)
+  caption: Arthur threw away his key and joined the retreat up the long hill. The open road exposed them to archers on the walls and mounted pursuers.
+  alt text: Arthur runs uphill with an unnamed yeoman; a discarded key lies behind them.
+  Arthur-a-Bland: I must go with you now.
+--- panel 29 (Reader p. 222)
+  caption: As Robin lifted his horn, an enemy arrow pierced his hand. The palmer cried out and sprang toward him.
+  alt text: Robin’s startled face and the palmer’s worried face; their hands are outside the picture.
+  The palmer: Robin!
+--- panel 30 (Reader p. 223)
+  caption: The Sheriff mocked Robin’s injury. Robin removed the arrow and shot it back. The Sheriff fell forward onto his horse, but the point still gashed his scalp.
+  alt text: A single arrow flies over an empty hillside road.
+  Robin Hood: I saved one shot for you.
+--- panel 31 (Reader p. 223)
+  caption: The Sheriff’s fall confused his followers. Robin’s band used the moment to hurry uphill.
+  alt text: Robin, Stutely, and Much hurry uphill.
+  Narrator: The confusion gives them a chance.
+--- panel 32 (Reader p. 223)
+  caption: The palmer tried to help Robin with a white handkerchief. Robin saw the hand, pushed back the hood, and recognized Maid Marian.
+  alt text: Robin pushes back the pilgrim hood and recognizes Marian.
+  Robin Hood: Marian! You—here?
+--- panel 33 (Reader p. 224)
+  caption: Marian said she had to come and knew Robin would not otherwise let her. Then Will Scarlet saw armed men rushing from a grey castle ahead.
+  alt text: Marian speaks to Robin with her pilgrim hood lowered.
+  Maid Marian: I knew you would not let me otherwise.
+--- panel 34 (Reader p. 224)
+  caption: Marian feared they were trapped between the newcomers and the Sheriff’s renewed pursuit. Robin reassured her, though he too feared there was no way out.
+  alt text: Robin reassures the anxious Marian on the hillside.
+  Robin Hood: Courage, dear heart!
+--- panel 35 (Reader p. 224)
+  caption: Robin suddenly recognized Sir Richard of the Lea leading the men from the castle. Their apparent enemies were rescuers!
+  alt text: Sir Richard smiles and raises a welcoming hand as he leads his men downhill.
+  Sir Richard: A rescue! A rescue!
+--- panel 36 (Reader p. 224-225)
+  caption: The outlaws raced to Sir Richard’s castle. The bridge rose and the heavy doors shut, leaving the furious Sheriff outside.
+  alt text: Robin, Marian, Stutely, and Sir Richard stand safely inside the closing castle gates.
+  Robin Hood: Safe inside with our friends!
+--- vocabulary dejected: Sad and without hope.
+--- vocabulary fray: A fight or struggle.
+--- vocabulary palmer: A person who made a pilgrimage to the Holy Land.
+--- vocabulary shrive: To listen to someone confessing his sins.
+--- vocabulary scout: A person sent ahead to look and find out what is happening.
+--- vocabulary rally: To gather together again.
+--- vocabulary confession: Telling one’s sins and seeking forgiveness.
+--- vocabulary pursuers: People who follow others to try to catch them.
+--- true/false 1: Robin wore a bright scarlet tunic for the rescue. Fact. Robin wore scarlet while his men wore Lincoln green (p. 212).
+--- true/false 2: David gave a second thought to the palmer’s small feet. Fib. David gave no second thought to the matter (p. 214).
+--- true/false 3: The moat by the western gate was full of water. Fib. The moat was dry (p. 215).
+--- true/false 4: Arthur took the guard’s keys. Fact. He got hold of the keys (p. 216).
+--- true/false 5: The palmer cut the ropes binding Stutely’s hands. Fib. The palmer did not touch the ropes (p. 218).
+--- true/false 6: Much cut the bonds around Stutely’s arms. Fact. Much cut the bonds with his hunting knife (p. 219).
+--- true/false 7: The band escaped by the east gate. Fib. They turned and headed for the west gate (p. 221).
+--- true/false 8: Arthur had time to raise the bridge after the band crossed. Fib. Arthur had no time to close the gate or raise the bridge (p. 222).
+--- true/false 9: The palmer was really Maid Marian. Fact. It was indeed Maid Marian (p. 223).
+--- true/false 10: Sir Richard led the men coming from the grey castle. Fact. Robin recognized Sir Richard at their head (p. 224).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab dejected: Child-level meaning authored from Reader context p216; no definition supplied there.
+  vocab fray: Child-level meaning authored from Reader context p220; no definition supplied there.
+  vocab scout: Child-level meaning authored from Reader context p215; no definition supplied there.
+  vocab rally: Child-level meaning authored from Reader context p222; no definition supplied there.
+  vocab confession: Child-level meaning authored from Reader context p214; no definition supplied there.
+  vocab pursuers: Child-level meaning authored from Reader context p222; no definition supplied there.
+  neg mc-3: No second thought describes David’s response, not who noticed the feet.
+  neg mc-4: No attack is expected explicitly identifies the far side; it does not negate its location.
+  neg mc-6: No chance describes the guard’s inability to cry out, not whether Arthur took his uniform and keys.
+  neg mc-9: The appeal explicitly names the Bishop; cannot stand by describes the action he must prevent.
+  neg mc-10: The question asks what the palmer left untouched; evidence explicitly says he did not touch the ropes.
+  neg mc-11: Not so fast addresses the Sheriff; the passage explicitly names Much before he cuts the bonds.
+  neg tf-4: No chance describes the guard’s inability to cry out; Arthur explicitly got his keys.
+  comicSays speakers (confirm each is one person): Arthur-a-Bland, David of Doncaster, Much, Robin Hood, Sir Richard, The palmer, Will Stutely
+  num 191: Citation of the promise recalled in TG question11: Reader Chapter14 p191, verified in work/ch14/read.txt.

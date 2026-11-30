@@ -1,0 +1,39 @@
+{
+ "unitAssessment": "Unit Assessment: Investigating Waves, Teacher Guide printed pp. 148-155 (items) and 159-161 (Teacher Evaluation Guide). Source file: source/CKSci_G4_U2_Investigating-Waves.zip",
+ "items": [
+  {
+   "id": "ua-q1",
+   "ch": 1,
+   "ref": "Unit Assessment Q1 (TG p. 148; key p. 159)",
+   "kind": "choose-all",
+   "q": "Which sentence describes possible effects of a wave transferring energy into water? Choose all that apply. (a) Objects move up and down in the water. (b) The water becomes still. (c) Waves form in the water. (d) Objects move in the direction of the wave.",
+   "answer": "Official key: a and c.",
+   "note": "Reader conflict: the Reader says a surfer 'moves forward as the wave pushes the board toward the shore' (p. 2), which supports option d. If she picks d, ask her to show you that sentence and accept it; the official key does not count it. Not used as a scored item on her page for this reason.",
+   "pg": 2,
+   "panel": 16
+  },
+  {
+   "id": "ua-q2",
+   "ch": 1,
+   "ref": "Unit Assessment Q2 (TG p. 148; model response p. 159; 3 points)",
+   "kind": "explain",
+   "q": "A hurricane forms in the Atlantic Ocean. Winds in the hurricane travel at 75 miles per hour. These strong winds move against the ocean waters. What is the relationship between the wind and the water waves that form as a result? Use evidence and examples you have learned.",
+   "answer": "Official model response: stronger winds transfer more energy into the waters of the Atlantic Ocean. As more energy is transferred into those waters, the water waves grow bigger and carry more of that energy.",
+   "note": "The Reader supports this in two steps: wind pushes on the ocean and energy transfers to the water; more and more energy can create giant waves (p. 2). The hurricane itself is not in the Reader. Accept an answer that uses those two ideas.",
+   "pg": 2,
+   "panel": 12
+  }
+ ],
+ "deferred": [
+  {
+   "id": "ua-q3",
+   "ref": "Unit Assessment Q3",
+   "why": "Asks for 'amplitude' and for the relationship of frequency and wavelength. The Reader calls the height of a wave 'wave height' in Chapter 1 and introduces 'amplitude' and 'frequency' later (Chapter 2 frequency p. 7; Chapter 3 amplitude p. 19). Revisit in Chapter 3."
+  },
+  {
+   "id": "ua-q7",
+   "ref": "Unit Assessment Q7",
+   "why": "Sound-wave model with amplitude and frequency. Belongs to Chapter 2 and Chapter 3."
+  }
+ ]
+}

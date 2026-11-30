@@ -1,0 +1,50 @@
+{
+  "qa-money": [
+    [
+      133,
+      "Edward needed a lot of money."
+    ],
+    [
+      133,
+      "He was fighting a war, he was building expensive castles in Wales, and he was also trying to conquer Scotland."
+    ],
+    [
+      133,
+      "He hoped to win their cooperation in raising money for his projects."
+    ]
+  ],
+  "qa-council": [
+    [
+      130,
+      "So England was ruled by a council of barons until Henry was old enough to rule."
+    ],
+    [
+      130,
+      "a group of people organized to govern"
+    ],
+    [
+      130,
+      "When he died, his son Henry III was only nine years old."
+    ]
+  ],
+  "qa-meeting": [
+    [
+      132,
+      "Eventually King Henry III was captured by Simon de Montfort, the leader of the barons’ revolt."
+    ],
+    [
+      132,
+      "He called a meeting of landowning nobles, leaders of the Church, knights, and citizens from the towns."
+    ],
+    [
+      132,
+      "Since it was not practical for everyone to come to this meeting, Montfort had each group vote for representatives who would go instead."
+    ]
+  ],
+  "qa-model": [
+    [
+      133,
+      "In 1295, what became known as the Model Parliament met in Westminster, now part of London."
+    ]
+  ]
+}

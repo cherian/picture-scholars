@@ -1,0 +1,752 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did Crusoe see lying at anchor from the top of the hill?
+   * A ship that appeared to be English
+     A Spanish ship
+     Three canoes
+     A raft
+   evidence: It appeared to be an English ship.
+   explanation shown to the child: He discovered a ship lying at anchor, and it appeared to be an English ship (p. 162).
+[mc-2] Why was Crusoe not completely happy to see the English ship?
+   * The English rarely came to that part of the world
+     The ship looked old and broken
+     He did not want to leave the island
+     Friday was afraid of ships
+   evidence: I did not know what business an English ship had in a part of the world where the English rarely came.
+   explanation shown to the child: He did not know what business an English ship had where the English rarely came; they might be thieves and murderers (p. 162).
+[mc-3] How many men came ashore in the longboat?
+   * Eleven
+     Seven
+     Ten
+     Twenty
+   evidence: There were eleven in all, three of whom were unarmed and bound.
+   explanation shown to the child: There were eleven in all, three of whom were unarmed and bound (p. 162).
+[mc-4] What proved to Crusoe that the men were English?
+   * He heard one call, “Let her alone, Jack.”
+     He saw the flag on their ship
+     He read the name on their boat
+     They wore red coats
+   evidence: I heard one of them call to another, “Let her alone, Jack. She’ll float with the next tide.”
+   explanation shown to the child: He heard one of them call to another, "Let her alone, Jack. She'll float with the next tide." This proved they were English (p. 163).
+[mc-5] Why was Crusoe more careful getting ready for this battle?
+   * He knew he had another kind of enemy than before
+     He had no gunpowder left
+     Friday was sick
+     It was the middle of the night
+   evidence: I was more careful, because I knew I had another kind of enemy than before.
+   explanation shown to the child: He was more careful because he knew he had another kind of enemy than before (p. 164).
+[mc-6] Which of these was part of Crusoe's fierce-looking appearance?
+   * Two pistols in his belt and a gun on each shoulder
+     A shining helmet and a long red cloak
+     A painted wooden shield and a spear
+     A feathered hat and a silver dagger
+   evidence: I had my goatskin coat on, my large cap, a sword at my side, two pistols in my belt, and a gun on each shoulder.
+   explanation shown to the child: He had his goatskin coat, his large cap, a sword, two pistols in his belt, and a gun on each shoulder (p. 164).
+[mc-7] What did one of the three men say when Crusoe offered to be their friend?
+   * “He must be sent from heaven then.”
+     “Run, it is a wild man!”
+     “Go away and leave us alone.”
+     “Are you a pirate?”
+   evidence: “He must be sent from heaven then,” said one of them, as he pulled off his hat.
+   explanation shown to the child: One of them said, "He must be sent from heaven then," as he pulled off his hat (p. 164).
+[mc-8] Who was the man who told Crusoe his story?
+   * The captain of the ship
+     The ship's cook
+     A Spanish sailor
+     The boatswain
+   evidence: In short, sir, I was the captain of that ship.
+   explanation shown to the child: He said, "I was the captain of that ship" (p. 166).
+[mc-9] What was one of the two things the captain had to agree to?
+   * To give Crusoe and his man free passage to England
+     To give Crusoe the ship to keep
+     To leave Friday on the island
+     To pay Crusoe in gold
+   evidence: Second, if the ship is recovered, you will give me and my man free passage to England.
+   explanation shown to the child: If the ship was recovered, he would give Crusoe and his man free passage to England (p. 166).
+[mc-10] After the first group of mutineers was captured, how many men were still on board the ship?
+   * 26 men
+     Ten men
+     Seven men
+     Five men
+   evidence: There were still 26 men on board, who would fight desperately.
+   explanation shown to the child: There were still 26 men on board, who would fight desperately (p. 168).
+[mc-11] What was the first step in Crusoe's plan to trap the men on the ship?
+   * Stave the longboat so she could not float
+     Swim out to the ship
+     Light a signal fire on the hill
+     Hide in the cave
+   evidence: The first thing we had to do was stave the longboat so she could not float.
+   explanation shown to the child: The first thing was to stave the longboat so she could not float (p. 168).
+[mc-12] What did the men from the second boat do when nobody answered their shouts?
+   * They let go a volley of their pistols
+     They sang a song
+     They rowed straight back to the ship
+     They set the woods on fire
+   evidence: When there was no answer, they came together in a circle and let go a volley of their pistols, which made the woods ring with echoes.
+   explanation shown to the child: They came together in a circle and let go a volley of their pistols (p. 170).
+[mc-13] How did Friday and the mate lead the seamen away from their boat?
+   * By hollering and answering
+     By lighting fires
+     By ringing a bell
+     By leaving a trail of food
+   evidence: In the meantime, Friday and the mate managed so well that by hollering and answering they drew the seamen from hill to hill, from one wood to another, until they were heartily tired and could not reach the boat again before dark.
+   explanation shown to the child: By hollering and answering, they drew the seamen from hill to hill until dark (p. 172).
+[mc-14] What did the confused seamen tell one another about the island?
+   * That they were on an enchanted island
+     That it was full of gold
+     That it was a good place to live
+     That it was Jamaica
+   evidence: We heard them tell one another they were on an enchanted island, where inhabitants would murder them or else devils would carry them away.
+   explanation shown to the child: They told one another they were on an enchanted island (p. 173).
+[mc-15] What title did the captain and his men call Crusoe by?
+   * Governor
+     King
+     Admiral
+     General
+   evidence: The captain then called out, “Lay down your arms while you have your lives and trust in the governor’s mercy.” (They called me governor.)
+   explanation shown to the child: The captain told them to trust in the governor's mercy. They called Crusoe governor (p. 174).
+[mc-16] What was the signal that the ship had been taken?
+   * Seven guns fired
+     A white flag
+     A big bonfire
+     A ringing bell
+   evidence: The captain ordered seven guns fired, which was our signal for success.
+   explanation shown to the child: The captain ordered seven guns fired, which was the signal for success (p. 175).
+[mc-17] What did the captain say as he pointed to the ship?
+   * “My friend, there is your ship.”
+     “Now we sail for Spain.”
+     “Go back to sleep.”
+     “The ship is lost.”
+   evidence: He embraced me and, pointing to the ship, said, “My friend, there is your ship. She is yours, and so are we.”
+   explanation shown to the child: He embraced Crusoe and said, "My friend, there is your ship. She is yours, and so are we" (p. 175).
+[mc-18] Which presents did Crusoe say were the most useful?
+   * A pair of shoes, a hat, new shirts and a suit of clothes
+     Six bottles of wine and some tobacco
+     A box of sugar and a box of flour
+     Biscuits, beef and a bag of lemons
+   evidence: The most useful things he brought were a pair of shoes, a hat, clean new shirts, and a very good suit of clothes.
+   explanation shown to the child: The most useful things were a pair of shoes, a hat, clean new shirts, and a very good suit of clothes (p. 176).
+[mc-19] How did Crusoe feel wearing his new clothes for the first time?
+   * Unpleasant and awkward
+     Proud and handsome
+     Warm and cozy
+     Just the same as before
+   evidence: Never was anything in the world so unpleasant and awkward to me as wearing these clothes for the first time.
+   explanation shown to the child: Nothing in the world was so unpleasant and awkward to him as wearing these clothes for the first time (p. 176).
+[mc-20] What did Crusoe decide to give the remaining prisoners?
+   * Their liberty on the island
+     A ship of their own
+     A trip to Jamaica
+     Jobs on his plantation
+   evidence: I said I was inclined to give them their liberty on the island.
+   explanation shown to the child: He was inclined to give them their liberty on the island (p. 177).
+[mc-21] What did Crusoe leave the men on the island?
+   * Five muskets, gunpowder, and garden seeds
+     His parrot
+     The ship's longboat
+     His umbrella
+   evidence: I left them five muskets, gunpowder, and garden seeds.
+   explanation shown to the child: He left them five muskets, gunpowder, and garden seeds (p. 177).
+[mc-22] What did Crusoe take with him as relics?
+   * His goatskin cap, his umbrella, and his parrot
+     His goat-skin coat, a basket and an earthen pot
+     His journal, his ink and a pen
+     His spyglass, a musket and his sword
+   evidence: By way of relics, I took with me my goatskin cap, my umbrella, and my parrot.
+   explanation shown to the child: By way of relics, he took his goatskin cap, his umbrella, and his parrot (p. 177).
+[mc-23] About how many years had Crusoe been on the island when he left?
+   * 28 years
+     35 years
+     23 years
+     10 years
+   evidence: I left the island on the 19th of December, 1686, after having been on it 28 years, two months and 19 days.
+   explanation shown to the child: He left on the 19th of December, 1686, after 28 years, two months and 19 days (p. 177).
+[mc-24] What did Crusoe find when he went to Yorkshire?
+   * His father, mother and family were dead, except two nephews
+     His whole family was waiting for him at home
+     His father had become a rich sea captain
+     His mother and father had moved to Brazil
+   evidence: I went to Yorkshire and found my father and mother and all my family dead, except two nephews, and that I had long ago been given up for dead.
+   explanation shown to the child: He found his father and mother and all his family dead, except two nephews (p. 179).
+[mc-25] Where did Crusoe go as a trader with his nephew in 1694?
+   * To the East Indies
+     Back to Brazil
+     To Africa
+     To Lisbon
+   evidence: He engaged me to go with him as a trader to the East Indies in the year 1694.
+   explanation shown to the child: He went with his nephew as a trader to the East Indies in the year 1694 (p. 179).
+
+== FACT OR FIB ==
+[tf-1] The longboat landed about half a mile from Crusoe.  -> True   evidence: Soon the longboat landed on the beach, about a half a mile from me.
+[tf-2] The men in the longboat were Spaniards.  -> False   evidence: I was certain they were Englishmen.
+[tf-3] Crusoe first called to the three men in English.  -> False   evidence: I marched as near as I could to them without being seen, with Friday a good distance behind me, and called to them in Spanish, “Who are you, gentlemen?”
+[tf-4] Tears ran down the captain's face when he heard Crusoe's story.  -> True   evidence: I now told the captain my whole history, which he listened to with amazement. It seemed to him that I had been preserved there to save his life. Tears ran down his face.
+[tf-5] Crusoe sent Friday with the prisoners to the cave.  -> True   evidence: Meanwhile, I sent Friday with the prisoners to our cave, where there was no danger of them being heard.
+[tf-6] The seamen found their boat left aground by the ebb of the tide.  -> True   evidence: They were greatly confused when they found their boat left aground in the creek by the ebb of the tide and their two men gone.
+[tf-7] The captain and his men came up to the ship about noon.  -> False   evidence: They came up to the ship about midnight.
+[tf-8] When Crusoe saw the ship was his, he was so full of joy that he broke out in tears.  -> True   evidence: There was such joy in me that I broke out in tears.
+[tf-9] Crusoe made the men promise to treat the Spaniards as themselves.  -> True   evidence: I also told them the story of the Spaniards whom I expected to return, for whom I left a letter, and made them promise to treat the Spaniards as themselves.
+[tf-10] Crusoe left the island on the 19th of December, 1686.  -> True   evidence: I left the island on the 19th of December, 1686, after having been on it 28 years, two months and 19 days.
+[tf-11] When Crusoe visited his island years later, he found nobody living there.  -> False   evidence: I found five women and twenty children on the island.
+
+== ORDER ==
+  Friday wakes Crusoe: a boat is coming.
+     evidence: I was fast asleep in my hut one morning when Friday came running to me calling, “Master, master, they are come. They are come.”
+  Crusoe speaks to the three prisoners in English.
+     evidence: So I spoke to them in English.
+  They stave the longboat so it cannot float.
+     evidence: The first thing we had to do was stave the longboat so she could not float.
+  Friday and the mate lead the seamen from hill to hill.
+     evidence: In the meantime, Friday and the mate managed so well that by hollering and answering they drew the seamen from hill to hill, from one wood to another, until they were heartily tired and could not reach the boat again before dark.
+  Seven guns signal that the ship is taken.
+     evidence: The captain ordered seven guns fired, which was our signal for success.
+  Crusoe leaves the island.
+     evidence: I left the island on the 19th of December, 1686, after having been on it 28 years, two months and 19 days.
+
+== CAUSE -> EFFECT ==
+  The tide went out while they rambled.  =>  Their longboat was left aground.
+     evidence: It was high tide when they came ashore and while they rambled the tide went out, leaving their longboat aground.
+  If they were overpowered, they would be brought to the gallows.  =>  The 26 men on board would fight desperately.
+     evidence: There were still 26 men on board, who would fight desperately. They knew that if they were overpowered they would be brought to the gallows as soon as they came to England or any of the colonies.
+  Friday and the mate kept hollering and answering.  =>  The seamen could not reach the boat again before dark.
+     evidence: In the meantime, Friday and the mate managed so well that by hollering and answering they drew the seamen from hill to hill, from one wood to another, until they were heartily tired and could not reach the boat again before dark.
+  The three seamen saw it was useless to resist.  =>  They begged for mercy.
+     evidence: The three other seamen, as I came up, saw it was useless to resist and begged for mercy.
+
+== BOOK QUOTES ("real words") ==
+[quote-come] "Master, master, they are come. They are come." said by Friday (p. 161)
+   attribution sentence: I was fast asleep in my hut one morning when Friday came running to me calling, “Master, master, they are come. They are come.”
+[quote-ship] "My friend, there is your ship. She is yours, and so are we." said by The captain (p. 175)
+   attribution sentence: It was the captain. He embraced me and, pointing to the ship, said, “My friend, there is your ship. She is yours, and so are we.”
+[quote-arms] "Lay down your arms while you have your lives and trust in the governor’s mercy." said by The captain (p. 174)
+   attribution sentence: The captain then called out, “Lay down your arms while you have your lives and trust in the governor’s mercy.”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['conspiracy', 'deliverance', 'gallows', 'marksman', 'mused', 'mutinied', 'stave', 'thieves', 'uninhabited', 'volley']
+bank book2: words = ['ambush', 'anniversary', 'ebb', 'governor', 'heaven', 'incorrigible', 'liberty', 'relics', 'rogue', 'villainous']
+bank today: words = ['conspiracy', 'gallows', 'incorrigible', 'marksman', 'mused', 'mutiny', 'rogue', 'stave', 'uninhabited', 'volley']
+bank today2: words = ['ambush', 'anniversary', 'ebb', 'liberty', 'relics', 'villainous']
+[fill-b-deliverance] (book, p. 163) Just as I knew not how I might be saved, so these men knew nothing of how near ___ was to them.
+   -> ['deliverance']
+[fill-b-marksman] (book, p. 164) I ordered Friday, who was an excellent ___ now, to load himself with weapons.
+   -> ['marksman']
+[fill-l4e3-4] (book, TG List 4, Exercise 3, item 4, p. 166) My men ___ against me and have set us ashore on this deserted place.
+   -> ['mutinied']
+[fill-b-uninhabited] (book, p. 166) We expected to perish, believing the island to be ___.
+   -> ['uninhabited']
+[fill-l4e3-5] (book, TG List 4, Exercise 3, item 5, p. 168) They knew that if they were overpowered they would be brought to the ___ as soon as they came to England or any of the colonies.
+   -> ['gallows']
+[fill-l4e3-6] (book, TG List 4, Exercise 3, item 6, p. 168) I ___ for some time over what he said and found a logical conclusion: to draw the men on board into a trap.
+   -> ['mused']
+[fill-l4e3-7] (book, TG List 4, Exercise 3, item 7, p. 168) The first thing we had to do was ___ the longboat so she could not float.
+   -> ['stave']
+[fill-l4e3-8] (book, TG List 4, Exercise 3, item 8, p. 169) Three of them, the captain said, were honest fellows who were forced into the ___.
+   -> ['conspiracy']
+[fill-l4e3-9] (book, TG List 4, Exercise 3, item 9, p. 170) When there was no answer, they came together in a circle and let go a ___ of their pistols, which made the woods ring with echoes.
+   -> ['volley']
+[fill-l4e3-10] (book, TG List 4, Exercise 3, item 10, p. 173) They were greatly confused when they found their boat left aground in the creek by the ___ of the tide and their two men gone.
+   -> ['ebb']
+[fill-b-ambush] (book, p. 173) I drew my ___ nearer.
+   -> ['ambush']
+[fill-l4e3-11] (book, TG List 4, Exercise 3, item 11, p. 173) The captain was so eager to have the ___ in his power that he could hardly wait for him to come closer.
+   -> ['rogue']
+[fill-b-governor] (book, p. 174) They called me ___.
+   -> ['governor']
+[fill-l4e3-12] (book, TG List 4, Exercise 3, item 12, p. 176) We might dare to take them with us, except for the two who were ___.
+   -> ['incorrigible']
+[fill-l4e3-13] (book, TG List 4, Exercise 3, item 13, p. 176) I had the men brought before me, as governor, and told them that I knew of their ___ behavior to the captain.
+   -> ['villainous']
+[fill-b-liberty] (book, p. 177) I said I was inclined to give them their ___ on the island.
+   -> ['liberty']
+[fill-l4e3-14] (book, TG List 4, Exercise 3, item 14, p. 177) By way of ___, I took with me my goatskin cap, my umbrella, and my parrot.
+   -> ['relics']
+[fill-b-anniversary] (book, p. 177) I was delivered from this captivity on the ___ of the day that I made my escape from the Moors.
+   -> ['anniversary']
+[fill-l4e2-2] (tg, TG List 4, Exercise 2, item 2, p. 166) The sailors hated their captain so much that they decided to ___ and throw the captain overboard.
+   -> ['mutiny']
+[fill-l4e2-3] (tg, TG List 4, Exercise 2, item 3, p. 168) Shawn ___ a long time before he answered the question about what kind of bike he wanted.
+   -> ['mused']
+[fill-l4e2-4] (tg, TG List 4, Exercise 2, item 4, p. 169) All the members of the ___ to hack into the FBI's computers were eventually arrested and brought to trial.
+   -> ['conspiracy']
+[fill-l4e2-10] (tg, TG List 4, Exercise 2, item 10, p. 168) In the 18th and 19th centuries, people often stood at the foot of the ___ to watch criminals being executed.
+   -> ['gallows']
+[fill-l4e2-15] (tg, TG List 4, Exercise 2, item 15, p. 168) The runaways had to ___ the boat so they could sink it and hide it from the people chasing them.
+   -> ['stave']
+[fill-l4e2-6] (tg, TG List 4, Exercise 2, item 6, p. 173) Edith's boyfriend was thought to be a ___, so her family didn't approve of her going out with him.
+   -> ['rogue']
+[fill-l4e2-8] (tg, TG List 4, Exercise 2, item 8, p. 176) The puppy ate every pair of shoes in the house, making his owners believe he was ___.
+   -> ['incorrigible']
+[fill-l4e2-9] (tg, TG List 4, Exercise 2, item 9, p. 170) After the first ___ of the cannon, the infantry knew its opponents had bigger weapons than they had suspected.
+   -> ['volley']
+[fill-l4e2-5] (tg, TG List 4, Exercise 2, item 5, p. 173) When the tide is on the ___, it's easy to find interesting shells half-buried in the damp sand.
+   -> ['ebb']
+[fill-l4e2-7] (tg, TG List 4, Exercise 2, item 7, p. 176) The Puritans considered acting in plays ___ and closed down many theaters to prevent this form of sinning.
+   -> ['villainous']
+[fill-l4e2-11] (tg, TG List 4, Exercise 2, item 11, p. 177) Tourists often bring back souvenirs to be ___ of their vacations to different places.
+   -> ['relics']
+[fill-l4e2-14] (tg, TG List 4, Exercise 2, item 14, p. 173) The passengers on the subway were so surprised by the ___ that they gave their valuables up to the thieves immediately.
+   -> ['ambush']
+
+== ASIDES (our framing, not the book: is it fair, short, attributed to Crusoe, and recorded in tg-edits.md?) ==
+[savages] after panel 6: What Crusoe thinks, and what we know:  This story is told by Crusoe himself, in a book written long ago. He calls the people who come to the island “savages.” Here Friday uses the word for the earlier canoe visitors; the newcomers in this chapter are English sailors. People used that word then to look down on others, and we do not use it today. The visitors were Indigenous people of the Caribbean, and the book tells only Crusoe’s side of the story. As you read, ask: what does Crusoe think, and how might the other people see it? 
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-6] CORE (tg) Summarize why the men have come to the island.
+   model: There had been a mutiny on the ship. The seamen rebelled against their captain and set him ashore on the island with his mate and a passenger. They believed the island was uninhabited, so the three men expected to perish there.
+   mention: The crew mutinied against the captain (p. 166)
+   mention: They set the captain, his mate and a passenger ashore (p. 166)
+   mention: The three men thought the island was uninhabited and expected to perish (p. 166)
+   TEACHER GUIDE ORIGINAL: 6. Summarize why the men have come to the island. 61 There has been a rebellion on the ship and the men who have taken control are going to leave the captain and his allies on the island then sail off.
+[qa-8] CORE (tg) Describe Crusoe’s plan to trick the men still on board the ship.
+   model: He knew the men on the ship would come ashore to look for their comrades when they did not return. First they staved the longboat so it would not float, so the crew could not take it back to the ship. Friday took the prisoners to the cave, but two of them stayed to fight on Crusoe's side. When the new men came ashore and found the boat, Crusoe waited and let them be confused. Then Friday and the mate hollered and answered to lead them from hill to hill, so they could not get back to their boat before dark.
+   mention: The men on the ship would come ashore to look for their comrades (p. 168)
+   mention: They staved the longboat so it could not float (p. 168-169)
+   mention: Friday and the mate hollered to lead the seamen far into the woods (p. 171-172)
+   TEACHER GUIDE ORIGINAL: 8. Describe Crusoe's plan to trick the men still on board the ship. He knows the men on the ship will come to look for their comrades when they don't return. They smash the longboat so it will not float, keeping the crew from taking it back to the ship should they win. Friday takes the prisoners to the cave, but two loyal men stay to fight. When the new men come ashore, Crusoe just waits and lets them be filled with wonder at what they find.
+[qa-10] CORE (tg) Summarize how the captain retook the ship. What was Crusoe’s role?
+   model: The captain and his men reached the ship about midnight and called to the ship that they had brought the men and the boat back. As soon as they got on deck, they captured everyone there and fastened the hatches to keep the rest below. Then they broke into the cabin where the rebel captain was. He wounded the mate in the arm, and the mate killed him. The rest surrendered, and the captain ordered seven guns fired. Crusoe stayed on the island with Friday, guarding the five prisoners in the cave and waiting for that signal of success. But the plan for taking the ship was Crusoe's: he told it to the captain, who liked it well.
+   mention: They pretended to be bringing the men and boat back, then captured the deck and fastened the hatches (p. 174-175)
+   mention: The rest surrendered and the captain ordered seven guns fired (p. 175)
+   mention: Crusoe made the plan, then stayed with Friday to guard the prisoners in the cave (p. 174)
+   TEACHER GUIDE ORIGINAL: 10. Summarize how the captain retook his ship. What was Crusoe's role? They pretend to be mutineers, then as soon as they get on deck knock down everyone on deck and fasten the hatches to keep everyone else below deck. When all is secure they break into the cabin where the rebel captain is. The rebel is killed by the mate who is wounded first. Crusoe is on his island for the duration, waiting for the signal of success. The implication, however, is that he helped plan the attack.
+[qa-12] CORE (tg) What does Crusoe decide should be the fate of the mutineers who survived and how does he ensure their survival?
+   model: For the prisoners still being held, he decided they should stay on the island. They were grateful, because otherwise they would have been carried to the gallows in England. To help them survive, he told them his whole history and showed them his fort and how he made bread, planted corn, cured grapes, managed goats and made cheese. He left them five muskets, gunpowder and garden seeds, and a letter for the Spaniards, whom they promised to treat as themselves.
+   mention: He gave them their liberty on the island instead of the gallows (p. 177)
+   mention: He showed them how he made bread, planted corn, cured grapes, managed goats and made cheese (p. 177)
+   mention: He left them five muskets, gunpowder and garden seeds (p. 177)
+   TEACHER GUIDE ORIGINAL: 12. What does Crusoe decide should be the fate of the mutineers who survived and how does he ensure their survival? He sentences them to living on the island, for which they are grateful since execution for mutiny was their alternative.
+[qa-1] (tg) Why is Crusoe not completely happy at the sight of the English ship?
+   model: He knew that English ships rarely came to that part of the world, so he was afraid they might be thieves and murderers.
+   mention: The English rarely came to that part of the world (p. 162)
+   mention: They might be thieves and murderers (p. 162)
+   TEACHER GUIDE ORIGINAL: 1. Why is Crusoe not completely happy at the sight of the English ship? He knows that English ships do not usually come to that part of the world so he is afraid they may be thieves or rogues.
+[qa-2] (tg) What does Friday think the Englishmen who come on shore are about to do?
+   model: He thought they were about to eat their prisoners, just like the people who came to the island in canoes. Crusoe told him he was afraid they would murder them, but they would not eat them.
+   mention: Friday thought they would eat their prisoners (p. 162)
+   mention: Also good: Crusoe said they would not eat them (p. 162)
+   TEACHER GUIDE ORIGINAL: 2. What does Friday think the Englishmen who come on shore are about to do? He thinks they are about to eat their prisoners just like his own people do. (This innocent comment helps Defoe encourage us to look for more parallels between the savages and the English.)
+[qa-3] (tg) What does Crusoe realize the three captive men have in common with his earlier situation?
+   model: Both felt lost: when Crusoe first came on shore he gave himself up for lost and did not know how he might be saved. In the same way, the three prisoners did not know how near deliverance was to them: Crusoe was close by, ready to help.
+   mention: Both felt lost and did not know how they could be saved (p. 163)
+   mention: The three prisoners did not know that help was near (p. 163)
+   TEACHER GUIDE ORIGINAL: 3. What does Crusoe realize the three captive men have in common with his earlier situation? Like him when he first came to the island and was terrified, they have no idea that they are about to be delivered. (Watch for Crusoe's repetition of this word in this section. He seems to take pride in his ability to deliver someone else, and the term may be losing its religious connotation as he enters "civilized" life again.)
+[qa-4] (tg) Why does Crusoe know he has to be more careful preparing for this battle than he did with the cannibals?
+   model: He knew he had "another kind of enemy than before." These were English seamen. All of them except the three prisoners had weapons, and there were more of them than Crusoe and Friday. They knew what guns were, so after their first surprise they might not be afraid of gunfire the way the men in the canoes had been.
+   mention: Crusoe said he had "another kind of enemy than before" (p. 164)
+   mention: The seamen were armed: only the three prisoners were unarmed (p. 162)
+   mention: There were more of them than Crusoe and Friday (p. 162-164)
+   TEACHER GUIDE ORIGINAL: 4. Why does Crusoe know he has to be more careful preparing for this battle than he did with the cannibals? Not only is he outnumbered, but his opponents will also not be afraid of gunfire after they get over their initial surprise at finding armed men on what they thought was a deserted island. In addition, they are armed.
+[qa-5] (tg) Who do the three men think sent Crusoe to them? How does Crusoe reply?
+   model: They believed God sent him: one of them said, "He must be sent from heaven then." Crusoe replied, "All help is from heaven."
+   mention: One said, "He must be sent from heaven then" (p. 164)
+   mention: Crusoe answered, "All help is from heaven" (p. 165)
+   TEACHER GUIDE ORIGINAL: 5. Who do the three men think sent Crusoe to them? How does Crusoe reply? They believe God sent him, as indicated by the captain saying, "He must be sent from heaven then." Crusoe replies that "all help is from heaven," perhaps reflecting his insight into his own situation.
+[qa-7] (tg) What is the captain’s explanation for why Crusoe was originally saved?
+   model: He thought Crusoe had been kept alive on this island just to save the captain's life.
+   mention: It seemed to him that Crusoe had been preserved there to save his life (p. 168)
+   mention: Also good: tears ran down his face (p. 168)
+   TEACHER GUIDE ORIGINAL: 7. What is the captain's explanation for why Crusoe was originally saved? He thinks Crusoe has been put on this island just to save him. (Defoe may be showing us yet another egocentric individual who interprets all events only as they relate to him, making a bit of a foil for the later Crusoe.)
+[qa-9] (tg) Why do the men think they are on an enchanted island?
+   model: They found their boat aground in the creek and the two men they left with it gone: Crusoe had surprised them and they had joined his side. The men had also been led from hill to hill by voices in the woods until dark.
+   mention: Their boat was left aground by the ebb of the tide (p. 173)
+   mention: The two men they left with the boat were gone (p. 172-173)
+   mention: Voices had led them from hill to hill until dark (p. 172)
+   TEACHER GUIDE ORIGINAL: 9. Why do the men think they are on an enchanted island? They find their boat aground and the two men left with it have disappeared because they were captured by Crusoe. (If any students are familiar with The Tempest, they may recognize Prospero's methods of ensnaring his enemies!)
+[qa-11] (tg) When the captain returns successful, how does Crusoe interpret these events?
+   model: Crusoe said he looked upon the captain as "a man sent from heaven to save me," and that events had been "a chain of wonders." He thanked God for "the miracle."
+   mention: Crusoe looked upon the captain as "a man sent from heaven to save me" (p. 176)
+   mention: He thanked God for the miracle (p. 176)
+   TEACHER GUIDE ORIGINAL: 11. When the captain returns successful, how does Crusoe interpret these events? 62 Crusoe says he looks on him as "a man sent from heaven to save me." He thanks God for "the miracle." (In both men's reactions, Defoe is asserting the Puritan faith in divine providence.)
+[qa-13] (tg) What is significant about the date that Crusoe went on board the ship?
+   model: He left the island on the 19th of December, 1686. It was the anniversary of the day he made his escape from the Moors.
+   mention: It was the anniversary of his escape from the Moors (p. 177)
+   mention: Also good: he left on the 19th of December, 1686 (p. 177)
+   TEACHER GUIDE ORIGINAL: 13. What is significant about the date that Crusoe went on board the ship? It is the same date on which he made his escape from the Moors. (You might ask students what they think Defoe is implying by having two important dates echo earlier ones.)
+[qa-14] (tg) When Crusoe returns home, what does he learn about his family?
+   model: All his family had died except for two nephews, and he had long ago been given up for dead. Crusoe helped each nephew: he raised the elder as a gentleman with an estate, and made the younger the captain of a ship.
+   mention: His father, mother and all his family were dead, except two nephews (p. 179)
+   mention: He had long ago been given up for dead (p. 179)
+   mention: Also good: he took his two nephews into his care (p. 179)
+   TEACHER GUIDE ORIGINAL: 14. When Crusoe returns home, what does he learn about his family? All his family has died except for two nephews; Crusoe helps each of them succeed in life.
+[qa-15] (tg) How does Crusoe become a wealthy man?
+   model: He took with him the money he had on the island, some of it from the Spanish ship. Then he learned that his partner in Brazil had grown rich from their plantation. In a few months the partner sent Crusoe 5,000 pounds and hundreds of chests of sugar and rolls of tobacco.
+   mention: He took his money from the island with him (p. 177)
+   mention: His partner in Brazil had grown rich (p. 179)
+   mention: The partner sent him 5,000 pounds, sugar and tobacco (p. 179)
+   TEACHER GUIDE ORIGINAL: 15. How does Crusoe become a wealthy man? Not only does he have the wealth from the Spanish ship, but he also learns that his partner in Brazil has grown rich off their plantation. In a few months the partner sends Crusoe 5,000 pounds and much sugar and tobacco. 17. How do you think Crusoe felt when he revisited the island? How would you feel if you were in his shoes? Answers will vary. 63
+[qa-16] (sample) How do you think Crusoe felt when he revisited the island? How would you feel if you were in his shoes?
+   model: Answers will vary. For example: Crusoe may have felt joy to see the colony the Spaniards had begun, with five women and twenty children living there. He may also have felt sad to hear about the violence against the villains he had left there. If I were in his shoes, I would feel strange to see other people living in my old home, but happy that it had become a place where families live.
+   mention: You said how you think Crusoe felt (p. 179-180)
+   mention: You used a fact from the book, like the five women and twenty children, or the story of the villains (p. 179-180)
+   mention: You said how you would feel, and why (p. 179-180)
+
+== DEEP QUESTIONS ==
+[why] Why did Crusoe and the captain stave the longboat (knock a hole in it)?
+   premise: The first thing they had to do was stave the longboat so she could not float (p. 168). (p. 168)
+   premise: If the mutineers mastered them, they still could not have the boat (p. 169). (p. 169)
+   starter: They staved the longboat because...
+   checklist: The mutineers could not use it to get back to the ship. (p. 168-169)
+   checklist: If the ship left without it, Crusoe could repair it and sail to the Spaniards. (p. 169)
+   checklist: It was part of the trap: the men from the ship were surprised and confused when they found it. (p. 170)
+   talk: What else could they have done with the longboat?
+[compare] Compare the three prisoners sitting sadly on the beach with Crusoe when he first came to the island.
+   premise: The three men sat down on the ground sadly (p. 163). (p. 163)
+   premise: Crusoe remembered how he felt when he first came on shore and gave himself up for lost (p. 163). (p. 163)
+   starter: The three men were like Crusoe because... They were different because...
+   checklist: Both felt lost and did not know how they might be saved. (p. 163)
+   checklist: Deliverance was near for the three men, but Crusoe waited many years. (p. 163-177)
+   checklist: The three men had Crusoe to help them; Crusoe had no one when he first came. (p. 163-168)
+   talk: Have you ever felt that help was far away, and then it came?
+[whatif] What if Friday and the mate had not led the seamen from hill to hill?
+   premise: The seven men had decided to give up their search and were climbing into their boat (pp. 171-172). (p. 171-172)
+   premise: If the boat escaped back to the ship, the ship would surely set sail (pp. 170-171). (p. 170-171)
+   starter: If Friday and the mate had not hollered, maybe...
+   checklist: Maybe the seven men would have rowed back to the ship. (p. 171-172)
+   checklist: The ship might have set sail, and the chance to recover it might have been lost. (p. 171)
+   checklist: Crusoe might have had to repair the longboat and sail to the Spaniards instead. (p. 169)
+   talk: Which person's job in the plan do you think was the most important?
+[judge] Was Crusoe right to leave the remaining prisoners on the island instead of sending them to England? Use two facts from the book.
+   premise: Crusoe knew of their villainous behavior to the captain (p. 176). (p. 176)
+   premise: They said they would rather stay there than be carried to the gallows in England (p. 177). (p. 177)
+   starter: I think Crusoe was / was not right, because...
+   checklist: You said what you think. (p. 161-180)
+   checklist: You used one fact, such as what the mutineers did to their captain. (p. 166-176)
+   checklist: You used a second fact, such as what Crusoe taught them and left them, or what they said they wanted. (p. 177)
+   checklist: You explained how your two facts support what you think. Either side can be a good answer. (p. 161-180)
+   talk: Later the Spaniards used violence against the men Crusoe left there (pp. 179-180). Does that change what you think?
+
+== PANELS ==
+--- panel 1 (Reader p. 161)
+  caption: One morning Crusoe is fast asleep when Friday comes running in, calling out. Crusoe jumps up and runs out  without his weapons , which he does not usually do.
+  alt text: Friday runs in to wake Crusoe, who is jumping up from sleep.
+  Friday: They have come! They have come!
+--- panel 2 (Reader p. 161)
+  caption: Crusoe sees a boat about a  league  (about three miles) away, heading for shore. It comes from the south. These are not the people they are waiting for.
+  alt text: Crusoe and Friday look out at a small boat far away on the sea.
+  Crusoe: That is not the Spaniard. Who can it be?
+--- panel 3 (Reader p. 162)
+  caption: Crusoe climbs the hill with his spyglass so no one can see him. He finds a big  ship  lying at anchor, about a league and a half offshore. It looks like an  English  ship!
+  alt text: From the hilltop, Crusoe looks through his spyglass at a big sailing ship at anchor.
+  Crusoe: An English ship, from my own country!
+--- panel 4 (Reader p. 162)
+  caption: He feels joy, but also doubts. The English rarely come to this part of the world. What are they doing here? They might be  thieves and murderers .
+  alt text: Crusoe lowers his spyglass, looking worried.
+  Crusoe: Why would an English ship come here?
+--- panel 5 (Reader p. 162)
+  caption: Soon the ship's  longboat  lands about half a mile away. Crusoe is sure they are Englishmen. There are eleven men. Three of them have no weapons and their hands are tied: they are  prisoners .
+  alt text: A longboat lands on the beach; sailors lead three men whose hands are tied.
+  Crusoe: Three of them are prisoners.
+--- panel 6 (Reader p. 162)
+  caption: Friday thinks the Englishmen are going to eat their prisoners, the way he has seen others do. Crusoe says no: he is afraid they will murder them, but they will not eat them.
+  alt text: Friday asks Crusoe a worried question as they watch from the hill.
+  Friday: Will the English eat their prisoners?
+--- panel 7 (Reader p. 163)
+  caption: Crusoe stands trembling. He expects the prisoners to be killed at any moment. He wishes the Spaniard and Friday's father were here to help.
+  alt text: Crusoe watches from behind a bush, trembling and anxious.
+  Crusoe: If only my Spaniard were here!
+--- panel 8 (Reader p. 163)
+  caption: The seamen wander off along the shore. The three prisoners sit sadly on the ground. Crusoe remembers how he felt when he first came ashore. These men do not know how near  deliverance  (rescue) is!
+  alt text: Three men sit sadly under a tree on the shore while the sailors wander off.
+  Crusoe: They do not know that help is so near.
+--- panel 9 (Reader p. 163)
+  caption: The tide goes out and leaves their longboat stuck on the sand. One of the two men guarding it calls the others to help launch it, but the boat is heavy and the sand is soft, almost like quicksand. Then one calls out to another, and Crusoe knows they are English.
+  alt text: Sailors try to push a heavy longboat stuck in soft sand at low tide.
+  A seaman: Let her alone, Jack. She'll float with the next tide.
+--- panel 10 (Reader p. 164)
+  caption: Crusoe gets ready for battle. He is more careful this time, because these are  another kind of enemy . Friday is now an excellent  marksman  (a good shot). He takes three muskets.
+  alt text: Crusoe hands three muskets to Friday as they get ready.
+  Crusoe: These are a different kind of enemy.
+--- panel 11 (Reader p. 164)
+  caption: Crusoe looks very  fierce : his goatskin coat, his large cap, a sword at his side, two pistols in his belt, and a gun on each shoulder!
+  alt text: Crusoe stands ready in goat skins with a sword, pistols and a gun on each shoulder.
+  Crusoe: I must look quite fierce!
+--- panel 12 (Reader p. 164)
+  caption: At about two o'clock, in the heat of the day, the seamen lie down to sleep in the woods. The three prisoners are too worried to sleep. They sit in the shade of a tree, where they seem to be out of sight of the others.
+  alt text: Three men sit in the shade of a tree; far off, sailors sleep in the woods.
+  Crusoe: Now is my chance to speak to them.
+--- panel 13 (Reader p. 164)
+  caption: Crusoe walks up close and calls to them in Spanish. They jump up, startled, and look ready to run! So he speaks in  English .
+  alt text: The three men jump up, startled, as Crusoe in goat skins walks toward them.
+  Crusoe: Gentlemen, do not be surprised at me. You may have a friend you did not expect.
+--- panel 14 (Reader p. 164-165)
+  caption: One of the men pulls off his hat. He thinks Crusoe must be sent from  heaven ! Crusoe answers, "All help is from heaven." Then he asks what their trouble is.
+  alt text: One man takes off his hat to Crusoe in amazement.
+  The captain: He must be sent from heaven then.
+--- panel 15 (Reader p. 166)
+  caption: The man was the  captain  of the ship. His men  mutinied : they rebelled against him and set him ashore here, with his mate and a passenger. They thought the island was uninhabited and expected to die.
+  alt text: The captain explains, pointing back toward the ship.
+  The captain: My men mutinied against me.
+--- panel 16 (Reader p. 166)
+  caption: Where are the mutineers? Asleep in a thicket of trees. The captain says two of them are too dangerous to show mercy to. But if they are tied up, the others may go back to their duty.
+  alt text: The captain points to a thicket of trees where the sailors sleep.
+  The captain: We must keep those two from escaping.
+--- panel 17 (Reader p. 166)
+  caption: Crusoe will help on two conditions. First, while the captain stays with him, he must follow Crusoe's orders. Second, if they get the ship back, he must take Crusoe and Friday to  England  for free.
+  alt text: Crusoe holds up two fingers as he makes the captain agree to two things.
+  Crusoe: First, you follow my orders. Second, you take me and my man to England.
+--- panel 18 (Reader p. 167)
+  caption: Two seamen wake up. The captain and his two men go after them, and the captain's men fire. The book says the two dangerous villains are killed. The other three see it is useless to fight and beg for  mercy .
+  alt text: Three sailors kneel with their hands up, begging for mercy.
+  A seaman: Mercy! We give up!
+--- panel 19 (Reader p. 167)
+  caption: The captain will spare their lives if they  swear  to be faithful and help him get the ship back and sail her to Jamaica. They swear. Crusoe orders them kept tied up while they are on the island.
+  alt text: The kneeling sailors raise their right hands and swear to be faithful to the captain.
+  A seaman: We swear to be faithful.
+--- panel 20 (Reader p. 167)
+  caption: Crusoe sends Friday and the captain's mate to take the  sail and oars  out of the longboat.
+  alt text: Friday and the mate carry oars and a rolled-up sail away from the longboat.
+  Crusoe: Without oars and a sail, that boat goes nowhere.
+--- panel 21 (Reader p. 167-168)
+  caption: Three more seamen come back when they hear the guns. Their captain, who was their prisoner, is now their  conqueror . They surrender and are tied up too. The victory is complete.
+  alt text: Three more sailors raise their hands and give up.
+  Crusoe: Our victory is complete.
+--- panel 22 (Reader p. 168)
+  caption: Crusoe tells the captain his whole story. The captain listens in amazement. He thinks Crusoe was kept alive on the island to save  his  life. Tears run down his face.
+  alt text: The captain listens to Crusoe with tears running down his face.
+  The captain: You were kept here to save my life!
+--- panel 23 (Reader p. 168)
+  caption: Crusoe brings them to his  dwelling , gives them food, and shows them all the things he made in his long, long stay.
+  alt text: Crusoe shows the captain and his men around his home.
+  Crusoe: Twenty-eight years of work!
+--- panel 24 (Reader p. 168)
+  caption: Now they must get the ship back. There are still 26 men on board. They will fight desperately, because if they lose they will be taken to the  gallows  (hanged) back in England.
+  alt text: Crusoe and the captain look out at the ship at anchor, thinking hard.
+  The captain: How can we take the ship? There are so many of them.
+--- panel 25 (Reader p. 168)
+  caption: Crusoe  muses  (thinks) about it for a while and finds a plan: draw the men on the ship into a  trap . Soon they will wonder what happened to their friends and come ashore to look.
+  alt text: Crusoe sits thinking with his chin on his hand, getting an idea.
+  Crusoe: They will come looking for their friends. A trap!
+--- panel 26 (Reader p. 168-169)
+  caption: First they  stave  the longboat: they take out its supplies and knock a big hole in its bottom so it cannot float. Even if the ship sails away, they can repair the boat later.
+  alt text: Men knock a big hole in the bottom of the overturned longboat.
+  Crusoe: Now she cannot float.
+--- panel 27 (Reader p. 169)
+  caption: While they are making the hole, the ship fires a gun and raises a flag. It is a  signal : "Come back!" But no boat comes.
+  alt text: The ship fires a gun and raises a flag far out at sea.
+  Crusoe: They are calling the longboat back.
+--- panel 28 (Reader p. 169)
+  caption: At last another boat rows toward shore with ten armed men. The captain says three of them are honest fellows who were forced into the  conspiracy  (the secret plot).
+  alt text: Through a spyglass, Crusoe and the captain watch a rowing boat full of men coming.
+  The captain: Three of them are honest fellows.
+--- panel 29 (Reader p. 169)
+  caption: Crusoe smiles. He tells the captain they are past fear: every man who comes ashore will be in their hands. His cheerful words encourage the captain.
+  alt text: Crusoe smiles and pats the worried captain on the shoulder.
+  Crusoe: Every man who comes ashore will be in our hands.
+--- panel 30 (Reader p. 169-170)
+  caption: Friday takes the prisoners to the  cave , where no one can hear them. They are left tied up, with food and candles. Two prisoners stay with Crusoe, so now they are seven armed men.
+  alt text: Friday leads the tied-up prisoners toward the cave.
+  Crusoe: In the cave, no one will hear them.
+--- panel 31 (Reader p. 170)
+  caption: The ten men find the longboat empty, with a hole in its bottom. They shout, but no one answers. So they stand in a circle and fire a  volley  from their pistols. The woods ring with echoes.
+  alt text: On the beach, sailors stand in a circle and fire their pistols into the air.
+  Crusoe: Shout all you like. No one will answer.
+--- panel 32 (Reader p. 170-171)
+  caption: They leave three men waiting in the boat, anchored out in the water, and seven come ashore to search. That worries Crusoe: if the boat escapes back to the ship, the ship will sail away.
+  alt text: A boat waits at anchor out in the water while seven men walk up the beach.
+  Crusoe: If that boat gets away, the ship will sail.
+--- panel 33 (Reader p. 171)
+  caption: The seven give up and head back to the sea. Crusoe has a plan to bring them back. Friday and the mate go half a mile west and  holler  as loud as they can. When the seamen answer, they move away, always answering, to draw them deep into the woods.
+  alt text: Friday and the mate cup their hands to their mouths and shout.
+  Friday: Hallo! Over here!
+--- panel 34 (Reader p. 172)
+  caption: The seamen take their boat across the creek and leave two men with it. Crusoe and his men cross the creek and surprise them. These two never wanted the mutiny, and they join Crusoe's side.
+  alt text: Crusoe and his men surprise two seamen guarding a boat tied to a stump.
+  A seaman: We never wanted the mutiny. We will join you.
+--- panel 35 (Reader p. 172)
+  caption: Friday and the mate keep hollering and answering. They lead the seamen from hill to hill and wood to wood, until the seamen are tired out and cannot get back to their boat before dark.
+  alt text: Tired sailors trudge through the woods as the sun sets.
+  Crusoe: Friday and the mate are doing well!
+--- panel 36 (Reader p. 173)
+  caption: When they reach the creek at last, their boat is stuck on the mud: the  ebb  (the tide going out) has left it there. And their two men are gone!
+  alt text: In dim light, sailors stand confused beside a boat stranded on the mud of a creek.
+  A seaman: Where are our men? The boat is stuck!
+--- panel 37 (Reader p. 173)
+  caption: They tell one another this must be an  enchanted  island. They sit by their boat or walk about in despair.
+  alt text: The sailors sit by their boat in the dark, looking frightened and hopeless.
+  A seaman: This island is enchanted!
+--- panel 38 (Reader p. 173)
+  caption: Crusoe moves his  ambush  (his hidden attackers) closer. He orders Friday and the captain to creep on their hands and knees as close as they can without being seen.
+  alt text: In the dark, Friday and the captain crawl through the grass toward the beach.
+  Crusoe: Closer, closer... without a sound.
+--- panel 39 (Reader p. 173)
+  caption: The  boatswain , the leader of the mutiny, walks toward them with two others. The captain is so eager to catch the  rogue  that he can hardly wait. He and Friday fire. The book says the boatswain and the man next to him are killed.
+  alt text: The captain crouches in the dark, eager, as three figures walk toward him.
+  The captain: Wait... wait...
+--- panel 40 (Reader p. 174)
+  caption: The captain calls out to the rest: lay down your arms and trust in the  governor's  mercy. (They call Crusoe the governor!) The seamen know his voice and lay down their guns.
+  alt text: In the dark, seamen lay their guns down on the sand.
+  The captain: Lay down your arms and trust in the governor's mercy!
+--- panel 41 (Reader p. 174)
+  caption: Crusoe tells the captain his plan to take the ship. The worst prisoners go to the cave. The others fall on their knees and promise to be  faithful  to the captain for the rest of their lives.
+  alt text: Seamen kneel before the captain, promising loyalty.
+  A seaman: We will be faithful to the last!
+--- panel 42 (Reader p. 174)
+  caption: Now they have twelve men for the attack. Crusoe and Friday stay behind to guard the five prisoners in the cave. The captain fixes the longboat, and two boats row out to the ship.
+  alt text: Two boats full of men row out toward the ship at night.
+  Crusoe: Good luck, captain.
+--- panel 43 (Reader p. 174-175)
+  caption: At midnight they reach the ship. They call out that they have brought the men and the boat back, and they climb aboard. They take everyone on deck by surprise and fasten the  hatches  to trap the rest below.
+  alt text: Men climb up the side of the ship from a boat in the dark.
+  The captain: We have brought the men and the boat back!
+--- panel 44 (Reader p. 175)
+  caption: The rebel captain shoots the mate in the arm, but the mate rushes on. The book says the mate shoots and kills the rebel captain. Then the rest surrender, and no more lives are lost. The captain orders  seven guns  fired: the signal for success!
+  alt text: Seven flashes of cannon fire light up the ship far out at sea at night.
+  Crusoe: Seven guns! We have the ship!
+--- panel 45 (Reader p. 175)
+  caption: Crusoe is so tired he falls asleep. Then he hears someone calling him governor. It is the captain! He hugs Crusoe and points to the ship.
+  alt text: The captain hugs Crusoe and points to the ship.
+  The captain: My friend, there is your ship. She is yours, and so are we.
+--- panel 46 (Reader p. 175)
+  caption: For some time Crusoe cannot say a word. He holds on to the captain so he will not fall. He is so full of  joy  that he bursts into tears. At last he has a ship to take him home!
+  alt text: Crusoe holds on to the captain, weeping for joy.
+  Crusoe: At last... a ship to carry me home.
+--- panel 47 (Reader p. 176)
+  caption: They rejoice together. Crusoe says the captain was sent from heaven to save him, and that everything that happened was a  chain of wonders . He thanks God for the  miracle .
+  alt text: Crusoe and the captain rejoice together, Crusoe looking up and giving thanks.
+  Crusoe: Thank God for this miracle.
+--- panel 48 (Reader p. 176)
+  caption: The captain brings presents: wine, tobacco, beef and pork, biscuits, sugar, flour and lemons. The most useful are a pair of  shoes , a hat, new shirts and a good suit of clothes.
+  alt text: Crusoe looks at presents: bottles, boxes, a bag of lemons, and a folded suit of clothes.
+  Crusoe: Shoes! And a real suit of clothes!
+--- panel 49 (Reader p. 176)
+  caption: Crusoe puts on the new clothes. Nothing has ever felt so  unpleasant and awkward  to him as wearing them for the first time!
+  alt text: Crusoe in a new suit tugs at his collar, looking uncomfortable.
+  Crusoe: These clothes feel so strange!
+--- panel 50 (Reader p. 176)
+  caption: What should they do with the prisoners? The captain says two of them are  incorrigible : they refuse to change their bad ways. He wants to take them in chains and hang them at the first English colony. Crusoe says they should be left on the island.
+  alt text: Crusoe and the captain talk seriously about the prisoners.
+  Crusoe: We should leave them on the island.
+--- panel 51 (Reader p. 176-177)
+  caption: As  governor , Crusoe has the men brought before him. He tells them he knows of their  villainous  behavior to the captain. He says he could hang them as pirates. They humbly beg for mercy.
+  alt text: Crusoe, as governor, stands before the kneeling prisoners.
+  A seaman: Please, governor, have mercy on us!
+--- panel 52 (Reader p. 177)
+  caption: Crusoe offers them their  liberty  (freedom) on the island. They are thankful. They would rather stay here than be taken to the gallows in England.
+  alt text: The kneeling men look up, thankful, as Crusoe offers them freedom on the island.
+  A seaman: We would rather stay here. Thank you!
+--- panel 53 (Reader p. 177)
+  caption: Crusoe keeps his word. He tells them his whole story and shows them how to live: his fort, how he made bread, planted corn, cured grapes, kept goats, and made cheese.
+  alt text: Crusoe shows the men his goats, his grapes and his bread-making.
+  Crusoe: This is how you make bread.
+--- panel 54 (Reader p. 177)
+  caption: He tells them about the Spaniards he expects to come back, leaves a letter for them, and makes the men promise to treat the Spaniards as themselves. He leaves five muskets, gunpowder and garden seeds.
+  alt text: Crusoe hands over muskets, gunpowder and bags of seeds.
+  Crusoe: Treat the Spaniards as you treat yourselves.
+--- panel 55 (Reader p. 177)
+  caption: The next day Crusoe goes on board the ship. As  relics  (keepsakes) he takes his goatskin cap, his umbrella and his parrot. He also takes his money.
+  alt text: Crusoe steps into a boat holding his goatskin cap and umbrella, with the parrot on his shoulder.
+  Crusoe: Something to remember my island by.
+--- panel 56 (Reader p. 177)
+  caption: Crusoe leaves the island on the 19th of December, 1686. He has been there 28 years, two months and 19 days!
+  alt text: From the ship's rail, Crusoe looks back at the island as the ship sails away.
+  Crusoe: Goodbye, my island.
+--- panel 57 (Reader p. 177)
+  caption: Crusoe notices something: he is set free on the  anniversary  of the day he escaped from the Moors, many years before.
+  alt text: Crusoe at the rail at sunset, remembering his escape from the Moors long ago.
+  Crusoe: The same day I escaped from the Moors!
+--- panel 58 (Reader p. 177)
+  caption: He arrives in  England  in June. He has been gone 35 years!
+  alt text: A sailing ship arrives off the English coast under grey skies.
+  Crusoe: England, after 35 years!
+--- panel 59 (Reader p. 179)
+  caption: He feels like a perfect stranger, as if no one had ever known him. In  Yorkshire  he finds that his father, mother and all his family are dead, except two nephews. Everyone had given him up for dead long ago. Friday travels with him; Crusoe calls him his "faithful servant."
+  alt text: Crusoe stands sad on a country road in the hills of Yorkshire.
+  Crusoe: Everyone thought I was dead.
+--- panel 60 (Reader p. 179)
+  caption: He asks his old friend in Lisbon, the sea captain who first took him to Brazil, about his  plantation . His partner there has grown rich, and Crusoe's share will be given back to him.
+  alt text: A sunny harbor city with sailing ships: Lisbon.
+  Crusoe: Is my share of the plantation still mine?
+--- panel 61 (Reader p. 179)
+  caption: A few months later, a letter comes from his partner. He sends Crusoe 5,000 pounds and hundreds of chests of sugar and rolls of tobacco. Crusoe is rich, richer than he can understand!
+  alt text: Crusoe reads a letter in amazement, beside chests of sugar and rolls of tobacco.
+  Crusoe: I can scarcely understand how rich I am!
+--- panel 62 (Reader p. 179)
+  caption: He takes care of his two nephews. He raises the older one as a gentleman and gives him an  estate . He makes the younger one, a sensible, bold fellow, the captain of a ship.
+  alt text: Crusoe stands with his two grown nephews, one a gentleman and one a ship's captain.
+  Crusoe: I will take care of my nephews.
+--- panel 63 (Reader p. 179)
+  caption: In 1694, Crusoe sails with his nephew as a trader to the  East Indies . During that voyage he visits his island and sees the  colony  the Spaniards have begun there.
+  alt text: A ship anchors off a green island as Crusoe looks at it from the deck.
+  Crusoe: My island again!
+--- panel 64 (Reader p. 179-180)
+  caption: The Spaniards tell him their story, and how at last they used violence against the villains he left there. Now five women and twenty children live on the island. Crusoe stays about twenty days and leaves them supplies of everything they need.
+  alt text: Spanish settlers, women and children greet Crusoe on the island beach.
+  Crusoe: Five women and twenty children!
+--- panel 65 (Reader p. 180)
+  caption: Crusoe urges them not to leave. The book ends: despite attacks, they live there still.
+  alt text: The island seen from a departing ship at sunset, peaceful.
+  Crusoe: May they live there in peace.
+--- vocabulary mutiny: to rebel against authority, often by taking up weapons
+--- vocabulary gallows: the place where criminals are publicly executed by hanging
+--- vocabulary muse: to think about something
+--- vocabulary stave: to smash or make holes in something
+--- vocabulary conspiracy: a secret plot
+--- vocabulary volley: Many guns fired at the same time. The Teacher's Guide says: the act of shooting weapons.
+--- vocabulary ebb: the flow of tide out to sea
+--- vocabulary ambush: a surprise attack. In the book, "my ambush" means the people hiding and waiting to attack.
+--- vocabulary mate: A ship's officer who helps the captain.
+--- vocabulary uninhabited: With nobody living there.
+--- vocabulary rogue: A dishonest, bad person. The Teacher's Guide says: an outlaw or immoral person.
+--- vocabulary incorrigible: Someone who refuses to be corrected or reformed.
+--- vocabulary villainous: sinful, evil
+--- vocabulary relics: keepsakes; things kept to remember an event
+--- vocabulary governor: The person who rules a place, like an island or a colony.
+--- vocabulary deliverance: Being rescued or set free.
+--- vocabulary league: An old measure of distance: about three miles.
+--- vocabulary longboat: The biggest rowing boat carried on a sailing ship.
+--- vocabulary marksman: Someone who is very good at hitting what he aims at.
+--- vocabulary mercy: Kindness to someone you could punish.
+--- vocabulary boatswain: A ship's officer in charge of the sails, ropes and crew. Say it "BOH-sun."
+--- vocabulary hatches: Doors in the deck of a ship that lead down below.
+--- vocabulary liberty: Freedom.
+--- vocabulary anniversary: The same date, one year (or more) after something happened.
+--- vocabulary plantation: A large farm where crops like sugar or tobacco are grown.
+--- vocabulary estate: A large piece of land with a big house.
+--- vocabulary colony: A new settlement made by people from another country.
+--- true/false 1: The longboat landed about half a mile from Crusoe. Fact. The longboat landed on the beach, about a half a mile from him (p. 162).
+--- true/false 2: The men in the longboat were Spaniards. Fib. Crusoe was certain they were Englishmen (p. 162).
+--- true/false 3: Crusoe first called to the three men in English. Fib. He first called to them in Spanish, and then spoke to them in English (p. 164).
+--- true/false 4: Tears ran down the captain's face when he heard Crusoe's story. Fact. He listened with amazement, and tears ran down his face (p. 168).
+--- true/false 5: Crusoe sent Friday with the prisoners to the cave. Fact. He sent Friday with the prisoners to the cave, where no one could hear them (p. 169).
+--- true/false 6: The seamen found their boat left aground by the ebb of the tide. Fact. Their boat was left aground in the creek by the ebb of the tide (p. 173).
+--- true/false 7: The captain and his men came up to the ship about noon. Fib. They came up to the ship about midnight (p. 174).
+--- true/false 8: When Crusoe saw the ship was his, he was so full of joy that he broke out in tears. Fact. There was such joy in him that he broke out in tears (p. 175).
+--- true/false 9: Crusoe made the men promise to treat the Spaniards as themselves. Fact. He left a letter for the Spaniards and made the men promise to treat the Spaniards as themselves (p. 177).
+--- true/false 10: Crusoe left the island on the 19th of December, 1686. Fact. He left on the 19th of December, 1686 (p. 177).
+--- true/false 11: When Crusoe visited his island years later, he found nobody living there. Fib. He found five women and twenty children on the island (p. 180).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book inafewmonthsireceivedale-d783d7c5: p. 179: the extracted text prints the pound sign as "p" ("settled on me p5,000 of money"); the printed book reads £5,000. The panel quotes it with the pound sign; every other word is verbatim.
+  vocab gallows: TG List 4 definition G word for word except one spelling fix: the TG prints "publically"; the card says "publicly".
+  vocab volley: first sentence is a kid-level restatement; the second quotes the TG List 4 definition K word for word.
+  vocab volley: first sentence is a kid-level restatement; the second quotes the TG List 4 definition K word for word.
+  vocab ambush: first sentence is the TG List 4 definition J word for word; the second gives the book's meaning on p. 173 ("I drew my ambush nearer": the hidden attackers), added after Codex review finding 20.
+  vocab mate: kid-level meaning; book p. 166 ("my mate and a passenger") uses the word without defining it.
+  vocab uninhabited: kid-level meaning; book p. 166 uses the word without defining it.
+  vocab rogue: first sentence is a kid-level restatement; the second quotes the TG List 4 definition M word for word.
+  vocab rogue: first sentence is a kid-level restatement; the second quotes the TG List 4 definition M word for word.
+  vocab incorrigible: the book's own word box on p. 176 ("INCORRIGIBLE / Someone who refuses to be corrected or reformed."), word for word; the extracted text interleaves the box with the main column ("Someone who / incorrigible. The captain said they were / refuses to be / ...") so the sentence is not contiguous in sr.txt.
+  vocab governor: kid-level meaning; the book uses the word (p. 174, "They called me governor.") without defining it.
+  vocab deliverance: kid-level meaning; book p. 163 uses the word without defining it.
+  vocab league: kid-level meaning; book p. 161 ("a league's distance") uses the word without defining it.
+  vocab longboat: kid-level meaning; book p. 162 uses the word without defining it.
+  vocab marksman: kid-level meaning; book p. 164 uses the word without defining it.
+  vocab mercy: kid-level meaning; book p. 167 uses the word without defining it.
+  vocab boatswain: kid-level meaning plus pronunciation; book p. 169 / p. 173 uses the word ("the boatswain, their chief officer") without defining it.
+  vocab boatswain: kid-level meaning plus pronunciation; book p. 169 / p. 173 uses the word ("the boatswain, their chief officer") without defining it.
+  vocab hatches: kid-level meaning; book p. 175 uses the word without defining it.
+  vocab liberty: kid-level meaning; book p. 177 uses the word without defining it.
+  vocab anniversary: kid-level meaning (same as Chapter 7's card); book p. 177 uses the word without defining it.
+  vocab plantation: kid-level meaning; book p. 179 uses the word without defining it.
+  vocab estate: kid-level meaning; book p. 179 uses the word without defining it.
+  vocab colony: kid-level meaning; book p. 179 uses the word without defining it.
+  neg mc-2: the evidence's "not" is in "I did not know what business an English ship had" (Crusoe's doubt); the answer is the reason the sentence gives: "where the English rarely came". No meaning flipped.
+  neg mc-12: the evidence's "no" is in "When there was no answer" (the situation); the answer is what they did next: "let go a volley of their pistols".
+  neg mc-13: the evidence's "not" is in "could not reach the boat again before dark" (the result); the answer is the means the sentence states: "by hollering and answering".
+  neg mc-19: the evidence's "Never" is emphatic ("Never was anything in the world so unpleasant and awkward"): it says the clothes WERE unpleasant and awkward, which is the marked answer.
+  neg tf-5: the evidence's "no" is in "where there was no danger of them being heard" (why the cave); the TRUE statement is the main clause "I sent Friday with the prisoners to our cave".
+  num 23: deliberate quiz distractor in mc-23 ("About how many years...": 28 / 35 / 23 / 10); 23 is not a fact claimed by the page.

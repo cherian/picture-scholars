@@ -1,0 +1,421 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-merchant] Whose son was Thomas Becket?
+   * A merchant’s son
+     A king’s son
+     A knight’s son
+     A pope’s son
+   evidence: He was the son of a merchant.
+   explanation shown to the child: Becket was a merchant’s son. (p. 108)
+[mc-chancellor] What job did Henry give Becket in 1154?
+     Cathedral builder
+   * Chancellor
+     Boat captain
+     King of Normandy
+   evidence: In 1154, one of the first acts of the newly crowned King Henry II was to appoint Thomas Becket to the job of chancellor.
+   explanation shown to the child: Henry appointed Becket chancellor. (p. 108)
+[mc-private-life] What was Becket like in his personal life?
+     He disliked all religion.
+     He worked only as a cook.
+   * He remained a serious, devout priest.
+     He wanted to be a knight.
+   evidence: But in his personal life, he remained a serious, devout priest.
+   explanation shown to the child: He remained a serious, devout priest. (p. 110)
+[mc-advisor] What was the chancellor’s role?
+     The king’s horse trainer
+     The cathedral’s stone builder
+     The nobles’ army leader
+   * The king’s highest advisor
+   evidence: The chancellor was the king’s highest advisor.
+   explanation shown to the child: The chancellor was the king’s highest advisor. (p. 108)
+[mc-archbishop-choice] Whom did Henry suggest as the next archbishop of Canterbury?
+   * Thomas Becket
+     One of the young knights
+     A rich boat owner
+     The queen
+   evidence: When the man who was the archbishop of Canterbury died, Henry suggested to the pope that his good friend Thomas Becket should become the next archbishop of Canterbury.
+   explanation shown to the child: Henry suggested his friend Thomas Becket. (p. 111)
+[mc-reluctant] Why did Becket hesitate to take the new job?
+     He wanted to build boats.
+   * He saw trouble ahead.
+     He disliked every kind of work.
+     He wanted to become a merchant.
+   evidence: It may have been a great honor, but Becket saw the trouble that would lie ahead.
+   explanation shown to the child: Becket saw trouble that would lie ahead. (p. 111)
+[mc-simple-clothes] What did Becket wear after becoming archbishop?
+     Golden armor
+     A king’s crown
+   * Simple clothes and coarsely woven shirts
+     Only fine robes and furs
+   evidence: Becket put aside his fancy robes and furs and wore simple clothes and coarsely woven shirts.
+   explanation shown to the child: Becket wore simple clothes and coarsely woven shirts. (p. 111)
+[mc-study] After becoming archbishop of Canterbury, what did Becket spend much of his time doing?
+     Hosting grand banquets
+     Hunting birds
+     Leading knights across the sea
+   * Praying, meditating, and studying the Bible
+   evidence: He spent a lot of time praying, meditating, and studying the Bible.
+   explanation shown to the child: He spent time praying, meditating, and studying the Bible. (p. 111)
+[mc-church-courts] What did Henry’s proposed law do?
+   * Took power from Church courts and gave it to the king
+     Made Becket the next king
+     Ended all courts in England
+     Gave every noble a cathedral
+   evidence: King Henry proposed a new law that took a great deal of power away from the Church courts and gave it to the king.
+   explanation shown to the child: The law took power from Church courts and gave it to the king. (p. 112)
+[mc-leaves] Why did Becket leave England secretly?
+     He wanted to host a feast abroad.
+   * He felt threatened.
+     He had been made king of Normandy.
+     He wanted to find hunting birds.
+   evidence: Becket felt so threatened that he left England secretly and spent a few years living outside the country.
+   explanation shown to the child: Becket felt threatened and left England secretly. (p. 113)
+[mc-pope-warning] What punishment did the pope say Henry would face if he kept quarreling?
+     Losing his boat
+     Becoming a merchant
+   * Excommunication
+     Hosting a grand feast
+   evidence: Eventually, the pope ordered the king to end his quarrel with the archbishop or face excommunication.
+   explanation shown to the child: The pope ordered Henry to end his quarrel or face excommunication. (p. 113)
+[mc-temper] What made the feud keep getting worse?
+     Becket’s grand hall
+     The price of bread
+     A shortage of boats
+   * Henry’s bad temper
+   evidence: This was the beginning of a feud that, thanks to Henry’s bad temper, kept getting worse.
+   explanation shown to the child: Henry’s bad temper made the feud worse. (p. 112)
+[mc-meaning-unknown] What does the Reader say about the meaning of Henry’s angry words?
+   * No one really knows what Henry meant.
+     Everyone knew Henry wanted a new feast.
+     Henry clearly asked for a boat.
+     The knights never heard Henry speak.
+   evidence: No one really knows what Henry meant by these words.
+   explanation shown to the child: No one really knows what Henry meant. (p. 113)
+[mc-four-knights] Who heard Henry and took his words as a serious call for action?
+     Two merchants
+   * Four young knights eager for the king’s favor
+     The king and queen at a feast
+     A group of Church court judges
+   evidence: It so happened that four young knights, hotheaded and eager for the king’s favor, heard the king speak. They took his words as a serious call for action.
+   explanation shown to the child: Four young knights took the words as a serious call for action. (p. 113)
+[mc-cathedral] Where did the knights find Becket conducting a religious service?
+     In Henry’s castle in Normandy
+     At Becket’s London banquet hall
+   * At the cathedral in Canterbury
+     In a boat on the English Channel
+   evidence: At the cathedral in Canterbury, they found Becket conducting a religious service.
+   explanation shown to the child: They found Becket at the cathedral in Canterbury. (p. 113)
+[mc-return-nobles] What did Becket do shortly after returning to England?
+     He became king.
+     He hosted a feast for the four knights.
+     He gave his lands to the pope.
+   * He excommunicated powerful nobles who were Henry’s friends.
+   evidence: Shortly after he returned to England, Becket excommunicated some powerful nobles who were friends of the king.
+   explanation shown to the child: Becket excommunicated some powerful nobles who were friends of the king. (p. 113)
+[mc-sorrow] How did Henry show sorrow after the murder?
+   * He wore sackcloth and poured ashes over his head.
+     He held a grand feast.
+     He ordered a new suit of fine clothes.
+     He had a festival for the knights.
+   evidence: He poured ashes over his head. Like dressing in sackcloth, this was a way to show sorrow.
+   explanation shown to the child: Henry wore sackcloth and poured ashes over his head to show sorrow. (p. 115)
+[mc-barefoot] How did Henry walk the last three miles to Canterbury Cathedral?
+     In boots
+   * Barefoot
+     In armor
+     On a horse
+   evidence: The king walked the last three miles barefoot.
+   explanation shown to the child: Henry walked the last three miles barefoot. (p. 115)
+[mc-shrine] What did Becket’s tomb become?
+     A market for raw fruit
+     A royal banquet hall
+   * The most popular shrine in England
+     A store for the knights’ boats
+   evidence: His tomb in Canterbury Cathedral became the most popular shrine in England.
+   explanation shown to the child: His tomb became the most popular shrine in England. (p. 115)
+[mc-saint] What happened three years after Becket’s murder?
+     He became king.
+     Henry appointed him chancellor.
+     The knights found him in a boat.
+   * The Church made Becket a saint.
+   evidence: Three years after his murder, Becket was made a saint by the Church.
+   explanation shown to the child: The Church made Becket a saint. (p. 115)
+
+== FACT OR FIB ==
+[tf-noble-born] Becket was born into a noble household.  -> False   evidence: Becket was not born into a noble household. He was the son of a merchant.
+[tf-devout] Becket remained a devout priest even while he hosted grand parties.  -> True   evidence: Thomas Becket knew how to entertain. But in his personal life, he remained a serious, devout priest.
+[tf-older] Becket was fifteen years younger than Henry.  -> False   evidence: Becket was fifteen years older than Henry, but they got along well.
+[tf-banquets-ended] The big parties and banquets ended after Becket became archbishop.  -> True   evidence: The big parties and banquets came to an end.
+[tf-law-support] Becket supported Henry’s proposed new law about Church courts.  -> False   evidence: Henry let Becket know that he expected him to support the new law. Instead, the archbishop opposed the king.
+[tf-left-england] Becket spent a few years living outside England.  -> True   evidence: Becket felt so threatened that he left England secretly and spent a few years living outside the country.
+[tf-normandy] Henry spoke his angry words at a castle in London.  -> False   evidence: One night in December of 1170, Henry was at a castle in Normandy.
+[tf-knights] Four young knights heard Henry speak and took his words as a serious call for action.  -> True   evidence: It so happened that four young knights, hotheaded and eager for the king’s favor, heard the king speak. They took his words as a serious call for action.
+[tf-shoes] Henry walked the last three miles to Canterbury wearing his shoes.  -> False   evidence: The king walked the last three miles barefoot.
+[tf-saint] The Church made Becket a saint three years after his murder.  -> True   evidence: Three years after his murder, Becket was made a saint by the Church.
+
+== CAUSE -> EFFECT ==
+  Becket felt so threatened.  =>  He left England secretly.
+     evidence: Becket felt so threatened that he left England secretly and spent a few years living outside the country.
+  Henry could not risk the anger of the pope.  =>  Henry gave in.
+     evidence: Henry gave in because he could not risk the anger of the pope.
+  Four young knights heard the king speak.  =>  They took his words as a serious call for action.
+     evidence: It so happened that four young knights, hotheaded and eager for the king’s favor, heard the king speak. They took his words as a serious call for action.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['Bible', 'advisor', 'ashes', 'away', 'boat', 'devout', 'friends', 'furs', 'saint', 'son']
+[fill-son] (book, p. 108) He was the ____ of a merchant.
+   -> ['son']
+[fill-advisor] (book, p. 108) The chancellor was the king’s highest ____.
+   -> ['advisor']
+[fill-devout] (book, p. 110) But in his personal life, he remained a serious, ____ priest.
+   -> ['devout']
+[fill-friends] (book, p. 110) Working closely together, Becket and Henry became good ____.
+   -> ['friends']
+[fill-furs] (book, p. 111) Becket put aside his fancy robes and ____ and wore simple clothes and coarsely woven shirts.
+   -> ['furs']
+[fill-bible] (book, p. 111) He spent a lot of time praying, meditating, and studying the ____.
+   -> ['Bible']
+[fill-away] (book, p. 113) He took some of Becket’s lands ____.
+   -> ['away']
+[fill-boat] (book, p. 113) Slipping out of the castle that night, the knights found a ____ to take them across the English Channel.
+   -> ['boat']
+[fill-ashes] (book, p. 115) He poured ____ over his head.
+   -> ['ashes']
+[fill-saint] (book, p. 115) Three years after his murder, Becket was made a ____ by the Church.
+   -> ['saint']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-career] CORE (sample) How did Becket’s career progress?
+   model: Becket was a merchant’s son. He became a priest and rose in the Church and in politics through hard work and intelligence. In 1154, Henry appointed him chancellor, the king’s highest advisor.
+   mention: Start with Becket’s family and work as a priest. (p. 108)
+   mention: Explain the job Henry gave him. (p. 108)
+[qa-private-life] (sample) How was Becket’s private life different from his public life?
+   model: Becket hosted grand banquets and knew how to entertain. In his personal life, he remained a serious, devout priest.
+   mention: Describe his public feasts. (p. 110)
+   mention: Describe his private religious life. (p. 110)
+[qa-reluctant] CORE (sample) Why didn’t Becket want to become archbishop of Canterbury? Why did he do it anyway?
+   model: Becket knew the king and Church were often in conflict. Church officials might see him as being on Henry’s side, but to do his job well he might have to disagree with Henry. He took the job because it was difficult to say no when the king asked.
+   mention: Explain why the job could put Becket in a hard position. (p. 111)
+   mention: Explain why he accepted the job. (p. 111)
+[qa-surprise] (sample) How did Becket surprise people after becoming archbishop of Canterbury?
+   model: Becket took his new job seriously. His parties and banquets ended. He wore simple clothes and coarsely woven shirts, and spent much time praying, meditating, and studying the Bible.
+   mention: Name a change in his clothes or parties. (p. 111)
+   mention: Name his work as archbishop. (p. 111)
+[qa-feud] CORE (sample) Why did King Henry and Becket start to feud?
+   model: Henry proposed a law that took power from the Church courts and gave it to the king. He expected Becket to support it. Becket opposed him, and Henry was enraged. Henry’s bad temper made the feud worse.
+   mention: Explain what Henry wanted to change. (p. 112)
+   mention: Explain Becket’s response and Henry’s anger. (p. 112)
+[qa-return] (sample) How did Becket make King Henry angry after he returned to England?
+   model: Becket excommunicated some powerful nobles who were friends of the king. Henry was furious.
+   mention: Say what Becket did to Henry’s friends. (p. 113)
+   mention: Describe Henry’s anger. (p. 113)
+[qa-meaning] (sample) What are the two possible meanings of Henry’s exclamation, “Will no one rid me of this upstart priest?”
+   model: Henry might have been simply expressing anger, or he might have really wanted to be rid of Becket. The Reader says no one really knows what he meant.
+   mention: Give both possible meanings. (p. 113)
+   mention: Say that no one really knows Henry’s meaning. (p. 113)
+[qa-knights] (sample) Why did the knights think it would be a good idea to kill Becket?
+   model: The four young knights were hotheaded and eager for the king’s favor. They heard Henry speak and took his words as a serious call for action.
+   mention: Explain what the knights wanted from Henry. (p. 113)
+   mention: Explain how they understood his words. (p. 113)
+[qa-reaction] CORE (sample) How did Henry react to hearing about Becket’s death?
+   model: Henry was deeply upset. He wore sackcloth, poured ashes over his head, and refused to eat or sleep. He made a pilgrimage to Canterbury and walked the last three miles barefoot.
+   mention: Describe how Henry showed sorrow. (p. 115)
+   mention: Describe his pilgrimage. (p. 115)
+
+== DEEP QUESTIONS ==
+[why] Why did Becket expect trouble when Henry wanted him to become archbishop?
+   premise: The king and the Church were often in conflict. (p. 111)
+   premise: Becket knew he might have to disagree with the king to do his job well. (p. 111)
+   starter: Becket expected trouble because…
+   checklist: Explain why Church officials might see him as the king’s man. (p. 111)
+   checklist: Explain why doing his job could mean disagreeing with Henry. (p. 111)
+   talk: Can two friends have duties that lead them to disagree?
+[compare] How did Becket’s life change when he became archbishop, and what stayed the same?
+   premise: Becket hosted grand banquets but remained a serious, devout priest. (p. 110)
+   premise: As archbishop, he ended the big banquets, wore simple clothes, and spent time praying. (p. 111)
+   starter: Before he was archbishop… Afterward… In both parts of his life…
+   checklist: Compare his clothing and banquets. (p. 110-111)
+   checklist: Explain how he was devout before and after the change. (p. 110-111)
+   talk: Why were people surprised if Becket had always been devout?
+[whatif] What might have happened if the four knights had asked Henry what he meant before acting?
+   premise: No one really knows what Henry meant by his angry words. (p. 113)
+   premise: The knights took his words as a serious call for action. (p. 113)
+   starter: If the knights had asked, they might…
+   checklist: Maybe asking would have helped them understand Henry’s words. (p. 113)
+   checklist: Explain what might have changed without claiming to know Henry’s meaning. (p. 113)
+   talk: Why is asking for a clear meaning useful when someone is angry?
+[judge] Should Becket have supported Henry’s new law to protect their friendship, or opposed it as he did?
+   premise: Henry and Becket became good friends while working closely together. (p. 110)
+   premise: Henry expected Becket to support a law that took power from Church courts, but Becket opposed him. (p. 112)
+   starter: I think Becket should have… because…
+   checklist: Use the friendship to explain one part of the choice. (p. 110)
+   checklist: Use Becket’s job and the law to explain the other part. Either view can be supported. (p. 111-112)
+   talk: What might someone who takes the other side say?
+
+== PANELS ==
+--- panel 1 (Reader p. 108)
+  caption: Henry II relied on Thomas Becket more than on any other advisor.
+  alt text: Henry II relied on Thomas Becket more than on any other advisor.
+  Guide: Henry depended on Becket’s advice.
+--- panel 2 (Reader p. 108)
+  caption: Becket was a merchant’s son. Hard work and intelligence helped him rise in the Church and in politics.
+  alt text: Becket was a merchant’s son. Hard work and intelligence helped him rise in the Church and in politics.
+  Guide: Becket’s work helped him rise.
+--- panel 3 (Reader p. 108)
+  caption: In 1154, Henry appointed Becket chancellor, the king’s highest advisor.
+  alt text: In 1154, Henry appointed Becket chancellor, the king’s highest advisor.
+  Guide: Chancellor meant the king’s highest advisor.
+--- panel 4 (Reader p. 110)
+  caption: Becket worked hard and enjoyed his position. His London household became grand and famous for its feasts.
+  alt text: Becket worked hard and enjoyed his position. His London household became grand and famous for its feasts.
+  Guide: His home became a place for grand feasts.
+--- panel 5 (Reader p. 110)
+  caption: Henry disliked hosting fancy feasts. He and the queen joined the guests at Becket’s banquet hall.
+  alt text: Henry disliked hosting fancy feasts. He and the queen joined the guests at Becket’s banquet hall.
+  Guide: Becket hosted the king and queen.
+--- panel 6 (Reader p. 110)
+  caption: Rich people ate meat, poultry, and bread. People then thought raw fruit unhealthy and vegetables food for the poor.
+  alt text: Rich people ate meat, poultry, and bread. People then thought raw fruit unhealthy and vegetables food for the poor.
+  Guide: These were beliefs people held then.
+--- panel 7 (Reader p. 110)
+  caption: Behind the grand parties, Becket remained a serious, devout priest.
+  alt text: Behind the grand parties, Becket remained a serious, devout priest.
+  Guide: Devout means deep religious feelings.
+--- panel 8 (Reader p. 110)
+  caption: Becket also worked hard to help Henry bring order to the kingdom.
+  alt text: Becket also worked hard to help Henry bring order to the kingdom.
+  Guide: He worked to help Henry bring order.
+--- panel 9 (Reader p. 110)
+  caption: Working together made Henry and Becket good friends. Becket was fifteen years older and advised the young king.
+  alt text: Working together made Henry and Becket good friends. Becket was fifteen years older and advised the young king.
+  Guide: They worked together and became friends.
+--- panel 10 (Reader p. 110-111)
+  caption: Henry wanted to get rid of loopholes in the Church courts. A loophole is a way around a law or rule.
+  alt text: Henry wanted to get rid of loopholes in the Church courts. A loophole is a way around a law or rule.
+  Guide: Henry wanted to change the legal system.
+--- panel 11 (Reader p. 111)
+  caption: When the archbishop of Canterbury died, Henry suggested Becket for the position.
+  alt text: When the archbishop of Canterbury died, Henry suggested Becket for the position.
+  Guide: Henry wanted his friend to become archbishop.
+--- panel 12 (Reader p. 111)
+  caption: Becoming archbishop was a great honor, but Becket did not want the job. He saw trouble ahead.
+  alt text: Becoming archbishop was a great honor, but Becket did not want the job. He saw trouble ahead.
+  Guide: A great honor could bring hard choices.
+--- panel 13 (Reader p. 111)
+  caption: Becket knew Church officials might see him as the king’s man. Doing his job well could mean disagreeing with Henry.
+  alt text: Becket knew Church officials might see him as the king’s man. Doing his job well could mean disagreeing with Henry.
+  Guide: Friendship would not settle every question.
+--- panel 14 (Reader p. 111)
+  caption: Becket became archbishop. The banquets ended, and he replaced fancy robes and furs with simple clothes.
+  alt text: Becket became archbishop. The banquets ended, and he replaced fancy robes and furs with simple clothes.
+  Guide: People now saw his serious side.
+--- panel 15 (Reader p. 111)
+  caption: Becket spent much of his time praying, meditating, and studying the Bible.
+  alt text: Becket spent much of his time praying, meditating, and studying the Bible.
+  Guide: His new work was a serious duty.
+--- panel 16 (Reader p. 112)
+  caption: Henry proposed a law moving power from Church courts to the king. He expected Becket’s support, but Becket opposed him.
+  alt text: Henry proposed a law moving power from Church courts to the king. He expected Becket’s support, but Becket opposed him.
+  Guide: The two friends disagreed about power.
+--- panel 17 (Reader p. 112)
+  caption: Henry was enraged. His bad temper made their feud worse.
+  alt text: Henry was enraged. His bad temper made their feud worse.
+  Guide: A feud is a long, bitter argument.
+--- panel 18 (Reader p. 113)
+  caption: Henry charged Becket with breaking the law and took some of his lands. Feeling threatened, Becket secretly left England.
+  alt text: Henry charged Becket with breaking the law and took some of his lands. Feeling threatened, Becket secretly left England.
+  Guide: Becket spent a few years outside England.
+--- panel 19 (Reader p. 113)
+  caption: Twice Henry and Becket tried to end the conflict, but they kept quarreling.
+  alt text: Twice Henry and Becket tried to end the conflict, but they kept quarreling.
+  Guide: Their attempts at peace did not last.
+--- panel 20 (Reader p. 113)
+  caption: The pope told Henry to end the quarrel or face excommunication. Henry gave in because he could not risk the pope’s anger.
+  alt text: The pope told Henry to end the quarrel or face excommunication. Henry gave in because he could not risk the pope’s anger.
+  Guide: Henry did not risk being put out of the Church.
+--- panel 21 (Reader p. 113)
+  caption: Becket returned to England and excommunicated some powerful nobles who were Henry’s friends. The feud continued.
+  alt text: Becket returned to England and excommunicated some powerful nobles who were Henry’s friends. The feud continued.
+  Guide: His return did not end the feud.
+--- panel 22 (Reader p. 113)
+  caption: In December 1170, Henry angrily spoke about Becket at a castle in Normandy.
+  alt text: In December 1170, Henry angrily spoke about Becket at a castle in Normandy.
+  Guide: Angry words would have terrible results.
+--- panel 23 (Reader p. 113)
+  caption: Was Henry only expressing anger, or did he really want Becket gone? The Reader says no one really knows.
+  alt text: Was Henry only expressing anger, or did he really want Becket gone? The Reader says no one really knows.
+  Guide: We cannot be certain what Henry meant.
+--- panel 24 (Reader p. 113)
+  caption: Four young knights heard Henry. Eager for his favor, they took his words as a serious call for action.
+  alt text: Four young knights heard Henry. Eager for his favor, they took his words as a serious call for action.
+  Guide: The knights wanted to win the king’s favor.
+--- panel 25 (Reader p. 113)
+  caption: That night the knights slipped out of the castle and found a boat to cross the English Channel.
+  alt text: That night the knights slipped out of the castle and found a boat to cross the English Channel.
+  Guide: They crossed from Normandy to England.
+--- panel 26 (Reader p. 113)
+  caption: At Canterbury Cathedral, the knights found Becket conducting a religious service.
+  alt text: At Canterbury Cathedral, the knights found Becket conducting a religious service.
+  Guide: They found Becket in the cathedral.
+--- panel 27 (Reader p. 114)
+  caption: Becket did not run. He began to struggle only when the four men tried to drag him out of the cathedral.
+  alt text: Becket did not run. He began to struggle only when the four men tried to drag him out of the cathedral.
+  Guide: Becket resisted being taken from the cathedral.
+--- panel 28 (Reader p. 114)
+  caption: Becket said he was ready to die for his Lord. The knights killed him there in the cathedral.
+  alt text: Becket said he was ready to die for his Lord. The knights killed him there in the cathedral.
+  Guide: Becket was killed in the cathedral.
+--- panel 29 (Reader p. 115)
+  caption: The murder shocked Europe. Henry was among those most upset by it.
+  alt text: The murder shocked Europe. Henry was among those most upset by it.
+  Guide: Henry had lost a close friend.
+--- panel 30 (Reader p. 115)
+  caption: Henry replaced his fine clothes with rough sackcloth and poured ashes over his head to show sorrow.
+  alt text: Henry replaced his fine clothes with rough sackcloth and poured ashes over his head to show sorrow.
+  Guide: His rough clothes and ashes showed sorrow.
+--- panel 31 (Reader p. 115)
+  caption: Henry refused to eat or sleep.
+  alt text: Henry refused to eat or sleep.
+  Guide: Henry was deeply upset.
+--- panel 32 (Reader p. 115)
+  caption: Henry made a pilgrimage to Canterbury. He left his horse and walked the last three miles barefoot.
+  alt text: Henry made a pilgrimage to Canterbury. He left his horse and walked the last three miles barefoot.
+  Guide: A pilgrimage is a journey for a religious purpose.
+--- panel 33 (Reader p. 115)
+  caption: Three years after his murder, the Church made Becket a saint.
+  alt text: Three years after his murder, the Church made Becket a saint.
+  Guide: The Church honored Becket after his death.
+--- panel 34 (Reader p. 115)
+  caption: Becket’s tomb became England’s most popular shrine. Henry was rid of Becket, but had lost a close friend.
+  alt text: Becket’s tomb became England’s most popular shrine. Henry was rid of Becket, but had lost a close friend.
+  Guide: The feud ended in a terrible loss.
+--- vocabulary devout: showing deep religious feelings
+--- vocabulary loophole: a way around a law or rule
+--- vocabulary feud: a long and bitter argument
+--- vocabulary excommunication: a punishment given by a high-ranking religious official saying that a person can no longer be part of the Church
+--- vocabulary pilgrimage: a journey undertaken for a religious purpose
+--- vocabulary shrine: a place considered holy because it is associated with a religious person or saint
+--- true/false 1: Becket was born into a noble household. Fib. He was the son of a merchant. (p. 108)
+--- true/false 2: Becket remained a devout priest even while he hosted grand parties. True. In his personal life, he remained a serious, devout priest. (p. 110)
+--- true/false 3: Becket was fifteen years younger than Henry. Fib. Becket was fifteen years older than Henry. (p. 110)
+--- true/false 4: The big parties and banquets ended after Becket became archbishop. True. The big parties and banquets came to an end. (p. 111)
+--- true/false 5: Becket supported Henry’s proposed new law about Church courts. Fib. The archbishop opposed the king. (p. 112)
+--- true/false 6: Becket spent a few years living outside England. True. He felt threatened and left England secretly. (p. 113)
+--- true/false 7: Henry spoke his angry words at a castle in London. Fib. Henry was at a castle in Normandy. (p. 113)
+--- true/false 8: Four young knights heard Henry speak and took his words as a serious call for action. True. The knights were eager for the king’s favor. (p. 113)
+--- true/false 9: Henry walked the last three miles to Canterbury wearing his shoes. Fib. The king walked the last three miles barefoot. (p. 115)
+--- true/false 10: The Church made Becket a saint three years after his murder. True. Becket was made a saint by the Church. (p. 115)
+--- big question: The knights took Henry’s angry words as a serious call for action and killed Becket. Henry was deeply upset and had lost one of his closest friends. The Reader says no one really knows what Henry meant by his words.
+--- big question reason: A bitter feud Henry and Becket disagreed about power over Church courts.
+--- big question reason: Angry words Henry spoke angrily; no one really knows what he meant.
+--- big question reason: Four knights acted The knights took the words as a serious call for action.
+--- big question reason: Murder in the cathedral The knights killed Becket in Canterbury Cathedral.
+--- big question reason: Deep sorrow Henry showed sorrow in sackcloth and ashes, then made a pilgrimage.
+--- big question reason: A close friend lost Henry had lost one of his closest friends.
+--- timeline: 1170 Thomas Becket, archbishop of Canterbury, was murdered.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

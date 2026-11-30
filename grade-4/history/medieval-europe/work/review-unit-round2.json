@@ -1,0 +1,18 @@
+{
+ "complete": true,
+ "scope": "unit",
+ "fingerprint": "f85f08b528c4d81d510c0d19ef460122d8363a2e0f03dfb734edb428819ab8c3",
+ "reviewed_at": "2026-10-31T13:50:38",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "README.md: chapter summaries / PDF page ranges",
+   "problem": "Likelihood 5/5; impact 2/5. The PDF ranges use exclusive endpoints without labeling them. Under the stated rule, 'Printed Reader page = PDF page minus 6,' PDF page 16 is printed page 10, outside Chapter 1’s stated pages 2–9. This discrepancy occurs in all five chapter summaries.",
+   "quote": "Book pp. 2-9 (pdf 8-16).",
+   "page": "",
+   "fix": "Display inclusive PDF ranges: 8–15, 16–21, 22–29, 30–39, and 40–47; alternatively, explicitly label the ending numbers as exclusive.",
+   "id": "F1",
+   "status": "open"
+  }
+ ]
+}

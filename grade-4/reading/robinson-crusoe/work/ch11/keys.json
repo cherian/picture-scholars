@@ -1,0 +1,24 @@
+{
+ "source": "Teacher's Guide to the Core Classics Edition of Robinson Crusoe (Kathy Sublette, 2003): Vocabulary List 3 (TG pp. 78-84), Vocabulary List 4 (TG pp. 85-91) and Answers to Vocabulary Exercises (TG pp. 94-95). List 3 Exercise 3 items 11-13 and 15 (bolted, humble, submission, precautions; item 14 hankered is left out under the Hard material rule, see tg-edits.md) and List 4 Exercise 3 item 1 (deceit) are Chapter 11 book sentences (pp. 127-143); List 3 Exercise 2 items 3, 6, 12, 14, 1 and List 4 Exercise 2 item 13 are the modern sentences for the same words (TG pp. 81, 82, 89). Study-question answers (TG pp. 56-58) are model answers, not keys (Q&A is self-checked).",
+ "answers": {
+  "fill-l3e3-11": "bolted",
+  "fill-l3e3-12": "humble",
+  "fill-l3e3-13": "submission",
+  "fill-l3e3-15": "precautions",
+  "fill-l4e3-1": "deceit",
+  "fill-l3e2-3": "bolted",
+  "fill-l3e2-6": "humble",
+  "fill-l3e2-12": "submission",
+  "fill-l3e2-14": "hankered",
+  "fill-l3e2-1": "precautions",
+  "fill-l4e2-13": "deceit"
+ },
+ "vocab": [
+  "bolt",
+  "humble",
+  "submission",
+  "hanker",
+  "precautions",
+  "deceit"
+ ]
+}

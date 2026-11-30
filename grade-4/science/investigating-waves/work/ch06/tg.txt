@@ -1,0 +1,238 @@
+106 INVESTIGATING WAVES
+LESSON 14
+Using Signals
+Big Question: How are waves used to send signals?
+At a Glance
+Learning Objectives
+✓ ✓ Describeanexampleofhowpeopleusewavesto
+sendinformation.
+✓ ✓ Analyzethemeritsofdifferentsolutionsthatuse
+lightorsoundtotransferinformation.
+Lesson Activities
+• demonstration
+• reading
+• discussion and writing
+NGSS References
+Disciplinary Core Idea PS4.A: Wave Properties
+Crosscutting Concept: Patterns
+Patternsareimportanttothislessonbecausethe
+signalsdiscussedrelyonwaves(analog)ordigits
+(digital)totransmitinformation,whetherthrough
+electricalflow,radiowaves,orothermethods.In
+thislesson,studentswilllearnmoreabouthow
+informationisconvertedintosignalpatterns.The
+signalsarethensentfromonedevicetoanother,
+wheretheyaretransformedtoaformthatallowsthe
+persongettingtheinformationtounderstandit.
+FordetailedinformationabouttheNGSSReferences,
+followthelinksintheOnlineResourcesGuidefor
+thisunit:
+www.coreknowledge.org/cksci-online-resources
+CoreVocabulary
+CoreVocabularywordsareshowninbluebelow.Duringinstruction,exposestudentsrepeatedlytothese
+terms,whicharenotintendedforuseinisolateddrillormemorization.
+Language of Instruction: TheLanguageofInstructionconsistsofadditionalterms,notconsidereda
+partofCoreVocabulary,thatyoushouldusewhentalkingaboutandexplaininganyconceptsinthis
+lesson.Theintentisforyoutomodeltheuseofthesewordswithouttheexpectationthatstudents
+willuseorexplainthewordsthemselves.AGlossaryonpages162–163listsdefinitionsforbothCore
+VocabularyandLanguageofInstructiontermsandthepagenumberswheretheCoreVocabularywords
+areintroducedintheStudentReader.
+analog digital pattern
+code information transfer
+CKSci_G4Waves_TG.indb 106 6/25/19 12:35 PM
+107 LESSON 14 | USING SIGNALS
+The Core Lesson 45 min
+1. Focus student attention on the Big Question. 10 min
+Howarewavesusedtosendsignals?Openthelessonwithashortexplorationof
+howstudentsthinkcellphonessendatextmessagefromoneplacetoanother.Ask
+thefollowing:
+» » What will happen if I call someone? (Thevoicemessageisturnedintoadigital
+signalandthenturnedbackintoavoicemessageforthemessagereceivertobe
+abletohear.)
+» » What will happen if I send a text message? (Thetextmessageisturnedintoa
+digitalsignalandthenisconvertedbacktoavisualdisplay.)
+Break students into small groups, and have them brainstorm how they think a text
+message moves from one phone to another phone. Students can then diagram a
+text message moving from one phone to another phone. Engage students in a brief
+discussion. Ask the following:
+» » How do you think cell phones and other devices send and receive information?
+(radiowaves)
+» » How might these be similar to using a code? (Bothformsofmessagesusecoding
+anddecoding.)
+Understand that students may not be able to answer these questions correctly.
+Explain that by the end of the class session, they will revisit these questions.
+Instructional Resources
+Student Reader, Chapter 6
+“Using Signals”
+Activity Page
+Develop Models of Signals
+(AP 14.1)
+Materials and Equipment
+Collect or prepare the following items:
+• coded message
+• code key
+Prepareashortcodedmessageforstudents.Itcan
+besomethingassimpleas“Theskyisblue.”Prepare
+acodekeytogoalongwithit.Thisshouldbeusedto
+representtheconceptthatinformationcanbesent
+usinginformationthatiscodedassignals.
+• index cards for student vocabulary deck
+(4 per student)
+Activity Page
+AP 14.1
+Core Vocabulary Deck: As a continuous vocabulary instruction strategy, have students develop a deck
+of vocabulary cards that will be used in various activities across this unit as a part of Word Work. The
+deck will include the Core Vocabulary term designated in blue on the previous page.
+Student Reader
+Ch. 6
+CKSci_G4Waves_TG.indb 107 6/25/19 12:35 PM
+108 INVESTIGATING WAVES
+2. Read and discuss:“Using Signals.” 15 min
+Readtogether,orhavestudentsreadindependently,“UsingSignals,”Chapter6inthe
+StudentReader.Theselectionhelpsstudentsunderstandthatmuchofthevideoand
+audiotheyhearontelevision,radio,theinternet,andcellphonescomesfromwaves,
+almostalwaysradiowaves.
+Prepare Core Vocabulary Cards
+Write the following terms on the board or chart paper, and instruct students to
+complete Core Vocabulary cards for these terms as they read.
+analog   digital   information   transfer
+Guided Reading Supports
+When reading aloud together as a class, always prompt students to follow along.
+Pause for discussion. Include suggested questions and prompts:
+Page 33 Based on what they have learned, have students trace the program they last saw
+on television to its source. Allow them to do this on a blank sheet of paper, and
+encourage them to use arrows to show the direction in which the signal is moving.
+Answer any questions they have, and then look over their models.
+Pages 34–35 Have students provide additional examples of analog signals being sent as radio
+waves. Then have them do the same with digital signals being transmitted. If they
+struggle with this, prompt them to name things in their homes that show video or
+provide audio. Compare a phonograph record to a CD or online music. Have them
+state which ones they believe are analog and which they believe are digital.
+SUPPORT—Remind students that forms of video and audio that enter their
+homes as radio waves are then transformed to electrical signals that move
+through wires before they can be seen or heard. Specific examples of this
+may be televisions and radios.
+Pages 36–37 Have students name three ways that cell phones can transmit information (audio,
+video,text). Ask them which ones they or their family members use most often
+and why.
+Student Reader
+Ch. 6
+CKSci_G4Waves_TG.indb 108 6/25/19 12:35 PM
+109 LESSON 14 | USING SIGNALS
+Pages 38–39 Point out that when people use the camera on their cell phones, they sometimes
+get a message stating, “Camera would like to know your location” (or something
+similar). (See Know the Science 1.) Ask the following:
+» » What is happening when you receive this message? (ThephoneisusingGPSto
+recordwherethepictureisbeingtaken.)
+Ask students to think of other devices besides cell phones that may be equipped
+with GPS. (See Know the Science 2.)
+Page 40 Have students think of devices in their homes that receive and show information,
+such as televisions, radios, and cell phones. Ask them which ones have wires and
+what they think those wires are used for. Then break down those with wires into
+which ones probably use the wires for electrical impulses and which ones probably
+use the fiber optic wires to transmit light. For example, cable channels that are high
+quality likely receive their images through fiber optic cables.
+3. Encourage discussion. 10 min
+IntroduceDevelopModelsofSignals(AP14.1).Explaintostudentsthattheywill
+completetheActivityPagebasedonwhattheyhavelearnedinthelesson.Allow
+themtoconsulttheirStudentReaderiftheystruggletocompletetheactivity.
+Encouragestudentstocomparethedifferenttypesofsignalsandhowtheyaresent.
+SUPPORT—Have students use arrows to show the direction that the
+signals/waves are moving to get from where they originate to where they
+end up (in the cell phone, television, or GPS device).
+Discusshowdifferenttypesofdevicesusedifferenttypesofsignals.Distributethe
+codedmessageyoupreparedinadvanceforstudentsandprovidethemwiththe
+codekey.Instructthemtonowdeciphertheirmessages.
+Activity Page
+AP 14.1
+Know the Science
+1. Does GPS use trilateration or triangulation to locate a place or object? Trilateration!
+Trilateration is a geometric process in which a location is pinpointed accurately. GPS has twenty-four
+satellites in space and many stations on Earth. By receiving and transmitting a signal from any three
+satellites, GPS determines the absolute location of a place or object by determining the intersection
+point between the three satellites. Triangulation is a process that surveyors use to determine the
+location of a point by forming triangles between its known parts. Because GPS does not use angles to
+determine locations, it does not use triangulation.
+2. Is GPS used only for cell phones? No! Although GPS is commonly used in cell phones, it can be
+used in any number of devices. Often, newer models of automobiles have a GPS device built into them,
+which enables them to travel long distances without their drivers getting lost. Drones can be guided
+by GPS systems. Sometimes, scientists use GPS devices. For example, paleontologists frequently search
+for fossils during the summer months, when the ground is less hard than it is during the winter months.
+If they find a fossil at the end of the hunting season, they may want to return to it the next year. Before
+GPS, it was often difficult to find the exact location of the fossil. Now, the location can be recorded in a
+GPS device and returned to the next year.
+CKSci_G4Waves_TG.indb 109 6/25/19 12:35 PM
+110 INVESTIGATING WAVES
+4. Teach CoreVocabulary. 5 min
+Word Work
+• transfer: (v. to move from one place to another) Students learned a great deal
+about energy transfer in the Grade 4 unit EnergyTransferandTransformation.
+Emphasize that it is precisely the behavior of energy transfer that makes energy
+waves useful for communicating across a distance. Have students write a short
+sentence using the words transfer and communicate. (Sampleanswer:Ican
+communicatebyusingthesoundofmyvoicetotransferamessagetopeoplewho
+canhearme.)
+• information: (n. types of data such as pictures, sounds, and messages) Point
+out that human beings collect, record, store, and share vast quantities of
+information. Ask students to share how they think the world would be different
+if people had not figured out ways to share information over distances. (Possible
+answer:Wewouldnotknowmuchaboutwhatwasgoingoninotherplaces.)
+The contrast between analog and digital signals is very abstract for students at this
+level. The important takeaway is for them to note that digital codes (simple, binary
+patterns—off/on or 1/0) enable all computer technology.
+• analog: (adj. describing signals sent as continuous waves) Provide students with
+the definition of analog, and emphasize that the use of analog wave signals to
+send broadcast messages is getting less and less common.
+• digital: (adj. describing signals sent as separate bits and not continuous) Provide
+students with the definition of digital, and emphasize that the use of digital
+electronic signals in communications is now the norm.
+5. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Key (AP 14.1) for correct answers and sample
+student responses.
+• Collect the completed Develop Models of Signals (AP 14.1). Scan the models
+that students drew. If students misidentified how waves and patterns contribute
+to the different types of signals, engage in further discussion, emphasizing the
+correct information for what they got wrong.
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 110 6/25/19 12:35 PM
+111 UNIT REVIEW | WAVES AND INFORMATION TRANSFER GAME
+UNIT REVIEW
+Waves and Information Transfer Game
+Big Question: What have I learned about waves?
+At a Glance
+Learning Objective
+✓ ✓ Fluently discuss waves, how they transfer
+energy, and how that is useful.
+Lesson Activities
+• discussion
+• vocabulary game
+NGSS References
+4-PS4-1: Develop a model to describe patterns
+in terms of amplitude and wavelength and that
+waves can cause objects to move.
+4-PS4-3: Generate and compare multiple
+solutions that use patterns to transfer information.
+FordetailedinformationabouttheNGSSReferences,
+followthelinksintheOnlineResourcesGuidefor
+thisunit:
+www.coreknowledge.org/cksci-online-resources
+The Big Idea
+Energy is transferred in waves. Students are familiar with mechanical waves in water waves and sound.
+They have learned that waves have properties by which they are measured and described and that
+those properties can be modeled in various ways.
+Students also experience electromagnetic waves every day as they observe light and utilize devices that
+operate using radio and microwaves. Because energy waves occur in repeating patterns, they are useful
+for transferring information via coded signals.
+CoreVocabulary
+Language of Instruction: During instruction, remind students of their prior exposure to the following
+terms.
+absorb frequency pitch trough
+amplitude information reflect vibrate
+analog intensity signal vibration
+code light sound wave volume
+color light source symbol wave
+crest light wave transfer wave height
+digital pattern transparency/transparent wavelength
+CKSci_G4Waves_TG.indb 111 6/25/19 12:35 PM

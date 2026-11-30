@@ -1,0 +1,41 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "87c270363c55cf73e05b9b7961432cdd67d725299ed973f6abee4fa53a0f3749",
+ "reviewed_at": "2026-11-15T22:24:49",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "picfix:24-boat",
+   "problem": "The prompt places the abandoned ship a league away while illustrating the men getting into the boat. The book places the league of rowing later, just before the wave overturns them.",
+   "quote": "After we had rowed for a league, a raging wave, mountain-high, came rolling up from behind us.",
+   "page": "p. 27",
+   "fix": "Replace \"The abandoned merchant ship is tiny on the far offshore horizon, a league away. No nearby shore.\" with \"The men have just boarded the small boat beside the stranded merchant ship.\"",
+   "id": "F1",
+   "status": "rejected",
+   "reason": "Coordinator explicit proofreading finding19 requires ship far offshore in picture24, citing p27 rowing a league; scene illustrates continued rowing rather than exact instant boarding. Root independently inspected and approved final picture. Preserve approved correction."
+  },
+  {
+   "severity": "medium",
+   "item": "aside:slavery",
+   "problem": "The aside adds historical claims absent from the book and presents Crusoe’s moral attitude as established fact. The moral judgment should be explicitly framed as a viewpoint.",
+   "quote": "They listened closely, especially to that part about buying slaves.",
+   "page": "p. 22",
+   "fix": "Replace the aside text with: \"<p>Crusoe describes buying enslaved people as part of his business plans. We believe buying and selling people is wrong. How do you judge his plan?</p>\"",
+   "id": "R2",
+   "status": "rejected",
+   "reason": "The user explicitly approved this exact slavery aside, including the historical framing and the moral statement; it is required framing, not presented as a quotation from the Reader. See full user plan and tg-edits.md."
+  },
+  {
+   "severity": "medium",
+   "item": "aside:savages",
+   "problem": "The claims about historical usage and the assertion that the word is not used today are not stated in the book.",
+   "quote": "into the danger of being devoured by savages.",
+   "page": "p. 25",
+   "fix": "Replace the aside text with: \"<p>Crusoe calls the people he fears &ldquo;savages.&rdquo; This passage gives his view of them. What does his choice of words suggest about his attitude?</p>\"",
+   "id": "R3",
+   "status": "rejected",
+   "reason": "The user explicitly requires this approved savages aside when that word appears. It is labelled our framing and recorded in tg-edits.md, not attributed as book information. Adaptation removes unestablished geographic identity."
+  }
+ ]
+}

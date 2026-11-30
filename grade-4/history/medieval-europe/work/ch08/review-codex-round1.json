@@ -1,0 +1,28 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "fb765c5a5596a2a9eadf9afc405efeb93ab52d3748a91158a50188fd6db8ed57",
+ "reviewed_at": "2026-10-31T15:59:10",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "deep-judge",
+   "problem": "Likelihood 5/5; impact 3/5. The premise says strong castles made direct attacks rare. The book says successful direct attacks were rare; it does not establish how frequently attacks occurred.",
+   "quote": "Nevertheless, since castles were so strong, direct attack rarely worked.",
+   "page": "p. 61",
+   "fix": "Replace the first premise with: \"Since castles were so strong, direct attack rarely worked.\"",
+   "id": "F1",
+   "status": "open"
+  },
+  {
+   "severity": "medium",
+   "item": "mc-wooden-weakness",
+   "problem": "Likelihood 3/5; impact 3/5. The broad question leaves \"Deep water-filled moats\" defensible: the book describes water-surrounded wooden forts as vulnerable to flaming arrows and never establishes that moats protect against them.",
+   "quote": "Surrounding the fence was a big ditch, called a moat, that was often filled with water. ... Wooden castles were easy to build, but they provided little protection against flaming arrows.",
+   "page": "p. 58",
+   "fix": "Replace the question with: \"Which kind of castle does the book describe as easy to build but providing little protection against flaming arrows?\" Keep the options and answer unchanged.",
+   "id": "F2",
+   "status": "open"
+  }
+ ]
+}

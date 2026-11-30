@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.lab{font:700 44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:10px;stroke-linejoin:round}.labs{font-size:36px;font-weight:600}.labr{fill:#d1432f}.labg{fill:#2e7d3a}.labb{fill:#2f6f9a}.ln{stroke:#1f2f3d;stroke-width:4;fill:none;stroke-linecap:round}.arw{stroke:#d1432f;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}.arwb{stroke:#2f84b8;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-60}}@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.2s ease-in-out infinite}.flow{stroke-dasharray:24 36;animation:flow 1.2s linear infinite}.blink{animation:blink 1.6s ease-in-out infinite}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<rect x="0" y="560" width="1600" height="340" fill="#9b6b43"/><rect x="0" y="560" width="1600" height="14" fill="#7a5233"/>
+<path d="M740,560 L760,300 L840,300 L860,560Z" fill="#8a4b2a" stroke="#5a2e17" stroke-width="6"/>
+<ellipse cx="800" cy="300" rx="160" ry="40" fill="#2f7d4a" stroke="#1f5a34" stroke-width="5"/>
+<path d="M800,570 Q596.0,630.0 380,690" stroke="#e9d8b4" stroke-width="16" fill="none" stroke-linecap="round" class="blink"/>
+<path d="M800,570 Q662.0,695.0 500,820" stroke="#e9d8b4" stroke-width="16" fill="none" stroke-linecap="round" class="blink"/>
+<path d="M800,570 Q730.0,720.0 640,870" stroke="#e9d8b4" stroke-width="16" fill="none" stroke-linecap="round" class="blink"/>
+<path d="M800,570 Q800.0,730.0 800,890" stroke="#e9d8b4" stroke-width="16" fill="none" stroke-linecap="round" class="blink"/>
+<path d="M800,570 Q870.0,720.0 960,870" stroke="#e9d8b4" stroke-width="16" fill="none" stroke-linecap="round" class="blink"/>
+<path d="M800,570 Q938.0,695.0 1100,820" stroke="#e9d8b4" stroke-width="16" fill="none" stroke-linecap="round" class="blink"/>
+<path d="M800,570 Q1004.0,630.0 1220,690" stroke="#e9d8b4" stroke-width="16" fill="none" stroke-linecap="round" class="blink"/>
+<path d="M800,570 Q652.0,630.0 580,690" stroke="#e9d8b4" stroke-width="16" fill="none" stroke-linecap="round" class="blink"/>
+<path d="M800,570 Q948.0,630.0 1020,690" stroke="#e9d8b4" stroke-width="16" fill="none" stroke-linecap="round" class="blink"/>
+<text x="1200" y="400" class="lab labr mid">trunk</text>
+<text x="1200" y="470" class="lab mid" style="font-size:38px">supports its heavy weight</text>
+<path class="arw" d="M1110,390L880,400"/><path class="arw" d="M906.4,385.8L880,400L907.6,411.9"/>
+<text x="800" y="880" class="lab labr mid" style="font-size:46px">networks of roots</text>
+</svg>

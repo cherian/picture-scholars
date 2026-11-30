@@ -1,0 +1,19 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "a7d730c9dbe5f065a046edc9648827548ef8d81ec6d22cef54b9f7f1b1720633",
+ "reviewed_at": "2026-10-31T14:17:36",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "panel 4 | mc-roman-ways | tf-roman-ways",
+   "problem": "Likelihood 5/5; impact 1/5. The phrase \"people the Romans called barbarians\" adds an attribution absent from the supplied book. The chapter uses \"barbarians\" without identifying who applied that label.",
+   "quote": "Many of the barbarians respected Roman ways.",
+   "page": "p. 10",
+   "fix": "Replace panel 4's caption and alt and the tf-roman-ways statement with \"Many of the barbarians respected Roman ways.\" Replace the mc-roman-ways question with \"What did many of the barbarians respect?\"",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "The approved work/AUTHORING-BRIEF.md explicitly requires explaining barbarians as the Romans’ label rather than an objective fact. The same unit’s Chapter 1 Reader, work/ch01/read.txt printed p. 5, states: The Romans, who mostly spoke Greek and Latin, looked down on these people who spoke different languages and had different cultures. They labeled them “barbarians.” The Ch2 wording is a supported reminder of that taught context, required by the brief. No extra source text is being added to Ch2 read.txt."
+  }
+ ]
+}

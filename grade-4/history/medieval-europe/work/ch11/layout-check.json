@@ -1,0 +1,25 @@
+{
+  "non_geometry_equal": true,
+  "geometry_differences": [
+    {
+      "path": ".panels[17].bubbles[0].w",
+      "before": 88,
+      "after": 48
+    },
+    {
+      "path": ".panels[17].bubbles[0].x",
+      "before": 6,
+      "after": 46
+    },
+    {
+      "path": ".panels[20].bubbles[0].y",
+      "before": 5,
+      "after": 84
+    }
+  ],
+  "accepted_pngs_unchanged": 32,
+  "non_layout_records_unchanged": 5,
+  "image_status_counts": {
+    "accepted": 32
+  }
+}

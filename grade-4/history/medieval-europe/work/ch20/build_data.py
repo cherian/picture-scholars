@@ -1,0 +1,129 @@
+from pathlib import Path
+import json,re
+W=Path(__file__).resolve().parent; U=W.parent.parent; C=U/'ch20-joan-of-arc'; C.mkdir(exist_ok=True)
+# Each row is one Reader idea, in reading order. Visuals never portray injury or death.
+rows=[
+('a',144,'A teenage hero','Her leadership turned the tide of battle in the Hundred Years’ War.','Joan’s leadership helped change the war.','Joan {JOAN}, wearing plain practical steel armor, stands alone on a grassy field with empty hands.'),
+('a',144,'A peasant girl','She was a simple peasant girl, not a well-educated woman of noble birth.','Joan came from a peasant family.','Joan {JOAN} in a plain gray wool tunic stands alone outside one modest village cottage.'),
+('a',146,'France loses hope','All the years of fighting and looting had left the French feeling hopeless and dispirited.','Years of fighting had left the French without hope.','Exactly two unhurt French soldiers in mail sit wearily in an open field, swords sheathed.'),
+('a',146,'A traditional battle','The French waited patiently on their horses while the English set up their barricades of pointed stacks and put all their archers into position.','The French waited while English archers prepared.','Exactly two French mounted soldiers wait on a grassy rise. Farther away exactly two English archers stand behind pointed wooden barricades, bows lowered, no arrows flying.'),
+('a',146,'A new determination','In the last decades of the war, though, the French looked for another way to fight the English.','The French began looking for another way to fight.','Exactly two French soldiers in plain mail stand thoughtfully together on an open grassy field, weapons sheathed.'),
+('a',146,'Joan’s belief','Joan believed that God had given her the mission of driving the English out of France and restoring the French king to the throne.','Joan believed God had given her a mission.','Joan {JOAN} in a plain gray tunic stands alone with hands folded on a quiet field. No visible God, saints, glowing visions or halo.'),
+('b',147,'Domrémy','Joan grew up in a small village called Domrémy (dohm REH mee).','Joan grew up in the village of Domrémy.','Joan {JOAN}, shown as a thirteen-year-old in a gray wool dress with longer dark hair, stands alone beside one simple village cottage.'),
+('b',147,'Voices and visions','When she was about thirteen years old, she began having visions and hearing voices.','At about thirteen, Joan began hearing voices and having visions.','Joan {JOAN}, thirteen years old in a gray wool dress with longer hair, stands alone quietly listening in a meadow. No visible supernatural beings or halo.'),
+('b',147,'Live a good life','At first, these voices, which Joan believed to be the voices of God and the saints, simply told her to live a good life.','Joan believed the voices came from God and the saints.','Joan {JOAN} in a plain gray wool dress stands alone with a thoughtful calm face beside one cottage. No visible saints, God, halo or vision.'),
+('b',147,'Seventeen','Joan was seventeen years old.','At seventeen, Joan understood she was being told to rescue France.','Seventeen-year-old Joan {JOAN} in a plain gray wool tunic stands alone at a cottage doorway, thoughtful and determined.'),
+('b',147,'An urgent mission','After the village of Domrémy was burned by the English, the voices became urgent and more specific.','After her village was burned, Joan’s voices became more urgent.','Joan {JOAN} in gray wool clothing stands alone beside the charred empty timbers of one cottage. No active fire, smoke, victims, injured people or other buildings.'),
+('b',148,'Two goals','The voices told Joan that her mission was to free the city of Orléans (or-lay AHN), which was under siege by the English, and to see the dauphin crowned king of France.','Joan’s mission had two goals: free Orléans and crown the dauphin.','Joan {JOAN} in gray wool clothing stands alone before the closed door of a plain stone castle. Empty hands. No symbols, map or crown.'),
+('b',148,'Outside the castle','So Joan simply stood outside his castle, praying and explaining to people why she had come.','Joan stood outside the governor’s castle and explained her purpose.','Joan {JOAN} in gray wool clothes stands praying outside one stone castle doorway. Exactly two adult townspeople listen. No kneeling, governor or crowd.'),
+('b',148,'Supporters help','Someone else gave her a horse. Yet another person cut her hair for her.','Supporters gave Joan clothes and a horse, and cut her hair.','Short-haired Joan {JOAN} wearing a plain young man’s gray tunic stands beside exactly one calm horse and exactly one young male soldier in mail. No haircut in progress or scissors.'),
+('b',148,'Permission to travel','He gave her an archer, a royal messenger, and three servants. Her friend, the young soldier, went as well.','The governor gave Joan permission and companions for the journey.','Joan {JOAN} stands with exactly six companions on open ground: one archer with bow lowered, one messenger, three servants, and one young soldier. Seven people total. No animals or buildings.'),
+('c',148,'A difficult journey','Joan and her little band traveled through 350 miles of cold, flooded rivers and war-torn countryside.','Joan’s group traveled 350 difficult miles.','Joan {JOAN} in a gray tunic leads one horse by its reins along a muddy river bank, alone in this close view. No bridge, fighting, other people or buildings.'),
+('c',148,'A crowded hall','It was filled with more than three hundred knights and many courtiers dressed in fine clothes. The dauphin stood among them.','The dauphin stood among knights and courtiers in a grand hall.','A wide grand medieval castle hall with a dense crowd of adult knights and richly dressed courtiers extending beyond the picture. Charles {CHARLESVII} without crown stands among them. No seated ruler, ceremony or Joan.'),
+('c',148,'A story called legend','Legend has it that the dauphin was testing Joan by mingling with the crowd, but Joan surprised everyone by walking right up to him and kneeling before him.','Legend says Joan picked out the dauphin and knelt before him.','Joan {JOAN} in gray tunic kneels before standing Charles {CHARLESVII} without a crown in a grand hall, exactly four courtier witnesses behind him. Joan kneels; Charles stands. No crowning or visible supernatural sign.'),
+('c',149,'Practice and leadership','Joan was given a room in the castle, and she began to practice her fighting skills.','Joan practiced fighting skills at the castle.','Joan {JOAN} wearing practical plain steel armor practices alone with a wooden training sword in a plain castle courtyard. No opponent, combat, arrows or injuries.'),
+('c',149,'An army follows','With an army of some three thousand to four thousand soldiers, Joan set off to Orléans.','Joan set off with some three thousand to four thousand soldiers.','Joan {JOAN} in plain steel armor rides one horse at the front of a large marching army extending into the distance across open country. Spears carried upright, swords sheathed, no combat or buildings.'),
+('c',149,'Night of arrival','As Joan rode through Orléans on the night of her arrival, townspeople carrying torches pressed around her.','Townspeople carrying torches gathered around Joan that night.','Joan {JOAN} in steel armor rides exactly one horse through a narrow medieval town street at night. Exactly five townspeople hold small safe torches and welcome her. No battle or injured people.'),
+('c',149,'The white banner','When the French soldiers saw Joan on her horse, waving her white banner, they were revived.','Joan’s white banner helped revive the French soldiers.','Joan {JOAN} without helmet in plain steel armor sits on one horse, raising one completely plain white banner. Exactly three French soldiers in mail stand nearby looking encouraged, weapons sheathed; simple clean cloth bandages indicate recovery without visible injury. No markings on banner, visible wounds or combat.'),
+('c',150,'Back after injury','She almost fainted with pain, but a few hours later she returned to the fight.','An arrow wounded Joan. A few hours later, she returned to the fight.','Joan {JOAN} in practical steel armor, bareheaded and fully unharmed in this later symbolic view, stands alone calmly on an open field. No arrow, wound, blood, bandage or battle.'),
+('c',150,'Victory at Orléans','After three days of fighting, the English were finally driven out of Orléans.','After three days, the English were driven out of Orléans.','Exactly three unhurt French soldiers and Joan {JOAN} in steel armor stand calmly inside one open stone city gate. Joan holds a plain white banner. No English soldiers, fallen people or active fighting.'),
+('d',150,'Reims','This was the city where French kings had been crowned for hundreds of years.','Joan convinced the dauphin to travel to Reims, the traditional coronation city.','Joan {JOAN} in steel armor stands beside Charles {CHARLESVII} without crown outside one large medieval stone church. No coronation in progress, other people or animals.'),
+('d',150,'A change of heart','They cheered for the dauphin.','The people of Reims changed their minds and cheered for the dauphin.','Charles {CHARLESVII} without a crown stands beside Joan {JOAN} in armor in a medieval town street. Exactly four townspeople cheer with empty hands. No battle or coronation.'),
+('d',150,'Charles VII','The Burgundian army quietly slipped out of town, and the dauphin was crowned Charles VII, king of France.','The Burgundian army left. The dauphin was crowned Charles VII.','Charles {CHARLESVII} now wearing one plain gold circlet stands in a medieval church beside Joan {JOAN} in plain armor. No crown being placed, enthroned Joan, crowd or second crown.'),
+('e',151,'Secret deals','But the king made deals with the Burgundians and the English without telling Joan.','Charles made deals without telling Joan, who wanted to keep fighting.','Charles {CHARLESVII} wearing plain circlet sits at a table with exactly two adult envoys in muted wool robes in a stone room. Empty hands, no documents or Joan.'),
+('e',151,'Captured','In 1430, Joan was captured by Burgundian soldiers, who then handed her over to the English.','Burgundian soldiers captured Joan in 1430 and handed her to the English.','Joan {JOAN} in plain gray wool clothing stands unharmed between exactly two guards in plain mail in a simple stone room. Weapons sheathed, no ropes, chains, violent restraint or wounds.'),
+('e',151,'A trial for heresy','Because she claimed to hear the voice of God and the voices of saints, Joan had to stand trial for heresy.','Joan had to stand trial for heresy because of her claims about the voices.','Joan {JOAN} in plain gray tunic stands calmly before exactly two adult churchmen in plain robes seated at a table in a stone room. No execution, fire, restraints, text or crowd.'),
+('e',152,'Her answers','Joan answered their questions simply and truthfully.','Joan answered simply and truthfully, but the court sentenced her to death.','Joan {JOAN} in gray wool tunic stands unharmed alone in a quiet stone room, calm and serious. No stake, fire, rope, chains, execution or death imagery.'),
+('f',152,'France succeeds','The French succeeded in driving the English out of all their territories except the city of Calais.','Joan was executed in 1431. Later, the French drove the English out of all their territories except Calais.','A quiet empty medieval French town street in daylight with one open stone gate. Zero people and animals. No victims, fire, stake, map or flags. A peaceful symbolic view after the war.'),
+('f',152,'An unfair trial','After a complete review of the evidence, it was decided that the trial had been unfair.','Twenty years after Joan’s death, the Church investigated and found her trial unfair.','Exactly two church scholars in plain robes sit considering closed unmarked books in a medieval stone room. No Joan, bodies, visible writing or modern courtroom objects.'),
+('f',152,'Remembered','For hundreds of years, writers and artists have told her story in poems, plays, painting, and statues.','Writers and artists kept telling Joan’s story.','A dignified stone statue of Joan with short hair, plain medieval armor and a sheathed sword stands alone inside a quiet stone church. No words, plaque, halo, people or burning imagery.'),
+('f',152,'Declared a saint','In 1920, the Church declared the simple peasant girl a saint.','In 1920, the Church declared Joan a saint.','Close view of a dignified stone statue of Joan with short hair and plain medieval armor in a quiet stone church alcove, empty background. No living people, halo, plaque, letters or dates.')]
+sections=dict(a='A Hero and a Weary France',b='Visions, Voices, and Supporters',c='A Victory at Orléans',d='A Crown for a King',e='Politics, Prison, and Trial',f='France Succeeds and Remembers')
+panels=[];scenes=[]
+suffix=' Keep all faces and action below upper quarter; same natural room or sky flows to every edge. One continuous edge-to-edge illustration, no frame, white border, inset, or blank band. ONLY named people, animals and buildings; no extra onlookers. No town, castle, houses, church, towers or bridge anywhere unless this scene expressly names them. No text, letters, numbers, labels or readable writing. No blood, wounds, corpses, dying people, killing, burning person, or execution.'
+for i,(sec,pg,title,book,caption,scene) in enumerate(rows,1):
+ slug=f'{i:02d}-'+re.sub('[^a-z0-9]+','-',title.lower()).strip('-'); panels.append(dict(n=i,sec=sec,pg=pg,img=slug+'.webp',alt=caption,caption=caption,book=book,bubbles=[dict(who='Guide',kind='speech',text=title+'.',x=5,y=4,w=90,notail=True)],core=True));scenes.append((slug,scene+suffix))
+for n,key in [(1,'turn-tide'),(6,'restore'),(12,'dauphin'),(17,'courtier'),(22,'revive'),(30,'stand-trial')]:
+ panels[n-1]['vocab']=[key]
+for p in panels:
+ p['core']=p['n'] in [1,2,6,8,12,15,18,20,22,24,27,29,30,32,33,35]
+panels[33]['bubbles'][0]['w']=35
+# Three checkpoints per section, with 18 Boss questions total.
+qs=[
+(0,'What turned the tide of battle?',['Joan’s leadership','A new English king','A merchant guild','A Roman emperor'],0,'Joan’s leadership helped change the war.'),
+(1,'What was Joan’s background?',['A noble scholar','A simple peasant girl','A royal courtier','An English princess'],1,'Joan was a simple peasant girl.'),
+(2,'How had years of fighting left the French feeling?',['Certain of victory','Eager for more looting','Hopeless and dispirited','Unaffected by war'],2,'Years of fighting had left them hopeless and dispirited.'),
+(6,'Where did Joan grow up?',['Calais','Reims','London','Domrémy'],3,'Joan grew up in Domrémy.'),
+(7,'About how old was Joan when her visions and voices began?',['Thirteen','Seven','Thirty','Fifty'],0,'She was about thirteen.'),
+(11,'What were the two goals of Joan’s mission?',['Free London and crown the English king','Free Orléans and see the dauphin crowned','Capture Calais and become queen','End all Church trials and leave France'],1,'Her mission was to free Orléans and see the dauphin crowned.'),
+(15,'How far did Joan and her band travel?',['Twelve miles','Seven miles','350 miles','Three thousand miles'],2,'They traveled 350 miles through cold, flooded rivers and war-torn countryside.'),
+(19,'About how many soldiers set off with Joan?',['Thirty','Three hundred','Thirty thousand','Three thousand to four thousand'],3,'Some three thousand to four thousand soldiers set off with Joan.'),
+(23,'After how many days of fighting were the English driven out of Orléans?',['Three days','Seven months','Twenty years','One year'],0,'The English were driven out after three days of fighting.'),
+(24,'What had happened at Reims for hundreds of years?',['English archery contests','French kings had been crowned','Parliaments met','Joan had lived there'],1,'French kings had been crowned at Reims.'),
+(25,'Whom did the residents cheer for?',['The English king','The Burgundian army','The dauphin','The governor'],2,'The residents cheered for the dauphin.'),
+(26,'What name did the crowned dauphin take?',['Henry II','Edward III','Richard','Charles VII'],3,'The dauphin was crowned Charles VII.'),
+(27,'With whom did the king make deals without telling Joan?',['The Burgundians and the English','The Romans and Greeks','The Vikings and Franks','The guilds and serfs'],0,'He made deals with the Burgundians and the English.'),
+(28,'Who captured Joan in 1430?',['French townspeople','Burgundian soldiers','Roman soldiers','English merchants'],1,'Burgundian soldiers captured Joan and handed her to the English.'),
+(29,'For what did Joan stand trial?',['Theft','Tax refusal','Heresy','Being a courtier'],2,'She stood trial for heresy because she claimed to hear God and saints.'),
+(31,'Which city remained an English territory?',['Reims','Domrémy','Orléans','Calais'],3,'The English were driven out of all their territories except Calais.'),
+(32,'What did the later review decide about Joan’s trial?',['It had been unfair','It needed no investigation','It had never taken place','It was only a legend'],0,'The review found that the trial had been unfair.'),
+(34,'What did the Church declare Joan in 1920?',['A queen','A saint','A courtier','A governor'],1,'The Church declared Joan a saint in 1920.')]
+mc=[]
+for j,(r,q,o,a,why) in enumerate(qs):
+ sec,pg,_,ev,_,_=rows[r];mc.append(dict(id=f'mc-practice-{j+1}',q=q,o=o,a=a,why=why+f' (p. {pg})',src='Practice',evidence=ev,sec=sec))
+mc.append(dict(id='mc-unit-q24',q='Given what we know about Joan of Arc, we can say that she',o=['was a very religious person.','was very impressed with the future king of France.','had trained for battle from a very young age.','gave up easily.'],a=0,why='Joan believed that God had given her a mission. (p. 146)',src='Unit test',evidence=rows[5][3]))
+vocab={
+ 'turn-tide':dict(w='turn the tide',d='reverse the trend of events or the way things are going'),
+ 'stand-trial':dict(w='stand trial',d='be judged guilty or innocent in a court of law'),
+'restore':dict(w='restore',d='to return to the way things used to be'),
+'dauphin':dict(w='dauphin',d='the oldest son of the king of France; the male heir to the throne'),
+'courtier':dict(w='courtier',d='a noble who was part of the royal court and advised the ruler (king, queen, or dauphin)'),
+'revive':dict(w='revive',d='to return to strength; to “bring back to life”'),
+}
+tf=[]
+for j,(r,stmt,answer) in enumerate([(1,'Joan came from a noble family.',False),(7,'Joan began having visions at about thirteen.',True),(11,'Joan’s mission included freeing Orléans.',True),(23,'The English were driven out of Orléans after thirty days of fighting.',False),(28,'Burgundian soldiers captured Joan in 1430.',True),(32,'The later review decided Joan’s trial had been fair.',False),(34,'Joan was declared a saint in 1920.',True)]):
+ sec,pg,t,ev,cap,sc=rows[r]; tf.append([stmt,answer,ev+f' (p. {pg})',dict(id=f'tf-{j+1}',evidence=ev)])
+fills=[]
+for r,answer in [(1,'girl'),(7,'years'),(9,'old'),(20,'night'),(21,'white'),(23,'three'),(32,'unfair'),(34,'saint')]:
+ sec,pg,t,ev,cap,sc=rows[r];fills.append(dict(id=f'fill-{r}',s=re.sub(r'\b'+answer+r'\b','____',ev,count=1),a=[answer],src='book',pg=pg))
+deep=[]
+for level,q,rs,starter,points,talk in [
+('why','Why might Joan’s leadership have mattered to the French?',[2,21],'Her leadership mattered because…',['Explain the French soldiers’ earlier feelings.','Use the example of the white banner and renewed strength.'],'How can a leader change a group’s confidence?'),
+('compare','Compare Joan’s goal with the king’s actions after his coronation.',[27,26],'Joan wanted… The king…',['Describe Joan’s wish to keep fighting.','Describe the king’s deals without telling Joan.'],'Why might people on the same side choose different actions?'),
+('whatif','What might have changed if nobody had supported Joan outside the governor’s castle?',[12,14],'Without supporters, Joan might…',['Maybe she would have found travel harder.','Maybe she would have had fewer companions.'],'This is your reasoning. What fact supports it?'),
+('judge','Which better explains why Joan is remembered: her leadership or the unfair trial?',[21,32],'I think… because…',['Use a fact about Joan inspiring soldiers.','Use a fact about the later review. Either opinion can work.'],'What is a strong reason for the other view?')]:
+ deep.append(dict(id='deep-'+level,level=level,q=q,premises=[dict(text=rows[r][3],pg=rows[r][1]) for r in rs],starter=starter,look=[dict(point=p,pg=(151 if level=='compare' else rows[r][1])) for p,r in zip(points,rs)],talk=talk))
+# Proofread fixes (coordinator, 2026-11-15): each premise must support its checklist line.
+dd={x['id']:x for x in deep}
+dd['deep-compare']['premises'][1]=dict(text='Joan simply wanted to keep fighting until the English were driven out of France.',pg=151)
+dd['deep-whatif']['premises'][1]=dict(text='One of them, a young soldier, gave her a young man’s clothes to put on. Someone else gave her a horse. Yet another person cut her hair for her.',pg=148)
+dd['deep-whatif']['look'][1]=dict(point='Maybe she would not have had clothes, a horse, or help getting ready.',pg=148)
+qa=[];qaev={}
+for key,q,rs,answer,points in [
+ ('voices','What changed about the voices that Joan of Arc heard?',[8,9],
+  'At first, the voices Joan believed came from God and the saints told her to live a good life. Later, she understood that she was being told God had chosen her to rescue France.',
+  [('Describe the first message.',147),('Describe the later mission Joan understood.',147)]),
+ ('governor','Why did the governor finally change his mind about seeing Joan?',[12,14],
+  'Joan stood outside his castle praying and explaining why she had come. She gained supporters. The governor first laughed at her, then changed his mind for reasons no one really understands.',
+  [('Describe Joan’s actions and supporters.',148),('Explain that no one really understands why he changed his mind.',148)]),
+ ('prepare','How did Joan prepare herself for battle?',[18],
+  'Joan practiced her fighting skills at the castle. Knights gathered around her. The Reader says we can only assume that her faith and leadership inspired them to follow her.',
+  [('Describe her practice.',149),('Explain how she inspired knights to follow her.',149)]),
+ ('reims','Why was Joan’s journey to Reims a triumph?',[24,25,26],
+  'Joan convinced the dauphin to travel to Reims, where French kings had been crowned for hundreds of years. The residents changed their minds and cheered for the dauphin. The Burgundian army left, and he was crowned Charles VII.',
+  [('Explain the residents’ change of heart.',150),('Explain who was crowned king.',150)])]:
+ qa.append(dict(id='qa-'+key,core=True,q=q,model=answer,modelSrc='sample',look=[dict(point=t,pg=p) for t,p in points]))
+ qaev['qa-'+key]=[[rows[r][1],rows[r][3]] for r in rs]
+qaev['qa-voices'].append([147,'Finally, she understood that she was being told that God had chosen her to rescue the kingdom of France.'])
+qaev['qa-governor'] += [[148,'Joan soon had a small group of supporters.'],[148,'At first he laughed at her, but later, for reasons no one really understands, he changed his mind.']]
+qaev['qa-prepare'] += [[149,'A group of knights gathered around her.'],[149,'All we can assume was that Joan’s faith and her leadership inspired others to follow her.']]
+qaev['qa-reims'] += [[150,'She returned to the dauphin and convinced him to travel to Reims (reemz).'],[150,'When Joan arrived, however, the residents of the city had a change of heart.']]
+L=dict(meta=dict(pages='144 to 153',standard=2),sections=sections,panels=panels,vocab=vocab,cards=list(vocab),matchWords=True,
+ bq=dict(question='Why do you think the story of Joan of Arc is still remembered today?',placeholder='Think about leadership, courage, and how people later judged her trial.',boardTitle='Why Joan is remembered',reasons=[['Leadership','She helped revive French soldiers and turn the tide.',22],['Unexpected hero','She was a teenage peasant girl.',2],['Lasting memory','Her trial was later judged unfair; artists kept telling her story.',33]],summary='Joan was a teenage peasant girl whose leadership inspired French soldiers. She helped free Orléans and see the dauphin crowned Charles VII. She was executed, but her trial was later judged unfair. Writers and artists kept telling her story, and the Church declared her a saint in 1920.'),
+ mc=dict(mode='boss',title='Boss Quiz',intro='Use the Reader’s facts. These are practice questions.',items=mc),tf=dict(mode='fib',title='Fact or Fib?',intro='Check each claim against the Reader.',items=tf),fill=dict(title='Words from the Reader',intro='Choose the short missing word.',banks=[dict(id='words',title='Choose a word',items=fills)]),
+ qa=dict(title='Talk it through',intro='Questions from the Teacher Guide. Sample answers follow the Reader.',items=qa),deep=deep,badge=dict(name='Joan of Arc History Explorer'),timeline=[dict(year='1429',text='Joan of Arc and her soldiers defeated the English in the French city of Orléans.')])
+(C/'data.js').write_text('window.LESSON = '+json.dumps(L,ensure_ascii=False,indent=2)+';\n')
+(W/'scenes.tsv').write_text(''.join(s+'\t'+p+'\n' for s,p in scenes))
+(W/'keys.json').write_text(json.dumps(dict(source='Native CKHG Teacher Guide extract.py report: Chapter 20 Timeline Image Card gives 1429. AP20.1 is a cross-chapter matching activity, official key retained below but not scored here; Unit Assessment Q24 uses official key a.',answers={'mc-unit-q24':0},vocab=list(vocab),bqPoints=3,timelineYears=['1429'],officialUnscored={'AP20.1':['f','b','g','a','d','h','c','e']}),indent=2)+'\n')
+(W/'qa-evidence.json').write_text(json.dumps(qaev,ensure_ascii=False,indent=2)+'\n')
+print('35 pictures; section counts 6/9/9/3/4/4; 19 Boss; 3 checkpoint items each; 7 Fact/Fib; 8 fills; 4 deep; vocab game.')

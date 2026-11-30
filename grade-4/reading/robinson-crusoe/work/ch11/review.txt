@@ -1,0 +1,681 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] In Crusoe's dream, what did the runaway do when Crusoe showed himself?
+   * He kneeled down and seemed to pray to Crusoe to help him
+     He ran back to the canoes
+     He climbed a tree to hide
+     He shouted for his friends
+   evidence: He kneeled down and seemed to pray to me to help him.
+   explanation shown to the child: In the dream he kneeled down and seemed to pray to Crusoe to help him (p. 126).
+[mc-2] How did Crusoe feel when he woke and found it was only a dream?
+   * Very dejected
+     Very proud
+     Very angry
+     Very sleepy
+   evidence: I woke from this dream with a feeling of joy at the prospect of escape, but finding that it was only a dream, I became very dejected.
+   explanation shown to the child: He woke with joy, but finding it was only a dream, he became very dejected (p. 126).
+[mc-3] How long did Crusoe wait, looking almost every day for canoes?
+   * A year-and-a-half
+     Two weeks
+     Ten years
+     One night
+   evidence: For a year-and-a-half I waited, looking almost every day for canoes.
+   explanation shown to the child: For a year-and-a-half he waited, looking almost every day for canoes (p. 127).
+[mc-4] After his long wait, how many canoes did Crusoe see on the shore early one morning?
+   * Five
+     Two
+     Eleven
+     Thirty
+   evidence: Then early one morning I was surprised to see five canoes, all on shore on my side of the island.
+   explanation shown to the child: He was surprised to see five canoes, all on shore on his side of the island (p. 127).
+[mc-5] What did the second prisoner do when he saw himself left alone?
+   * He bolted and ran with incredible swiftness along the sand
+     He sat down by the fire and waited for the others
+     He jumped into a canoe and paddled out to sea
+     He climbed a tall tree at the edge of the beach
+   evidence: At this moment, that poor wretch, seeing himself left alone, and with the hope of life, bolted from them and ran with incredible swiftness along the sand in the direction of my home.
+   explanation shown to the child: With the hope of life, he bolted from them and ran with incredible swiftness along the sand (p. 127).
+[mc-6] How many men followed the runaway?
+   * Only three
+     All thirty
+     Eleven
+     Just one
+   evidence: But only three men followed him, and he ran so fast I could see that, if he could keep it up, he would get away from them all.
+   explanation shown to the child: Only three men followed him (p. 127).
+[mc-7] What did the runaway do when he came to the creek?
+   * He plunged in and swam
+     He walked across a bridge
+     He hid in the reeds
+     He waited for a canoe
+   evidence: When he came to it, he plunged in and swam.
+   explanation shown to the child: When he came to the creek, he plunged in and swam (p. 128).
+[mc-8] Why did Crusoe shoot at the second man who followed?
+   * He was preparing to shoot at Crusoe with a bow and arrow
+     He was swimming back across the creek to the canoes
+     He had picked up the runaway and was carrying him off
+     He was running to the fire to call the others
+   evidence: I went towards him and, as I came near, I saw he had a bow and arrow and was preparing to shoot at me.
+   explanation shown to the child: As Crusoe came near, he saw the man had a bow and arrow and was preparing to shoot at him (p. 128).
+[mc-9] Why did the runaway kneel down every ten or twelve steps?
+   * To acknowledge Crusoe for saving his life
+     To rest because he was tired
+     To look for footprints
+     To pick up shells
+   evidence: He knelt down every ten or twelve steps to acknowledge me for saving his life.
+   explanation shown to the child: He knelt down every ten or twelve steps to acknowledge Crusoe for saving his life (p. 129).
+[mc-10] Why were the runaway's first words so pleasant to Crusoe?
+   * They were the first human sounds he had heard, except his own, in 25 years
+     They were English words that he had taught his parrot long ago
+     They sounded like the songs sailors sang on his first ship
+     They told him that a ship was coming to save him soon
+   evidence: Though I did not understand them, they were pleasant to hear, for they were the first human sounds I had heard, except for my own, in 25 years.
+   explanation shown to the child: They were the first human sounds he had heard, except for his own, in 25 years (p. 129).
+[mc-11] What did the runaway want to do with the two men before they left?
+   * Bury them, so the others would not find them
+     Put them in a canoe
+     Leave them on the beach
+     Carry them to the cave
+   evidence: But he made signs back that we should bury them, so the others would not find them.
+   explanation shown to the child: He made signs that they should bury them, so the others would not find them (p. 131).
+[mc-12] What did Crusoe give the runaway in his secret cave?
+   * Bread and raisins to eat, and water
+     Roast goat with salt
+     Fish and rice
+     Melons and grapes
+   evidence: Here I gave him bread and raisins to eat, and water, which he wanted greatly because of his running.
+   explanation shown to the child: He gave him bread and raisins to eat, and water (p. 131).
+[mc-13] Why did Crusoe name him Friday?
+   * Friday was the day Crusoe saved his life
+     Friday was his father's name
+     Friday was the day the storm came
+     Friday was the name of a ship
+   evidence: First I made him know his name would be Friday, which was the day I saved his life.
+   explanation shown to the child: His name would be Friday, which was the day Crusoe saved his life (p. 132).
+[mc-14] What did Crusoe teach Friday to call him?
+   * Master
+     Robin
+     Captain
+     Father
+   evidence: I likewise taught him to say master and that that was my name.
+   explanation shown to the child: He taught him to say master, and that that was his name (p. 132).
+[mc-15] What kind of cap did Crusoe give Friday?
+   * A cap made of rabbit skin
+     A sailor's straw hat
+     A cap of bird feathers
+     A leather helmet
+   evidence: I also gave him a cap made of rabbit skin.
+   explanation shown to the child: He gave him a cap made of rabbit skin (p. 134).
+[mc-16] Where did Crusoe make a little tent for Friday?
+   * Between the inner and outer walls of his fort
+     Inside Crusoe's own cave
+     Down on the beach
+     At his country bower
+   evidence: I made a little tent for him between the inner and outer walls of my fort.
+   explanation shown to the child: He made a little tent for him between the inner and outer walls of his fort (p. 134).
+[mc-17] When Crusoe shot the young goat, what did Friday think?
+   * That Crusoe meant to kill him
+     That it was thunder
+     That a ship had come
+     That the goat was asleep
+   evidence: He thought that I meant to kill him.
+   explanation shown to the child: He thought that Crusoe meant to kill him (p. 136).
+[mc-18] What did Friday think Crusoe's gun was?
+   * A fund of death that could kill anything near or far
+     A stick that made fire and thunder for cooking food
+     A horn that Crusoe blew to call his goats home
+     A tool for digging holes in the hard ground
+   evidence: He thought it was a fund of death that could kill anything near or far.
+   explanation shown to the child: He thought it was a fund of death that could kill anything near or far (p. 136).
+[mc-19] What seemed strange to Friday about the way Crusoe ate his broth?
+   * Crusoe ate salt on it
+     Crusoe ate it very hot
+     Crusoe drank it from a bottle
+     Crusoe ate it with his fingers
+   evidence: It was strange to him to see me eat salt on it.
+   explanation shown to the child: It was strange to him to see Crusoe eat salt on it (p. 136).
+[mc-20] In a little time, what could Friday do?
+   * All Crusoe's work as well as Crusoe could
+     Read English books
+     Build a ship by himself
+     Make gunpowder
+   evidence: After that, he watched me make bread and bake it, and in a little time Friday could do all my work as well as I could.
+   explanation shown to the child: In a little time Friday could do all his work as well as Crusoe could (p. 138).
+[mc-21] Where did Friday say white men with beards lived?
+   * A great way to the west
+     A great way to the east
+     A great way to the north
+     A great way to the south
+   evidence: He told me that a great way to the west lived white men with beards, like me, who had killed many men.
+   explanation shown to the child: A great way to the west lived white men with beards, like Crusoe (p. 141).
+[mc-22] How big a boat did Friday say Crusoe would need to reach those white men?
+   * A boat as large as two canoes
+     A boat as large as a great ship
+     A small raft
+     A boat for one man
+   evidence: He said I might get among those white men if I had a boat as large as two canoes.
+   explanation shown to the child: He said Crusoe might get among those white men if he had a boat as large as two canoes (p. 141).
+[mc-23] How many white men did Friday say were living with his people?
+   * Seventeen
+     Two
+     Thirty
+     Four
+   evidence: He showed with his hands that seventeen men remained living with his people.
+   explanation shown to the child: He showed with his hands that seventeen men remained living with his people (p. 142).
+[mc-24] What did Friday do when he saw the mainland from the hill?
+   * He began jumping and dancing
+     He fell asleep
+     He ran to the boat
+     He hid behind a rock
+   evidence: The weather being very clear, Friday looked toward the mainland in surprise and began jumping and dancing.
+   explanation shown to the child: Friday looked toward the mainland in surprise and began jumping and dancing (p. 142).
+[mc-25] What did Friday give Crusoe when he thought Crusoe would send him home alone?
+   * One of the hatchets he used
+     A bow and arrow
+     His rabbit-skin cap
+     A canoe paddle
+   evidence: He ran and got one of the hatchets he used and gave it to me.
+   explanation shown to the child: He ran and got one of the hatchets he used and gave it to Crusoe (p. 144).
+[mc-26] How long did Crusoe and Friday spend making the boat from the tree, before moving it into the water?
+   * A month
+     A year
+     Two days
+     Ten years
+   evidence: After a month’s hard labor we finished it.
+   explanation shown to the child: After a month's hard labor they finished it (p. 145).
+[mc-27] What was the one thing Friday could never understand about sailing?
+   * He could never understand a compass
+     He could never learn to paddle
+     He could never swim in the sea
+     He could never steer with the rudder
+   evidence: He became an expert sailor, except that he could never understand a compass.
+   explanation shown to the child: He became an expert sailor, except that he could never understand a compass (p. 146).
+
+== FACT OR FIB ==
+[tf-1] In his dream, Crusoe saw two canoes on the shore.  -> True   evidence: I dreamed that as I was going out in the morning, as usual, I saw on the shore two canoes.
+[tf-2] Crusoe saw canoes the very next week after his dream.  -> False   evidence: For a year-and-a-half I waited, looking almost every day for canoes.
+[tf-3] Two of the men chasing the runaway could swim.  -> True   evidence: Two of those chasing could swim, but they took twice as long to get over the creek.
+[tf-4] Crusoe guessed the runaway was about 26 years old.  -> True   evidence: He was a handsome fellow, not too large, tall and well-built, and I estimated about 26 years old.
+[tf-5] Friday's hair was long and curly.  -> False   evidence: His hair was long and black and not curly.
+[tf-6] Friday liked to eat his meat with salt.  -> False   evidence: He would never eat his meat with salt.
+[tf-7] Friday learned English so well that he could answer almost any question.  -> True   evidence: He had learned English so well that he could answer almost any question.
+[tf-8] Friday wanted to go home without Crusoe.  -> False   evidence: In a word, he would not think of going there without me.
+[tf-9] The boat Crusoe and Friday made could have carried twenty men easily.  -> True   evidence: She would have carried twenty men easily.
+
+== ORDER ==
+  Crusoe dreams that he saves a prisoner.
+     evidence: I showed him the ladder into my castle and made him go in.
+  He waits a year-and-a-half, looking for canoes.
+     evidence: For a year-and-a-half I waited, looking almost every day for canoes.
+  A prisoner bolts and runs toward Crusoe's home.
+     evidence: At this moment, that poor wretch, seeing himself left alone, and with the hope of life, bolted from them and ran with incredible swiftness along the sand in the direction of my home.
+  Crusoe names him Friday.
+     evidence: First I made him know his name would be Friday, which was the day I saved his life.
+  Friday sees his country from the hill and dances.
+     evidence: The weather being very clear, Friday looked toward the mainland in surprise and began jumping and dancing.
+  Crusoe and Friday build a big boat together.
+     evidence: After a month’s hard labor we finished it.
+
+== CAUSE -> EFFECT ==
+  The prisoner was left alone and had the hope of life.  =>  He bolted and ran along the sand.
+     evidence: At this moment, that poor wretch, seeing himself left alone, and with the hope of life, bolted from them and ran with incredible swiftness along the sand in the direction of my home.
+  Friday had not seen Crusoe load the gun.  =>  He was frightened again.
+     evidence: He was frightened again, for he had not seen me load the gun.
+  Friday was so honest and so innocent.  =>  Crusoe could find nothing to feed his suspicions.
+     evidence: But in everything he was so honest and so innocent that I could find nothing to feed my suspicions.
+  The old boat had lain there 23 years without care.  =>  It was split and rotten.
+     evidence: He said it was big enough, but because it had lain there 23 years and I had not taken care of it, it was split and rotten.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['bolted', 'deceit', 'dejected', 'humble', 'navigation', 'precautions', 'stock', 'submission', 'tawny']
+bank today: words = ['bolted', 'deceit', 'hankered', 'humble', 'navigation', 'precautions', 'submission', 'tawny']
+[fill-b-dejected] (book, p. 126) I woke from this dream with a feeling of joy at the prospect of escape, but finding that it was only a dream, I became very ___.
+   -> ['dejected']
+[fill-l3e3-11] (book, TG List 3, Exercise 3, item 11, p. 127) At this moment, that poor wretch, seeing himself left alone, and with the hope of life, ___ from them and ran with incredible swiftness along the sand in the direction of my home.
+   -> ['bolted']
+[fill-b-tawny] (book, p. 132) His skin was ___.
+   -> ['tawny']
+[fill-l3e3-12] (book, TG List 3, Exercise 3, item 12, p. 132) He lay down beside me and made all possible signs of ___ thanks.
+   -> ['humble']
+[fill-l3e3-13] (book, TG List 3, Exercise 3, item 13, p. 132) Then he put his head on the ground and, as he had done before, put my foot on his head to show his ___ to me.
+   -> ['submission']
+[fill-l3e3-15] (book, TG List 3, Exercise 3, item 15, p. 135) I needed none of these ___, however.
+   -> ['precautions']
+[fill-l4e3-1] (book, TG List 4, Exercise 3, item 1, p. 143) At last I gave up suspecting him of ___.
+   -> ['deceit']
+[fill-b-navigation] (book, p. 146) Now I had to teach Friday ___.
+   -> ['navigation']
+[fill-l3e2-3] (tg, TG List 3, Exercise 2, item 3, p. 127) As soon as Jean opened the door, the woodchuck ____________ out of the garden, where he had been snacking on her flowers.
+   -> ['bolted']
+[fill-l3e2-6] (tg, TG List 3, Exercise 2, item 6, p. 132) Because of the ______________ way Ginny acted, no one could tell at first that she was the smartest person in the class.
+   -> ['humble']
+[fill-l3e2-12] (tg, TG List 3, Exercise 2, item 12, p. 132) New employees have to learn to give complete _______________ to all reasonable requests their employers might make.
+   -> ['submission']
+[fill-l3e2-14] (tg, TG List 3, Exercise 2, item 14, p. 133) Even after the big dinner, the guests ______________ for a piece of the tempting chocolate cake.
+   -> ['hankered']
+[fill-l3e2-1] (tg, TG List 3, Exercise 2, item 1, p. 135) The hosts set up a tent and put tables underneath it as ______________ in case the weather turned bad the night of their party.
+   -> ['precautions']
+[fill-l4e2-13] (tg, TG List 4, Exercise 2, item 13, p. 143) Benedict Arnold's ____________ and betrayal during the American Revolution made him our country's most famous early traitor.
+   -> ['deceit']
+
+== ASIDES (our framing, not the book: is it fair, short, attributed to Crusoe, and recorded in tg-edits.md?) ==
+[fridays-name] after panel 26: Friday's name:  Crusoe names him Friday after the day he saved his life, and teaches him to call Crusoe “master.” In Crusoe’s time, many Europeans believed they had the right to rule other people. Today we know every person is equal, and everyone has the right to their own name. The book never tells us Friday’s own name. 
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) Summarize Crusoe’s dream. What about it makes him happy?
+   model: In the dream, eleven people landed with a prisoner they meant to kill and eat. The prisoner ran for his life into Crusoe's grove. Crusoe smiled at him, and the man kneeled and seemed to pray to him for help. Crusoe showed him the ladder into his castle, and the man became his servant. Crusoe thought this fellow would know how to take him to the mainland. He woke with a feeling of joy at the prospect of escape.
+   mention: A prisoner ran away and came to Crusoe for help (p. 126)
+   mention: In the dream, Crusoe believed the man would know how to take him to the mainland (p. 126)
+   mention: He woke with joy at the prospect of escape (p. 126)
+   TEACHER GUIDE ORIGINAL: 1. Summarize Crusoe's dream. What about it makes him happy? He dreams that a savage who is about to be eaten runs away and comes to him for help. Crusoe takes him in and he becomes his servant. Eventually he will be able to show Crusoe how to reach the mainland. When he wakes up, Crusoe feels joy at the prospect of escape.
+[qa-4] CORE (tg) What is the meaning of the runaway’s gestures and movements as he approaches Crusoe?
+   model: By kneeling every ten or twelve steps, the runaway was acknowledging Crusoe for saving his life. Then he kissed the ground, laid his head on it, and set Crusoe's foot on his head. Crusoe says this was his way of swearing to be Crusoe's slave.
+   mention: Kneeling every ten or twelve steps: thanks for saving his life (p. 129)
+   mention: Setting Crusoe's foot on his head: swearing to be his slave, as Crusoe tells it (p. 129)
+   TEACHER GUIDE ORIGINAL: 4. What is the meaning of the runaway's gestures and movements as he approaches Crusoe? By kneeling every ten or twelve steps, the savage is acknowledging Crusoe for saving his life. When he kisses the ground, lays his head upon it, and places Crusoe's foot upon his head, he is swearing to be Crusoe's slave.
+[qa-8] CORE (tg) Why does Crusoe name the runaway Friday? What name does Crusoe tell Friday to call him?
+   model: Friday was the day of the week when Crusoe saved his life. Crusoe taught Friday to call him "master" and told him that was his name.
+   mention: Friday was the day Crusoe saved his life (p. 132)
+   mention: Crusoe taught him to say "master" (p. 132)
+   TEACHER GUIDE ORIGINAL: 8. Why does Crusoe name the runaway Friday? What name does Crusoe tell Friday to call him? Friday is the day of the week when Crusoe saved him. Friday must refer to Crusoe as "Master."
+[qa-17] CORE (tg) How does Friday react when he thinks Crusoe is going to send him back to his country alone?
+   model: He looked very sad and was silent. He thought Crusoe was angry with him and asked what he had done. He would not think of going home without Crusoe. He fetched a hatchet, gave it to Crusoe, and asked Crusoe to kill him rather than send him away. Crusoe saw tears in his eyes and told him he would never send him away.
+   mention: He thought Crusoe was angry with him (p. 144)
+   mention: He would not go without Crusoe (p. 144)
+   mention: He gave Crusoe a hatchet and asked to be killed rather than sent away (p. 144)
+   TEACHER GUIDE ORIGINAL: 17. How does Friday react when he thinks Crusoe is going to send him back to his country alone? He thinks Crusoe is angry with him and asks Crusoe to kill him rather than send him home. 58
+[qa-2] (tg) As a result of the dream, what does Crusoe decide he must do?
+   model: He decided he must "get a savage in my possession," if possible one of their prisoners. He hoped such a man could help him escape to the mainland, as in his dream.
+   mention: He must try to get one of them, if possible a prisoner (p. 126)
+   mention: He hoped the man could help him escape (p. 126)
+   TEACHER GUIDE ORIGINAL: 2. As a result of the dream, what does Crusoe decide he must do? He decides he must "get a savage in my possession." (Presumably he is thinking in terms of escape, but do notice that his motive has shifted from a desire to punish the cannibals to wanting to gain a guide...and, a servant.)
+[qa-3] (tg) Why does Crusoe feel he must save the runaway?
+   model: He saw that his dream was coming to pass: a prisoner was running toward his home. It came to him plainly that he was "called by Providence to save this poor creature's life."
+   mention: His dream was coming to pass (p. 128)
+   mention: He felt called by Providence to save the man's life (p. 128)
+   TEACHER GUIDE ORIGINAL: 3. Why does Crusoe feel he must save the runaway? The similarities between reality and his dream cause him to believe he is "called by Providence to save the poor creature's life." (Some critics believe he is putting a religious spin on something that has become a more personal obsession.)
+[qa-5] (tg) Why does Crusoe like the runaway’s first words even though he doesn’t understand them?
+   model: They were the first human sounds, other than his own, that he had heard in 25 years.
+   mention: He did not understand the words (p. 129)
+   mention: They were the first human sounds except his own in 25 years (p. 129)
+   TEACHER GUIDE ORIGINAL: 5. Why does Crusoe like the runaway's first words, even though he doesn't understand them? They are the first human sounds, other than his own, he has heard in 25 years. (You might ask students what this detail adds to the drama of this moment.)
+[qa-6] (tg) What happens to the second savage?
+   model: The man Crusoe had knocked down was not dead, only stunned. When he sat up, Crusoe lent the runaway his sword, and the runaway killed him with one blow.
+   mention: The man Crusoe knocked down was only stunned (p. 129)
+   mention: The runaway killed the stunned man with Crusoe's sword (p. 129-131)
+   TEACHER GUIDE ORIGINAL: 6. What happens to the second savage? The runaway uses Crusoe's sword to cut off his head in one blow. 56
+[qa-7] (tg) What does the runaway want to do before leaving the scene of the killings?
+   model: He wanted to bury the two men so the others would not find them. He buried them both in a quarter of an hour.
+   mention: He made signs that they should bury them (p. 131)
+   mention: So the others would not find them (p. 131)
+   TEACHER GUIDE ORIGINAL: 7. What does the runaway want to do before leaving the scene of the killings? He wants to bury the bodies so the other savages won't find them.
+[qa-9] (tg) What does Friday want to do when they pass the place where the men are buried? How does Crusoe react?
+   model: Friday made signs that they should dig them up and eat them. Crusoe was very angry and showed his disgust: he acted as if he would vomit and beckoned Friday to come away, which he did meekly.
+   mention: Friday wanted to dig up the men and eat them (p. 132)
+   mention: Crusoe was very angry and showed his disgust (p. 132)
+   TEACHER GUIDE ORIGINAL: 9. What does Friday want to do when they pass the place where the men are buried? How does Crusoe react? Friday wants to dig them up and eat them, but Crusoe indicates his disgust by showing that such an action would make him vomit.
+[qa-10] (tg) Describe Friday’s sleeping arrangements. What do they reveal about how much Crusoe trusts Friday?
+   model: Crusoe made him a little tent between the inner and outer walls of his fort. He made a door he could bar at night for the passage to his cave, he took in his ladders, and he kept all his weapons by his side. This shows that Crusoe was worried Friday might come at him in the night. But he says he needed none of these precautions, because Friday was a faithful and loving servant.
+   mention: A tent between the inner and outer walls (p. 134)
+   mention: A barred door, ladders taken in, weapons by his side (p. 134-135)
+   mention: He did not trust Friday at first, but needed none of these precautions (p. 135)
+   TEACHER GUIDE ORIGINAL: 10. Describe Friday's sleeping arrangements. What do they reveal about how much Crusoe trusts Friday? Crusoe makes him a tent between the inner and outer walls of his compound, he builds a formal door to bar the entrance to the cave, and he pulls in his ladders after him. This shows that Crusoe is worried Friday may try to attack him while he sleeps.
+[qa-11] (tg) How does Friday’s presence change Crusoe’s attitude about the island?
+   model: Crusoe was very delighted with his new companion and worked to teach him everything useful. His life became so easy that he said he no longer cared if he left the island. He said that year was the most pleasant year of all his life on the island.
+   mention: He was delighted with his new companion (p. 135)
+   mention: He no longer cared if he left the island (p. 135)
+   mention: The most pleasant year of his life there (p. 139)
+   TEACHER GUIDE ORIGINAL: 11. How does Friday's presence change Crusoe's attitude about the island? He says he does not care if he ever leaves it because he has so much delight in teaching Friday. His life also becomes easier with someone to help with the work.
+[qa-12] (tg) What is Friday’s attitude towards Crusoe’s gun? Why does he feel this way?
+   model: He was terrified of it at first. When Crusoe shot a young goat, Friday had not seen how it was done, and he thought Crusoe meant to kill him. When he saw a parrot fall, he thought the gun was a "fund of death that could kill anything near or far." He would not touch it for several days, and spoke to it and asked it not to kill him. Crusoe believed Friday would have worshiped him and the gun if he had let him.
+   mention: He was frightened because he did not understand how it worked (p. 135-136)
+   mention: He thought it was "a fund of death" (p. 136)
+   mention: He would not touch it and asked it not to kill him (p. 136)
+   TEACHER GUIDE ORIGINAL: 12. What is Friday's attitude toward Crusoe's gun? Why does he feel this way? He is terrified of it at first but then thinks it is a "fund of death that could kill anything near or far." As a result, Crusoe suspects he would have worshipped it if Crusoe had let him.
+[qa-13] (tg) What does Friday tell Crusoe that gives him hope he might be able to escape?
+   model: Friday told him that a great way to the west lived white men with beards, like Crusoe, and Crusoe understood he meant the Spaniards. Friday said Crusoe might get among those white men if he had a boat as large as two canoes.
+   mention: White men with beards lived far to the west (p. 141)
+   mention: A boat as large as two canoes could reach them (p. 141)
+   TEACHER GUIDE ORIGINAL: 13. What does Friday tell Crusoe that gives him hope he might be able to escape? He says that Crusoe might be able to get to the Spanish territory if he had a boat as big as two canoes. 57
+[qa-14] (tg) Why are there Europeans living with Friday’s tribe?
+   model: A boat like Crusoe's ship's boat came to the shore where Friday lived, driven by bad weather. Friday's people saved the white men, and seventeen of them were living there. Crusoe imagined they might be men from the ship that had wrecked in sight of his island. Friday said his people left them alone.
+   mention: Their boat was driven to Friday's shore by bad weather (p. 142)
+   mention: Friday's people saved them (p. 142)
+   TEACHER GUIDE ORIGINAL: 14. Why are there Europeans living with Friday's tribe? They came on shore in a longboat during a storm; Friday's tribe took them in. Crusoe suspects these are the survivors of the ship he had heard signalling for help earlier.
+[qa-15] (tg) How does Friday react when he sees his country off in the distance?
+   model: He looked toward the mainland in surprise and began jumping and dancing. "There see my country," he said. His eyes sparkled, and it seemed he wished to be in his own country again.
+   mention: He jumped and danced (p. 142)
+   mention: His eyes sparkled; he seemed to wish to be home again (p. 142-143)
+   TEACHER GUIDE ORIGINAL: 15. How does Friday react when he sees his country off in the distance? He looks like he wishes to be back there.
+[qa-16] (tg) Why does this reaction upset Crusoe?
+   model: He worried that if Friday got back to his own people, he would forget all he had said and bring them back to make a feast of Crusoe. Later Crusoe said he wronged the poor honest creature with such thoughts and was very sorry.
+   mention: He feared Friday would come back with his people to make a feast of him (p. 143)
+   mention: He feared Friday would forget all he had said (p. 143)
+   TEACHER GUIDE ORIGINAL: 16. Why does this reaction upset Crusoe? He fears that, if Friday went back, he might bring back his people to "feast on" Crusoe. (Could he also be upset at the prospect of losing his companion?)
+
+== DEEP QUESTIONS ==
+[why] Why did Friday give Crusoe a hatchet and beg not to be sent away?
+   premise: Crusoe told Friday they would make a boat and then Friday would go home in it (p. 144). (p. 144)
+   premise: Friday thought Crusoe was angry with him, and would not think of going there without Crusoe (p. 144). (p. 144)
+   starter: Friday gave Crusoe the hatchet because...
+   checklist: He thought Crusoe was angry with him and wanted to send him away. (p. 144)
+   checklist: He would not think of going home without Crusoe. (p. 144)
+   checklist: Crusoe saw tears in his eyes and the great affection he had for him. (p. 144)
+   talk: What shows that Friday is frightened and upset? How does Crusoe reassure him?
+[compare] Compare Crusoe's dream with what really happened when Friday escaped.
+   premise: In the dream, two canoes came, a prisoner ran into his grove, kneeled down, and went up the ladder into his castle (p. 126). (p. 126)
+   premise: In real life, five canoes came, the prisoner bolted, and Crusoe had to stop two men chasing him (pp. 127-128). (p. 127-128)
+   starter: In the dream... but in real life...
+   checklist: The same: a prisoner ran away toward Crusoe's home and knelt to him. (p. 126-129)
+   checklist: Different: two canoes in the dream, five in real life. (p. 126-127)
+   checklist: Different: in real life Crusoe had to stop the men chasing him before he could help. (p. 128)
+   talk: Have you ever had something happen that was a little like a dream you had?
+[whatif] What if Friday had never learned to speak English?
+   premise: Friday learned English so well that he could answer almost any question (p. 139). (p. 139)
+   premise: Friday told him about the white men with beards and the seventeen men living with his people (pp. 141-142). (p. 141-142)
+   starter: If Friday had never learned English, maybe...
+   checklist: You made a prediction (for example: they might have kept talking by signs, Crusoe might have learned Friday's language, or Crusoe might never have heard about the white men with beards). (p. 133-142)
+   checklist: You used a fact from the book, such as how Friday explained things by signs or what he told Crusoe in English. (p. 133-142)
+   checklist: You explained why your prediction might make sense. (p. 125-147)
+   talk: What would be hard about living with someone if you could not talk together?
+[judge] How does Crusoe treat Friday? Do you think he treats him well? Use two facts from the book.
+   premise: Crusoe saved his life, gave him bread, clothes and a tent, and taught him everything useful (pp. 128-135). (p. 128-135)
+   premise: Crusoe named him Friday, taught him to call Crusoe master, and let him know he would kill him if he showed signs of eating people (pp. 132-133). (p. 132-133)
+   starter: I think Crusoe treats Friday well / not well, because...
+   checklist: You said what you think: he treats Friday well, not well, or some of each. (p. 125-147)
+   checklist: You used one fact from the book, such as how he saved Friday's life or taught and trusted him. (p. 128-135)
+   checklist: You used a second fact, such as how he named Friday, made him a servant who calls him master, or threatened him. (p. 132-133)
+   checklist: You explained how your two facts support what you think. Either side can be a good answer. (p. 125-147)
+   talk: What makes someone a good friend? Did Crusoe and Friday become friends, or something else?
+
+== PANELS ==
+--- panel 1 (Reader p. 125)
+  caption: It is the rainy season of his  twenty-fourth year  on the island. One night Crusoe lies awake in his hammock. He cannot sleep. He keeps thinking about the danger he is in, and his wish to  escape to the mainland .
+  alt text: At night Crusoe lies awake in his hammock, thinking.
+  Crusoe: How could I ever reach the mainland?
+--- panel 2 (Reader p. 126)
+  caption: At last he falls asleep and has a  dream . In the dream he sees two canoes on the shore. Eleven people have landed with a prisoner.
+  alt text: In a dream, Crusoe sees two canoes on the shore.
+  Crusoe: Two canoes on my shore...
+--- panel 3 (Reader p. 126)
+  caption: In the dream, the prisoner runs for his life into Crusoe's grove. Crusoe smiles at him. The man kneels and seems to ask for help, and Crusoe shows him the ladder into his castle.
+  alt text: In the dream, a man kneels to Crusoe and Crusoe shows him the ladder.
+  Crusoe: Come, you will be safe in here.
+--- panel 4 (Reader p. 126)
+  caption: In the dream the man becomes his servant, and Crusoe thinks he will know how to take him to the mainland. Crusoe wakes up full of  joy , but when he finds it was only a dream, he feels very  dejected .
+  alt text: Crusoe wakes in his hammock, happy at first, then sad.
+  Crusoe: Only a dream...
+--- panel 5 (Reader p. 126)
+  caption: From the dream he decides he must try to "get a savage in my possession": a servant, as in his dream, who might guide him to the mainland, if possible one of their  prisoners . He trembles at the danger, but he decides to try.
+  alt text: Crusoe stands at his wall, determined, looking out toward the sea.
+  Crusoe: I must try, whatever it costs.
+--- panel 6 (Reader p. 127)
+  caption: He keeps watch as often as he can. For a  year-and-a-half  he looks almost every day for canoes. None come.
+  alt text: Crusoe watches the empty sea from his hill, day after day.
+  Crusoe: Still no canoes.
+--- panel 7 (Reader p. 127)
+  caption: Then early one morning he sees  five canoes  on the shore on his side of the island. The people have all gone out of sight.
+  alt text: From a hiding place, Crusoe sees five canoes pulled up on the shore.
+  Crusoe: Five canoes! Twenty or thirty men!
+--- panel 8 (Reader p. 127)
+  caption: From his hill, with his spyglass, he sees  thirty  people dancing around a fire. Then two prisoners are dragged from the boats. The book says one of them is killed at once.
+  alt text: Crusoe lies on the hilltop with his spyglass, his face full of horror.
+  Crusoe: Two prisoners... What can I do?
+--- panel 9 (Reader p. 127)
+  caption: The other prisoner is left alone for a moment. With the hope of life, he  bolts  and runs with amazing speed along the sand, straight toward Crusoe's home!
+  alt text: Far below, one man runs fast along the sand, away from a group by a fire.
+  Crusoe: He is running this way!
+--- panel 10 (Reader p. 127-128)
+  caption: Only three men follow him, and he runs so fast that he may get away from them all. Crusoe thinks: his  dream is coming true !
+  alt text: Three men chase the runaway, far behind him.
+  Crusoe: My dream is coming true!
+--- panel 11 (Reader p. 128)
+  caption: Between them and Crusoe's castle is the  creek . The runaway plunges in, swims across, and runs on. Two of the men swim slowly after him. The third turns back.
+  alt text: The runaway swims across the creek while his pursuers are still far behind.
+  Crusoe: He swims well! He will make it!
+--- panel 12 (Reader p. 128)
+  caption: Crusoe feels plainly that he is called by  Providence  (God's plan) to save this man's life. He fetches his two guns and hurries down the hill by a short cut.
+  alt text: Crusoe grabs his two guns, sure that he must help.
+  Crusoe: I am called to save this man's life!
+--- panel 13 (Reader p. 128)
+  caption: He comes out between the runaway and the men chasing him. He waves and calls to the runaway to come to him, but the man is as frightened of Crusoe as of the others.
+  alt text: Crusoe steps out between the runaway and the men chasing him, and waves.
+  Crusoe: Come here! I will help you!
+--- panel 14 (Reader p. 128)
+  caption: Crusoe knocks the first man down with the  stock  of his gun. He does not fire, so that the others by the fire will not hear.
+  alt text: A close view of Crusoe's musket, showing the wooden stock.
+  Crusoe: Quietly. The others must not hear a shot.
+--- panel 15 (Reader p. 128-129)
+  caption: The second man gets ready to shoot an arrow at Crusoe, so Crusoe shoots first. The book says he killed him. The runaway is so frightened by the fire and noise of the gun that he stands still.
+  alt text: Gun smoke drifts over the sand as the runaway stands frozen in fear.
+  Crusoe: He was going to shoot me.
+--- panel 16 (Reader p. 129)
+  caption: Crusoe calls him and makes signs. The man comes a little way, stops, comes a little more. He  kneels  every ten or twelve steps to thank Crusoe for saving his life. Crusoe smiles to encourage him.
+  alt text: The runaway comes slowly toward Crusoe, kneeling every few steps.
+  Crusoe: Do not be afraid. Come.
+--- panel 17 (Reader p. 129)
+  caption: At last he kneels, kisses the ground and sets Crusoe's foot on his head. Crusoe says this was the man's way of  swearing to be his slave . Crusoe raises him up and is very kind to him.
+  alt text: Crusoe raises up the runaway, who was kneeling at his feet.
+  Crusoe: Stand up, friend.
+--- panel 18 (Reader p. 129)
+  caption: The first man Crusoe knocked down was not dead, only stunned. The runaway says some words. Crusoe does not understand them, but they are lovely to hear: the first human voice except his own in  25 years !
+  alt text: The runaway speaks to Crusoe, and Crusoe listens with a moved face.
+  Crusoe: A human voice! The first in 25 years!
+--- panel 19 (Reader p. 129-131)
+  caption: The stunned man sits up. The runaway points to Crusoe's sword, and Crusoe lends it to him. The book says the runaway killed the man with one blow.
+  alt text: Crusoe hands his sword to the runaway.
+  Crusoe: He wants my sword.
+--- panel 20 (Reader p. 131)
+  caption: He comes back making signs of triumph and lays the sword down in front of Crusoe. He is  astonished  that Crusoe killed the other man from so far away.
+  alt text: The runaway stares in amazement at Crusoe's gun.
+  Crusoe: He is amazed I hit that man from so far away.
+--- panel 21 (Reader p. 131)
+  caption: Crusoe wants to leave in case others come. But the runaway makes signs that they should  bury  the two men, so the others will not find them. He does it in a quarter of an hour.
+  alt text: The runaway smooths two low mounds of sand on the beach.
+  Crusoe: Yes, bury them, so the others do not find them.
+--- panel 22 (Reader p. 131)
+  caption: Crusoe takes him to his  secret cave . He gives him bread, raisins and water, which he needs badly after his running. The man lies down on a pile of rice straw and falls asleep.
+  alt text: In the secret cave, the runaway sleeps on a pile of rice straw.
+  Crusoe: Rest now. You are safe here.
+--- panel 23 (Reader p. 131)
+  caption: Crusoe looks at him. He is a handsome fellow, tall and well built, about  26  years old. His face is not fierce or mean but  manly , with a sweet, soft look when he smiles.
+  alt text: A portrait of the young man, gentle and handsome.
+  Crusoe: A handsome fellow. About twenty-six.
+--- panel 24 (Reader p. 131-132)
+  caption: His hair is long, black and not curly. His eyes are sparkling and sharp. His skin is  tawny . His head is round, his nose small, and his teeth fine and white.
+  alt text: A close portrait showing long black hair, sparkling eyes and tawny skin.
+  Crusoe: Sparkling eyes, long black hair.
+--- panel 25 (Reader p. 132)
+  caption: After a half-hour sleep, he comes out to where Crusoe is milking his goats. He makes every sign of  humble  thanks and again puts Crusoe's foot on his head to show his  submission .
+  alt text: The young man lies down on the ground beside Crusoe as Crusoe milks a goat.
+  Crusoe: He wants to thank me.
+--- panel 26 (Reader p. 132)
+  caption: Crusoe begins to teach him English words. First he tells him his name will be  Friday , because Friday was the day Crusoe saved his life. He teaches Friday to say " master ," and tells him that is Crusoe's name.
+  alt text: Crusoe points to the young man and then to himself, teaching him names.
+  Crusoe: You are Friday. I am master.
+--- panel 27 (Reader p. 132)
+  caption: He teaches Friday the meaning of  yes  and  no . He shows him how to eat a cake of bread soaked in goat's milk.
+  alt text: Friday eats bread dipped in goat's milk while Crusoe shows him how.
+  Crusoe: Dip the bread in the milk, like this.
+--- panel 28 (Reader p. 132)
+  caption: The next day they pass the place where the two men are buried. Friday makes signs that they should dig them up and eat them. Crusoe is very angry and shows his  disgust . Friday comes away meekly.
+  alt text: Crusoe beckons Friday away with a disgusted face.
+  Crusoe: No! Come away from here!
+--- panel 29 (Reader p. 132-133)
+  caption: From the top of the hill, with the spyglass, Crusoe sees that the visitors have  left  without searching for their two men.
+  alt text: From the hill, Crusoe and Friday look out at an empty sea.
+  Crusoe: They are gone. They did not search.
+--- panel 30 (Reader p. 133)
+  caption: They go to where the visitors had been. Crusoe sees what is left of the feast, and his heart sinks at the horror of it. Friday thinks nothing of it.
+  alt text: Crusoe stops on the path with his hand on his heart, looking away.
+  Crusoe: Dreadful... I cannot look.
+--- panel 31 (Reader p. 133)
+  caption: By signs, Friday explains: there had been four prisoners here, taken in a  battle  between his king and a neighboring king. He was one of them.
+  alt text: Friday explains with hand signs while Crusoe listens.
+  Crusoe: A battle between two kings.
+--- panel 32 (Reader p. 133)
+  caption: Crusoe makes Friday gather everything into a heap, make a fire and  burn it all to ashes .
+  alt text: A large fire burns on the beach, seen from a distance, with smoke rising.
+  Crusoe: Burn it all. Every bit.
+--- panel 33 (Reader p. 133)
+  caption: Crusoe thinks Friday still  hankers  (wants) to eat some of what was left. Crusoe makes plain how much he hates this, and lets Friday know he would kill him if he showed signs of it.
+  alt text: Crusoe speaks sternly to Friday, pointing a finger.
+  Crusoe: Never do that. Never!
+--- panel 34 (Reader p. 133-134)
+  caption: Friday is stark naked, so Crusoe gives him  clothes : a pair of pants from a seaman's chest, a goatskin vest he makes for him, and a cap of rabbit skin.
+  alt text: Friday puts on a pair of pants, a goatskin vest and a rabbit-skin cap.
+  Crusoe: There, now you are dressed.
+--- panel 35 (Reader p. 134)
+  caption: Friday is mighty pleased to be dressed almost as well as his master. At first he is  awkward  and says the clothes hurt, but after a while he likes them very well.
+  alt text: Friday walks stiffly in his new clothes, then proudly.
+  Friday: These clothes hurt me!
+--- panel 36 (Reader p. 134)
+  caption: Crusoe makes Friday a little  tent  between the inner and outer walls of his fort. He makes a door he can bar at night, and he takes in his ladders.
+  alt text: A little tent stands between two walls; Crusoe bars a door.
+  Crusoe: A door I can bar at night.
+--- panel 37 (Reader p. 135)
+  caption: Crusoe keeps all his weapons by his side at night. But he needs none of these  precautions . Crusoe later says no man ever had a more faithful and loving servant than Friday.
+  alt text: Friday sleeps peacefully in his tent while Crusoe lies awake with his guns beside him.
+  Crusoe: I did not need to fear him at all.
+--- panel 38 (Reader p. 135)
+  caption: Crusoe is very  delighted  with his new companion and teaches him everything useful, especially English. Friday is an able student, merry and hard-working. Crusoe's life becomes so easy that he no longer cares if he leaves the island.
+  alt text: Crusoe teaches Friday words, pointing at things, and both laugh.
+  Crusoe: I would not mind staying here now.
+--- panel 39 (Reader p. 135-136)
+  caption: To end Friday's cannibal ways, Crusoe wants him to taste other meat, so he shoots a young goat. Friday has not seen how it was done. He shakes and thinks Crusoe means to kill him! Crusoe raises him up and laughs.
+  alt text: Crusoe raises Friday up from his knees and laughs.
+  Crusoe: No, no. I will not hurt you!
+--- panel 40 (Reader p. 136)
+  caption: Crusoe fires again at a bird in a tree, and Friday sees it fall. He thinks the gun is a " fund of death " that can kill anything, near or far.
+  alt text: Friday stares at Crusoe's gun with fear and wonder.
+  Crusoe: He thinks my gun can kill anything!
+--- panel 41 (Reader p. 136)
+  caption: For several days he will not touch the gun, but he  speaks to it  and asks it not to kill him. Crusoe believes Friday would have worshiped him and the gun if he had let him.
+  alt text: Friday speaks to the gun leaning against a rock, keeping his distance.
+  Friday: Please, gun, do not kill me.
+--- panel 42 (Reader p. 136)
+  caption: Crusoe stews some of the young goat and makes good  broth . Friday likes it well, but he thinks it is strange that Crusoe eats  salt  on it.
+  alt text: Crusoe and Friday eat goat broth; Friday is surprised at the salt.
+  Friday: Why do you put salt on it?
+--- panel 43 (Reader p. 136-138)
+  caption: The next day Crusoe roasts a leg of the goat on a string over the fire. Friday likes it so well that he says he will  never eat people again . Crusoe is very glad.
+  alt text: Meat roasts on a string over the fire while Friday watches, delighted.
+  Friday: I like this meat!
+--- panel 44 (Reader p. 138-139)
+  caption: Friday soon learns to beat and sift grain and to make bread, and can do all Crusoe's work as well as he can. They fence a bigger field for grain. Friday works hard and  cheerfully . It is the most  pleasant year  of Crusoe's life on the island.
+  alt text: Crusoe and Friday fence a new grain field together, cheerfully.
+  Crusoe: The happiest year I have had here.
+--- panel 45 (Reader p. 139)
+  caption: Friday learns to talk well and chats a great deal. Crusoe sees his simple  honesty  more every day. He begins to love Friday, and he believes Friday loves him.
+  alt text: Crusoe and Friday sit and talk together like friends.
+  Friday: That is a tree. And that is the sea!
+--- panel 46 (Reader p. 139)
+  caption: Friday has learned English so well he can answer almost any question. Crusoe asks if his nation ever wins battles. Friday smiles: "Yes, we always fight better." He was taken because the enemy had more men in that place.
+  alt text: Friday smiles proudly as he answers Crusoe's question.
+  Friday: Yes! We always fight better.
+--- panel 47 (Reader p. 140)
+  caption: Friday says his people also ate their prisoners. He had come to this island with them before, and he points to the other side of the island.
+  alt text: Friday points across the island to the far shore.
+  Friday: Yes, I have been here before.
+--- panel 48 (Reader p. 141)
+  caption: Friday tells him that far to the  west  live white men with beards, like Crusoe. Crusoe understands he means the  Spaniards . Friday says Crusoe could reach them in a boat as large as two canoes.
+  alt text: Friday points west across the sea while Crusoe listens hopefully.
+  Friday: Men with beards like you live far to the west.
+--- panel 49 (Reader p. 141)
+  caption: Crusoe tells Friday his story. He teaches him about gunpowder and bullets and how to shoot. He gives him a  knife , which delights him, and a  hatchet . He tells him about Europe and England.
+  alt text: Crusoe gives Friday a knife and a hatchet; Friday is delighted.
+  Friday: A knife, for me? Thank you!
+--- panel 50 (Reader p. 142)
+  caption: Friday looks at the old ship's boat and says a boat like this came to his nation in bad weather. His people saved the white men, and  seventeen  of them live there now.
+  alt text: Friday holds up his fingers to count, beside an old ship's boat.
+  Friday: A boat like this came to my people.
+--- panel 51 (Reader p. 142)
+  caption: Crusoe wonders if they are men from the ship that wrecked near his island. Friday says they have lived there about  four years , and his people leave them alone.
+  alt text: Crusoe thinks hard, looking out at sea, while Friday explains.
+  Crusoe: Could they be from that Spanish ship?
+--- panel 52 (Reader p. 142)
+  caption: On a very clear day, from the top of the hill, Friday sees the  mainland . He jumps and dances. "There see my country," he says. His eyes sparkle.
+  alt text: On the hilltop, Friday jumps and dances, pointing to a faint coast far away.
+  Friday: There! I see my country!
+--- panel 53 (Reader p. 143)
+  caption: Crusoe begins to worry: if Friday went home, would he forget everything and bring his people back to make a feast of Crusoe? For some weeks Crusoe is  jealous  and not as kind to him. Later he is very sorry for these thoughts.
+  alt text: Crusoe watches Friday with a suspicious, worried face.
+  Crusoe: Would he forget me if he went home?
+--- panel 54 (Reader p. 143)
+  caption: Every day Crusoe asks him questions to learn his thoughts. But Friday is so honest and innocent that Crusoe finds nothing to feed his doubts. At last he stops suspecting him of  deceit .
+  alt text: Crusoe smiles again at Friday, his doubts gone.
+  Crusoe: He is honest. I was wrong to doubt him.
+--- panel 55 (Reader p. 143)
+  caption: Crusoe asks if Friday would turn wild again if he went home. Friday shakes his head. He would tell his people to live good lives and eat bread. He would be willing to go back if Crusoe went with him, and he would tell them how Crusoe saved him.
+  alt text: On the hill, Friday shakes his head and speaks earnestly to Crusoe.
+  Friday: No! I would tell them to live good lives and eat bread.
+--- panel 56 (Reader p. 143-144)
+  caption: Crusoe takes Friday to his boat. Friday handles it skillfully, almost as fast as Crusoe. But Friday thinks it is too small to go so far. They also visit Crusoe's first big boat, but after  23 years  it is split and rotten.
+  alt text: Friday paddles Crusoe's small boat swiftly while Crusoe sits in it.
+  Crusoe: He handles a boat very well!
+--- panel 57 (Reader p. 144)
+  caption: Crusoe says they will build a big boat so Friday can go home. Friday is very sad. He thinks Crusoe is angry with him. He will not go without Crusoe. He hands Crusoe a hatchet and begs to be killed rather than sent away. Crusoe sees his tears and tells him he will never send him away.
+  alt text: Friday, with tears in his eyes, holds out a hatchet to Crusoe.
+  Friday: Please do not send me away!
+--- panel 58 (Reader p. 144-145)
+  caption: They choose a big tree near the water. Friday knows the kinds of wood better than Crusoe. Crusoe shows him how to hollow it out with tools. After a month's hard work they finish the boat. It is very  handsome .
+  alt text: Friday and Crusoe hollow out a huge tree trunk with axes.
+  Crusoe: Friday knows the trees better than I do.
+--- panel 59 (Reader p. 145)
+  caption: It takes two weeks to move it, inch by inch, on  log rollers  into the water. The boat could carry twenty men easily.
+  alt text: Friday and Crusoe push the big boat on log rollers toward the water.
+  Crusoe: Inch by inch, into the water!
+--- panel 60 (Reader p. 146)
+  caption: Crusoe makes a mast from a young cedar tree. With a great deal of tedious stitching, he makes a  three-cornered sail  from old sails. It is ugly, but it works.
+  alt text: Crusoe holds up the ugly three-cornered sail he has made.
+  Crusoe: Ugly, but it will do.
+--- panel 61 (Reader p. 146)
+  caption: Now Crusoe must teach Friday  navigation . Friday is amazed to see the sail fill this way and that. He becomes an expert sailor, but he can never understand a  compass .
+  alt text: Crusoe steers the sailboat while Friday watches the sail fill with wind.
+  Friday: Look how the sail fills with wind!
+--- panel 62 (Reader p. 146-147)
+  caption: It is Crusoe's  twenty-seventh year  on the island. The rainy season comes. They keep the boat in a dock Friday dug in the creek, covered with branches, and wait for  November and December  to make the voyage.
+  alt text: The boat rests in a small dock in the creek, covered with branches.
+  Crusoe: Maybe we can sail in November or December.
+--- vocabulary dejected: Very sad and discouraged. The Teacher's Guide says: very sorrowful, depressed.
+--- vocabulary bolt: to run in an attempt to escape
+--- vocabulary swiftness: Great speed.
+--- vocabulary providence: God's care and plan for what happens. The Teacher's Guide says: fate, destiny considered to the working out of God's will.
+--- vocabulary stock: The part of a gun to which the barrel is attached.
+--- vocabulary tawny: A warm light-brown color.
+--- vocabulary humble: Not boasting or acting as if you are better than others. The Teacher's Guide says: modest.
+--- vocabulary submission: Putting yourself under someone else's orders. The Teacher's Guide says: the act of placing oneself at another’s command.
+--- vocabulary hanker: to want or desire
+--- vocabulary precautions: steps taken to prevent harm or failure
+--- vocabulary deceit: betrayal, dishonesty, trickery
+--- vocabulary navigation: The skill of steering a boat and finding the way at sea.
+--- true/false 1: In his dream, Crusoe saw two canoes on the shore. Fact. He dreamed that he saw two canoes on the shore (p. 126).
+--- true/false 2: Crusoe saw canoes the very next week after his dream. Fib. For a year-and-a-half he waited, and none appeared (p. 127).
+--- true/false 3: Two of the men chasing the runaway could swim. Fact. Two of those chasing could swim, but they took twice as long to get over the creek (p. 128).
+--- true/false 4: Crusoe guessed the runaway was about 26 years old. Fact. Crusoe estimated he was about 26 years old (p. 131).
+--- true/false 5: Friday's hair was long and curly. Fib. His hair was long and black and not curly (pp. 131-132).
+--- true/false 6: Friday liked to eat his meat with salt. Fib. It was strange to him to see Crusoe eat salt, and he would never eat his meat with salt (p. 136).
+--- true/false 7: Friday learned English so well that he could answer almost any question. Fact. He had learned English so well that he could answer almost any question (p. 139).
+--- true/false 8: Friday wanted to go home without Crusoe. Fib. He would not think of going there without Crusoe (p. 144).
+--- true/false 9: The boat Crusoe and Friday made could have carried twenty men easily. Fact. She would have carried twenty men easily (p. 145).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book iturnedonthetwothatfollo-f4913342: p. 128: "I turned on the two that followed and charged and struck the first with the stock of my gun." In sr.txt the sidebar headword STOCK sits in the middle of the sentence ("with the STOCK stock of my gun"), so the plain sentence does not match.
+  book fridayadmiredthisverymuc-8c73259c: pp. 136-138: "Friday admired this very much and liked the meat so well / he told me he would never eat human flesh again." is split by the p. 137 and p. 138 illustration captions (IF I WOULD HAVE LET HIM ... / I WAS VERY DELIGHTED WITH MY NEW COMPANION ...).
+  vocab dejected: first sentence is a kid-level meaning (added after the Codex review); the second quotes the TG List 2 definition (M) word for word.
+  vocab dejected: first sentence is a kid-level meaning (added after the Codex review); the second quotes the TG List 2 definition (M) word for word.
+  vocab swiftness: kid-level meaning; book p. 127 ("incredible swiftness") uses the word without defining it.
+  vocab providence: first sentence is a kid-level meaning; the second quotes the TG List 2 definition (B) word for word (the word is on List 2, used again in the book on p. 128).
+  vocab providence: first sentence is a kid-level meaning; the second quotes the TG List 2 definition (B) word for word (the word is on List 2, used again in the book on p. 128).
+  vocab stock: the book's own sidebar definition on p. 128, word for word ("The part of a gun to which the barrel is attached."); in sr.txt the sidebar lines are interleaved with the story text, so the sentence is not contiguous.
+  vocab tawny: kid-level meaning; book p. 132 ("His skin was tawny.") uses the word without defining it.
+  vocab humble: first sentence is a kid-level meaning; the second quotes the TG List 3 definition (I) word for word.
+  vocab humble: first sentence is a kid-level meaning; the second quotes the TG List 3 definition (I) word for word.
+  vocab submission: first sentence is a kid-level meaning; the second quotes the TG List 3 definition (K) word for word.
+  vocab submission: first sentence is a kid-level meaning; the second quotes the TG List 3 definition (K) word for word.
+  vocab navigation: kid-level meaning; book p. 146 uses the word without defining it.
+  neg mc-10: the evidence's "not" is in "Though I did not understand them"; the answer is the reason the words were pleasant ("they were the first human sounds I had heard, except for my own, in 25 years").
+  neg tf-4: the evidence's "not" is in "not too large" (a description of his build), not a negation of the age estimate ("I estimated about 26 years old").

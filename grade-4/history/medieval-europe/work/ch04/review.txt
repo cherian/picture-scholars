@@ -1,0 +1,406 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-nursia] In which mountain village was Bennet born?
+   * Nursia
+     Ireland
+     Monte Cassino
+     Canterbury
+   evidence: Just about the time of the fall of the Western Roman Empire, a boy named Bennet was born in the mountain village of Nursia, northeast of Rome.
+   explanation shown to the child: Bennet was born in Nursia, northeast of Rome. (p. 24)
+[mc-rome] What upset Bennet when he went to Rome?
+     Gardening and sewing
+   * Lying, cheating, and dishonesty
+     Reading and writing
+     Praying and singing
+   evidence: Bennet’s parents sent him to Rome to study, but the lying, cheating, and dishonesty he saw in the city upset him.
+   explanation shown to the child: Bennet was upset by the lying, cheating, and dishonesty he saw. (p. 26)
+[mc-balance] In Benedict’s Rule, what was balanced with work?
+     War and conquest
+     Trading and traveling
+   * Prayer, reading, sleeping, and eating
+     Hunting and racing
+   evidence: Work was balanced with prayer and reading, sleeping, and eating.
+   explanation shown to the child: Work had a place alongside prayer, reading, sleeping, and eating. (p. 27)
+[mc-benedictine] What were monasteries following Saint Benedict’s rules called?
+     Roman monasteries
+     Eastern monasteries
+     Royal monasteries
+   * Benedictine monasteries
+   evidence: Monasteries following Saint Benedict’s rules were called Benedictine monasteries.
+   explanation shown to the child: They were called Benedictine monasteries. (p. 28)
+[mc-self-sufficient] What did it mean for these monks to be self-sufficient?
+   * They grew and made almost everything they needed.
+     They bought all their food in Rome.
+     They lived on gifts from kings alone.
+     They traveled every day to find a meal.
+   evidence: That means that the monks grew and made almost everything they needed for themselves.
+   explanation shown to the child: The Reader says almost everything, including food and clothing. (p. 28)
+[mc-meals] What did one monk do while the others ate their meals?
+     Taught shoe-making
+   * Read aloud from the Scriptures or other religious books
+     Sold tools
+     Told stories about kings
+   evidence: There was no conversation during the meals, but one monk read aloud from the Scriptures, or other religious books.
+   explanation shown to the child: One monk read aloud while the others ate without conversation. (pp. 28–29)
+[mc-bell] What happened when the bell rang for prayer?
+     Everyone went to sleep.
+     The guests left the monastery.
+   * Everyone stopped work and went to the church.
+     The monks went to market.
+   evidence: When the bell rang for prayer, everyone in the monastery stopped whatever he was doing and went to the church.
+   explanation shown to the child: The bell called everyone away from work to prayer at the church. (p. 29)
+[mc-abbot] Who made the rules that all monks in a monastery had to obey?
+     The youngest student
+     A visiting merchant
+     A master shoemaker
+   * The abbot
+   evidence: The abbot made the rules in the monastery, and all monks had to obey him.
+   explanation shown to the child: The abbot was the leader of the monastery. (p. 29)
+[mc-guests] To whom did monks have to show hospitality?
+   * All guests, whether invited or not
+     Kings alone
+     Their families alone
+     People who brought money alone
+   evidence: Monks were required to show hospitality to all guests, whether invited or not.
+   explanation shown to the child: The rule included every guest, invited or not. (p. 29)
+[mc-patrick] Where did Saint Patrick bring the Christian religion?
+     Germany
+   * Ireland
+     Rome
+     Asia
+   evidence: Perhaps one of the most famous missionaries was Saint Patrick, who brought the Christian religion to Ireland.
+   explanation shown to the child: Saint Patrick brought the Christian religion to Ireland. (p. 30)
+[mc-augustine] To whom did Saint Augustine of Canterbury bring Christianity?
+     The people of Nursia
+     The people of Ireland
+   * The Anglo-Saxons of Britain
+     The monks of Monte Cassino
+   evidence: Saint Augustine of Canterbury, another famous missionary, brought Christianity to the Anglo-Saxons of Britain.
+   explanation shown to the child: Augustine brought Christianity to the Anglo-Saxons of Britain. (p. 30)
+[mc-boniface] Where did Saint Boniface convert many groups of people?
+     What is now Ireland
+     What is now Italy
+     What is now France
+   * What is now Germany
+   evidence: Saint Boniface converted many groups of people in what is now Germany.
+   explanation shown to the child: The Reader says what is now Germany. (p. 30)
+[mc-unit-q5] Which of the following is an example of how Saint Benedict’s changes helped people during the Middle Ages?
+   * Benedict’s changes helped make monasteries important centers for spreading Christianity and helping the poor.
+     Benedict’s changes asked people to go without food and water.
+     Benedict’s changes made it possible for more people, including families, to live in monasteries.
+     Benedict’s changes encouraged some rich monks to make him leader of a monastery.
+   evidence: (official item)
+   explanation shown to the child: Monasteries supplied missionaries and offered help to the poor and needy. (p. 30)
+[mc-schools] What were children in these schools training to become?
+     Kings and queens
+   * Monks and nuns
+     Soldiers and generals
+     Merchants and sailors
+   evidence: Monks and nuns ran hospitals for the poor and schools for children to train to become monks and nuns.
+   explanation shown to the child: The schools trained children to become monks and nuns. (p. 30)
+[mc-hand-copying] How were books copied in the early Middle Ages?
+     By printing presses
+     By machines
+   * By hand
+     By taking photographs
+   evidence: Every book that had been written was copied by hand!
+   explanation shown to the child: Every book was copied by hand. (p. 31)
+[mc-latin] In what language were nearly all early medieval manuscripts written?
+     English
+     German
+     Irish
+   * Latin
+   evidence: Nearly all the manuscripts from the early Middle Ages were written in Latin.
+   explanation shown to the child: Nearly all these manuscripts were written in Latin. (p. 32)
+[mc-rare-books] What does the Reader say about books in the early Middle Ages?
+   * They were rare and expensive.
+     Every home had a library.
+     They were cheap and easy to buy.
+     They were all short.
+   evidence: In the early Middle Ages, books were rare and expensive.
+   explanation shown to the child: Books were rare and expensive; some people never saw a book. (p. 31)
+[mc-learning] How did most people learn?
+     By reading silently
+   * By watching and doing
+     By buying libraries
+     By writing laws
+   evidence: Most people learned by watching and doing.
+   explanation shown to the child: Children watched their parents, and young men learned crafts alongside master artisans. (p. 32)
+[mc-read-aloud] How was reading usually done in monasteries and convents?
+     Everyone read a separate book in silence.
+     Only children read.
+   * One person read aloud to a group.
+     Readers used a printing press.
+   evidence: Most of the time one person would read aloud to a group.
+   explanation shown to the child: One person usually read aloud while others listened. (p. 32)
+
+== FACT OR FIB ==
+[tf-cave] Bennet first spent three years living alone in a cave.  -> True   evidence: He spent three years living in a cave by himself.
+[tf-useful-work] Benedict asked monks to find God in ordinary, simple, and useful work.  -> True   evidence: Instead, Benedict asked monks to find God in ordinary, simple, and useful work.
+[tf-food] Benedictine monks bought all their vegetables from merchants.  -> False   evidence: They had gardens in which they raised their own vegetables.
+[tf-care] Monks were required to treat gardening tools with great care.  -> True   evidence: They had to treat all the monastery’s possessions—whether gardening tools or precious altar pieces—with great care.
+[tf-abbot] The leader of a monastery was called the missionary.  -> False   evidence: The abbot made the rules in the monastery, and all monks had to obey him.
+[tf-nuns] Benedict’s ideas influenced convents and nuns too.  -> True   evidence: This influence extended to convents and therefore to nuns, too.
+[tf-patrick] Saint Patrick brought the Christian religion to Germany.  -> False   evidence: Perhaps one of the most famous missionaries was Saint Patrick, who brought the Christian religion to Ireland.
+[tf-schools] These religious schools trained children to become monks and nuns.  -> True   evidence: Monks and nuns ran hospitals for the poor and schools for children to train to become monks and nuns.
+[tf-latin] Nearly all manuscripts from the early Middle Ages were written in English.  -> False   evidence: Nearly all the manuscripts from the early Middle Ages were written in Latin.
+[tf-reading] Most people in monasteries and convents read silently to themselves.  -> False   evidence: Reading was an important activity in many monasteries and convents, but few people sat and read silently to themselves. Most of the time one person would read aloud to a group.
+
+== CAUSE -> EFFECT ==
+  The lying, cheating, and dishonesty in Rome upset Bennet.  =>  He left Rome and decided to live as a monk.
+     evidence: Bennet’s parents sent him to Rome to study, but the lying, cheating, and dishonesty he saw in the city upset him. He left Rome and decided to live as a monk, devoting himself to a religious life.
+  The bell rang for prayer.  =>  Everyone stopped work and went to the church.
+     evidence: When the bell rang for prayer, everyone in the monastery stopped whatever he was doing and went to the church.
+  The only schools were religious schools.  =>  For the most part, priests, monks, and nuns were the people who could read and write.
+     evidence: For the most part, the only people who knew how to read and write during this time were priests, monks, and nuns. This was largely because the only schools that existed were religious schools.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['Latin', 'Monte Cassino', 'Rome', 'abbot', 'cave', 'goats', 'rules', 'schedule', 'vegetables', 'watching']
+[fill-rome] (book, p. 26) Bennet’s parents sent him to ____ to study, but the lying, cheating, and dishonesty he saw in the city upset him.
+   -> ['Rome']
+[fill-cave] (book, p. 26) He spent three years living in a ____ by himself.
+   -> ['cave']
+[fill-monte-cassino] (book, p. 27) He moved to the town of ____ and wrote a book that is known today as the Rule of Saint Benedict.
+   -> ['Monte Cassino']
+[fill-rules] (book, p. 27) This book contains a list of ____ to be followed in the monastery.
+   -> ['rules']
+[fill-goats] (book, p. 28) They kept chickens and ____ to provide eggs and milk.
+   -> ['goats']
+[fill-vegetables] (book, p. 28) They had gardens in which they raised their own ____.
+   -> ['vegetables']
+[fill-schedule] (book, p. 29) Benedict also asked monks to follow a shared ____.
+   -> ['schedule']
+[fill-abbot] (book, p. 29) The ____ made the rules in the monastery, and all monks had to obey him.
+   -> ['abbot']
+[fill-latin] (book, p. 32) Nearly all the manuscripts from the early Middle Ages were written in ____.
+   -> ['Latin']
+[fill-watching] (book, p. 32) Most people learned by ____ and doing.
+   -> ['watching']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-bennet] CORE (sample) Why did Bennet decide to devote himself to religion?
+   model: Bennet’s parents sent him to Rome to study. The lying, cheating, and dishonesty he saw upset him. He left Rome and decided to become a monk, devoting himself to a religious life.
+   mention: Explain what upset Bennet in Rome. (p. 26)
+   mention: Describe the life he decided to live instead. (p. 26)
+[qa-rule] CORE (tg) What ideas did Benedict present in his book, the Rule of Saint Benedict?
+   model: The Rule of Saint Benedict suggested that monks serve their religion through everyday work and life, balanced with prayer, reading, sleeping, and eating. The book also emphasized creating a community, where everybody got along and worked together.
+   mention: Useful work was balanced with other parts of life. (p. 27)
+   mention: People should work together and get along. (p. 27)
+[qa-self-sufficient] CORE (sample) What did it mean for monasteries to be self-sufficient?
+   model: The monks tried to be self-sufficient: they grew and made almost everything they needed. They grew vegetables, kept chickens and goats, made cheese and bread, and sewed their clothing.
+   mention: Keep the Reader’s word almost. (p. 28)
+   mention: Give examples of food or clothing the monks produced. (p. 28)
+[qa-help] CORE (sample) How did Benedictine monks help society?
+   model: Monasteries supplied missionaries to spread Christianity. Monks and nuns ran hospitals for poor people and schools to train children for religious life. They also set up libraries and copied books by hand, keeping knowledge alive.
+   mention: Explain help for poor people and training for religious life. (p. 30)
+   mention: Describe how libraries and copying books kept knowledge alive. (p. 31)
+
+== DEEP QUESTIONS ==
+[why] Why did Benedict decide to start his own monastery?
+   premise: Other monks refused to serve God by helping people. (p. 27)
+   premise: Benedict saw that he needed his own monastery to put his ideas into practice. (p. 27)
+   starter: Benedict wanted… But the other monks…
+   checklist: Explain what the other monks refused to do. (p. 27)
+   checklist: Connect the new monastery with Benedict’s ideas. (p. 27)
+   talk: Why might a shared rule help a community work together?
+[compare] How did Benedict’s new ideas differ from his first life in a cave?
+   premise: Bennet spent three years alone in a cave. (p. 26)
+   premise: Benedict later asked monks to do useful work and get along with one another. (p. 27)
+   starter: At first… Later…
+   checklist: Describe the earlier life alone. (p. 26)
+   checklist: Compare it with work, prayer, and cooperation in the monastery. (p. 27)
+   talk: Which parts of the new life would require other people?
+[whatif] Imagine monks ignored the prayer bell. How might that change life in their community?
+   premise: Benedict asked monks to follow a shared schedule. (p. 29)
+   premise: When the bell rang for prayer, everyone stopped work and went to the church. (p. 29)
+   starter: Without following the bell, the monks might…
+   checklist: Maybe some monks would keep working while others prayed. (p. 29)
+   checklist: Their day might be less shared; explain your reasoning. (p. 29)
+   talk: What might be useful about everyone following the same schedule?
+[judge] Which service do you think helped people most: hospitals or libraries? Use facts to support your choice.
+   premise: Monks and nuns ran hospitals for the poor. (p. 30)
+   premise: Monks copied books for monastery libraries and kept knowledge alive. (p. 31)
+   starter: I think… helped most because…
+   checklist: Use a fact about help for poor people. (p. 30)
+   checklist: Use a fact about books and knowledge. Either choice can be supported. (p. 31)
+   talk: Why might someone choose the other service?
+
+== PANELS ==
+--- panel 1 (Reader p. 24)
+  caption: Bennet was born in Nursia, northeast of Rome, around the fall of the Western Roman Empire.
+  alt text: Bennet was born in Nursia, northeast of Rome, around the fall of the Western Roman Empire.
+  Guide: Even as a child, Bennet thought about right and wrong.
+--- panel 2 (Reader p. 26)
+  caption: Bennet went to Rome to study. Upset by lying and cheating, he left to become a monk.
+  alt text: Bennet went to Rome to study. Upset by lying and cheating, he left to become a monk.
+  Guide: Bennet chose a religious life.
+--- panel 3 (Reader p. 26)
+  caption: Like some other European monks, Bennet lived alone in a cave. He stayed for three years.
+  alt text: Like some other European monks, Bennet lived alone in a cave. He stayed for three years.
+  Guide: At first, his religious life was a solitary one.
+--- panel 4 (Reader p. 26)
+  caption: Now called Benedict, he came to believe that monks should serve God and people.
+  alt text: Now called Benedict, he came to believe that monks should serve God and people.
+  Guide: Benedict wanted a life of prayer and service.
+--- panel 5 (Reader p. 26-27)
+  caption: Monks invited Benedict to lead them, but refused his call to help others. Some even tried to poison him.
+  alt text: Monks invited Benedict to lead them, but refused his call to help others. Some even tried to poison him.
+  Guide: The other monks refused to follow his idea.
+--- panel 6 (Reader p. 27)
+  caption: Benedict started his own monastery at Monte Cassino and wrote the Rule of Saint Benedict.
+  alt text: Benedict started his own monastery at Monte Cassino and wrote the Rule of Saint Benedict.
+  Guide: His new community needed rules for living together.
+--- panel 7 (Reader p. 27)
+  caption: Benedict taught that ordinary, useful work belonged alongside prayer, reading, sleeping, and eating.
+  alt text: Benedict taught that ordinary, useful work belonged alongside prayer, reading, sleeping, and eating.
+  Guide: Useful work was part of Benedict’s religious life.
+--- panel 8 (Reader p. 27)
+  caption: Getting along and working together mattered in Benedict’s monastery.
+  alt text: Getting along and working together mattered in Benedict’s monastery.
+  Guide: A community depends on people working together.
+--- panel 9 (Reader p. 27)
+  caption: Monks and nuns spent much time praying. They also composed music and hymns.
+  alt text: Monks and nuns spent much time praying. They also composed music and hymns.
+  Guide: Prayer could be heard in music and hymns.
+--- panel 10 (Reader p. 28)
+  caption: Other communities followed the successful monastery at Monte Cassino. They were called Benedictine monasteries.
+  alt text: Other communities followed the successful monastery at Monte Cassino. They were called Benedictine monasteries.
+  Guide: Benedict’s rules spread to other communities.
+--- panel 11 (Reader p. 28)
+  caption: Benedictine monks tried to be self-sufficient: they grew and made almost everything they needed.
+  alt text: Benedictine monks tried to be self-sufficient: they grew and made almost everything they needed.
+  Guide: Notice the word “almost.”
+--- panel 12 (Reader p. 28)
+  caption: Chickens supplied eggs, goats supplied milk, and the monks made cheese.
+  alt text: Chickens supplied eggs, goats supplied milk, and the monks made cheese.
+  Guide: Animals helped supply food for the community.
+--- panel 13 (Reader p. 28)
+  caption: Monks baked bread, sewed their clothing, brewed beer, and made wine.
+  alt text: Monks baked bread, sewed their clothing, brewed beer, and made wine.
+  Guide: They made many everyday things for themselves.
+--- panel 14 (Reader p. 28)
+  caption: In the Middle Ages, almost everyone drank small amounts of beer daily. People then considered it healthy because of its grains.
+  alt text: In the Middle Ages, almost everyone drank small amounts of beer daily. People then considered it healthy because of its grains.
+  Guide: This describes a belief and custom from the Middle Ages.
+--- panel 15 (Reader p. 28-29)
+  caption: Monks usually had one meal and an evening snack. At meals, they listened to a monk reading religious books.
+  alt text: Monks usually had one meal and an evening snack. At meals, they listened to a monk reading religious books.
+  Guide: The diners listened instead of chatting.
+--- panel 16 (Reader p. 29)
+  caption: The bell called everyone to prayer. Monks stopped their work and went to the church.
+  alt text: The bell called everyone to prayer. Monks stopped their work and went to the church.
+  Guide: The shared schedule guided everyone’s day.
+--- panel 17 (Reader p. 29)
+  caption: Monks spent about six hours praying, six doing manual work, and four studying and writing. They slept seven to eight hours.
+  alt text: Monks spent about six hours praying, six doing manual work, and four studying and writing. They slept seven to eight hours.
+  Guide: Prayer, work, study, and sleep all had a place.
+--- panel 18 (Reader p. 29)
+  caption: The abbot led the monastery and made its rules. All monks had to obey him.
+  alt text: The abbot led the monastery and made its rules. All monks had to obey him.
+  Guide: The leader of a monastery was its abbot.
+--- panel 19 (Reader p. 29)
+  caption: Monks had to welcome all guests, including people who had not been invited.
+  alt text: Monks had to welcome all guests, including people who had not been invited.
+  Guide: Hospitality meant welcoming guests.
+--- panel 20 (Reader p. 29)
+  caption: A gardening tool deserved great care, just as a precious altar piece did.
+  alt text: A gardening tool deserved great care, just as a precious altar piece did.
+  Guide: Ordinary tools mattered, too.
+--- panel 21 (Reader p. 29)
+  caption: Benedict’s Rule influenced other monasteries and convents, so its influence reached nuns too.
+  alt text: Benedict’s Rule influenced other monasteries and convents, so its influence reached nuns too.
+  Guide: Women’s religious communities followed these ideas as well.
+--- panel 22 (Reader p. 30)
+  caption: Monasteries supplied missionaries to spread Christianity. Benedict himself was a missionary.
+  alt text: Monasteries supplied missionaries to spread Christianity. Benedict himself was a missionary.
+  Guide: A missionary traveled to spread a religious belief.
+--- panel 23 (Reader p. 30)
+  caption: Saint Patrick brought the Christian religion to Ireland.
+  alt text: Saint Patrick brought the Christian religion to Ireland.
+  Guide: Remember Patrick’s destination: Ireland.
+--- panel 24 (Reader p. 30)
+  caption: Saint Augustine of Canterbury brought Christianity to the Anglo-Saxons of Britain.
+  alt text: Saint Augustine of Canterbury brought Christianity to the Anglo-Saxons of Britain.
+  Guide: Augustine’s listeners were Anglo-Saxons in Britain.
+--- panel 25 (Reader p. 30)
+  caption: Saint Boniface converted many groups in what is now Germany.
+  alt text: Saint Boniface converted many groups in what is now Germany.
+  Guide: The Reader says “what is now Germany.”
+--- panel 26 (Reader p. 30)
+  caption: Governments gave little or no help to poor people. Benedict urged monasteries to help; monks and nuns ran hospitals for the poor.
+  alt text: Governments gave little or no help to poor people. Benedict urged monasteries to help; monks and nuns ran hospitals for the poor.
+  Guide: Caring for poor people was part of their Christian duty.
+--- panel 27 (Reader p. 30)
+  caption: Monks and nuns ran schools where children trained to become monks and nuns.
+  alt text: Monks and nuns ran schools where children trained to become monks and nuns.
+  Guide: These schools trained children for religious life.
+--- panel 28 (Reader p. 31)
+  caption: Books were rare and expensive. In Europe, almost all libraries were in monasteries; important Islamic libraries existed in Asia and Africa.
+  alt text: Books were rare and expensive. In Europe, almost all libraries were in monasteries; important Islamic libraries existed in Asia and Africa.
+  Guide: A library was a precious store of knowledge.
+--- panel 29 (Reader p. 31)
+  caption: Monks worked long hours copying ancient texts by hand, often by candlelight.
+  alt text: Monks worked long hours copying ancient texts by hand, often by candlelight.
+  Guide: Every word had to be copied by hand.
+--- panel 30 (Reader p. 31-32)
+  caption: Monks decorated letters and page borders and made illustrations. Their handwritten books are now valued as works of art.
+  alt text: Monks decorated letters and page borders and made illustrations. Their handwritten books are now valued as works of art.
+  Guide: The work could be beautiful as well as useful.
+--- panel 31 (Reader p. 32)
+  caption: Nearly all early medieval manuscripts were written in Latin, Europe’s official written language.
+  alt text: Nearly all early medieval manuscripts were written in Latin, Europe’s official written language.
+  Guide: Keep the book’s words: “nearly all.”
+--- panel 32 (Reader p. 32)
+  caption: For the most part, the only people who could read and write were priests, monks, and nuns. Most students in religious schools were training for religious careers.
+  alt text: For the most part, the only people who could read and write were priests, monks, and nuns. Most students in religious schools were training for religious careers.
+  Guide: People could learn about the Bible by listening.
+--- panel 33 (Reader p. 32)
+  caption: Most people learned by watching and doing. Children learned from parents; young men learned skilled crafts beside master artisans.
+  alt text: Most people learned by watching and doing. Children learned from parents; young men learned skilled crafts beside master artisans.
+  Guide: Learning could happen through hands and eyes.
+--- panel 34 (Reader p. 32-33)
+  caption: Reading was usually aloud to a group. People considered a spoken oath more important than writing and signing one.
+  alt text: Reading was usually aloud to a group. People considered a spoken oath more important than writing and signing one.
+  Guide: Spoken words carried great importance.
+--- panel 35 (Reader p. 33)
+  caption: Monasteries and convents still exist, and monks and nuns continue their work.
+  alt text: Monasteries and convents still exist, and monks and nuns continue their work.
+  Guide: The work of these communities continues today.
+--- panel 36 (Reader p. 33)
+  caption: For hundreds of years, monks and nuns served Europe as teachers, writers, librarians, book publishers, doctors, and nurses.
+  alt text: For hundreds of years, monks and nuns served Europe as teachers, writers, librarians, book publishers, doctors, and nurses.
+  Guide: Benedict’s ideas linked prayer with useful service.
+--- vocabulary monk: a member of a religious community of men who promise to live very simply
+--- vocabulary monastery: a place where a community of monks live
+--- vocabulary scripture: the sacred writings of a religion
+--- vocabulary abbot: the leader of a monastery
+--- vocabulary convent: a community of nuns, or women who live a simple, religious life
+--- vocabulary missionary: a person on a journey for the purpose of spreading a particular religious belief
+--- vocabulary manuscript: a book or document written by hand
+--- true/false 1: Bennet first spent three years living alone in a cave. True. He spent three years in a cave by himself. (p. 26)
+--- true/false 2: Benedict asked monks to find God in ordinary, simple, and useful work. True. Useful work was part of Benedict’s religious life. (p. 27)
+--- true/false 3: Benedictine monks bought all their vegetables from merchants. Fib. They raised their own vegetables in gardens. (p. 28)
+--- true/false 4: Monks were required to treat gardening tools with great care. True. All the monastery’s possessions needed great care. (p. 29)
+--- true/false 5: The leader of a monastery was called the missionary. Fib. The leader was the abbot. (p. 29)
+--- true/false 6: Benedict’s ideas influenced convents and nuns too. True. The Rule’s influence extended to convents and nuns. (p. 29)
+--- true/false 7: Saint Patrick brought the Christian religion to Germany. Fib. Saint Patrick brought it to Ireland. (p. 30)
+--- true/false 8: These religious schools trained children to become monks and nuns. True. Monks and nuns ran schools for that training. (p. 30)
+--- true/false 9: Nearly all manuscripts from the early Middle Ages were written in English. Fib. Nearly all were written in Latin. (p. 32)
+--- true/false 10: Most people in monasteries and convents read silently to themselves. Fib. Most of the time one person read aloud to a group. (p. 32)
+--- big question: Benedict’s ideas joined prayer with useful work and service. Monks and nuns cared for people and kept knowledge alive.
+--- big question reason: Useful work Benedict asked monks to serve through ordinary, useful work.
+--- big question reason: Shared life Monks worked together, welcomed guests, and cared for their possessions.
+--- big question reason: Help for the poor Monks and nuns ran hospitals for poor people.
+--- big question reason: Training for religious life Schools trained children to become monks and nuns.
+--- big question reason: Keeping knowledge alive Libraries and books copied by hand preserved knowledge.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book therewasnoconversationdu-b5becdf8: Reader pp. 28–29: sentence starts with “There was no” at the bottom of p. 28 and continues at the top of p. 29. Raw extraction inserts the illustration caption and page number. Verified visually against PDF pages 34–35 in source-check/reader-28.png and reader-29.png.
+  book theyalsodecoratedthefirs-d69f97b9: Reader pp. 31–32: the sentence starts beside the illustration on p. 31 and continues at the top of p. 32. Raw extraction inserts the illustration caption and page number. Verified visually against PDF pages 37–38 in source-check/reader-31.png and reader-32.png.
+  book ifpeoplewantedtomakeanoa-407070bc: Reader pp. 32–33: “If people” ends p. 32 and the sentence continues at the top of p. 33. Raw extraction inserts the vocabulary sidebar and page number. Verified visually against PDF pages 38–39 in source-check/reader-32.png and reader-33.png.
+  evidence therewasnoconversationdu-b5becdf8: Same verbatim Reader pp. 28–29 sentence as panel 15, used for mc-meals. The inserted illustration caption and page number interrupt it in the raw extraction; verified visually against PDF pages 34–35.
+  neg mc-meals: The sentence says there was no conversation among the diners, but one monk DID read aloud. The question asks what that monk did; its affirmative answer accurately matches the second clause. Verified against Reader pp. 28–29 and the rendered pages.

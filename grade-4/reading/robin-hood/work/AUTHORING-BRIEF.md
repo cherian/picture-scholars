@@ -1,0 +1,23 @@
+# Authoring brief: Robin Hood Chapters 11–15
+
+Approved plan; no human available. Work only in this lane’s Robin Hood unit. Parent integrates and commits. No replanning or outside edits.
+Model: work/ch10/build_data.py and ch10-beggar/data.js. Follow lesson-comic SKILL.md, runbook.md pipeline v3, gotchas.md, standard-v2.md (read-only tools under ~/.claude/skills/lesson-comic/). Use existing renderer, no new features.
+
+## Sources
+Reader: Core Knowledge Core Classics Robin Hood, retold J. Walker McSpadden, edited/abridged Michael J. Marshall. PDF page = printed +14. read.txt is readable, sr.txt is alignment source. Parent/source auditor verified boundaries; verified Ch11 127–139, Ch12 140–160 (initial handoff ranges cut Ch11 mid-sentence), Ch13 161–176, Ch14 177–191, Ch15 192–200. Do not rerun extract/read/tg yourself.
+TG: Judy Gardner 2003; all study questions preserved word for word, no official study answers. Model answers must say modelSrc sample. tg.txt contains List1, List2+official key, List3+official key from coordinator’s updated extractor. Use only TG vocabulary that actually occurs in your Reader chapter, with proper sense and inflections verified by eye. Do not count curtsied as curt or the noun court as the verb court. Preliminary candidates: Ch11 attire/uncouth/gallant; Ch12 invincible/sinister; Ch13 fray/antagonist/whim; Ch14 impetuous/steadfast/gallant; Ch15 portly. Source auditor will provide precise vocabulary findings. Prefer exact Reader fill-ins as Ch10; do not insert TG exercises about off-chapter events. Any official answer used must be transcribed from the TG official key into keys.json, never inferred.
+
+## Content
+30–45 panels (Ch12 may use up to about60), in Reader order, 4–6 sections (Ch12 up to8 if helpful), 8–16 core Quick-path panels, at least15 Boss questions, at least8 Fact or Fib, at least4 Think deep (why/compare/whatif/judge), vocabulary, at least8 fill-ins, bonus games, ALL chapter TG Q&A word for word (tgq number), 4 core Q&A, qa-evidence.json. Use order/cause/bookQuotes only when grounded. meta.standard2. Write PANEL-PLAN.md with section counts and totals before image generation.
+Exact Reader quotes in book/evidence fields; page-spanning sentences cite both pages. Q&A evidence must START on cited page. Individual vocab|word|reason exceptions for authored definitions, no factual waivers. Avoid unnecessary number distractors/negative traps. Read review.txt and verify marked answers. align.py chapter and qa-check.py unit N must exit0.
+
+## Pictures
+Shared work/characters.json is frozen; parent alone may edit it. Use {KEY} tokens. Individual scenes override clothing when Reader requires, while keeping identity. No global character.txt. MARIAN_PAGE is Marian in disguise, not a separate boy; ROBIN_TOURNEY is Robin in scarlet. For Ch11 before recognition Robin has face stained and sorry cloak; Ch12 all four companions wear Lincoln green with black hats/white feathers (override WILL scarlet and ALLAN usual clothes). Sir Richard wears fine court dress Ch12; bent armor/torn clothes Ch14. BISHOP already identifies Bishop of Hereford. Only book-named people and places may appear.
+Use suffix: ONLY the people this scene names appear: no extra onlookers. No town, castle, houses or bridge anywhere unless this scene names them. Full-bleed painting to every edge: no border, frame line, white margin or text. Faces and action below upper quarter; same scene continues above.
+Only parent generates, via Codex genall.sh --streams3, one chapter at a time. No author image generation, ready.py, manifest edits or commits.
+
+## Sensitive parts
+Keep book events in text, with no gore/wounds/bodies/cruel contact in images. Ch11 Robin lets Marian prick his wrist to end the fight; the TG why question may invite interpretation, distinguish the explicit reason from added inference. Ch14 King Henry and Marian’s father have died; Sir Richard’s son accidentally killed a knight; Marian faces deadly danger from the stag and Prince John’s coercion. Preserve these facts plainly without graphic pictures or invented contact. Ch15 Bishop is robbed/humbled and forced to dance/ride backwards; discuss critically without changing story, no cruelty in images. Ch13 theft/drunkenness remain text facts, do not frame drinking as a child activity.
+
+## Handoff
+Reproducible work/chNN/build_data.py, keys.json, align-exceptions.txt, qa-evidence.json, scenes.tsv, PANEL-PLAN.md, OVERNIGHT.md and chapter data.js. Optional layout-fixes.json loaded only if it exists. Authors run align/qa-check and stop for parent content review; REVIEW OK precedes any image. Parent log: work/OVERNIGHT-rh2.md. Every finding L1–5/I1–5; defer only L≤2 and I≤3.

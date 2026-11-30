@@ -1,0 +1,388 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-service] Whom did knights serve?
+   * A particular lord, as well as the king
+     Only traveling minstrels
+     Only the enemy’s archers
+     No one but themselves
+   evidence: Knights were highly trained soldiers who served a particular noble, or lord, as well as the king.
+   explanation shown to the child: Knights were highly trained soldiers who served a lord and the king. (p. 64)
+[mc-defense] What did knights defend?
+     Only songs and stories
+   * Land, castles, and people
+     Only tournament prizes
+     Only their own meals
+   evidence: They defended land, castles, and people.
+   explanation shown to the child: Their job included defending land, castles, and people. (p. 64)
+[mc-leadership] What position did knights usually hold on the battlefield?
+     Singers for the guests
+     Servants waiting on tables
+   * Positions of leadership
+     Farmers harvesting crops
+   evidence: Knights rode on horses and were usually in positions of leadership on the battlefield.
+   explanation shown to the child: Knights were usually leaders on the battlefield. (p. 64)
+[mc-page-manners] What did a pageboy have to learn while waiting on tables?
+     How to build a bridge
+     How to compose long songs
+     How to collect a prize
+   * The proper manners of a nobleman
+   evidence: A pageboy had to wait on tables and learn the proper manners of a nobleman.
+   explanation shown to the child: Serving at tables helped a page learn noble manners. (p. 66)
+[mc-fake-swords] What did pages use when they first learned to fight?
+   * Fake swords
+     Steel plates
+     Musical instruments
+     Colorful scarves
+   evidence: At first they learned to fight with fake swords.
+   explanation shown to the child: Pages began with fake swords. (p. 66)
+[mc-squire] What was a squire?
+     A traveling singer
+   * A personal servant to a particular knight
+     The ruler of a kingdom
+     A guest at a tournament
+   evidence: A squire was a personal servant to a particular knight.
+   explanation shown to the child: A squire served a particular knight. (p. 66)
+[mc-knighting-age] What could affect the age when a squire was knighted?
+     His favorite song
+     The color of his scarf
+   * His rank
+     The weather that morning
+   evidence: Depending on his rank, the squire might be knighted anytime between the ages of sixteen and twenty.
+   explanation shown to the child: His rank could affect when he was knighted. (p. 67)
+[mc-ceremony] What was a young man presented with at his knighting?
+     A crown, a throne, and a castle
+     A song, a robe, and a prize
+     A table, a cup, and a banner
+   * Spurs, a sword, a shield, and a helmet
+   evidence: Then he would be presented with spurs, a sword, a shield, and a helmet.
+   explanation shown to the child: These were the objects presented at the ceremony. (p. 67)
+[mc-commoner] What could occasionally earn a soldier knighthood?
+   * Showing bravery in battle
+     Winning a singing contest
+     Wearing the finest robes
+     Owning a colorful scarf
+   evidence: Since nobles were usually desperate for brave fighting men, a soldier who showed bravery in battle would occasionally be knighted as a reward.
+   explanation shown to the child: Bravery in battle could occasionally be rewarded with knighthood. (p. 67)
+[mc-mail] What was chain mail made from?
+     Wooden boards
+   * Metal rings
+     Woven grass
+     Pieces of cloth
+   evidence: In the early Middle Ages, armor was made of sheets of chain mail—metal rings— reinforced with plates of steel in key areas.
+   explanation shown to the child: Chain mail was made of metal rings, with steel reinforcing key areas. (p. 68)
+[mc-leather] What did a knight wear under his chain mail?
+     A colorful banner
+     A wooden shield
+   * A shell of thick, hard leather
+     A lady’s scarf
+   evidence: Under the mail, the knight wore a shell of thick, hard leather.
+   explanation shown to the child: The thick leather went under the chain mail. (p. 68)
+[mc-plates] By 1400, what had replaced chain mail?
+     Wooden armor
+     Only thin cloth
+     Painted banners
+   * Hinged and fitted steel plates
+   evidence: By 1400, chain mail was replaced by hinged and fitted steel plates that covered a knight from head to foot.
+   explanation shown to the child: Steel plates covered a knight from head to foot. (p. 68)
+[mc-peacetime] When did knights hold tournaments?
+   * During peacetime
+     Only during a siege
+     Only during a prayer vigil
+     While serving a meal
+   evidence: During peacetime, knights held tournaments.
+   explanation shown to the child: Tournaments were held during peacetime. (p. 68)
+[mc-designs] Why did knights paint designs on shields and banners?
+     To make the armor heavier
+   * To identify themselves and their families
+     To teach pages table manners
+     To replace their weapons
+   evidence: Knights painted colorful designs on shields and banners to identify themselves and their families.
+   explanation shown to the child: The designs identified knights and their families. (p. 68)
+[mc-jousting] What was the goal of jousting?
+     To sing the longest song
+     To prepare the finest meal
+   * To use a lance to knock the opposing knight off his horse
+     To paint a banner fastest
+   evidence: The goal of the competition was to use a lance to knock the opposing knight off his horse.
+   explanation shown to the child: The goal was to knock the opposing knight off his horse using a lance. (p. 70)
+[mc-code] What was the Code of Chivalry?
+     the rules that allowed knights to cheat during tournaments
+     the rules that forced nobles to respect knights
+   * the rules of behavior that knights had to live by
+     the rules that kept serfs working in the fields and producing
+   evidence: To control the knights and their potentially dangerous behavior, lords created a set of rules that knights should follow. These rules were called the Code of Chivalry.
+   explanation shown to the child: The Code of Chivalry was a set of rules of behavior for knights. (p. 70)
+[mc-troubadours] What did troubadours, or minstrels, write?
+   * Long songs about knights and ladies
+     Instructions for building castles
+     Lists of rules for farmers
+     Plans for making steel armor
+   evidence: Troubadours, or minstrels, wrote long songs about knights and ladies.
+   explanation shown to the child: Their long songs told stories about knights and ladies. (p. 71)
+[mc-mounted] Why were mounted soldiers essential on the battlefield?
+     They always became nobles.
+   * They had horse-riding skills and could use a range of weapons.
+     They wrote every song about knights.
+     They served meals during battles.
+   evidence: Their horse-riding skills and ability to use a range of weapons meant that they were essential on the battlefield.
+   explanation shown to the child: Their riding and weapon skills remained important. (p. 71)
+
+== FACT OR FIB ==
+[tf-noble-sons] Most knights were the sons of noblemen.  -> True   evidence: Most knights were the sons of noblemen.
+[tf-page-songs] A pageboy’s main table duty was writing songs.  -> False   evidence: A pageboy had to wait on tables and learn the proper manners of a nobleman.
+[tf-squire-horse] Squires cared for their knights’ horses.  -> True   evidence: He cleaned the knight’s armor and weapons, and cared for his horse.
+[tf-vigil] Before knighting, a young man normally stayed up all night singing at a feast.  -> False   evidence: He stayed up all night, praying that he would be a worthy knight.
+[tf-mail-weight] A shirt of chain mail weighed about twenty-five pounds.  -> True   evidence: A shirt of chain mail weighed about twenty-five pounds.
+[tf-under-mail] A knight wore thin paper underneath his chain mail.  -> False   evidence: Under the mail, the knight wore a shell of thick, hard leather.
+[tf-tournaments] Knights held tournaments during peacetime.  -> True   evidence: During peacetime, knights held tournaments.
+[tf-code-serfs] The Code of Chivalry was a set of rules for troubadours.  -> False   evidence: To control the knights and their potentially dangerous behavior, lords created a set of rules that knights should follow. These rules were called the Code of Chivalry.
+[tf-scarf] A knight sometimes tied his lady’s scarf to his helmet.  -> True   evidence: Sometimes a knight who fought in a tournament would tie his lady’s scarf to his helmet to show that he was fighting on her behalf.
+[tf-minstrels] Minstrels stayed in one place instead of traveling from place to place to perform.  -> False   evidence: Minstrels traveled about, singing and performing these songs for those who would pay to listen.
+
+== CAUSE -> EFFECT ==
+  Moving in heavy metal suits was difficult.  =>  Knights needed squires to help prepare them for battle.
+     evidence: It was not easy to move around in these metal suits. That’s why knights needed squires to help prepare them for battle.
+  Knights wanted to identify themselves and their families.  =>  Knights painted colorful designs on shields and banners.
+     evidence: Knights painted colorful designs on shields and banners to identify themselves and their families.
+  Mounted soldiers had horse-riding skills and could use a range of weapons.  =>  They were essential on the battlefield.
+     evidence: Their horse-riding skills and ability to use a range of weapons meant that they were essential on the battlefield.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['fairly', 'fake', 'leather', 'pageboy', 'peacetime', 'praying', 'songs', 'spurs', 'squire', 'steel plates']
+[fill-pageboy] (book, p. 66) In the first stage of training, the young boy served as a ____.
+   -> ['pageboy']
+[fill-fake] (book, p. 66) At first they learned to fight with ____ swords.
+   -> ['fake']
+[fill-squire] (book, p. 66) When a page was about twelve, he would become a ____.
+   -> ['squire']
+[fill-spurs] (book, p. 67) Then he would be presented with ____, a sword, a shield, and a helmet.
+   -> ['spurs']
+[fill-praying] (book, p. 67) He stayed up all night, ____ that he would be a worthy knight.
+   -> ['praying']
+[fill-leather] (book, p. 68) Under the mail, the knight wore a shell of thick, hard ____.
+   -> ['leather']
+[fill-plates] (book, p. 68) By 1400, chain mail was replaced by hinged and fitted ____ that covered a knight from head to foot.
+   -> ['steel plates']
+[fill-peacetime] (book, p. 68) During ____, knights held tournaments.
+   -> ['peacetime']
+[fill-fairly] (book, p. 70) He had to fight ____.
+   -> ['fairly']
+[fill-songs] (book, p. 71) Troubadours, or minstrels, wrote long ____ about knights and ladies.
+   -> ['songs']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-role] CORE (sample) What role did knights play in the Middle Ages?
+   model: Knights were highly trained soldiers who served a lord and the king. They defended land, castles, and people. They rode horses and usually held leadership positions on the battlefield. Stories about good and bad knights became the subject of songs.
+   mention: Explain whom knights served and defended. (p. 64)
+   mention: Describe their role on horseback and in songs. (p. 64)
+[qa-squire] CORE (tg) What did a squire do?
+   model: A squire was a personal servant to a knight. He accompanied the knight, cleaned his armor and weapons, helped the knight get into his armor, and looked after the knight’s horse.
+   mention: A squire accompanied a particular knight. (p. 66)
+   mention: Describe care for armor, weapons, and the horse. (p. 66-67)
+[qa-armor] CORE (tg) What did knights wear in battle?
+   model: Early knights wore chain-mail (metal rings) armor with steel plates. Underneath, the knight would wear a thick leather undergarment. Later, chain mail was replaced entirely by steel plates covering a knight from head to toe.
+   mention: Describe early mail and the leather beneath it. (p. 68)
+   mention: Explain the later change to fitted steel plates. (p. 68)
+[qa-code] CORE (sample) What was the Code of Chivalry, and what were its benefits for people in the Middle Ages?
+   model: The Code of Chivalry was a set of rules for knights. Lords created it to control knights’ potentially dangerous behavior. Knights were supposed to be generous, courteous, loyal, and honorable. The code required fair fighting and told knights to be kind and thoughtful to women. These rules were meant to control violence and guide knights’ behavior.
+   mention: Explain why lords wanted rules for knights. (p. 70)
+   mention: Give examples of how knights were supposed to behave. (p. 70)
+
+== DEEP QUESTIONS ==
+[why] Why did lords create the Code of Chivalry?
+   premise: Lords sometimes felt threatened by their own knights. (p. 70)
+   premise: Lords created rules to control knights’ potentially dangerous behavior. (p. 70)
+   starter: The lords wanted… because…
+   checklist: Explain why armed knights could be dangerous. (p. 70)
+   checklist: Connect that danger with the purpose of the code. (p. 70)
+   talk: Why might rules for fighting matter even to trained soldiers?
+[compare] How were a page’s training and a squire’s work alike and different?
+   premise: Pages learned noble manners, riding, and sword skills. (p. 66)
+   premise: Squires served knights and cared for their equipment and horses. (p. 66-67)
+   starter: Both were learning… A page… A squire…
+   checklist: Describe something a page practiced. (p. 66)
+   checklist: Compare it with a squire’s service to a knight. (p. 66-67)
+   talk: How could serving a knight help someone learn to become one?
+[whatif] Imagine a knight had no squire to help him prepare for battle. What might be harder?
+   premise: Squires cleaned armor and weapons and cared for horses. (p. 66-67)
+   premise: Knights needed squires to help prepare them for battle in heavy metal suits. (p. 68)
+   starter: Without a squire, the knight might…
+   checklist: Maybe care for the armor or horse would take more of the knight’s time. (p. 66-67)
+   checklist: Getting ready in heavy armor might be harder; explain why. (p. 68)
+   talk: Which of the squire’s jobs might the knight find hardest to do alone?
+[judge] Which mattered more for a good knight: fighting skill or honorable behavior? Support your opinion.
+   premise: Knights defended land, castles, and people. (p. 64)
+   premise: The Code of Chivalry said knights should be generous, courteous, loyal, and honorable. (p. 70)
+   starter: I think… mattered more because…
+   checklist: Use a fact about a knight’s job in battle. (p. 64)
+   checklist: Use a fact about the code. Either opinion can be supported. (p. 70)
+   talk: Why might someone choose the other answer?
+
+== PANELS ==
+--- panel 1 (Reader p. 64)
+  caption: Imagine knights riding out of a castle. Their armor shines in the sun.
+  alt text: Imagine knights riding out of a castle. Their armor shines in the sun.
+  Guide: These riders are trained soldiers.
+--- panel 2 (Reader p. 64)
+  caption: Knights were highly trained soldiers. They served a particular lord as well as the king.
+  alt text: Knights were highly trained soldiers. They served a particular lord as well as the king.
+  Guide: A knight served a lord and the king.
+--- panel 3 (Reader p. 64)
+  caption: Knights defended land, castles, and people.
+  alt text: Knights defended land, castles, and people.
+  Guide: Defending people was part of the job.
+--- panel 4 (Reader p. 64)
+  caption: Knights usually led on the battlefield. Many brave, successful knights gained land and power.
+  alt text: Knights usually led on the battlefield. Many brave, successful knights gained land and power.
+  Guide: A group of knights could change a battle’s outcome.
+--- panel 5 (Reader p. 66)
+  caption: Most knights were noblemen’s sons. At seven or eight, a lord’s son left home to begin his training.
+  alt text: Most knights were noblemen’s sons. At seven or eight, a lord’s son left home to begin his training.
+  Guide: Training began away from home and lasted many years.
+--- panel 6 (Reader p. 66)
+  caption: A pageboy waited on tables and learned the manners expected of a nobleman.
+  alt text: A pageboy waited on tables and learned the manners expected of a nobleman.
+  Guide: Good manners were part of the training.
+--- panel 7 (Reader p. 66)
+  caption: Pages practiced riding often. Horse-riding skills were very important.
+  alt text: Pages practiced riding often. Horse-riding skills were very important.
+  Guide: A future knight needed riding skills.
+--- panel 8 (Reader p. 66)
+  caption: Pages learned to use swords and other weapons. At first, their swords were fake.
+  alt text: Pages learned to use swords and other weapons. At first, their swords were fake.
+  Guide: At first, the swords were fake.
+--- panel 9 (Reader p. 66)
+  caption: At about twelve, a page became a squire: a personal servant who went everywhere with a knight.
+  alt text: At about twelve, a page became a squire: a personal servant who went everywhere with a knight.
+  Guide: A squire learned while serving a knight.
+--- panel 10 (Reader p. 66-67)
+  caption: A squire cleaned the knight’s armor and weapons and cared for his horse.
+  alt text: A squire cleaned the knight’s armor and weapons and cared for his horse.
+  Guide: Armor, weapons, and a horse all needed care.
+--- panel 11 (Reader p. 67)
+  caption: Helping the knight get into heavy armor was one of a squire’s most important jobs.
+  alt text: Helping the knight get into heavy armor was one of a squire’s most important jobs.
+  Guide: The knight depended on his squire’s help.
+--- panel 12 (Reader p. 67)
+  caption: Depending on his rank, a squire might be knighted between sixteen and twenty. Some high nobles were knighted earlier.
+  alt text: Depending on his rank, a squire might be knighted between sixteen and twenty. Some high nobles were knighted earlier.
+  Guide: The age could vary with a young man’s rank.
+--- panel 13 (Reader p. 67)
+  caption: Before the usual knighting ceremony, the young man stayed up all night praying to be a worthy knight.
+  alt text: Before the usual knighting ceremony, the young man stayed up all night praying to be a worthy knight.
+  Guide: This was a solemn religious preparation.
+--- panel 14 (Reader p. 67)
+  caption: The young man was presented with spurs, a sword, a shield, and a helmet.
+  alt text: The young man was presented with spurs, a sword, a shield, and a helmet.
+  Guide: These objects marked his new role.
+--- panel 15 (Reader p. 67)
+  caption: The sponsor lightly tapped the young man’s shoulder with a sword and dubbed him a knight.
+  alt text: The sponsor lightly tapped the young man’s shoulder with a sword and dubbed him a knight.
+  Guide: The sponsor gave him the title “Sir.”
+--- panel 16 (Reader p. 67)
+  caption: Not every knight came from nobility. A soldier who showed bravery could occasionally be knighted as a reward.
+  alt text: Not every knight came from nobility. A soldier who showed bravery could occasionally be knighted as a reward.
+  Guide: Occasionally, bravery opened another path.
+--- panel 17 (Reader p. 67-68)
+  caption: A knight’s armor protected him from swords and lances. Arrows could bounce off steel plates.
+  alt text: A knight’s armor protected him from swords and lances. Arrows could bounce off steel plates.
+  Guide: This steel-armored knight belongs around 1400.
+--- panel 18 (Reader p. 68)
+  caption: Early armor used chain mail: linked metal rings, with steel reinforcing key areas. A mail shirt weighed about twenty-five pounds.
+  alt text: Early armor used chain mail: linked metal rings, with steel reinforcing key areas. A mail shirt weighed about twenty-five pounds.
+  Guide: Look closely at the linked metal rings.
+--- panel 19 (Reader p. 68)
+  caption: Under the chain mail, the knight wore thick, hard leather.
+  alt text: Under the chain mail, the knight wore thick, hard leather.
+  Guide: The leather layer went underneath.
+--- panel 20 (Reader p. 68)
+  caption: By 1400, fitted steel plates had replaced chain mail, covering a knight from head to foot.
+  alt text: By 1400, fitted steel plates had replaced chain mail, covering a knight from head to foot.
+  Guide: Armor changed during the Middle Ages.
+--- panel 21 (Reader p. 68)
+  caption: A suit could weigh as much as sixty-five pounds. Moving was difficult, so squires helped knights prepare for battle.
+  alt text: A suit could weigh as much as sixty-five pounds. Moving was difficult, so squires helped knights prepare for battle.
+  Guide: A squire helped the knight get ready.
+--- panel 22 (Reader p. 68)
+  caption: Knights needed to stay in shape for battle. During peacetime, they held tournaments.
+  alt text: Knights needed to stay in shape for battle. During peacetime, they held tournaments.
+  Guide: Peacetime contests kept battle skills in use.
+--- panel 23 (Reader p. 68)
+  caption: Colorful shield and banner designs identified knights and their families.
+  alt text: Colorful shield and banner designs identified knights and their families.
+  Guide: A design helped people recognize a knight.
+--- panel 24 (Reader p. 68-70)
+  caption: Guests came from surrounding castles. Lords and ladies wore fine robes as they watched the knights compete.
+  alt text: Guests came from surrounding castles. Lords and ladies wore fine robes as they watched the knights compete.
+  Guide: A tournament was a festive event.
+--- panel 25 (Reader p. 70)
+  caption: In jousting, opponents rode toward each other and tried to knock the other knight off his horse with a lance.
+  alt text: In jousting, opponents rode toward each other and tried to knock the other knight off his horse with a lance.
+  Guide: The contest was called jousting.
+--- panel 26 (Reader p. 70)
+  caption: Both nobles and serfs bet money on the knights they wanted to win.
+  alt text: Both nobles and serfs bet money on the knights they wanted to win.
+  Guide: This describes a custom of the Middle Ages.
+--- panel 27 (Reader p. 70)
+  caption: Knights could threaten the very lords they served. They were armed and trained to settle arguments violently.
+  alt text: Knights could threaten the very lords they served. They were armed and trained to settle arguments violently.
+  Guide: Powerful soldiers could become a problem.
+--- panel 28 (Reader p. 70)
+  caption: Lords created the Code of Chivalry to control knights. Knights were supposed to be generous, courteous, loyal, and honorable.
+  alt text: Lords created the Code of Chivalry to control knights. Knights were supposed to be generous, courteous, loyal, and honorable.
+  Guide: The code said how knights should behave.
+--- panel 29 (Reader p. 70)
+  caption: The code required fair fighting. A knight who surrendered could not try to escape or cheat.
+  alt text: The code required fair fighting. A knight who surrendered could not try to escape or cheat.
+  Guide: Rules applied even after surrender.
+--- panel 30 (Reader p. 70)
+  caption: Knights were to be kind and thoughtful to women. Sometimes a knight wore his lady’s scarf on his helmet.
+  alt text: Knights were to be kind and thoughtful to women. Sometimes a knight wore his lady’s scarf on his helmet.
+  Guide: The scarf showed whom he was fighting for.
+--- panel 31 (Reader p. 71)
+  caption: Troubadours, also called minstrels, wrote long songs about knights and ladies.
+  alt text: Troubadours, also called minstrels, wrote long songs about knights and ladies.
+  Guide: Stories of adventure became songs.
+--- panel 32 (Reader p. 71)
+  caption: Minstrels traveled, singing and performing for people who paid to listen.
+  alt text: Minstrels traveled, singing and performing for people who paid to listen.
+  Guide: Songs traveled with their singers.
+--- panel 33 (Reader p. 71)
+  caption: Medieval knights slowly disappeared, but mounted soldiers were still needed in battle.
+  alt text: Medieval knights slowly disappeared, but mounted soldiers were still needed in battle.
+  Guide: Soldiers on horseback continued to matter.
+--- panel 34 (Reader p. 71)
+  caption: Mounted soldiers could lead a charge or a surprise attack. Their riding and weapon skills mattered for hundreds more years.
+  alt text: Mounted soldiers could lead a charge or a surprise attack. Their riding and weapon skills mattered for hundreds more years.
+  Guide: Riding and weapon skills outlasted medieval knighthood.
+--- vocabulary armor: metal outer covering worn to protect the body in battle
+--- vocabulary lance: a long weapon with a pointed metal tip, used by horsemen when charging an opponent
+--- vocabulary tournament: a series of contests among more than two competitors competing for an overall prize
+--- vocabulary jousting: a tournament in which two opponents on horseback fight with lances
+--- vocabulary chivalry: a set of rules of behavior for knights
+--- vocabulary troubadour: a person who writes and performs poetry set to music
+--- true/false 1: Most knights were the sons of noblemen. True. Most came from noble families. (p. 66)
+--- true/false 2: A pageboy’s main table duty was writing songs. Fib. A pageboy waited on tables and learned noble manners. (p. 66)
+--- true/false 3: Squires cared for their knights’ horses. True. A squire cleaned armor and weapons and cared for the horse. (p. 66-67)
+--- true/false 4: Before knighting, a young man normally stayed up all night singing at a feast. Fib. He stayed up praying that he would be a worthy knight. (p. 67)
+--- true/false 5: A shirt of chain mail weighed about twenty-five pounds. True. That is the weight the Reader gives for a mail shirt. (p. 68)
+--- true/false 6: A knight wore thin paper underneath his chain mail. Fib. He wore thick, hard leather. (p. 68)
+--- true/false 7: Knights held tournaments during peacetime. True. They needed to stay in shape for battle. (p. 68)
+--- true/false 8: The Code of Chivalry was a set of rules for troubadours. Fib. It was a set of rules that knights should follow. (p. 70)
+--- true/false 9: A knight sometimes tied his lady’s scarf to his helmet. True. The scarf showed that he fought on her behalf. (p. 70)
+--- true/false 10: Minstrels stayed in one place instead of traveling from place to place to perform. Fib. They traveled and performed for people who would pay to listen. (p. 71)
+--- big question: Most knights trained as pages and squires. They served and defended, took part in tournaments, and were supposed to follow the Code of Chivalry.
+--- big question reason: Years of training Most began as pages and then served as squires.
+--- big question reason: Becoming a knight A sponsor normally dubbed the young man in a ceremony.
+--- big question reason: Defending others Knights served their lord and king, defending land, castles, and people.
+--- big question reason: Staying in shape In peacetime, knights held tournaments.
+--- big question reason: Rules of behavior Knights were supposed to follow the Code of Chivalry.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book hecleanedtheknightsarmor-9083cb3f: Reader p66 ends with He cleaned the knight’s armor and; p67 begins weapons, and cared for his horse. A printed page numeral interrupts the raw extract. Checked visually at PDF pp72–73.
+  book lordsandladiesworetheirf-a3c70f60: Reader p68 ends with Lords and ladies wore their finest robes; the sentence resumes on p70 after the glossary and full-page illustration on p69. Checked visually at PDF pp74–76.
+  evidence hecleanedtheknightsarmor-9083cb3f: The same complete sentence crosses printed pp66–67 with a page numeral in the raw extract; its exact text and both pages are retained.

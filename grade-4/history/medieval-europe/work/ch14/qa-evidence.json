@@ -1,0 +1,74 @@
+{
+  "qa-england": [
+    [
+      104,
+      "Over time, various nobles, seeing that William’s successors were weak, tried to seize power."
+    ],
+    [
+      104,
+      "This led to constant warfare and a general breakdown of law and order."
+    ],
+    [
+      104,
+      "Armies robbed people and killed anyone who resisted."
+    ],
+    [
+      104,
+      "Lords needed money to fight their wars, so they increased taxes on their estates."
+    ],
+    [
+      104,
+      "Trade could not be conducted safely, so businesses suffered."
+    ]
+  ],
+  "qa-pleasure": [
+    [
+      105,
+      "Henry loved to hunt, and he loved to go hawking."
+    ],
+    [
+      105,
+      "Henry loved to travel around with a favorite bird perched on his leather glove."
+    ],
+    [
+      105,
+      "He and his nobles often brought their trained birds to the banquet hall and fed them treats."
+    ]
+  ],
+  "qa-courts": [
+    [
+      106,
+      "Henry II set up a group of administrators who could run the legal system."
+    ],
+    [
+      106,
+      "He held several conferences with nobles and Church leaders."
+    ],
+    [
+      107,
+      "The job of people on a jury is to first hear evidence and then decide whether they think the accused person is guilty or innocent."
+    ],
+    [
+      107,
+      "The jury system Henry began is still in use today."
+    ],
+    [
+      106,
+      "Royally appointed judges traveled to hear cases."
+    ]
+  ],
+  "qa-shield-tax": [
+    [
+      107,
+      "The shield tax required lords to send money instead of soldiers."
+    ],
+    [
+      107,
+      "Henry could then use the money to hire his own soldiers."
+    ],
+    [
+      107,
+      "His own soldiers would be ready to fight and would be loyal to him."
+    ]
+  ]
+}

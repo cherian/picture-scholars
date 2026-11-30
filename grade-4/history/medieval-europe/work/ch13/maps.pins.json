@@ -1,0 +1,28 @@
+{
+ "channel": {
+  "title": "England and Normandy across the English Channel (Reader pp. 94–95). Shading shows Normandy approximately, following the Reader map, not an exact boundary. Dashed country borders are modern reference lines.",
+  "pins": [
+   [
+    1,
+    91.3,
+    46.3,
+    "Hastings: William and Harold’s armies met nearby in 1066.",
+    true
+   ],
+   [
+    2,
+    86.1,
+    39,
+    "London: William was crowned king here.",
+    false
+   ],
+   [
+    3,
+    84.7,
+    65.5,
+    "Normandy: William’s duchy lay on the European side of the Channel.",
+    false
+   ]
+  ]
+ }
+}

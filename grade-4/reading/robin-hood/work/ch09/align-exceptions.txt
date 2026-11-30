@@ -1,0 +1,15 @@
+# kind|key|reason — verified against Ch9 read.txt and sr.txt, 2026-10-31
+vocab|treacherous|Reader word on printed p. 106; child-level meaning written for this comic because the Reader does not supply a definition. In context: treacherous.
+vocab|bugle|Reader word on printed p. 106; child-level meaning written for this comic because the Reader does not supply a definition. In context: bugle.
+vocab|quarrel|Reader word on printed p. 106; child-level meaning written for this comic because the Reader does not supply a definition. In context: quarrel.
+vocab|disguise|Reader word on printed p. 106; child-level meaning written for this comic because the Reader does not supply a definition. In context: disguise.
+vocab|ranger|Reader word on printed p. 108; child-level meaning written for this comic because the Reader does not supply a definition. In context: Ranger.
+vocab|mastery|Reader word on printed p. 108; child-level meaning written for this comic because the Reader does not supply a definition. In context: mastery.
+vocab|shaft|Reader word on printed p. 109; child-level meaning written for this comic because the Reader does not supply a definition. In context: shaft.
+vocab|wand|Reader word on printed p. 109; child-level meaning written for this comic because the Reader does not supply a definition. In context: wand.
+vocab|garland|Reader word on printed p. 109; child-level meaning written for this comic because the Reader does not supply a definition. In context: garland.
+vocab|evading|Reader word on printed p. 110; child-level meaning written for this comic because the Reader does not supply a definition. In context: evading.
+vocab|summon|Reader word on printed p. 110; child-level meaning written for this comic because the Reader does not supply a definition. In context: summon.
+vocab|reward|Reader word on printed p. 110; child-level meaning written for this comic because the Reader does not supply a definition. In context: reward.
+vocab|boasting|Reader word on printed p. 114; child-level meaning written for this comic because the Reader does not supply a definition. In context: boasting.
+neg|mc-9|The Reader’s rhetorical question says that Robin gives what he takes from the rich to the poor. Its “did not give” is inside that question; the positive answer preserves Robin’s stated defense.

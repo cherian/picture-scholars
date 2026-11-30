@@ -1,0 +1,311 @@
+{
+ "grade": 4,
+ "subject": "reading",
+ "unit": "Robin Hood",
+ "unitNumber": null,
+ "series": "Core Knowledge Core Classics",
+ "publisher": "Core Knowledge Foundation",
+ "author": "retold from the old ballads by J. Walker McSpadden, edited and abridged by Michael J. Marshall",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "noticeHtml": "This work is based on an original work of the Core Knowledge&reg; Foundation (<a href=\"https://www.coreknowledge.org\">www.coreknowledge.org</a>) made available through licensing under a <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. <b>This does not in any way imply that the Core Knowledge Foundation endorses this work.</b>",
+  "extraHtml": "Study questions, and the vocabulary words and exercise sentences marked as from the Teacher&rsquo;s Guide, come from the <i>Teacher&rsquo;s Guide to the Core Classics Edition of Robin Hood</i> by Judy Gardner (copyright 2003 Core Knowledge Foundation), a free resource for teachers and families; that material is not covered by the Creative Commons license above. The guide has no answers to its study questions and its Vocabulary Lists 1 and 2 give no definitions, so the sample answers and definitions were written for this comic; fill-ins marked &ldquo;from the book&rdquo; use the book&rsquo;s own sentences."
+ },
+ "zip": "source/robin-hood.zip",
+ "pdfs": {
+  "reader": "Reader/CC_RobinHood_Reader.pdf",
+  "teacherGuide": "Teacher/RobinHood_TG.pdf"
+ },
+ "sectionWord": "Chapter",
+ "readerName": "book",
+ "readingLevel": "Grade 4. Authoring target for text written for this comic: short sentences (about 20 words or fewer), define every new word, warm teacher voice. Quotations from the book keep its own, longer sentences. The book is an abridged retelling of the old Robin Hood ballads, told in an old-fashioned storyteller's voice.",
+ "style": {
+  "look": "Classic children's adventure-book illustration: confident ink linework with warm watercolor color, dappled greenwood light, detailed and dignified, not cartoonish, painted edge to edge like a full-bleed book plate",
+  "era": "Sherwood Forest and the town of Nottingham in the North Country of England, around 1180, in the days of King Harry the Second, as told in the old Robin Hood ballads",
+  "bans": [
+   "any text, letters, numbers, labels, captions or signs",
+   "modern objects, clothing or buildings; guns; plate armor; Gothic spires",
+   "gore, blood, wounds, bones, skulls or dead bodies on screen",
+   "a frame, border, inset box or blank band around or above the picture (the scene itself fills the whole image edge to edge; only a split scene may have one thin divider)",
+   "people, animals or buildings other than the ones the scene describes",
+   "white margins, paper edges, torn edges or a vignette around the scene"
+  ],
+  "composition": "COMPOSITION: one natural, continuous scene, like a single photograph, painted to every edge of the image. Keep faces and the main action below the upper quarter of the picture; the upper part simply shows more of the same place (sky, tree canopy, timbered ceiling or town wall) flowing into the scene with no line, edge, frame, margin, strip or band separating it. Never draw a border, a second panel or a box inside the picture.",
+  "imageProvider": "codex",
+  "refs": [
+   "ch02-met-little-john/28-clasped-hands.webp",
+   "ch01-became-an-outlaw/27-widow.webp"
+  ]
+ },
+ "trim": false,
+ "pageRangeNote": "trim=false: readerPages are INCLUSIVE PDF page ranges checked against Reader headings and first/last text; PDF page = printed page +14. Ch11 ends printed139, Ch12 starts140 (the initial TOC-based boundary138 was an illustration page). pdfs.teacherGuide is intentionally not pdfs.teacher because extract.py’s CKLA parser does not fit this guide. Run tg-text.py AFTER extract.py; its robinhood profile writes List1 plus List2 and official LIST II key for Chapters8–21 (TG PDF46–49,60), and List3 and official key for Chapters11–21 (TG PDF50–54,61). Ch16–21 inclusive PDF ranges were checked against Reader headings and final text; Ch21 ends PDF283 (printed269), and PDF284 is only a page number.",
+ "speechNote": "The speech and thought bubbles are written for this comic to retell the story; the book's own words are in “What the book says” under each picture",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "How Robin Hood Became an Outlaw",
+   "slug": "ch01-became-an-outlaw",
+   "status": "ready",
+   "readerPages": [
+    15,
+    35
+   ],
+   "cover": "45-rob-in-the-hood.webp"
+  },
+  {
+   "n": 2,
+   "title": "How Robin Hood Met Little John",
+   "slug": "ch02-met-little-john",
+   "status": "ready",
+   "readerPages": [
+    36,
+    44
+   ],
+   "cover": "09-middle-of-log.webp"
+  },
+  {
+   "n": 3,
+   "title": "How Robin Hood Turned Butcher and Entered the Sheriff's Service",
+   "slug": "ch03-turned-butcher",
+   "status": "ready",
+   "readerPages": [
+    45,
+    56
+   ],
+   "cover": "12-change-clothes.webp"
+  },
+  {
+   "n": 4,
+   "title": "How Little John Entered the Sheriff's Service",
+   "slug": "ch04-little-john-sheriffs-service",
+   "status": "ready",
+   "readerPages": [
+    57,
+    69
+   ],
+   "cover": "17-split.webp"
+  },
+  {
+   "n": 5,
+   "title": "How the Sheriff Lost Three Servants and Found Them Again",
+   "slug": "ch05-three-servants",
+   "status": "ready",
+   "readerPages": [
+    70,
+    80
+   ],
+   "cover": "16-my-herd.webp"
+  },
+  {
+   "n": 6,
+   "title": "How Robin Hood Met Will Scarlet",
+   "slug": "ch06-met-will-scarlet",
+   "status": "ready",
+   "readerPages": [
+    81,
+    91
+   ],
+   "cover": "01-to-the-brook.webp"
+  },
+  {
+   "n": 7,
+   "title": "How Robin Hood Met Friar Tuck",
+   "slug": "ch07-met-friar-tuck",
+   "status": "ready",
+   "readerPages": [
+    92,
+    105
+   ],
+   "cover": "01-custom.webp"
+  },
+  {
+   "n": 8,
+   "title": "How Allan-a-Dale’s Courting Was Aided",
+   "slug": "ch08-allan-a-dale",
+   "status": "ready",
+   "readerPages": [
+    106,
+    118
+   ],
+   "cover": "04-scarlet-minstrel.webp"
+  },
+  {
+   "n": 9,
+   "title": "How Robin Hood Fought Guy of Gisborne",
+   "slug": "ch09-guy-of-gisborne",
+   "status": "ready",
+   "readerPages": [
+    119,
+    129
+   ],
+   "cover": "08-horsehide.webp"
+  },
+  {
+   "n": 10,
+   "title": "How a Beggar Filled the Public Eye",
+   "slug": "ch10-beggar",
+   "status": "ready",
+   "readerPages": [
+    130,
+    140
+   ],
+   "cover": "04-three-hats.webp"
+  },
+  {
+   "n": 11,
+   "title": "How Robin Hood Came Before Queen Eleanor",
+   "slug": "ch11-queen-eleanor",
+   "status": "ready",
+   "readerPages": [
+    141,
+    153
+   ],
+   "cover": "36-kneeling-before-queen.webp"
+  },
+  {
+   "n": 12,
+   "title": "How the Outlaws Shot in King Harry’s Tournament",
+   "slug": "ch12-kings-tournament",
+   "status": "ready",
+   "readerPages": [
+    154,
+    174
+   ],
+   "cover": "57-friendly-handshake.webp"
+  },
+  {
+   "n": 13,
+   "title": "How Robin Hood Was Sought by a Tinker",
+   "slug": "ch13-tinker",
+   "status": "ready",
+   "readerPages": [
+    175,
+    190
+   ],
+   "cover": "40-oath-and-welcome.webp"
+  },
+  {
+   "n": 14,
+   "title": "How Robin Hood Met Sir Richard of the Lea",
+   "slug": "ch14-sir-richard",
+   "status": "ready",
+   "readerPages": [
+    191,
+    205
+   ],
+   "style": {
+    "era": "Sherwood Forest and the roads near Nottingham in medieval England, during King Richard’s reign as told in these Robin Hood ballads"
+   },
+   "cover": "38-bag-of-gold.webp"
+  },
+  {
+   "n": 15,
+   "title": "How the Bishop Dined",
+   "slug": "ch15-bishop-dined",
+   "status": "ready",
+   "readerPages": [
+    206,
+    214
+   ],
+   "style": {
+    "era": "Sherwood Forest and the roads near Nottingham in medieval England, during King Richard’s reign as told in these Robin Hood ballads"
+   },
+   "cover": "25-grace-first.webp"
+  },
+  {
+   "n": 16,
+   "title": "How the Sheriff Held Another Shooting Match",
+   "slug": "ch16-another-shooting-match",
+   "status": "ready",
+   "readerPages": [
+    215,
+    224
+   ],
+   "style": {
+    "era": "Sherwood Forest and the roads near Nottingham in medieval England, during King Richard’s reign as told in these Robin Hood ballads"
+   },
+   "cover": "01-sheriff-troubled.webp"
+  },
+  {
+   "n": 17,
+   "title": "How Will Stutely Was Rescued",
+   "slug": "ch17-will-stutely",
+   "status": "ready",
+   "readerPages": [
+    225,
+    239
+   ],
+   "style": {
+    "era": "Sherwood Forest and the roads near Nottingham in medieval England, during King Richard’s reign as told in these Robin Hood ballads"
+   },
+   "cover": "01-fatal-noon.webp"
+  },
+  {
+   "n": 18,
+   "title": "How Sir Richard of the Lea Repaid His Debt",
+   "slug": "ch18-repaid-debt",
+   "status": "ready",
+   "readerPages": [
+    240,
+    247
+   ],
+   "style": {
+    "era": "Sherwood Forest and the roads near Nottingham in medieval England, during King Richard’s reign as told in these Robin Hood ballads"
+   },
+   "cover": "01-open-gates.webp"
+  },
+  {
+   "n": 19,
+   "title": "How King Richard Came to Sherwood Forest",
+   "slug": "ch19-king-richard",
+   "status": "ready",
+   "readerPages": [
+    248,
+    264
+   ],
+   "style": {
+    "era": "Sherwood Forest and the roads near Nottingham in medieval England, during King Richard’s reign as told in these Robin Hood ballads"
+   },
+   "cover": "01-scene.webp"
+  },
+  {
+   "n": 20,
+   "title": "How Robin Hood and Maid Marian Were Wed",
+   "slug": "ch20-maid-marian",
+   "status": "ready",
+   "readerPages": [
+    265,
+    274
+   ],
+   "style": {
+    "era": "Sherwood Forest and the roads near Nottingham in medieval England, during King Richard’s reign as told in these Robin Hood ballads"
+   },
+   "cover": "01-scene.webp"
+  },
+  {
+   "n": 21,
+   "title": "How Robin Hood Met His Death",
+   "slug": "ch21-met-his-death",
+   "status": "ready",
+   "readerPages": [
+    275,
+    283
+   ],
+   "style": {
+    "era": "Sherwood Forest, Nottingham and Kirklees Priory in medieval England, during King Richard’s reign and the years after his death, as told in these Robin Hood ballads"
+   },
+   "cover": "01-royal-archers.webp"
+  }
+ ],
+ "readText": {
+  "mode": "bbox",
+  "offset": 14
+ },
+ "teacherGuide": {
+  "profile": "robinhood",
+  "citation": "Judy Gardner, 2003"
+ },
+ "qaEvidence": "required",
+ "alignCommonWords": true
+}

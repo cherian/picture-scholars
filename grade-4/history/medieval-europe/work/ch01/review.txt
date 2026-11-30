@@ -1,0 +1,390 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-roads] What was at the center of the Roman Empire?
+   * Rome
+     The steppe
+     Northern Germany
+     England
+   evidence: Rome was the center of the empire, and roads from all over Europe led there.
+   explanation shown to the child: Rome was the center of the empire. (p. 2)
+[mc-messengers] Who carried the emperor’s instructions to regional governors?
+     Metal workers
+   * Messengers
+     Herders
+     Visigoths
+   evidence: With the system of roads, the emperor could send messengers to carry instructions to the regional governors.
+   explanation shown to the child: The emperor could send messengers along the roads. (p. 2)
+[mc-goods] What traveled across the empire into Rome?
+     Hun herds
+     Germanic art only
+   * Goods and taxes
+     Grassy plains
+   evidence: Roads also allowed goods and taxes to travel across the empire into Rome.
+   explanation shown to the child: Goods and taxes helped keep the empire running. (p. 2)
+[mc-generals] What did each fighting Roman general want to become?
+     A metal worker
+     A herder
+     A governor’s messenger
+   * Emperor
+   evidence: Each general wanted to gain enough power to become emperor.
+   explanation shown to the child: Each general wanted the power to become emperor. (p. 4)
+[mc-warring] What did the warring interrupt?
+   * Business, trade, and government
+     The seasons on the steppe
+     The growth of grass
+     The making of Greek words
+   evidence: The warring interrupted business, trade, and government.
+   explanation shown to the child: Fights among the generals weakened Roman law and order. (p. 4)
+[mc-label] What did the Greek word behind “barbarian” mean?
+     Soldier
+   * Foreigner
+     Emperor
+     Metal worker
+   evidence: The word barbarian comes from a Greek word meaning foreigner.
+   explanation shown to the child: The word came from a Greek word meaning foreigner. (p. 5)
+[mc-metal] What did skilled metal workers in many of these groups create?
+     Roman roads
+     Grazing land
+   * Beautiful art, jewelry and coins
+     Regional governors
+   evidence: For example, many had skilled metal workers who created beautiful art, jewelry and coins.
+   explanation shown to the child: Their skilled metal workers made beautiful objects. (p. 5)
+[mc-sack] Which groups attacked and sacked Rome?
+     The Angles and Saxons
+     The Romans and governors
+     The Huns and messengers
+   * The Goths and Vandals
+   evidence: The Goths and Vandals attacked and eventually sacked the city of Rome itself.
+   explanation shown to the child: The Goths and Vandals sacked Rome. (p. 5)
+[mc-herds] Which animals did the Huns raise?
+   * Sheep, cattle, and horses
+     Lions, elephants, and camels
+     Dogs, cats, and pigs
+     Chickens, ducks, and geese
+   evidence: The Huns raised sheep, cattle, and horses on the steppe.
+   explanation shown to the child: The Huns raised sheep, cattle, and horses on the steppe. (p. 6)
+[mc-moving] What did the Huns search for as grasses dried up?
+     More Roman taxes
+   * New grazing lands
+     Beautiful jewelry
+     Regional governors
+   evidence: As the seasons changed, and the available grasses dried up, the groups moved in search of new grazing lands for their livestock.
+   explanation shown to the child: They moved in search of new grazing lands for their livestock. (p. 6)
+[mc-skills] What skills does the Reader describe the Huns as having?
+     Building Roman roads
+     Speaking Greek and Latin
+   * Horsemanship and using bows and arrows
+     Making Roman laws
+   evidence: The Huns were skilled horsemen and experts with bows and arrows.
+   explanation shown to the child: The book describes skilled horsemen and experts with bows and arrows. (p. 6)
+[mc-leo] Who rode out to meet Attila in an attempt to save Rome?
+     Odoacer
+     Bleda
+     A regional governor
+   * Pope Leo I
+   evidence: In an attempt to save Rome, Pope Leo I, the bishop of Rome, rode out to meet with the feared Hun general.
+   explanation shown to the child: Pope Leo I, the bishop of Rome, rode out to meet Attila. (p. 7)
+[mc-legend] What does the legend say Attila thought he saw?
+   * A halo above the pope’s head
+     A road through the sea
+     A new throne for Bleda
+     A city on the steppe
+   evidence: But, as the legend goes, in a dramatic face-to-face meeting, Attila thought he saw a halo above the pope’s head.
+   explanation shown to the child: The Reader calls this a legend: Attila thought he saw a halo. (p. 7)
+[mc-weak] What do modern historians note about Attila’s forces?
+     They were building roads
+   * They were very weak
+     They were regional governors
+     They were paying Roman taxes
+   evidence: Modern historians note, however, that Attila’s forces were very weak at this point.
+   explanation shown to the child: Modern historians note that the forces were very weak. (p. 8)
+[mc-west] Which city was the center of the Western Roman Empire?
+     Central Asia
+     Gaul
+   * Rome
+     Denmark
+   evidence: Eventually, the Roman Empire was split into two parts—the Western Roman Empire centered in Rome and the Eastern Roman Empire ruled from Constantinople.
+   explanation shown to the child: The western part was centered in Rome. (p. 9)
+[mc-odoacer] Who attacked Rome in 476?
+     Attila
+     Bleda
+     Pope Leo I
+   * Odoacer
+   evidence: Finally, in 476, a German king named Odoacer (/oe*doh*ae*ser/) attacked Rome and killed the emperor.
+   explanation shown to the child: The Reader names the German king Odoacer. (p. 9)
+[mc-east] Where was the Eastern Roman Empire ruled from?
+   * Constantinople
+     Northern Germany
+     England
+     Gaul
+   evidence: Eventually, the Roman Empire was split into two parts—the Western Roman Empire centered in Rome and the Eastern Roman Empire ruled from Constantinople.
+   explanation shown to the child: Constantinople was the center in the east. (p. 9)
+
+== FACT OR FIB ==
+[tf-roads] Only Roman soldiers could travel on Roman roads.  -> False   evidence: The same roads that carried the Roman army out of Rome made it easy for outside invaders to march into the city.
+[tf-money] The empire could easily pay for everything it needed.  -> False   evidence: Over time, it became impossible to pay for everything.
+[tf-art] Many groups labeled barbarians had skilled metal workers.  -> True   evidence: For example, many had skilled metal workers who created beautiful art, jewelry and coins.
+[tf-huns] The Huns were a nomadic people from central Asia.  -> True   evidence: They were a nomadic people from central Asia called the Huns.
+[tf-children] Hun children waited until adulthood to learn to ride.  -> False   evidence: As young children, they learned to ride horses.
+[tf-bleda] Attila and Bleda shared the throne for about ten years.  -> True   evidence: For about ten years, Attila and his brother Bleda shared the throne as rulers of the Huns.
+[tf-attack] Attila decided to attack Rome after meeting Pope Leo.  -> False   evidence: Regardless of the reasons, Attila decided not to attack Rome.
+[tf-end] The Eastern Roman Empire ended at the same time as the western part.  -> False   evidence: The Eastern Roman Empire, which was not conquered, lasted for almost another thousand years.
+
+== ORDER ==
+  Some non-Roman groups wanted to march into Rome.
+     evidence: Beginning around 200 CE, some non-Roman groups of people wanted to do just that.
+  Attila swept across northern Italy.
+     evidence: In 452, he swept across northern Italy.
+  Odoacer attacked Rome.
+     evidence: Finally, in 476, a German king named Odoacer (/oe*doh*ae*ser/) attacked Rome and killed the emperor.
+
+== CAUSE -> EFFECT ==
+  The roads reached across the empire.  =>  The emperor could send messengers to governors.
+     evidence: With the system of roads, the emperor could send messengers to carry instructions to the regional governors.
+  The generals fought one another.  =>  Business, trade, and government were interrupted.
+     evidence: However, the fights among the generals undermined Roman law and order. The warring interrupted business, trade, and government.
+  Available grasses dried up.  =>  Groups moved to find new grazing lands.
+     evidence: As the seasons changed, and the available grasses dried up, the groups moved in search of new grazing lands for their livestock.
+
+== BOOK QUOTES ("real words") ==
+[quote-horsemen] "They are unable to put their feet on the ground. They live and sleep on their horses." said by A Roman historian (p. 6)
+   attribution sentence: So good was their horsemanship that one Roman historian described the Huns this way: “They are unable to put their feet on the ground. They live and sleep on their horses.”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['Attila', 'Huns', 'emperor', 'empire', 'foreigner', 'generals', 'grazing', 'horses']
+[fill-empire] (book, p. 2) Rome was the center of the ____, and roads from all over Europe led there.
+   -> ['empire']
+[fill-generals] (book, p. 4) Powerful Roman ____ were fighting each other.
+   -> ['generals']
+[fill-emperor] (book, p. 4) Each general wanted to gain enough power to become ____.
+   -> ['emperor']
+[fill-foreigner] (book, p. 5) The word barbarian comes from a Greek word meaning ____.
+   -> ['foreigner']
+[fill-huns] (book, p. 5) They were a nomadic people from central Asia called the ____.
+   -> ['Huns']
+[fill-horses] (book, p. 6) As young children, they learned to ride ____.
+   -> ['horses']
+[fill-grazing] (book, p. 6) As the seasons changed, and the available grasses dried up, the groups moved in search of new ____ lands for their livestock.
+   -> ['grazing']
+[fill-attila] (book, p. 7) But ____ wanted to rule alone.
+   -> ['Attila']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-roads] CORE (tg) How did roads help keep the Roman Empire together? How did roads come to also hurt the Roman Empire?
+   model: Roads carried ideas, instructions, goods, and taxes. They also enabled Roman soldiers to travel to put down revolts. However, outside invaders could use the roads just as easily as Roman armies could.
+   mention: Ideas, instructions, goods, taxes, and soldiers could travel. (p. 2)
+   mention: Outside invaders could use the same roads. (p. 4)
+[qa-generals] CORE (tg) What happened among Roman generals that caused problems for the Roman Empire?
+   model: They began fighting with each other.
+   mention: Roman generals fought one another. (p. 4)
+   mention: Their fighting harmed the empire. (p. 4)
+[qa-attila-character] CORE (sample) What words (adjectives) would you use to describe Attila? Why?
+   model: I would call Attila cruel because he killed his brother. I would also call him a skilled general because he led the Huns in conquering other groups.
+   mention: Use what Attila did to his brother to support your view. (p. 7)
+   mention: Use his conquests to support another word you choose. (p. 7)
+[qa-attila] CORE (sample) What stopped Attila’s advance on Rome?
+   model: A legend says Attila thought he saw a halo above Pope Leo. Modern historians note that his forces were very weak. Attila may also have known Roman armies were approaching from the east. Regardless of the reasons, he decided not to attack Rome.
+   mention: The book calls the halo a legend. (p. 7-8)
+   mention: His forces were weak; he may have known armies were approaching. (p. 8)
+
+== DEEP QUESTIONS ==
+[why] Why could the same roads both strengthen and weaken the Roman Empire?
+   premise: Roads carried goods and taxes into Rome. (p. 2)
+   premise: Outside invaders used the roads to march into the city. (p. 4)
+   starter: The roads helped Rome because… But they also…
+   checklist: Explain one way the roads helped the empire. (p. 2)
+   checklist: Explain how invaders could use them. (p. 4)
+   talk: Which use of the roads would worry a Roman governor most?
+[compare] How did Roman ideas about “barbarians” compare with the metal workers’ skills?
+   premise: Romans looked down on people with different languages and cultures. (p. 5)
+   premise: Many of those groups had skilled metal workers. (p. 5)
+   starter: The Romans thought… Yet the book shows…
+   checklist: Describe the Roman label as a point of view. (p. 5)
+   checklist: Use the beautiful art, jewelry, or coins as evidence. (p. 5)
+   talk: What can someone miss by looking down on another group?
+[whatif] Imagine you were a Roman general. What might happen if the generals worked together?
+   premise: Each general wanted to become emperor. (p. 4)
+   premise: Their warring interrupted business, trade, and government. (p. 4)
+   starter: If the generals worked together, perhaps…
+   checklist: Maybe trade and government could work more easily. (p. 4)
+   checklist: The empire might still face the cost of roads, buildings, and soldiers. (p. 4)
+   talk: Which problem might remain even if the generals stopped fighting?
+[judge] Which hurt Rome more: fighting among generals or invasions? Support your view.
+   premise: Fights among generals undermined Roman law and order. (p. 4)
+   premise: Odoacer attacked Rome in 476, and no new emperor was named. (p. 9)
+   starter: I think… mattered more because…
+   checklist: Use a fact about the fighting among generals. (p. 4)
+   checklist: Use a fact about an invasion. Either view can be supported. (p. 9)
+   talk: Could the two problems have made one another worse?
+
+== PANELS ==
+--- panel 1 (Reader p. 2)
+  caption: Roads from across Europe led to Rome, the center of the empire.
+  alt text: Roads from across Europe led to Rome, the center of the empire.
+  Guide: Follow the roads to Rome.
+--- panel 2 (Reader p. 2)
+  caption: The emperor used the roads to spread Roman ideas and laws.
+  alt text: The emperor used the roads to spread Roman ideas and laws.
+  Guide: The roads carried ideas and laws, too.
+--- panel 3 (Reader p. 2)
+  caption: Messengers carried the emperor’s instructions to governors.
+  alt text: Messengers carried the emperor’s instructions to governors.
+  Guide: Instructions could travel across the empire.
+--- panel 4 (Reader p. 2)
+  caption: Goods and taxes traveled into Rome.
+  alt text: Goods and taxes traveled into Rome.
+  Guide: Goods and taxes kept the empire running.
+--- panel 5 (Reader p. 2)
+  caption: Roman soldiers used roads to enforce the law and defend the empire.
+  alt text: Roman soldiers used roads to enforce the law and defend the empire.
+  Guide: Soldiers traveled along these same roads.
+--- panel 6 (Reader p. 3-4)
+  caption: Roman roads carried goods across the empire.
+  alt text: Roman roads carried goods across the empire.
+  Guide: A road could help hold an empire together.
+--- panel 7 (Reader p. 4)
+  caption: The roads also gave outside armies a way into Rome.
+  alt text: The roads also gave outside armies a way into Rome.
+  Guide: Invaders could use Roman roads as well.
+--- panel 8 (Reader p. 4)
+  caption: Roman generals fought each other because each wanted to become emperor.
+  alt text: Roman generals fought each other because each wanted to become emperor.
+  Guide: Each general wanted the greatest power.
+--- panel 9 (Reader p. 4)
+  caption: Fighting among the generals interrupted business, trade, and government.
+  alt text: Fighting among the generals interrupted business, trade, and government.
+  Guide: Trade and government suffered.
+--- panel 10 (Reader p. 4)
+  caption: The empire could no longer pay for everything it needed.
+  alt text: The empire could no longer pay for everything it needed.
+  Guide: Roads, buildings, and soldiers all needed money.
+--- panel 11 (Reader p. 4)
+  caption: Groups beyond Rome’s boundaries noticed its growing weakness.
+  alt text: Groups beyond Rome’s boundaries noticed its growing weakness.
+  Guide: What was happening beyond Rome’s boundaries?
+--- panel 12 (Reader p. 5)
+  caption: “Barbarians” was the Romans’ label for people with different languages and cultures.
+  alt text: “Barbarians” was the Romans’ label for people with different languages and cultures.
+  Guide: That label tells us how Romans saw others.
+--- panel 13 (Reader p. 5)
+  caption: Many of these groups had skilled workers who made beautiful metal objects.
+  alt text: Many of these groups had skilled workers who made beautiful metal objects.
+  Guide: Look at the skill in this work.
+--- panel 14 (Reader p. 5)
+  caption: The Roman label covered many different groups.
+  alt text: The Roman label covered many different groups.
+  Guide: One Roman word covered many peoples.
+--- panel 15 (Reader p. 5)
+  caption: The Angles and Saxons eventually drove the Romans out of England.
+  alt text: The Angles and Saxons eventually drove the Romans out of England.
+  Guide: The Angles and Saxons moved into England.
+--- panel 16 (Reader p. 5)
+  caption: The Goths and Vandals attacked and sacked Rome.
+  alt text: The Goths and Vandals attacked and sacked Rome.
+  Guide: To sack a city meant destruction and theft.
+--- panel 17 (Reader p. 5)
+  caption: The Huns were a nomadic people from central Asia.
+  alt text: The Huns were a nomadic people from central Asia.
+  Guide: The Huns came from central Asia.
+--- panel 18 (Reader p. 6)
+  caption: Rome’s empire covered parts of Europe, Africa, and Asia.
+  alt text: Rome’s empire covered parts of Europe, Africa, and Asia.
+  Guide: Find Rome and Constantinople on the map.
+--- panel 19 (Reader p. 6)
+  caption: The Huns raised sheep, cattle, and horses on the steppe.
+  alt text: The Huns raised sheep, cattle, and horses on the steppe.
+  Guide: Their animals needed grass to eat.
+--- panel 20 (Reader p. 6)
+  caption: When grasses dried up, the Huns moved to find new grazing land.
+  alt text: When grasses dried up, the Huns moved to find new grazing land.
+  Guide: New grass meant a new place to live.
+--- panel 21 (Reader p. 6)
+  caption: Hun children learned to ride when they were young.
+  alt text: Hun children learned to ride when they were young.
+  Guide: Riding began in childhood.
+--- panel 22 (Reader p. 6)
+  caption: The Huns were skilled horsemen and experts with bows and arrows.
+  alt text: The Huns were skilled horsemen and experts with bows and arrows.
+  Guide: Horse riding and archery were important skills.
+--- panel 23 (Reader p. 7)
+  caption: In the 300s, the Huns began moving westward across Europe.
+  alt text: In the 300s, the Huns began moving westward across Europe.
+  Guide: The Huns moved westward.
+--- panel 24 (Reader p. 7)
+  caption: Attila and his brother Bleda shared power for about ten years.
+  alt text: Attila and his brother Bleda shared power for about ten years.
+  Guide: At first, the brothers ruled together.
+--- panel 25 (Reader p. 7)
+  caption: Attila killed his brother and became the sole ruler of the Huns.
+  alt text: Attila killed his brother and became the sole ruler of the Huns.
+  Guide: Attila took power for himself.
+--- panel 26 (Reader p. 7)
+  caption: Attila’s army crossed the Danube and defeated a Roman army.
+  alt text: Attila’s army crossed the Danube and defeated a Roman army.
+  Guide: The Huns crossed the Danube River.
+--- panel 27 (Reader p. 7)
+  caption: Roman soldiers and Visigoths joined forces to defeat the Huns in Gaul.
+  alt text: Roman soldiers and Visigoths joined forces to defeat the Huns in Gaul.
+  Guide: Rome and the Visigoths fought together.
+--- panel 28 (Reader p. 7)
+  caption: In 452, Attila swept across northern Italy.
+  alt text: In 452, Attila swept across northern Italy.
+  Guide: Now Attila turned toward Rome.
+--- panel 29 (Reader p. 7)
+  caption: Pope Leo I rode out to meet Attila in an attempt to save Rome.
+  alt text: Pope Leo I rode out to meet Attila in an attempt to save Rome.
+  Guide: Pope Leo went out to meet Attila.
+--- panel 30 (Reader p. 7)
+  caption: A legend says Attila thought he saw a halo above the pope’s head.
+  alt text: A legend says Attila thought he saw a halo above the pope’s head.
+  Guide: The book calls the halo story a legend.
+--- panel 31 (Reader p. 8)
+  caption: Historians note that Attila’s forces were very weak by then.
+  alt text: Historians note that Attila’s forces were very weak by then.
+  Guide: Historians also point to a weakened army.
+--- panel 32 (Reader p. 8)
+  caption: After Attila died, the weakened Huns retreated into eastern Europe.
+  alt text: After Attila died, the weakened Huns retreated into eastern Europe.
+  Guide: Without Attila, the Huns retreated.
+--- panel 33 (Reader p. 9)
+  caption: The empire had split into western and eastern parts.
+  alt text: The empire had split into western and eastern parts.
+  Guide: Rome in the west; Constantinople in the east.
+--- panel 34 (Reader p. 9)
+  caption: In 476, Odoacer attacked Rome. No new western emperor was named.
+  alt text: In 476, Odoacer attacked Rome. No new western emperor was named.
+  Guide: 476 marks an ending in the west.
+--- panel 35 (Reader p. 9)
+  caption: The Eastern Roman Empire lasted for almost another thousand years.
+  alt text: The Eastern Roman Empire lasted for almost another thousand years.
+  Guide: The eastern empire continued.
+--- vocabulary empire: a group of countries controlled by a single authority
+--- vocabulary decline: gradual loss of importance and power
+--- vocabulary invader: a person or group that comes into a country by force
+--- vocabulary boundary: the edge of a country or of an area; its outside limits
+--- vocabulary uncultured: showing poor manners and bad taste; crude
+--- vocabulary uncivilized: not advanced socially or culturally
+--- vocabulary sack: to destroy and steal things in a city or building, usually with an army
+--- map empire title: Roman Empire at its height: shaded extent is approximate. Dashed country borders are modern reference lines. Numbers locate the two capitals named in the Reader.
+--- map empire pin 1: Rome: the center of the Western Roman Empire.
+--- map empire pin 2: Constantinople: the center of the Eastern Roman Empire.
+--- true/false 1: Only Roman soldiers could travel on Roman roads. Fib. Outside invaders used those roads too. (p. 4)
+--- true/false 2: The empire could easily pay for everything it needed. Fib. Over time, it became impossible to pay for everything. (p. 4)
+--- true/false 3: Many groups labeled barbarians had skilled metal workers. True. They made beautiful art, jewelry and coins. (p. 5)
+--- true/false 4: The Huns were a nomadic people from central Asia. True. The Reader places their origins in central Asia. (p. 5)
+--- true/false 5: Hun children waited until adulthood to learn to ride. Fib. They learned to ride as young children. (p. 6)
+--- true/false 6: Attila and Bleda shared the throne for about ten years. True. The brothers ruled together at first. (p. 7)
+--- true/false 7: Attila decided to attack Rome after meeting Pope Leo. Fib. He decided not to attack Rome. (p. 8)
+--- true/false 8: The Eastern Roman Empire ended at the same time as the western part. Fib. The Eastern Roman Empire lasted almost another thousand years. (p. 9)
+--- big question: Problems inside the empire and attacks from outside worked together to weaken it.
+--- big question reason: Fighting generals Generals wanted power and fought one another.
+--- big question reason: Interrupted trade Warring disrupted business, trade, and government.
+--- big question reason: Too much to pay for The empire could not pay for everything it needed.
+--- big question reason: Outside invasions Invaders used Roman roads and attacked Roman lands.
+--- timeline: 452 Attila and the Huns threatened Rome. Pope Leo I rode out to meet him.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

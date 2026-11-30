@@ -1,0 +1,22 @@
+== Medieval Europe, Chapter 11: City Life ==
+Reader text: 172 lines (pdf p84-92); heading check: OK
+Teacher text: 394 lines (pdf p114-121)
+
+BIG QUESTION: Howwaslifeinamedievalcitydifferentfromlifeonamanorestate?
+OBJECTIVES: ✓ ✓ Describe conditions in a European city during the Middle Ages. (RI.4.1) ✓ ✓ Explain the role and power of guilds. (RI.4.1) ✓ ✓ Explain the relationship between cities and feudalism. (RI.4.1, RI.4.3, RI.4.5) ✓ ✓ Understand the meaning of the following domain-specific vocabulary: guild,apprentice,journeyman, masterpiece,andcharter. (RI.4.4)
+
+CORE VOCABULARY (definitions may have lost their spaces in the PDF; check each against the Reader before using):
+  guild (n.): a group of businessmen who control a certain craft
+  journeyman (n.): a guild member who is considered qualified to work for wages in a particular trade
+  masterpiece (n.): a perfect example of a finished product of some craft
+  charter (n.): a document given by a ruler to a group of people that allows them to elect their own government officials
+  [4 entries parsed, 4 with a Reader page number, 5 "Example" lines in the book: MISMATCH - some entries were missed or merged, read tg.txt]
+
+ACTIVITY PAGES: Activity Page 11.1
+  OFFICIAL ANSWER KEY for AP 11.1: 1. Five | 2. Winchester | 3. These cities had access to ocean trading routes. | 4. Southwest | 5. Straight 1,500 miles; by trade route 2,300 miles.
+
+TIMELINE CARDS: 1
+  - Big Question: How was life in a medieval city different from life on a manor estate? In the 1200s, trade and towns grew along with the guilds, which controlled craftsmen and apprentices. People moved from the countryside to start new lives in the towns.
+
+UNIT ASSESSMENT: 35 questions listed in work/ch11/assessment.txt, 35 official answers found. Likely about this chapter (title words in the question):
+  Q13 [OFFICIAL ANSWER: b] What would a person in medieval Europe see in a city but not on a manor estate?

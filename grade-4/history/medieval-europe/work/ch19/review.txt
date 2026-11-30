@@ -1,0 +1,372 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-practice-1] Who else required loyalty from many English nobles?
+   * The king of France
+     A Roman emperor
+     A town apprentice
+     A monastery cook
+   evidence: To make things even more confusing, many English nobles were required to be loyal to the king of France, too.
+   explanation shown to the child: The king of France. (p. 136)
+[mc-practice-2] What was Edward III’s relationship to the dead French king?
+     His son
+     His father
+     His brother
+   * His nephew
+   evidence: However, the king of England, Edward III, was his nephew. Edward decided to take advantage of the relationship, and he claimed the throne of France.
+   explanation shown to the child: His nephew. (p. 138)
+[mc-practice-3] Who became king of France?
+     John
+     Henry II
+   * Philip VI
+     Edward III
+   evidence: Instead, Philip of Valois (val WAH), a French nobleman who was also related to the dead king, became King Philip VI of France.
+   explanation shown to the child: Philip VI. (p. 138)
+[mc-practice-4] How long did the war last?
+   * 116 years
+     A decade
+     Two centuries
+     One year
+   evidence: It lasted 116 years to be exact.
+   explanation shown to the child: 116 years. (p. 138)
+[mc-practice-5] How long could a truce last?
+   * Up to twenty-five years
+     One day only
+     Two months only
+     A thousand years
+   evidence: There were truces that lasted for up to twenty-five years.
+   explanation shown to the child: Up to twenty-five years. (p. 138)
+[mc-practice-6] What did workers in Flanders make from English wool?
+     Iron balls
+     Stone walls
+     Leather boots
+   * Yarn used to make cloth
+   evidence: Highly skilled craftsmen and women in Flanders turned English wool into yarn that was used to make cloth.
+   explanation shown to the child: Yarn used to make cloth. (p. 139)
+[mc-practice-7] What weapon helped English archers?
+     A siege tower
+     A stone axe
+   * The longbow
+     A cannon
+   evidence: With the longbow, archers could shoot arrows farther and with greater power.
+   explanation shown to the child: The longbow. (p. 140)
+[mc-practice-8] Which army was larger at Agincourt?
+   * The French army
+     A Roman legion
+     A Viking fleet
+     A town guild
+   evidence: A large, powerful French army cornered a small English army.
+   explanation shown to the child: The French army. (p. 141)
+[mc-practice-9] What helped the English defeat France at Agincourt?
+   * Superior tactics and powerful longbows
+     A French surrender before arrival
+     A fleet of ships
+     A lack of French soldiers
+   evidence: But the superior tactics and powerful longbows of the English resulted in a terrible defeat for France.
+   explanation shown to the child: Superior tactics and powerful longbows. (p. 141)
+[mc-practice-10] Why did armies introduce new ideas and weapons?
+     To end all trade
+     To grow wool
+     To choose a language
+   * To gain an advantage
+   evidence: This is because as each side tries to gain an advantage, they introduce new ideas and weapons.
+   explanation shown to the child: To gain an advantage. (p. 141)
+[mc-practice-11] What weapons did the French develop?
+     Small crossbows
+     Bronze axes
+   * Powerful, movable, accurate cannons
+     Wooden slings
+   evidence: The French developed cannons that were very powerful, easy to move around, and accurate.
+   explanation shown to the child: Powerful, movable, accurate cannons. (p. 142)
+[mc-practice-12] Who won the war?
+     The Vikings
+   * The French
+     The English
+     The Romans
+   evidence: The French had won. England was forced to give up almost all the territory it had controlled in France.
+   explanation shown to the child: The French. (p. 142)
+[mc-practice-13] What happened to France during the fighting?
+   * It was terribly weakened
+     It became untouched by war
+     It gained endless money
+     It stopped farming forever
+   evidence: France was terribly weakened from all the fighting on French land.
+   explanation shown to the child: It was terribly weakened. (p. 142)
+[mc-practice-14] What left France poorer?
+     Successful harvests
+     Peaceful markets
+     New sheep farms
+   * Looting and ransoming
+   evidence: All this looting and ransoming left France poorer than it had been before the war.
+   explanation shown to the child: Looting and ransoming. (p. 143)
+[mc-practice-15] What suffered in England?
+     A crusade fleet
+     The silk harvest
+   * Trade
+     A Roman road
+   evidence: The war had been very costly on the English side, too. Thousands of soldiers had died. Trade had suffered.
+   explanation shown to the child: Trade. (p. 143)
+[mc-practice-16] Whose power grew as barons lost power?
+     Foreign merchants alone
+   * Kings in both countries
+     Serfs alone
+     Barons alone
+   evidence: The power of the noble barons was reduced, and kings in both countries became stronger.
+   explanation shown to the child: Kings in both countries. (p. 143)
+[mc-practice-17] What loyalty grew as feudal loyalties declined?
+   * Loyalty to king and country
+     Loyalty only to a guild
+     Loyalty to a monastery
+     Loyalty only to villages
+   evidence: Loyalty to feudal nobles declined, but a sense of loyalty to king and country grew.
+   explanation shown to the child: Loyalty to king and country. (p. 143)
+[mc-practice-18] What language did England’s rulers begin speaking?
+   * English
+     Greek
+     Arabic
+     Italian
+   evidence: During the war the rulers of England and most educated and wealthy people stopped speaking French and began speaking English. Books and documents began to be written in English. People began to feel more united around a common language and culture.
+   explanation shown to the child: English. (p. 143)
+
+== FACT OR FIB ==
+[tf-1] English rulers spoke French better than English for many generations.  -> True   evidence: For many generations the rulers of England spoke French better than they spoke English.
+[tf-6] The French king died without sons to succeed him.  -> True   evidence: In the early 1300s, the king of France died. He had no sons to take his place on the throne.
+[tf-14] English sheep supplied valuable wool.  -> True   evidence: The climate of England was challenging for growing crops but good for raising sheep. The wool from these sheep made lots of money.
+[tf-16] Most fighting happened in France, on French home territory.  -> True   evidence: First, most of the war was fought in France, so the French were fighting on their home territory.
+[tf-19] Thousands of soldiers died on both sides.  -> True   evidence: Thousands of soldiers died on each side during the Hundred Years’ War.
+[tf-24] French cannons gave France an advantage. Finally, the fighting stopped.  -> True   evidence: These cannons gave the French a big advantage. Finally the fighting stopped.
+[tf-29] The loss of knights weakened noble families.  -> True   evidence: The deaths of so many knights weakened many noble families.
+[tf-31] Towns and cities grew bigger and more powerful.  -> True   evidence: Towns and cities began to grow in size and power.
+[tf-fib-9] The war lasted exactly one hundred years.  -> False   evidence: It lasted 116 years to be exact.
+[tf-fib-25] England won the war.  -> False   evidence: The French had won. England was forced to give up almost all the territory it had controlled in France.
+[tf-fib-32] Loyalty to feudal nobles grew during the war.  -> False   evidence: Loyalty to feudal nobles declined, but a sense of loyalty to king and country grew.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['Trade', 'won', 'wool', 'yarn', 'years']
+[fill-9] (book, p. 138) It lasted 116 ____ to be exact.
+   -> ['years']
+[fill-14] (book, p. 139) The climate of England was challenging for growing crops but good for raising sheep. The ____ from these sheep made lots of money.
+   -> ['wool']
+[fill-15] (book, p. 139) Highly skilled craftsmen and women in Flanders turned English wool into ____ that was used to make cloth.
+   -> ['yarn']
+[fill-25] (book, p. 142) The French had ____. England was forced to give up almost all the territory it had controlled in France.
+   -> ['won']
+[fill-28] (book, p. 143) The war had been very costly on the English side, too. Thousands of soldiers had died. ____ had suffered.
+   -> ['Trade']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-nobles] CORE (sample) How would you describe the nobility of France and England during this era?
+   model: Many English nobles had French ancestors who received land from the French king. They and their heirs continued to owe loyalty to him. Kings and nobles around Europe were often related.
+   mention: Explain where many English nobles’ ancestors came from. (p. 136)
+   mention: Explain why heirs continued to owe loyalty to France’s king. (p. 136)
+[qa-claim] CORE (sample) What was Edward III’s basis for claiming the throne of France?
+   model: Edward III was the nephew of the French king who had died without sons. Edward used that relationship to claim the throne.
+   mention: Name the family relationship. (p. 138)
+   mention: Explain what Edward claimed. (p. 138)
+[qa-name] CORE (sample) Why is the Hundred Years’ War not an accurate name?
+   model: It lasted 116 years, from 1337 to 1453. It was several smaller wars, with truces that could last up to twenty-five years.
+   mention: Give the length of the war. (p. 138)
+   mention: Explain the smaller wars and long truces. (p. 138)
+[qa-longbow] CORE (sample) Why was the longbow important?
+   model: With longbows, English archers could shoot arrows farther and with greater power. Arrows could cut through armor. Superior tactics and powerful longbows helped the English defeat the French at Agincourt.
+   mention: Describe how far and with what power arrows could shoot. (p. 140)
+   mention: Explain how arrows could cut through armor. (p. 140)
+   mention: Explain how longbows helped the English at Agincourt. (p. 141)
+[qa-change] (sample) How did the Hundred Years’ War change Europe?
+   model: France won, and England lost almost all its territory in France. Noble families weakened and kings grew stronger. Towns and cities grew, loyalty to feudal nobles declined, and loyalty to king and country grew. In England, people felt more united around a common language and culture.
+   mention: Describe what territory England gave up. (p. 142)
+   mention: Explain the changes in noble power and loyalty. (p. 143)
+
+== DEEP QUESTIONS ==
+[why] Why did loyalty to king and country grow as feudal power declined?
+   premise: The power of the noble barons was reduced, and kings in both countries became stronger. (p. 143)
+   premise: Loyalty to feudal nobles declined, but a sense of loyalty to king and country grew. (p. 143)
+   starter: Loyalty changed because…
+   checklist: Use this fact: Barons lost power while kings in both countries grew stronger. (p. 143)
+   checklist: Use this fact: Loyalty shifted from feudal nobles toward king and country. (p. 143)
+   talk: Connect the barons’ reduced power with the stronger kings.
+[compare] Compare the advantages of France and England early in the war.
+   premise: First, most of the war was fought in France, so the French were fighting on their home territory. (p. 139)
+   premise: Second, it was very expensive for the English to ship armored knights and horses across the English Channel to France. (p. 139)
+   premise: With the longbow, archers could shoot arrows farther and with greater power. (p. 140)
+   starter: France had… England had…
+   checklist: Use this fact: Most fighting happened in France, on French home territory. (p. 139)
+   checklist: Use this fact: Shipping armored knights and horses across the Channel cost England dearly. (p. 139)
+   checklist: Use this fact: English longbows shot arrows farther and with greater power. (p. 140)
+   talk: Which advantage seems most useful to you? Explain.
+[whatif] What might have happened if the French had never improved their weapons?
+   premise: With the longbow, archers could shoot arrows farther and with greater power. (p. 140)
+   premise: The French developed cannons that were very powerful, easy to move around, and accurate. (p. 142)
+   starter: Without better weapons, France might…
+   checklist: Maybe the English longbow advantage would have lasted longer. (p. 140)
+   checklist: Maybe France would have found another way to gain an advantage. (p. 142)
+   talk: This is a possibility, not a fact from the Reader.
+[judge] Which change seems more lasting: stronger kings or a shared language?
+   premise: The power of the noble barons was reduced, and kings in both countries became stronger. (p. 143)
+   premise: During the war the rulers of England and most educated and wealthy people stopped speaking French and began speaking English. Books and documents began to be written in English. People began to feel more united around a common language and culture. (p. 143)
+   starter: I think… because…
+   checklist: Use this fact: Barons lost power while kings in both countries grew stronger. (p. 143)
+   checklist: Use this fact: English speech and writing helped people feel more united. (p. 143)
+   talk: Either answer can work. Give a reason for the other choice too.
+
+== PANELS ==
+--- panel 1 (Reader p. 136)
+  caption: English rulers spoke French better than English for many generations.
+  alt text: English rulers spoke French better than English for many generations.
+  Guide: English rulers spoke French better than English for many generations.
+--- panel 2 (Reader p. 136)
+  caption: Many English nobles owed loyalty to the French king too.
+  alt text: Many English nobles owed loyalty to the French king too.
+  Guide: Many English nobles owed loyalty to the French king too.
+--- panel 3 (Reader p. 136)
+  caption: Their French ancestors had received land from the French king.
+  alt text: Their French ancestors had received land from the French king.
+  Guide: Their French ancestors had received land from the French king.
+--- panel 4 (Reader p. 136)
+  caption: Under feudalism, the heirs still owed loyalty to France’s king.
+  alt text: Under feudalism, the heirs still owed loyalty to France’s king.
+  Guide: Under feudalism, the heirs still owed loyalty to France’s king.
+--- panel 5 (Reader p. 138)
+  caption: Monarchs and high-ranking nobles married within those groups. Europe’s royal and noble families were often related.
+  alt text: Monarchs and high-ranking nobles married within those groups. Europe’s royal and noble families were often related.
+  Guide: Royal and noble families around Europe were often related.
+--- panel 6 (Reader p. 138)
+  caption: The French king died without sons to succeed him.
+  alt text: The French king died without sons to succeed him.
+  Guide: The French king died without sons to succeed him.
+--- panel 7 (Reader p. 138)
+  caption: Edward III claimed France’s throne because he was the king’s nephew.
+  alt text: Edward III claimed France’s throne because he was the king’s nephew.
+  Guide: Edward III claimed France’s throne because he was the king’s nephew.
+--- panel 8 (Reader p. 138)
+  caption: France rejected Edward’s claim. Philip of Valois became Philip VI.
+  alt text: France rejected Edward’s claim. Philip of Valois became Philip VI.
+  Guide: France rejected Edward’s claim.
+--- panel 9 (Reader p. 138)
+  caption: The war lasted 116 years, from 1337 to 1453. Fighting did not happen all the time.
+  alt text: The Hundred Years’ War lasted 116 years.
+  Guide: The Hundred Years’ War lasted 116 years.
+--- panel 10 (Reader p. 138)
+  caption: The name covers several smaller wars between England and France.
+  alt text: The name covers several smaller wars between England and France.
+  Guide: The name covers several smaller wars between England and France.
+--- panel 11 (Reader p. 138)
+  caption: Some truces stopped the fighting for up to twenty-five years.
+  alt text: Some truces stopped the fighting for up to twenty-five years.
+  Guide: Some truces stopped the fighting for up to twenty-five years.
+--- panel 12 (Reader p. 139)
+  caption: France began the war rich in farming and grazing land.
+  alt text: France began the war rich in farming and grazing land.
+  Guide: France began the war rich in farming and grazing land.
+--- panel 13 (Reader p. 139)
+  caption: England had fewer people and less wealth, but controlled lands in western France.
+  alt text: England had fewer people and less wealth than France.
+  Guide: England had fewer people and less wealth than France.
+--- panel 14 (Reader p. 139)
+  caption: English sheep supplied valuable wool.
+  alt text: English sheep supplied valuable wool.
+  Guide: English sheep supplied valuable wool.
+--- panel 15 (Reader p. 139)
+  caption: England needed Flanders for its wool trade. Flanders made yarn from English wool, and its people were loyal to England.
+  alt text: England needed Flanders for its wool trade. Flanders made yarn from English wool, and its people were loyal to England.
+  Guide: Skilled workers in Flanders turned English wool into yarn for cloth.
+--- panel 16 (Reader p. 139)
+  caption: France fought on home territory and usually had many more knights than England.
+  alt text: France fought on home territory and usually had many more knights than England.
+  Guide: Most fighting happened in France, on French home territory.
+--- panel 17 (Reader p. 139)
+  caption: Shipping armored knights and horses across the Channel cost England dearly.
+  alt text: Shipping armored knights and horses across the Channel cost England dearly.
+  Guide: Shipping armored knights and horses across the Channel cost England dearly.
+--- panel 18 (Reader p. 140)
+  caption: English longbows shot farther and with greater power. Their arrows could cut through armor.
+  alt text: English longbows shot arrows farther and with greater power.
+  Guide: English longbows shot arrows farther and with greater power.
+--- panel 19 (Reader p. 140)
+  caption: Thousands of soldiers died on both sides during the long war.
+  alt text: Thousands of soldiers died on both sides during the long war.
+  Guide: Thousands of soldiers died on both sides.
+--- panel 20 (Reader p. 141)
+  caption: At Agincourt, a large French army cornered a small English army.
+  alt text: At Agincourt, a large French army cornered a small English army.
+  Guide: At Agincourt, a large French army cornered a small English army.
+--- panel 21 (Reader p. 141)
+  caption: English tactics and longbows led to a French defeat.
+  alt text: English tactics and longbows led to a French defeat.
+  Guide: English tactics and longbows led to a French defeat.
+--- panel 22 (Reader p. 141)
+  caption: The search for an advantage brought new weapons and ideas.
+  alt text: The search for an advantage brought new weapons and ideas.
+  Guide: The search for an advantage brought new weapons and ideas.
+--- panel 23 (Reader p. 142)
+  caption: French cannons were powerful, movable, and accurate.
+  alt text: French cannons were powerful, movable, and accurate.
+  Guide: French cannons were powerful, movable, and accurate.
+--- panel 24 (Reader p. 142)
+  caption: French cannons gave France an advantage. Finally, the fighting stopped.
+  alt text: French cannons gave France an advantage. Finally, the fighting stopped.
+  Guide: French cannons gave France an advantage.
+--- panel 25 (Reader p. 142)
+  caption: France won. England lost almost all its territory in France.
+  alt text: France won. England lost almost all its territory in France.
+  Guide: France won.
+--- panel 26 (Reader p. 142)
+  caption: Years of war weakened France terribly.
+  alt text: Years of war weakened France terribly.
+  Guide: Years of war weakened France terribly.
+--- panel 27 (Reader p. 143)
+  caption: English soldiers held villages for ransom. Looting and ransoming left France poorer.
+  alt text: English soldiers held villages for ransom. Looting and ransoming left France poorer.
+  Guide: Looting and village ransoms left France poorer.
+--- panel 28 (Reader p. 143)
+  caption: England also lost soldiers, money, and trade.
+  alt text: England also lost soldiers, money, and trade.
+  Guide: England also lost soldiers, money, and trade.
+--- panel 29 (Reader p. 143)
+  caption: The loss of knights weakened noble families.
+  alt text: The loss of knights weakened noble families.
+  Guide: The loss of knights weakened noble families.
+--- panel 30 (Reader p. 143)
+  caption: Barons lost power while kings in both countries grew stronger.
+  alt text: Barons lost power while kings in both countries grew stronger.
+  Guide: Barons lost power while kings in both countries grew stronger.
+--- panel 31 (Reader p. 143)
+  caption: Towns and cities grew bigger and more powerful.
+  alt text: Towns and cities grew bigger and more powerful.
+  Guide: Towns and cities grew bigger and more powerful.
+--- panel 32 (Reader p. 143)
+  caption: Loyalty shifted from feudal nobles toward king and country.
+  alt text: Loyalty shifted from feudal nobles toward king and country.
+  Guide: Loyalty shifted from feudal nobles toward king and country.
+--- panel 33 (Reader p. 143)
+  caption: English speech and writing helped people feel more united.
+  alt text: English speech and writing helped people feel more united.
+  Guide: English speech and writing helped people feel more united.
+--- vocabulary generation: all the people born and living at around the same time, equal to about twenty-five years
+--- vocabulary ancestor: a relative who lived a long time ago
+--- vocabulary truce: an agreement to stop fighting
+--- vocabulary economy: the way a country manages its money and resources to produce, buy, and sell goods and services
+--- vocabulary territory: an area of land
+--- vocabulary longbow: a large bow pulled by hand and used to shoot a long, feathered arrow
+--- vocabulary cannon: a very large gun that fires iron balls
+--- true/false 1: English rulers spoke French better than English for many generations. True. English rulers spoke French better than English for many generations. (p. 136)
+--- true/false 2: The French king died without sons to succeed him. True. The French king died without sons to succeed him. (p. 138)
+--- true/false 3: English sheep supplied valuable wool. True. English sheep supplied valuable wool. (p. 139)
+--- true/false 4: Most fighting happened in France, on French home territory. True. Most fighting happened in France, on French home territory. (p. 139)
+--- true/false 5: Thousands of soldiers died on both sides. True. Thousands of soldiers died on both sides. (p. 140)
+--- true/false 6: French cannons gave France an advantage. Finally, the fighting stopped. True. French cannons gave France an advantage. Finally, the fighting stopped. (p. 142)
+--- true/false 7: The loss of knights weakened noble families. True. The loss of knights weakened noble families. (p. 143)
+--- true/false 8: Towns and cities grew bigger and more powerful. True. Towns and cities grew bigger and more powerful. (p. 143)
+--- true/false 9: The war lasted exactly one hundred years. Fib. The Hundred Years’ War lasted 116 years. (p. 138)
+--- true/false 10: England won the war. Fib. France won. England lost almost all its territory in France. (p. 142)
+--- true/false 11: Loyalty to feudal nobles grew during the war. Fib. Loyalty to feudal nobles declined, but loyalty to king and country grew. (p. 143)
+--- big question: The war weakened noble families and the feudal system. Kings became stronger, towns and cities grew, and loyalty to king and country increased. English people felt more united around a shared language and culture.
+--- big question reason: Weaker nobles Noble barons lost power.
+--- big question reason: Stronger kings Kings in both countries became stronger.
+--- big question reason: A country together Loyalty to king and country grew.
+--- timeline: 1453 The Hundred Years’ War ended. This long, costly war weakened the feudal system.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

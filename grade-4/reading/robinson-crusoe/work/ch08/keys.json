@@ -1,0 +1,10 @@
+{
+ "source": "Teacher's Guide to the Core Classics Edition of Robinson Crusoe (Kathy Sublette, 2003): Vocabulary List 2 (TG pp. 71-77), List 3 (TG pp. 78-84) and Answers to Vocabulary Exercises (TG pp. 93-94). Exercise 3 items List 2 #10-15 and List 3 #1-3 are Chapter 8 book sentences (pp. 81-99); the Exercise 2 items are the modern sentences for the same words. List 3 Exercise 2 item 11: the TG key says 'bemoaning' but the sentence ('was known to ___ her fate') needs the base form 'bemoan' (corrected here; see tg-edits.md). Study-question answers (TG pp. 48-50) are model answers, not keys (Q&A is self-checked).",
+ "answers": {
+  "fill-l2e3-10": "infinite", "fill-l2e3-11": "anguish", "fill-l2e3-12": "idle", "fill-l2e3-13": "remedy", "fill-l2e3-14": "covet", "fill-l2e3-15": "ingratitude",
+  "fill-l3e3-1": "enterprise", "fill-l3e3-2": "venture", "fill-l3e3-3": "bemoaning",
+  "fill-l2e2-3": "infinite", "fill-l2e2-7": "anguish", "fill-l2e2-15": "idle", "fill-l2e2-6": "remedy", "fill-l2e2-12": "covet", "fill-l2e2-2": "ingratitude",
+  "fill-l3e2-7": "enterprise", "fill-l3e2-4": "venture", "fill-l3e2-11": "bemoan"
+ },
+ "vocab": ["infinite", "anguish", "idle", "remedy", "covet", "ingratitude", "enterprise", "venture", "bemoan"]
+}

@@ -1,0 +1,274 @@
+{
+ "01-to-the-brook": {
+  "note": "Open countryside only: NO town, NO castle, NO buildings visible anywhere in the distance.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:57:55"
+ },
+ "02-wheat-fields": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:05:50"
+ },
+ "03-clover": {
+  "note": "Open countryside only: NO town, NO castle, NO buildings visible anywhere in the distance.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:57:55"
+ },
+ "04-cheery-bird": {
+  "note": "Robin rises up on ONE ELBOW while lying on his back in the clover; Little John still lies on his back. The road is EMPTY: no riders, no horses, no other people. No town or castle.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:57:55"
+ },
+ "05-scarlet": {
+  "note": "Open countryside only: NO town, NO castle, NO buildings visible anywhere in the distance.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:57:55"
+ },
+ "06-scabbard": {
+  "note": "A tight CLOSE-UP of only the stranger's hip and belt: the decorated scabbard fills the picture. NO faces, NO other people, NO outlaws, no group. The scabbard's raised pictures show tiny knights on horseback with lances and tiny ladies weeping.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:57:55"
+ },
+ "07-strong-legs": {
+  "note": "Only Robin and Little John (hiding in the grass) and the stranger far off on the road. NO town, NO castle, NO bridge, NO buildings anywhere: open fields and trees only.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:57:55"
+ },
+ "08-bet-longbow": {
+  "note": "EXACTLY the people named in this scene and NOBODY else: no other outlaws, no men in green in the background, no riders, no carts.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T21:57:55"
+ },
+ "09-behind-bush": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:13:36"
+ },
+ "10-planted": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:13:36"
+ },
+ "11-tax-gatherer": {
+  "note": "The stranger holds NO staff, NO stick and NO walking pole: one hand rests on his hip and the other hangs empty; only his sheathed sword at his side.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-10-29T22:05:25"
+ },
+ "12-amuses-me": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:13:36"
+ },
+ "13-every-penny": {
+  "note": "EXACTLY the people named in this scene and NOBODY else: no other outlaws, no men in green in the background, no riders, no carts.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T22:03:20"
+ },
+ "14-swung-staff": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:13:36"
+ },
+ "15-shining-blade": {
+  "note": "EXACTLY the people named in this scene and NOBODY else: no other outlaws, no men in green in the background, no onlookers.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T22:03:20"
+ },
+ "16-fight-fairly": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:21:56"
+ },
+ "17-laid-aside": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:21:56"
+ },
+ "18-root-and-all": {
+  "note": "EXACTLY the people named in this scene and NOBODY else: no other outlaws, no men in green in the background, no onlookers.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T22:03:20"
+ },
+ "19-johns-boots": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:21:56"
+ },
+ "20-dust-cloud": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:21:56"
+ },
+ "21-three-blows": {
+  "note": "EXACTLY the people named in this scene and NOBODY else: no other outlaws, no men in green in the background, no onlookers.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T22:03:20"
+ },
+ "22-knuckles": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:21:56"
+ },
+ "23-bowling-pin": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:29:25"
+ },
+ "24-hold": {
+  "note": "Little John grips the stranger's wooden STAFF with both hands to pull it away; he does NOT touch the stranger's face, hat or body. The stranger holds the other end of the staff, surprised.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T22:03:20"
+ },
+ "25-not-while-down": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:29:25"
+ },
+ "26-sorry-state": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:29:25"
+ },
+ "27-made-of-dust": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:29:25"
+ },
+ "28-famous-outlaw": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:29:25"
+ },
+ "29-cousin-will": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:29:25"
+ },
+ "30-run-races": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:29:25"
+ },
+ "31-golden-arrow": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:36:44"
+ },
+ "32-eleanors-court": {
+  "note": "A head-and-shoulders portrait of Marian against a SOFT, PLAIN, BLURRED wash of warm color with NO trees, NO forest, NO brook, NO room: no recognisable place at all.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-29T22:03:20"
+ },
+ "33-secretly-proud": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:36:44"
+ },
+ "34-lorded-it": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:36:44"
+ },
+ "35-indispensable": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:36:44"
+ },
+ "36-irked": {
+  "provider": "unit",
+  "status": "deframed",
+  "tries": 1,
+  "ts": "2026-10-29T21:36:44"
+ },
+ "37-open-window": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:36:44"
+ },
+ "38-impudence": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:36:44"
+ },
+ "39-hound-my-father": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:44:57"
+ },
+ "40-plumage": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:44:57"
+ },
+ "41-friendly-bout": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:44:57"
+ },
+ "42-will-scarlet": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:44:57"
+ },
+ "43-true-each": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-29T21:44:57"
+ }
+}

@@ -1,0 +1,3 @@
+# Reviewed 2026-10-11.
+neg|mc-13|the Reader sentence is "the moon does not emit its own light—it reflects light from the sun"; the marked answer is its positive half (it reflects light from the sun)
+neg|trap-1|same sentence as mc-13; the marked answer is the positive half

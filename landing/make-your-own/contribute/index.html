@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contribute a chapter · Picture Scholars</title>
+<meta name="description" content="Send a checked comic lesson to Picture Scholars, with its source, license and the files needed to build it.">
+<link rel="stylesheet" href="../../landing.css">
+<link rel="stylesheet" href="../../library.css">
+<link rel="stylesheet" href="../../pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the guide</a>
+<header class="top wrap">
+  <a class="tname" href="../../index.html">Picture Scholars</a>
+  <nav aria-label="Main"><a href="../../library.html">All chapters</a><a href="../../make-your-own/index.html" aria-current="page">Make your own</a><a href="https://github.com/cherian/picture-scholars">GitHub</a></nav>
+  <a class="tcoffee" href="../../index.html#support">Buy me a coffee</a>
+</header>
+<main id="main" class="wrap page-copy">
+  <h1>Share your chapter</h1>
+  <p class="lede">A chapter you make can help another family. Send it to Picture Scholars as a pull request on GitHub so the files and checks can be reviewed together.</p>
+  <nav class="guide-nav" aria-label="Make your own"><a href="../index.html">Overview</a><a href="../setup/index.html">Setup</a><a href="../first-chapter/index.html">First chapter</a><a href="../contribute/index.html" aria-current="page">Contribute</a></nav>
+
+  <h2>Before you send it</h2>
+  <ul>
+    <li>Read the finished lesson against its source and try the activities.</li>
+    <li>Run the lesson-comic checks, including the chapter review. If you change the chapter after a review, review it again so the record matches.</li>
+    <li>Include the finished page, lesson data, accepted WebP pictures, book details and the text inputs used by the checks.</li>
+    <li>Keep source downloads, picture candidates, rejected pictures, masters and private information out of the commit.</li>
+  </ul>
+  <p>Use the <a href="https://github.com/cherian/picture-scholars/blob/main/CONTRIBUTING.md">repository’s contribution guide</a> for the exact commands and file list.</p>
+
+  <h2>Name the source and its license</h2>
+  <p>The pull request form asks for the source and license and includes a checkbox confirming that you have the right to contribute the material. Fill in all three. For a new book, the source and license in <code>unit.json</code> must match what you put in the form.</p>
+  <p>Keep any separate Teacher Guide notice and exclusions. Do not assume that a reader’s license also covers the guide or its model answers. Each contribution keeps the terms that apply to its source.</p>
+
+  <h2>Open the pull request</h2>
+  <p>Commit your chapter on a branch in your fork, then open a pull request to <a href="https://github.com/cherian/picture-scholars">cherian/picture-scholars</a>. Say which chapter you added or changed and what you checked.</p>
+  <p>The automated checks compare the lesson with its inputs, check its review record, rebuild the website and try it in a browser. If a check fails, open its result, fix the cause and update your branch.</p>
+  <p>Changes to existing chapters can merge when the checks pass; a new book also needs maintainer review (its shelf lives in <code>landing/</code>). Changes to the website, shared tools, build rules or an existing book’s details also need the maintainer to review them. A merged chapter appears on the website with the next site update.</p>
+
+  <h2>Other ways to help</h2>
+  <p>You can fix a confusing sentence, report an incorrect answer, or improve the lesson-comic tools. For a lesson or website issue, use <a href="https://github.com/cherian/picture-scholars/issues">Picture Scholars issues</a>. For a tool change, use the <a href="https://github.com/cherian/lesson-comic">lesson-comic repository</a>.</p>
+  <p>For concerns about permission to publish material, use <a href="../../takedown/index.html">Report a concern</a>.</p>
+  <div class="guide-next"><a class="btn" href="https://github.com/cherian/picture-scholars">Open Picture Scholars on GitHub</a></div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p><b>Picture Scholars.</b> Comic lessons for curious readers.</p>
+    <p class="foot-links"><a href="../../library.html">All chapters</a><a href="../../make-your-own/index.html">Make your own</a><a href="../../privacy.html">Privacy</a><a href="../../takedown/index.html">Report a concern</a><a href="https://github.com/cherian/picture-scholars">GitHub</a></p>
+    <!-- UNIT_CREDITS -->
+  </div>
+</footer>
+</body>
+</html>

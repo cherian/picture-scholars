@@ -1,0 +1,30 @@
+# kind|key|reason   (every line read by eye in read.txt / sr.txt, 2026-10-29)
+vocab|burly|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 79 "clapping the burly fellow on the shoulder" (Little John).
+vocab|custom|kid-level meaning; book p. 78 ("It had been Robin Hood's custom to pick out the best men") uses it without a definition.
+vocab|feat|kid-level meaning; book p. 78 ("skill in any feat of arms") uses it without a definition.
+vocab|stag|kid-level meaning; book p. 78 ("struck down a stag five hundred feet away") uses it without a definition.
+vocab|boast|kid-level meaning; book p. 79 ("Robin Hood began to boast") uses it without a definition.
+vocab|friar|kid-level meaning; book pp. 79-91 ("a friar living in Fountain's Abbey") uses it without a definition; the meaning matches the book (he preached on Sundays, p. 90).
+vocab|sheaf|kid-level meaning; book p. 79 ("a sheaf of arrows") uses it without a definition.
+vocab|pasture|kid-level meaning; book p. 79 ("a green, broad pastureland") uses it without a definition.
+vocab|rust|kid-level meaning; book p. 80 ("his fine suit of chain mail rusted") uses it without a definition.
+vocab|tantalizing|kid-level meaning drawn from the book's sidebar (p. 80: "tantalize ... means to tempt"); the sidebar's myth is left out on purpose (too gruesome for the page).
+vocab|shaft|kid-level meaning; book p. 82 ("fitted a shaft") and p. 87 ("let fly one shaft after another") uses it for an arrow.
+vocab|beholden|kid-level meaning; book p. 83 ("I am much beholden to you"; the friar answers "you shall repay your debt").
+vocab|repay|kid-level meaning; book p. 83 ("you shall repay your debt") uses it without a definition.
+vocab|ford|kid-level meaning; book p. 86 ("he did not know the ford") uses it without a definition.
+vocab|tournament|kid-level meaning; book p. 86 ("as if he were riding in a tournament") uses it without a definition.
+vocab|haughty|kid-level meaning; book p. 86 ("carry the weight of the haughty") uses it without a definition.
+vocab|crafty|kid-level meaning; book p. 87 ("where the crafty friar had carried him") uses it without a definition.
+vocab|hotheaded|kid-level meaning; book p. 88 ("the hotheaded outlaw") uses it without a definition.
+vocab|advantage|kid-level meaning; book p. 88 ("the friar would not take this advantage. He paused until Robin could get up").
+vocab|trained|kid-level meaning; book p. 89 ("the dogs, well-trained by the friar") uses it without a definition.
+vocab|witchcraft|kid-level meaning; book p. 89 (Little John: "It's witchcraft") uses it without a definition.
+vocab|christening|kid-level meaning; book p. 90 ("married and christened and buried folk"; Will's joke about "this christening") uses it without a definition.
+vocab|hermitage|kid-level meaning; book p. 91 ("We will build you a hermitage"); p. 90's sidebar defines an anchorite as one who lives alone as a hermit.
+neg|mc-4|the evidence's "neither eat nor drink till I see this friar" is exactly what the question asks (what he would not do); the answer names the two things.
+neg|mc-8|the evidence's "It was not two men ... but one—a fat friar" states the answer positively ("but one—a fat friar").
+neg|mc-11|the evidence's "spoke neither good word nor bad till he came to the other side" is what the answer says ("said nothing till the other side").
+neg|mc-12|the evidence's "no time to unsling his bow" is the effect named in the question; the cause "so suddenly had the friar drawn his sword" is stated positively.
+neg|mc-16|the evidence states positively that Robin "managed to grasp a willow branch and haul himself ashore"; the "not" is elsewhere in the passage.
+neg|mc-18|the evidence's "could not be pierced" is the reason the question asks for: the undercoat of linked mail stopped the blows.

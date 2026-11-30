@@ -1,0 +1,15 @@
+{
+  "commit": "65e361432c42fda108212bd34145b848cebefa70",
+  "files": {
+    "ch01-became-an-outlaw/data.js": "46d39681e0c38ecf8510ae891b90286c74afad99f89876ce5fcdba8ab1526947",
+    "ch02-met-little-john/data.js": "472a330fc415c568c138b352f1b5322ea7d97b7943b594744dec5022c707e4ea",
+    "ch03-turned-butcher/data.js": "98bdc7b2c201ccc89710777aae3e081f9d06779a2570037693e8e8849690da6d",
+    "ch04-little-john-sheriffs-service/data.js": "a50fffe3f92be9ec40d3358b72d1e9b8a8998a025008280783f0ff64e9d24871",
+    "ch05-three-servants/data.js": "1561a4f7caad3894b68624d671ddc62bbcca8d8dfc840244b779413df8a7b09c",
+    "ch06-met-will-scarlet/data.js": "a0c48372fb8f718fd6a74af487daacf7d91d7f48bafe4da768da4dfcf93a3721",
+    "ch07-met-friar-tuck/data.js": "4c2a2a92ef9dda24cbd42c12a91d76cf970646c31e547a4ebab513cc8f3ee730",
+    "ch08-allan-a-dale/data.js": "58c819e6a59cfa49b07d8347672fecf5529b2fff9ebe15370317372a16a7ba55",
+    "ch09-guy-of-gisborne/data.js": "584b8420e1b0e23e47973e195840d1fe297329ef9c4a906446d4aaa72af4a29d",
+    "ch10-beggar/data.js": "3df70a5692f5d267507afcbd3dd11a1dfb1a36182e2bc42acd124d75c9b8cb2b"
+  }
+}

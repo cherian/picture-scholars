@@ -1,0 +1,200 @@
+{
+ "01-open-gates": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:59:47"
+ },
+ "02-who-brawls": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:20"
+ },
+ "03-sheriff-demand": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:04:29"
+ },
+ "04-own-land": {
+  "note": "Exactly ONE person in entire image: Sir Richard alone standing high on his castle wall, speaking downward to someone entirely OUTSIDE the frame. Remove the added green-clad archer/Robin. No Robin, Sheriff, guards or other person anywhere; no audience below the wall. Only Sir Richard, wall and trees.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:21:33"
+ },
+ "05-siege-threat": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:04:29"
+ },
+ "06-warrants": {
+  "note": "Exactly ONE person in entire image: Sir Richard alone on his castle wall, one open empty palm asking for proof. He speaks to someone entirely OUTSIDE the frame. Delete all extra archers, Robin, staff-holders and the money bag. NO ROBIN, no green-clad archer, no purse, no gold, no document, no offering and no other people anywhere. Only Sir Richard in a fine tunic, the wall and trees.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:23:02"
+ },
+ "07-kings-order": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:05:51"
+ },
+ "08-forced-withdrawal": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:05:51"
+ },
+ "09-glad-greeting": {
+  "note": "MANDATORY COSTUME: Robin wears a BRIGHT SCARLET RED TUNIC, not green, as in the rescue. Robin is the young clean-shaven man with shoulder-length light-brown hair on the left; Sir Richard is the older gray-haired bearded man on right. Their warm embrace remains. No green tunic, no green cloak, NO GREEN GARMENT anywhere in this picture. Exactly these two men. Robin right hand remains entirely hidden.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:23:02"
+ },
+ "10-bishop-repaid": {
+  "note": "Robin is the YOUNG clean-shaven man on LEFT with shoulder-length light-brown hair. He wears a BRIGHT SCARLET RED tunic, no green cloak. NO GREEN GARMENT on anybody. Sir Richard, older gray-haired bearded man, remains on right. Exactly two men, keep Robin right hand hidden behind his back.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:23:02"
+ },
+ "11-rest-and-care": {
+  "note": "MANDATORY COSTUME: Robin, the young clean-shaven man sitting on the RIGHT, wears a BRIGHT SCARLET RED TUNIC and no green cloak. NO GREEN GARMENT anywhere. Keep the surgeon on left in plain brown medieval clothes, Robin right hand already cleanly bandaged; no open injury or blood. Exactly two men.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:24:35"
+ },
+ "12-joyous-feast": {
+  "note": "MANDATORY: This is a CROWDED feast of two hundred men, with two very long tables running back into distance. Fill BOTH tables along their visible length with seated adult men, mostly in forest-green tunics. Do not show an empty hall or empty benches. Robin is the young clean-shaven man in foreground LEFT and wears a BRIGHT SCARLET RED TUNIC with NO green cloak; Sir Richard sits foreground right. Other guests can wear green, but ROBIN MUST WEAR SCARLET RED, not green. Show a clean white bandage or hide Robin\u2019s injured hand. No blood.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:24:35"
+ },
+ "13-strong-room": {
+  "note": "Robin, the YOUNG clean-shaven man on RIGHT with shoulder-length light-brown hair and cleanly bandaged hand, wears a BRIGHT SCARLET RED tunic and NO green cloak. NO GREEN GARMENT anywhere. Sir Richard on left offers the open gold chest while Robin declines with his uninjured hand. Both may stand; no kneeling required. Exactly two men.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:24:35"
+ },
+ "14-unjust-money": {
+  "note": "Robin, the YOUNG clean-shaven man on LEFT with shoulder-length light-brown hair and clean bandage around his hand, wears a BRIGHT SCARLET RED tunic, NO green cloak. NO GREEN GARMENT anywhere. Older gray-haired bearded Sir Richard listens on right. Exactly two men; no maps or papers on table.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:26:07"
+ },
+ "15-armory-gifts": {
+  "note": "Robin is the YOUNG clean-shaven man on LEFT with shoulder-length light-brown hair. He wears a BRIGHT SCARLET RED TUNIC, no green garment and no green cloak. NO GREEN GARMENT on any person. Older Sir Richard on right shows him racks of yew bows and bundled arrows with peacock-feather fletching. Exactly two people. Robin\u2019s right hand cleanly bandaged or hidden.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:26:07"
+ },
+ "16-silver-feathers": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:10:05"
+ },
+ "17-sheriff-london": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:11:18"
+ },
+ "18-complaint": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:11:18"
+ },
+ "19-royal-tourney": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:11:18"
+ },
+ "20-fair-questions": {
+  "note": "Exactly ONE person in entire image: King Richard ALONE inside his royal hall, seated leaning forward asking a question. Delete all outlaws, Robin, green-clad archers, visitors and audiences. NO ROBIN, no green clothes, no kneeling man, no other person anywhere. King speaks to someone entirely outside the frame. Crown is appropriate because he is now King.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:26:07"
+ },
+ "21-amnesty-trap": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:12:36"
+ },
+ "22-king-angry": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:12:36"
+ },
+ "23-one-king": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:13:40"
+ },
+ "24-mixed-feelings": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:13:40"
+ },
+ "25-royal-party": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:13:40"
+ },
+ "26-royal-greeting": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:14:52"
+ },
+ "27-brothers-arms": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:16:06"
+ },
+ "28-harbor-outlaws": {
+  "note": "Remove the invented map from the table completely. ABSOLUTELY NO MAPS, no drawings, no diagrams, no parchment, no documents and no text anywhere. The wooden table can hold only plain cups. Exactly King Richard and Sir Richard in a castle room, with the KING speaking and asking a serious question; Sir Richard listens. Do not add Robin or any other person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:27:41"
+ },
+ "29-whole-truth": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:16:06"
+ },
+ "30-chivalry": {
+  "note": "Exactly ONE person: King Richard ALONE in the castle room, a thoughtful pleased listening expression. Delete the added young green-clad Robin entirely. NO ROBIN, no archers, no green-clad visitor and NO OTHER PERSON. Tight portrait of the King listening to someone entirely outside frame. No map, documents or text.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:27:42"
+ },
+ "31-alone-greenwood": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:17:16"
+ }
+}

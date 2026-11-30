@@ -1,0 +1,391 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-firewood] What is Peter sent to the city to sell?
+   * Firewood
+     Perfect shoes
+     Church bells
+     Fruit baskets
+   evidence: Then one day this serf—let’s call him Peter—is sent to the city to sell some firewood.
+   explanation shown to the child: Peter is sent to sell firewood and bring the money back. (p. 78)
+[mc-city-shock] Which feature of the city does the Reader call a terrible shock for Peter?
+     children playing
+   * large crowds of people
+     herds of sheep
+     churches
+   evidence: For a young man who spends his days in open fields, the crowds of people pressing against him are a terrible shock.
+   explanation shown to the child: The large crowds shock Peter, who is used to open fields. (p. 80)
+[mc-churches] What places to pray does the city have?
+     Only guildhalls
+     Only shops
+   * Many churches
+     Only fields
+   evidence: The city has many churches.
+   explanation shown to the child: The city has many churches and dangers. (p. 80)
+[mc-bells] How does Peter know the time in the shaded streets?
+     He reads a clock at every shop.
+     He watches the sun from every street.
+     He counts the carts passing by.
+   * He listens for the toll of church bells.
+   evidence: He listens for the toll of church bells to know the time.
+   explanation shown to the child: Peter listens to the church bells. (p. 80)
+[mc-mud] What has rainy weather done to the dirt streets?
+   * Turned them to stinky mud tracks
+     Covered them with smooth paving stones
+     Kept them clean and dry
+     Filled them with tall grass
+   evidence: Rainy weather has turned the dirt streets to stinky mud tracks.
+   explanation shown to the child: Rainy weather turns dirt streets to stinky mud tracks. (p. 80)
+[mc-shops] Where do the city’s market-like shops open?
+     Into the lord’s fields
+   * Right onto the busy street
+     Only inside churches
+     Under the river
+   evidence: These shops are more like market stalls opening right onto the busy street.
+   explanation shown to the child: The shops open onto the busy street. (p. 81)
+[mc-shop-work] What happens in the back of each shop?
+     Merchants elect local officials.
+     Farmers store their harvest.
+   * People make items to sell.
+     Lords collect payments for charters.
+   evidence: In the back of each shop people make the items that will be sold in the shops.
+   explanation shown to the child: People make the goods that the shops sell. (p. 81)
+[mc-unit-q12] What important function did a guild fulfill in the medieval world?
+     The guild helped serfs find work in the towns.
+   * The guild trained young craftsmen so that the best products were provided.
+     The guilds trained young men to do farm work on the manor estate.
+     The guilds helped with day-to-day governing in small villages.
+   evidence: The guilds set standards for things like product quality and training.
+   explanation shown to the child: Guilds set standards for product quality and training. (p. 82)
+[mc-masters] Who makes the rules for a guild’s craft?
+   * The leading members, called master craftsmen
+     The youngest apprentices
+     Farmers from the manor estates
+     Visiting merchants from other cities
+   evidence: The leading members of each guild, called master craftsmen, make rules for their craft in the city.
+   explanation shown to the child: Master craftsmen are the guild’s leading members. (p. 82)
+[mc-apprentices] When do most people begin as apprentices?
+     After years as journeymen
+   * When they are children
+     After making a masterpiece
+     After retiring from a trade
+   evidence: Most start out as apprentices when they are children, helping their master at work.
+   explanation shown to the child: Most begin when they are children, helping their master at work. (p. 82)
+[mc-peter-age] What does Peter learn about becoming an apprentice?
+     He is already a master.
+     He must first become a king.
+   * He is too old to start.
+     He has already made a masterpiece.
+   evidence: Peter learns that he is too old to start as an apprentice.
+   explanation shown to the child: Peter is too old to begin as an apprentice. (p. 82)
+[mc-journeyman] What happens when an apprentice proves skillful in the craft?
+     The apprentice becomes a master immediately.
+     The apprentice starts the training over.
+     The apprentice returns to farm work.
+   * The apprentice is promoted to journeyman.
+   evidence: When an apprentice proves himself or herself to be skillful in the craft, he or she is promoted to journeyman.
+   explanation shown to the child: Skillful apprentices can become journeymen. (p. 83)
+[mc-masterpiece] What is a shoemaker’s masterpiece?
+   * A pair of perfect shoes
+     A basket of fruit
+     A cart of firewood
+     A city charter
+   evidence: For example, a shoemaker’s masterpiece is a pair of perfect shoes.
+   explanation shown to the child: Perfect shoes show the shoemaker’s skill. (p. 83)
+[mc-safer] What happened as Europe became somewhat safer from bandits and outlaws?
+     Trade stayed at the same low level.
+   * Trade began to increase.
+     Merchants stopped traveling.
+     City businesses began to close.
+   evidence: As Europe became somewhat safer from bandits and outlaws, trade began to increase.
+   explanation shown to the child: Safer travel helped trade increase. (p. 83)
+[mc-carriers] What did merchants need people to do?
+     Train children as apprentices
+     Collect money for charters
+   * Carry goods to other towns and cities to sell
+     Set standards for craft training
+   evidence: Merchants now needed people to carry their goods to other towns and cities to sell.
+   explanation shown to the child: Merchants needed goods carried between towns and cities. (p. 83)
+[mc-trade-work] Where does Peter decide to look for work?
+     As a city mayor
+     Back on the manor estate
+     As a guild apprentice
+   * In the growing trade between cities
+   evidence: Peter decides to look for work in the growing trade between cities.
+   explanation shown to the child: Peter looks for work in trade between cities. (p. 83)
+[mc-charter] What did a charter give townspeople permission to do?
+   * Elect their own mayors, sheriffs, and other officials
+     Choose every ruler in Europe
+     End all guild training
+     Stop merchants from selling goods
+   evidence: A charter was a document that granted townspeople permission to elect their own mayors, sheriffs, and other officials.
+   explanation shown to the child: A charter allowed the election of local officials. (p. 84)
+[mc-voters] Who could vote in these city elections?
+     All guild apprentices
+   * Only the powerful merchants
+     All serfs working in the city
+     Every townsperson
+   evidence: However, the only people who could vote in these elections were the powerful merchants.
+   explanation shown to the child: The powerful merchants had the right to vote. (p. 84)
+[mc-wealth] How did kings use wealth from towns and cities?
+     To make guild training shorter
+     To turn streets into fields
+   * To become more powerful
+     To give all their power to lords
+   evidence: Kings used the wealth from towns and cities to become more powerful.
+   explanation shown to the child: City wealth helped kings become more powerful. (p. 85)
+[mc-slow-change] How long did the decline of feudalism take?
+     A single day
+     Only until the next market
+     Only one week
+   * Many years
+   evidence: However, just as the decline of the Western Roman Empire happened over a long period of time, the decline of the feudal system took many years, too.
+   explanation shown to the child: The decline of feudalism took many years. (p. 85)
+
+== FACT OR FIB ==
+[tf-crowds] The city’s crowds shock Peter.  -> True   evidence: For a young man who spends his days in open fields, the crowds of people pressing against him are a terrible shock.
+[tf-bells] Peter listens to guild meetings to tell the time.  -> False   evidence: He listens for the toll of church bells to know the time.
+[tf-garbage] Dogs and pigs try to eat the garbage in the streets.  -> True   evidence: Dogs and pigs roam around, trying to make a meal of the garbage.
+[tf-workplace] People make a shop’s goods out in the fields.  -> False   evidence: In the back of each shop people make the items that will be sold in the shops.
+[tf-training] Guilds set standards for product quality and training.  -> True   evidence: The guilds set standards for things like product quality and training.
+[tf-peter-master] Peter learns that he can begin as a master craftsman.  -> False   evidence: Peter learns that he is too old to start as an apprentice.
+[tf-perfect-shoes] A shoemaker’s masterpiece is a pair of perfect shoes.  -> True   evidence: For example, a shoemaker’s masterpiece is a pair of perfect shoes. The masterpiece is proof that a journeyman has the skills to continue the high standards of the guild.
+[tf-voting] Every child can vote in city elections under these charters.  -> False   evidence: However, the only people who could vote in these elections were the powerful merchants.
+[tf-king-wealth] Kings use wealth from towns and cities to become more powerful.  -> True   evidence: Kings used the wealth from towns and cities to become more powerful.
+[tf-decline] The feudal system declines in a single day.  -> False   evidence: However, just as the decline of the Western Roman Empire happened over a long period of time, the decline of the feudal system took many years, too.
+
+== ORDER ==
+  Begin as an apprentice, helping a master.
+     evidence: Most start out as apprentices when they are children, helping their master at work.
+  Prove skill and become a journeyman.
+     evidence: When an apprentice proves himself or herself to be skillful in the craft, he or she is promoted to journeyman.
+  After years of work, request master status and produce a masterpiece.
+     evidence: A journeyman will work in this way for many years to prove himself to be highly skilled in his craft and a reliable member of the guild. Finally, the journeyman can request that the guild raise him to the status of master. Part of the process of becoming a master require that the journeyman produce a masterpiece.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['apprentice', 'church bells', 'firewood', 'journeyman', 'masterpiece', 'merchants', 'mud', 'quality', 'shops', 'trade']
+[fill-firewood] (book, p. 78) He leaves home with a cart filled with ____.
+   -> ['firewood']
+[fill-bells] (book, p. 80) He listens for the toll of ____ to know the time.
+   -> ['church bells']
+[fill-mud] (book, p. 80) Rainy weather has turned the dirt streets to stinky ____ tracks.
+   -> ['mud']
+[fill-shops] (book, p. 81) The streets are full of ____.
+   -> ['shops']
+[fill-quality] (book, p. 82) The guilds set standards for things like product ____ and training.
+   -> ['quality']
+[fill-apprentice] (book, p. 82) Peter learns that he is too old to start as an ____.
+   -> ['apprentice']
+[fill-journeyman] (book, p. 83) When an apprentice proves himself or herself to be skillful in the craft, he or she is promoted to ____.
+   -> ['journeyman']
+[fill-masterpiece] (book, p. 83) A ____ is a perfect example of a finished product for his craft.
+   -> ['masterpiece']
+[fill-trade] (book, p. 83) Peter decides to look for work in the growing ____ between cities.
+   -> ['trade']
+[fill-merchants] (book, p. 84) However, the only people who could vote in these elections were the powerful ____.
+   -> ['merchants']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-impression] CORE (sample) What is Peter’s impression of the city?
+   model: He is astonished by the crowds and the variety of activities. He is excited by all the new sights but horrified by some of the smells. He is fascinated with the city and city life.
+   mention: Describe the crowds and activities. (p. 80)
+   mention: Explain both his excitement and his thoughts about the smells. (p. 80)
+[qa-guilds] CORE (sample) What were guilds, and what did they do?
+   model: A guild was a group that controlled a particular craft. Master craftsmen led the guild and made rules. Guilds set standards for product quality and training. Would-be members trained for years with guild members.
+   mention: Explain what craft guilds controlled. (p. 82)
+   mention: Name their standards for quality and training. (p. 82)
+[qa-charter] CORE (sample) Why would people want a city charter?
+   model: A charter gave townspeople permission to elect their own mayors, sheriffs, and other officials. It let them establish local government. Only the powerful merchants could vote in those elections.
+   mention: Explain what a charter allowed the town to do. (p. 84)
+   mention: Say which people were allowed to vote. (p. 84)
+[qa-feudalism] CORE (sample) Why did the growth of cities help bring an end to feudalism?
+   model: Kings used wealth from towns and cities to become more powerful. Lords slowly began to lose power to kings, and people’s ties to lords weakened. The decline of feudalism took many years.
+   mention: Connect city wealth with the kings’ growing power. (p. 85)
+   mention: Describe the weakening ties to lords and the slow decline. (p. 85)
+
+== DEEP QUESTIONS ==
+[why] Why did city growth help kings gain power while feudal lords lost influence?
+   premise: Kings used wealth from towns and cities to become more powerful. (p. 85)
+   premise: People’s ties to lords were weakening. (p. 85)
+   starter: City wealth helped kings… while lords…
+   checklist: Connect the wealth of towns with the power of kings. (p. 85)
+   checklist: Describe the weakening ties to feudal lords. (p. 85)
+   talk: Why should we describe this as a slow change?
+[compare] How were an apprentice and a journeyman alike and different?
+   premise: Most apprentices started as children, helping their masters at work. (p. 82)
+   premise: Journeymen could practice their trade and earn wages. (p. 83)
+   starter: Both learned and worked at a craft. An apprentice… A journeyman…
+   checklist: Describe an apprentice’s learning and work. (p. 82)
+   checklist: Explain what a journeyman could do after proving skill. (p. 83)
+   talk: How did the masterpiece fit into this path?
+[whatif] Suppose merchants no longer needed goods carried between cities. How might Peter’s plans change?
+   premise: Peter was too old to begin as an apprentice. (p. 82)
+   premise: He decided to look for work in the growing trade between cities. (p. 83)
+   starter: Peter might have to… because…
+   checklist: He might lose the kind of work he hoped to find. (p. 83)
+   checklist: Maybe he would look elsewhere, since he was too old to begin as an apprentice. (p. 82)
+   talk: Which facts help you explain the difficulty without inventing what Peter actually did?
+[judge] Would you have wanted to stay in Peter’s city? Support your opinion with benefits and difficulties.
+   premise: The city’s sights excited Peter, but its smells horrified him. (p. 80)
+   premise: The city had many shops selling goods and services. (p. 81)
+   starter: I would… because… But I would also have to think about…
+   checklist: Use a fact about the city’s sights, crowds, smells, or dangers. (p. 80)
+   checklist: Use a fact about work in the shops. Either opinion can be supported. (p. 81)
+   talk: Which fact might make someone choose the other answer?
+
+== PANELS ==
+--- panel 1 (Reader p. 78)
+  caption: The Reader asks us to imagine a young serf named Peter. He has spent his life working in fields.
+  alt text: The Reader asks us to imagine a young serf named Peter. He has spent his life working in fields.
+  Guide: Peter is an imagined person who helps us explore city life.
+--- panel 2 (Reader p. 78)
+  caption: Peter is sent to sell firewood in the city and bring back the money.
+  alt text: Peter is sent to sell firewood in the city and bring back the money.
+  Guide: His trip begins with a job: sell the wood.
+--- panel 3 (Reader p. 80)
+  caption: The crowds shock Peter. He is used to the open fields.
+  alt text: The crowds shock Peter. He is used to the open fields.
+  Guide: The crowded city feels very different from the fields.
+--- panel 4 (Reader p. 80)
+  caption: Peter sees children playing, women carrying fruit, and men herding sheep. They pay him no attention.
+  alt text: Peter sees children playing, women carrying fruit, and men herding sheep. They pay him no attention.
+  Guide: People carry on with their own busy lives.
+--- panel 5 (Reader p. 80)
+  caption: The city has many churches and places to pray. It also has dangers, including thieves.
+  alt text: The city has many churches and places to pray. It also has dangers, including thieves.
+  Guide: Places to pray and dangers existed in the same city.
+--- panel 6 (Reader p. 80)
+  caption: Tall rows of buildings shade narrow streets. Peter listens to church bells to know the time.
+  alt text: Tall rows of buildings shade narrow streets. Peter listens to church bells to know the time.
+  Guide: Church bells help Peter tell the time.
+--- panel 7 (Reader p. 80)
+  caption: Waste and rotting food collect in the streets. Rain makes the dirt streets muddy; dogs and pigs search the garbage.
+  alt text: Waste and rotting food collect in the streets. Rain makes the dirt streets muddy; dogs and pigs search the garbage.
+  Guide: City life could be exciting and unpleasant at the same time.
+--- panel 8 (Reader p. 81)
+  caption: After selling his wood, Peter heads home. The city’s sights and sounds stay in his thoughts.
+  alt text: After selling his wood, Peter heads home. The city’s sights and sounds stay in his thoughts.
+  Guide: He has sold his firewood, but he keeps thinking about the city.
+--- panel 9 (Reader p. 81)
+  caption: Peter decides to run away to the city. After a few weeks back on the manor estate, he escapes.
+  alt text: Peter decides to run away to the city. After a few weeks back on the manor estate, he escapes.
+  Guide: He still needs to find a way to earn a living.
+--- panel 10 (Reader p. 81)
+  caption: The city’s busy streets are full of shops, including bakers, tailors, carpenters, and cobblers.
+  alt text: The city’s busy streets are full of shops, including bakers, tailors, carpenters, and cobblers.
+  Guide: Shops open right onto the street.
+--- panel 11 (Reader p. 81)
+  caption: People make goods at the back of the shops. The finished goods are sold in the shops.
+  alt text: People make goods at the back of the shops. The finished goods are sold in the shops.
+  Guide: Making and selling happen in the same shop.
+--- panel 12 (Reader p. 81)
+  caption: Peter visits shopkeepers and clerks to ask how he can find work.
+  alt text: Peter visits shopkeepers and clerks to ask how he can find work.
+  Guide: Wanting a shop job does not mean he can start one.
+--- panel 13 (Reader p. 81-82)
+  caption: Each kind of city business has a guild. Shoemakers, carpenters, and tailors are among the examples.
+  alt text: Each kind of city business has a guild. Shoemakers, carpenters, and tailors are among the examples.
+  Guide: A guild controls a particular craft.
+--- panel 14 (Reader p. 82)
+  caption: Master craftsmen lead the guild and make rules for their craft. Most are men, but some are women.
+  alt text: Master craftsmen lead the guild and make rules for their craft. Most are men, but some are women.
+  Guide: The guild’s leaders make the craft’s rules.
+--- panel 15 (Reader p. 82)
+  caption: Guild rules set standards for product quality and training.
+  alt text: Guild rules set standards for product quality and training.
+  Guide: Guild standards shape both the work and the training.
+--- panel 16 (Reader p. 82)
+  caption: Most future guild members begin as children. They spend years learning and helping a master.
+  alt text: Most future guild members begin as children. They spend years learning and helping a master.
+  Guide: An apprentice learns a trade from a master craftsman.
+--- panel 17 (Reader p. 82)
+  caption: Peter learns that he is too old to start as an apprentice.
+  alt text: Peter learns that he is too old to start as an apprentice.
+  Guide: Peter must look for a different kind of work.
+--- panel 18 (Reader p. 83)
+  caption: An apprentice who proves skillful can be promoted to journeyman.
+  alt text: An apprentice who proves skillful can be promoted to journeyman.
+  Guide: A journeyman has proved skill in the craft.
+--- panel 19 (Reader p. 83)
+  caption: A journeyman may practice the trade and earn wages. Some work for a master; others work with another journeyman.
+  alt text: A journeyman may practice the trade and earn wages. Some work for a master; others work with another journeyman.
+  Guide: Skill opens the way to paid craft work.
+--- panel 20 (Reader p. 83)
+  caption: A journeyman works for many years to prove both skill and reliability.
+  alt text: A journeyman works for many years to prove both skill and reliability.
+  Guide: Becoming highly skilled takes years of work.
+--- panel 21 (Reader p. 83)
+  caption: To become a master, a journeyman must produce a masterpiece. For a shoemaker, that means a pair of perfect shoes.
+  alt text: To become a master, a journeyman must produce a masterpiece. For a shoemaker, that means a pair of perfect shoes.
+  Guide: A masterpiece proves the skills needed to keep guild standards.
+--- panel 22 (Reader p. 83)
+  caption: Trade had been limited after Rome’s fall. As Europe became somewhat safer, trade began to grow.
+  alt text: Trade had been limited after Rome’s fall. As Europe became somewhat safer, trade began to grow.
+  Guide: Safer travel helped trade increase.
+--- panel 23 (Reader p. 83)
+  caption: Merchants need people to carry goods to other towns and cities for sale.
+  alt text: Merchants need people to carry goods to other towns and cities for sale.
+  Guide: Growing trade creates work carrying goods.
+--- panel 24 (Reader p. 83)
+  caption: Peter decides to look for work in the growing trade between cities.
+  alt text: Peter decides to look for work in the growing trade between cities.
+  Guide: He looks for work; the Reader does not say he has found it.
+--- panel 25 (Reader p. 83)
+  caption: Trade and business help cities grow. London, Paris, and Venice are among the cities that expand.
+  alt text: Trade and business help cities grow. London, Paris, and Venice are among the cities that expand.
+  Guide: Many people prefer city life to life on a manor estate.
+--- panel 26 (Reader p. 84)
+  caption: Churches, halls, shops, and houses crowd behind the city walls.
+  alt text: Churches, halls, shops, and houses crowd behind the city walls.
+  Guide: The city brings many kinds of buildings together.
+--- panel 27 (Reader p. 84)
+  caption: Towns offer money to a king, or sometimes a lord, in exchange for a charter.
+  alt text: Towns offer money to a king, or sometimes a lord, in exchange for a charter.
+  Guide: A charter gives the town permission to choose local officials.
+--- panel 28 (Reader p. 84)
+  caption: A charter lets townspeople elect their own mayors, sheriffs, and other local officials.
+  alt text: A charter lets townspeople elect their own mayors, sheriffs, and other local officials.
+  Guide: Local government becomes part of city life.
+--- panel 29 (Reader p. 84)
+  caption: Only powerful merchants can vote in these city elections.
+  alt text: Only powerful merchants can vote in these city elections.
+  Guide: The right to vote belongs to powerful merchants.
+--- panel 30 (Reader p. 85)
+  caption: From around 1000, lords slowly lose power to kings. People’s ties to lords weaken.
+  alt text: From around 1000, lords slowly lose power to kings. People’s ties to lords weaken.
+  Guide: Power shifts slowly from feudal lords toward kings.
+--- panel 31 (Reader p. 85)
+  caption: Kings use wealth from towns and cities to become more powerful.
+  alt text: Kings use wealth from towns and cities to become more powerful.
+  Guide: City wealth helps kings gain power.
+--- panel 32 (Reader p. 85)
+  caption: Strong kings establish kingdoms such as England, France, and Castile. The decline of feudalism takes many years.
+  alt text: Strong kings establish kingdoms such as England, France, and Castile. The decline of feudalism takes many years.
+  Guide: Feudalism declines over many years, not all at once.
+--- vocabulary guild: a group of businessmen who control a certain craft
+--- vocabulary apprentice: a person who is learning a trade from a master craftsman
+--- vocabulary journeyman: a guild member who is considered qualified to work for wages in a particular trade
+--- vocabulary masterpiece: a perfect example of a finished product of some craft
+--- vocabulary charter: a document given by a ruler to a group of people that allows them to elect their own government officials
+--- true/false 1: The city’s crowds shock Peter. True. He is used to spending his days in open fields. (p. 80)
+--- true/false 2: Peter listens to guild meetings to tell the time. Fib. He listens for the toll of church bells. (p. 80)
+--- true/false 3: Dogs and pigs try to eat the garbage in the streets. True. They roam around trying to make a meal of the garbage. (p. 80)
+--- true/false 4: People make a shop’s goods out in the fields. Fib. They make the goods in the back of each shop. (p. 81)
+--- true/false 5: Guilds set standards for product quality and training. True. These standards are part of the guild’s role. (p. 82)
+--- true/false 6: Peter learns that he can begin as a master craftsman. Fib. He learns that he is too old even to start as an apprentice. (p. 82)
+--- true/false 7: A shoemaker’s masterpiece is a pair of perfect shoes. True. A masterpiece proves the skills needed for the guild’s high standards. (p. 83)
+--- true/false 8: Every child can vote in city elections under these charters. Fib. Only powerful merchants can vote. (p. 84)
+--- true/false 9: Kings use wealth from towns and cities to become more powerful. True. City wealth helps the kings become more powerful. (p. 85)
+--- true/false 10: The feudal system declines in a single day. Fib. Its decline takes many years. (p. 85)
+--- big question: City life had crowds, shops, crafts, and trade. It also had dirt and danger. Guilds controlled crafts, and charters let powerful merchants choose local officials.
+--- big question reason: Crowded streets Peter was used to open fields. City crowds shocked him.
+--- big question reason: Difficult conditions Waste, mud, and garbage made the city unpleasant.
+--- big question reason: Making and selling Many shops made and sold goods along the streets.
+--- big question reason: Guild training Craft guilds set standards and required years of training.
+--- big question reason: Work in trade Merchants needed people to carry goods between cities.
+--- big question reason: Local government Charters allowed local elections, but only powerful merchants could vote.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

@@ -1,0 +1,14 @@
+vocab|dejected|Child-level meaning authored from Reader context p216; no definition supplied there.
+vocab|fray|Child-level meaning authored from Reader context p220; no definition supplied there.
+vocab|scout|Child-level meaning authored from Reader context p215; no definition supplied there.
+vocab|rally|Child-level meaning authored from Reader context p222; no definition supplied there.
+vocab|confession|Child-level meaning authored from Reader context p214; no definition supplied there.
+vocab|pursuers|Child-level meaning authored from Reader context p222; no definition supplied there.
+neg|mc-3|No second thought describes David’s response, not who noticed the feet.
+neg|mc-4|No attack is expected explicitly identifies the far side; it does not negate its location.
+neg|mc-6|No chance describes the guard’s inability to cry out, not whether Arthur took his uniform and keys.
+neg|tf-4|No chance describes the guard’s inability to cry out; Arthur explicitly got his keys.
+neg|mc-9|The appeal explicitly names the Bishop; cannot stand by describes the action he must prevent.
+neg|mc-10|The question asks what the palmer left untouched; evidence explicitly says he did not touch the ropes.
+neg|mc-11|Not so fast addresses the Sheriff; the passage explicitly names Much before he cuts the bonds.
+num|191|Citation of the promise recalled in TG question11: Reader Chapter14 p191, verified in work/ch14/read.txt.

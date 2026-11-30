@@ -1,0 +1,34 @@
+from pathlib import Path
+p=Path(__file__).with_name('build_data.py');s=p.read_text()
+r={
+'he came from a cloud bright as flame':'he came from a black cloud in a bright flame and was himself bright as flame',
+'This changes his plan to move home.':'This makes him put off his plan to move.',
+"'Earth from the roof of his cave and the hill','The planks of his table','The ship’s remaining deck','A pile of barley stalks'":"'Earth from his cave roof and hill','Wood from the poles of his tent','Stones from the top of his wall','Sand from the deck of the wreck'",
+"'Three times, about eight minutes apart','Once, for a whole day','Twice, one day apart','Four times, each morning'":"'Three times, eight minutes apart','Twice, about a day apart','Four times, about a week apart','Once, for most of the day'",
+"'Sick like one tossed at sea','Hungry for bread','Sleepy and peaceful','Excited to explore'":"'Sick, like one tossed at sea','Hungry, as after a long walk','Sleepy, as after a day of labor','Cold, as in a shivering fit'",
+"'The violent rain was ready to beat down his tent','His dog was hiding inside','He wanted to count the coins','The sea had become calm'":"'The violent rain threatened his tent','A new earthquake shook the shore','The wind blew away his supplies','His dog ran back into it'",
+"'Everything was in order, well-concealed and safe from danger','His new boat was finished','He had no tent to move','He expected the captain that day'":"'His home was orderly, concealed and safe','His tools were too heavy to carry','The open ground was covered with sand','The tent had already been washed away'",
+"'A wall of poles and ropes in a circle','A stone tower with a gate','A moat full of sea water','A row of planted barley'":"'A circle of poles and ropes','A circle of stones and sand','A double row of growing trees','A deep ditch filled with water'",
+"'A wheel with a string to turn it with his foot','His dog turning a handle','A stream flowing over the stone','A sailor holding the tools'":"'A wheel turned by his foot','A handle turned by his dog','A stream flowing over the stone','A heavy weight pulling a rope'",
+"'When the tide was out','During the hurricane','Only at midnight','When the sea froze'":"'When the tide was out','When the tide came in','When the hurricane began blowing','When the rain beat hardest'",
+"'Gunpowder, wet and caked as hard as stone','Dry barley and rice','A Bible and paper','Fresh water and fish'":"'Wet gunpowder caked hard as stone','Rice and barley ready for planting','Dry powder ready for his gun','Fresh water kept in glass bottles'",
+"'Several casks and two seamen’s chests','His tent and his fence','The dog and two cats','His chair and his table'":"'Several casks and two seamen’s chests','Several planks and the ship’s boat','His old tent and its poles','His wooden table and two chairs'",
+"'A square bottle of water mixed with rum','A pot of stew','A bag of dry powder','A new calendar'":"'A bottle of water and rum','A pot of broth and meat','A bag of biscuits and rice','A chest of tools and powder'",
+"Q('e','What did he thank God for as he recovered?',['His recovery from sickness','A new ship arriving','A message from his father','A new house on the other coast'],'This touched my heart and I knelt down and thanked God for my recovery.',68)":"Q('e','What moved Crusoe to kneel and give thanks?',['He had been delivered from sickness','A ship had arrived near the island','He had received a message from home','His new home had survived another storm'],'It did occur to me that I had been delivered from sickness. This touched my heart and I knelt down and thanked God for my recovery.',68)",
+"Q(None,'What did he now wish for more than deliverance from suffering?',['Deliverance from sin','A bigger cave','More coins from the wreck','A new tobacco pipe'],panels[34]['book'],68)":"Q(None,'How did Crusoe’s greatest wish change?',['He wished more to be free from sin','He wished more to build a larger home','He wished more to find gold in the wreck','He wished more to grow a larger crop'],panels[34]['book'],68)",
+"('recovery','This touched my heart and I knelt down and thanked God for my ___.',68)":"('recovery','It did occur to me that I had been delivered from sickness. This touched my heart and I knelt down and thanked God for my ___.',68)"
+}
+for a,b in r.items():
+ assert a in s,a
+ s=s.replace(a,b)
+# Bank audit: the single TG word remains exact; split semantically overlapping invented blanks.
+s=s.replace("dict(id='book',title='Sentences from the book',note='Find the missing word: each blank needs the exact word the book uses.',extra=['powder'],items=bookitems)","dict(id='book',title='Sentences from the book',note='Find the missing word: each blank needs the exact word the book uses.',extra=['powder'],items=[x for x in bookitems if x['a'][0] not in ['turtle','dream','biscuit']]),dict(id='book-food',title='More words from the book',note='Find the book’s word. Read the whole sentence before choosing.',extra=['ladder'],items=[x for x in bookitems if x['a'][0] in ['turtle','biscuit']]),dict(id='book-dream',title='A dream remembered',note='Find the book’s word for what he woke from.',extra=['foot','ladder'],items=[x for x in bookitems if x['a'][0]=='dream'])")
+# Restrict food bank alternative: a large biscuit could fit turtle unless the shoreline context names the animal.
+s=s.replace("('turtle','Going down to the sea, I found a large ___, the first I had ever seen.',63)","('turtle','Going down to the sea, I found a large ___, the first I had ever seen. Had I happened to be on the other side of the island, I found out later, I would have seen hundreds every day.',63)")
+p.write_text(s)
+p=Path(__file__).parents[1]/'ch05/build_data.py';s=p.read_text().replace('The hillside shelters it from the sun until nearly sunset.','It is sheltered from the heat until nearly sunset.').replace('Useful things, even without gold.','Less valuable, but just as useful.').replace("'A compass, gold and a crown'","'A pick-axe, a shovel and needles'")
+s=s.replace("B('fill-b-calendar','calendar','Thus I kept my ___.',49)","B('fill-b-ladder','ladder','The entrance was not through a door, but by a short ___ over the top that, when I was in, I lifted over after me, so I was completely fenced in.','44-45')")
+s=s.replace("extra=['ladder'],items=bookitems","extra=['calendar'],items=[x for x in bookitems if x['a'][0]!='health']" )
+s=s.replace("dict(id='today',title='Use the words today'","dict(id='book-health',title='A reason for thanks',note='Find the book’s word for what he had besides his supplies.',extra=['ladder','shelves'],items=[x for x in bookitems if x['a'][0]=='health']),dict(id='today',title='Use the words today'")
+s=s.replace("B('fill-b-health','health','I had these, and ___.',49)","B('fill-b-health','health','What would I have done without a gun or tools or clothes? I had these, and ___.',49)")
+p.write_text(s)

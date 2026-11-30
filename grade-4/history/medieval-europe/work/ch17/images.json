@@ -1,0 +1,203 @@
+{
+ "01-the-youngest-son": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:41:16"
+ },
+ "02-john-lackland": {
+  "note": "John is NOT yet king. His head must be completely bare: NO crown, NO circlet, NO gold band, NO hat, NO headband, NO jewelry in his hair. Ignore the crown suggestion in the character description for this scene. Show exactly one uncrowned young adult John beside one plain chair.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-10T10:04:58"
+ },
+ "03-older-brothers-first": {
+  "note": "John is a young man who is NOT yet king. His head must be completely bare: NO crown, NO circlet, NO gold band, NO hat, NO headband, NO jewelry in his hair. Ignore the crown suggestion in the character description for this scene. Keep exactly one uncrowned John standing beside an empty throne; do not seat him on it.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-10T10:06:17"
+ },
+ "04-raised-in-a-monastery": {
+  "note": "The Reader says John was raised in a monastery but does not describe a lesson. Show exactly one young boy John with bare head and exactly one monk simply standing quietly together in the monastery room, BOTH with EMPTY HANDS. Remove the herb lesson: no herbs, plants, garden, bowl, mortar, basket, jug, tools, instructional objects, table, books or writing. No extra people.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-10T10:06:17"
+ },
+ "05-john-becomes-king": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:44:47"
+ },
+ "06-a-mixed-judgment": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:44:47"
+ },
+ "07-lands-under-attack": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:45:01"
+ },
+ "08-john-loses-lands": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:47:05"
+ },
+ "09-higher-war-taxes": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:47:05"
+ },
+ "10-hostages-for-payment": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:47:05"
+ },
+ "11-merchants-and-nobles": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:48:09"
+ },
+ "12-a-dispute-with-the-pope": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:48:10"
+ },
+ "13-a-powerful-pope": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:48:58"
+ },
+ "14-closed-churches": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:51:21"
+ },
+ "15-duties-put-on-hold": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:49:43"
+ },
+ "16-john-gives-in": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:50:33"
+ },
+ "17-barons-still-angry": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:52:04"
+ },
+ "18-demands-in-a-document": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:54:09"
+ },
+ "19-the-great-charter": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:53:24"
+ },
+ "20-limits-on-a-king": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:54:56"
+ },
+ "21-the-threat-of-war": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:54:56"
+ },
+ "22-john-accepts": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:55:43"
+ },
+ "23-the-seal-in-the-meadow": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:56:43"
+ },
+ "24-copies-made-by-hand": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:56:43"
+ },
+ "25-copies-across-the-kingdom": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:57:52"
+ },
+ "26-the-next-year": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:58:40"
+ },
+ "27-revised-versions": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T09:58:40"
+ },
+ "28-henry-approves-a-version": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:00:22"
+ },
+ "29-part-of-english-law": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:00:22"
+ },
+ "30-the-king-and-the-law": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:00:22"
+ },
+ "31-rules-that-lasted": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:01:53"
+ },
+ "32-ideas-with-a-long-reach": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:01:53"
+ },
+ "33-an-early-step": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-10T10:02:28"
+ }
+}

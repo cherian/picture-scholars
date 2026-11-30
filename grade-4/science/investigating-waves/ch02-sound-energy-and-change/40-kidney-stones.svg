@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<g transform="translate(220,620) scale(0.8)"><rect x="-70" y="-100" width="140" height="200" rx="16" fill="#3a4a58" stroke="#1f2f3d" stroke-width="6"/><circle cx="0" cy="25" r="52" fill="#25313b" stroke="#8aa0b0" stroke-width="6"/><circle cx="0" cy="25" r="16" fill="#8aa0b0"/><circle cx="0" cy="-60" r="18" fill="#25313b" stroke="#8aa0b0" stroke-width="5"/></g>
+<path d="M360,500 Q400,620 360,740" fill="none" stroke="#4fa8dc" stroke-width="10" stroke-linecap="round"/>
+<path d="M430,500 Q470,620 430,740" fill="none" stroke="#4fa8dc" stroke-width="10" stroke-linecap="round"/>
+<path d="M500,500 Q540,620 500,740" fill="none" stroke="#4fa8dc" stroke-width="10" stroke-linecap="round"/>
+<path d="M570,500 Q610,620 570,740" fill="none" stroke="#4fa8dc" stroke-width="10" stroke-linecap="round"/>
+<path d="M640,500 Q680,620 640,740" fill="none" stroke="#4fa8dc" stroke-width="10" stroke-linecap="round"/>
+<path d="M820,560 l60,-40 l70,30 l20,70 l-50,60 l-80,-10 l-30,-60z" fill="#c9b18a" stroke="#1f2f3d" stroke-width="6" stroke-linejoin="round"/>
+<line class="dim" x1="1000" y1="620" x2="1124" y2="620"/><path class="dimh" d="M1150,620L1124,635.6L1124,604.4z"/>
+<path d="M1240,560 l24,-16 l26,12 l6,26 l-20,22 l-28,-4 l-12,-22z" fill="#c9b18a" stroke="#1f2f3d" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1330,620 l24,-16 l26,12 l6,26 l-20,22 l-28,-4 l-12,-22z" fill="#c9b18a" stroke="#1f2f3d" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1250,680 l24,-16 l26,12 l6,26 l-20,22 l-28,-4 l-12,-22z" fill="#c9b18a" stroke="#1f2f3d" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1400,560 l24,-16 l26,12 l6,26 l-20,22 l-28,-4 l-12,-22z" fill="#c9b18a" stroke="#1f2f3d" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1420,680 l24,-16 l26,12 l6,26 l-20,22 l-28,-4 l-12,-22z" fill="#c9b18a" stroke="#1f2f3d" stroke-width="5" stroke-linejoin="round"/>
+<text x="220" y="820" class="t tm mid" style="font-size:44px">the source</text>
+<text x="530" y="820" class="t tr mid" style="font-size:44px">sound waves</text>
+<text x="880" y="820" class="t tm mid" style="font-size:44px">a kidney stone</text>
+<text x="1330" y="820" class="t tm mid" style="font-size:44px">smaller pieces</text>
+</svg>

@@ -1,0 +1,197 @@
+People listen to music on a radio when they
+ride in a car. Or they watch TV when at
+home. How do these devices work?
+Both a car radio and a TV receive a signal
+that has been broadcast. To broadcast
+means to transmit, or transfer, a signal in
+some form of a wave. Broadcast stations
+such as radio and television stations send
+signals in the form of waves to receivers
+in TVs and radios. The signals transmit
+information such as symbols, pictures,
+and sounds, and often they do so in the
+form of waves.
+Broadcasting devices
+use technology to
+change sounds or
+pictures to signals in
+the form of waves.
+These wave signals
+are broadcast in a
+unique pattern. The
+pattern is sent as a
+wave signal from one device to another. That device transforms
+the wave signal back to sounds or pictures.
+Using Signals Using Signals Chapter
+6
+Big Question
+How are waves used
+to send signals?
+Vocabulary
+transfer, v. to move
+from one place to
+another
+information, n.
+types of data such
+as pictures, sounds,
+and messages
+33
+What Is Analog Information?
+There are two ways to send information in a wave signal. You can
+use analog signals or digital signals.
+Analog signals send information using a
+continuous flow of electrical energy. Patterns
+of electrical energy travel as a continuous
+wave whose pattern varies as it travels
+through the atmosphere or through electrical
+devices. An old-style phonograph record uses
+an analog signal when
+the needle moves up and
+down on the record to
+create a flow of electrical
+energy. That energy powers
+speakers, and we hear the
+recording from the record.
+TV broadcasts once used
+analog signals to send
+and receive information
+in the form of radio waves
+through the atmosphere.
+Most radio broadcasts
+still do. These are analog
+signals because they
+are a continuous flow of
+wave energy.
+Broadcast towers send the digital and
+analog signals across large areas.
+Vocabulary
+analog, adj.
+describing signals
+sent as continuous
+waves
+34
+What Is Digital Information?
+An analog signal is always a continuous
+flow of information. The other way that
+signals can be sent is by using digital
+signals. Digit means number. Digital
+communication turns information into
+number patterns. Information sent by
+digital signals is not continuous—it is broken down into digits, or
+millions of individual bits of information.
+Digital signals exist in discrete bits and often only include the
+numbers 0 and 1. Information is thus broken into a pattern
+and is a code. Think of a digital signal as a switch being turned
+on and off. This code can be sent with or without wires. With
+a digital signal, information can be sent anywhere. Tablets,
+computers, and cell phones use digital signals to send and
+receive information.
+In common computers,
+digital signals are coded
+in patterns. For example,
+01000001 represents the
+letter A. It would take a
+lot of 0s and 1s to write
+your name on your paper
+using this code! Digital
+signals can be recorded
+onto CDs, DVDs, and
+Blu-ray™ discs.
+Look closely at the diagrams for digital and analog
+signals. How are they similar and different?
+Vocabulary
+digital, adj.
+describing signals
+sent as separate bits
+and not continuous
+35
+Cell Phones Use Wave Signals to Transfer Information
+Imagine using a phone to send a text message. You type the
+message and press send. Then your friend gets the message. But
+what is really happening?
+Cell phones use digital signals to send messages. A cell phone
+turns your message into a digital pattern of 0s and 1s.
+A cell phone uses digital signals to
+change a message into a pattern of
+0s and 1s. The pattern is sent in radio
+waves to a cell phone tower.
+36
+The cell phone then sends this digital signal by radio waves to a
+cell phone tower. The cell phone tower passes the message on
+by sending the signal to another tower or directly to your friend’s
+cell phone. Your friend’s phone receives the code and changes
+the pattern of numbers back into a text message that your friend
+can see.
+The cell phone receiving
+the signal changes
+the pattern back to a
+message.
+The tower relays the signal to
+another tower or directly to the
+receiving cell phone.
+37
+GPS Uses Wave Signals to Transfer Information
+GPS stands for Global Positioning System. You may have used a
+GPS device or app when traveling or playing a game. GPS can help
+people find their location or figure out where some other location
+is. The system began as a tool for people in the military to know
+exactly where they were when in remote places. It is now used by
+people everywhere.
+Suppose you
+wanted to know
+your exact location
+on Earth. How can
+the GPS app in
+your cell phone
+do that? A device
+such as a cell
+phone broadcasts
+a signal of radio
+waves to three
+different satellites.
+Each satellite is a different
+distance from the phone. So
+it takes radio waves different
+amounts of time to travel
+from the phone to each
+satellite and back. That data
+can be used to figure out
+where the phone is located.
+38
+The satellites return the radio wave signals back to your cell phone.
+Your cell phone measures how long it took the waves to travel
+to and from the three satellites. It then performs calculations to
+determine your location. Notice that the signal is a simple one,
+a radio wave.
+Do you want to
+know how far
+away the nearest
+gas station is?
+Do you want to
+know how far it is
+from school? Do
+you want to know
+where to find
+a fishing spot?
+You can find out
+using GPS!
+39
+Fiber Optics Uses Wave Signals to Transfer Information
+Fiber optics is a process of transferring information via light waves
+using a special cable. Light travels in waves along bundles of thin,
+flexible glass fibers. The fibers are bundled inside the cable. If you
+have ever used cable TV, you have used fiber optics.
+How are light waves used to send signals in a fiber optic cable?
+First, a transmitter changes information—such as a recording of
+a TV show—to digital code. The code is then transformed from
+numbers to flashes of light. The light waves enter one end of
+the cable. The cable is special. It allows the light to move freely
+through it without disrupting the wave pattern.
+The other end of the cable is attached to a receiver. The receiver
+receives the light waves and translates them back to an electronic
+digital signal. Finally, the electronic signal is translated back to
+information the device can understand. You can then watch your
+favorite TV show!
+Fibers inside a cable carry light waves, which can then be transformed
+to information your device can understand.
+40

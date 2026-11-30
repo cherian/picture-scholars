@@ -1,0 +1,568 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] If you smile at a friend, what does your friend know?
+   * That you are happy
+     That you are leaving
+     That you mean no
+     That you are cold
+   evidence: If you smile at a friend, the friend knows that you are happy.
+   explanation shown to the child: If you smile at a friend, the friend knows that you are happy.
+[mc-2] What message do you communicate when you shake your head from side to side?
+   * You communicate the message “no.”
+     You mean “yes.”
+     It means “goodbye.”
+     You are happy.
+   evidence: If you shake your head from side to side, you communicate the message “no.”
+   explanation shown to the child: If you shake your head from side to side, you communicate the message “no.”
+[mc-3] What is a gesture?
+   * A movement of a part of the body to communicate an idea or emotion
+     A letter in the alphabet
+     A loud sound from a foghorn
+     A flash of light
+   evidence: A gesture is a movement of a part of the body to communicate an idea or emotion.
+   explanation shown to the child: A gesture is a movement of a part of the body to communicate an idea or emotion.
+[mc-4] Most gestures are made with what?
+   * Your hands or your head
+     Your feet
+     A pencil
+     A radio
+   evidence: Most gestures are made with your hands or your head.
+   explanation shown to the child: Most gestures are made with your hands or your head.
+[mc-5] What is a symbol?
+   * A visible object or mark that stands for something else
+     A sound that cannot be heard
+     A kind of wire
+     A type of radio wave
+   evidence: A symbol is a visible object or mark that stands for something else.
+   explanation shown to the child: A symbol is a visible object or mark that stands for something else.
+[mc-6] What is the alphabet?
+   * A set of letters we use for written languages
+     A set of traffic lights
+     A pattern of foghorn sounds
+     A kind of telephone
+   evidence: The alphabet is a set of letters we use for written languages.
+   explanation shown to the child: The alphabet is a set of letters we use for written languages.
+[mc-7] Because of written symbols, people can communicate over long distances and even over what?
+   * Time
+     Water only
+     Nothing else
+     Music
+   evidence: Because of written symbols, people can communicate over long distances and even over time.
+   explanation shown to the child: Because of written symbols, people can communicate over long distances and even over time.
+[mc-8] Thousands of years ago, how did some people communicate ideas?
+   * With symbols carved into rock
+     With cell phones
+     With text messages
+     With two-way radios
+   evidence: Thousands of years ago, some people used symbols carved into rock to communicate ideas.
+   explanation shown to the child: Thousands of years ago, some people used symbols carved into rock to communicate ideas.
+[mc-9] What is a code?
+   * A pattern of symbols
+     A single smile
+     A kind of rock
+     A loud noise
+   evidence: A code is a pattern of symbols.
+   explanation shown to the child: A code is a pattern of symbols.
+[mc-10] What does Morse code use?
+   * Patterns of dots and dashes
+     Pictures of animals
+     Colors of a traffic light
+     Flashes from a lighthouse
+   evidence: Morse code uses patterns of dots and dashes that stand for letters and numbers.
+   explanation shown to the child: Morse code uses patterns of dots and dashes that stand for letters and numbers.
+[mc-11] Who invented Morse code?
+   * Samuel Morse
+     A lighthouse keeper
+     A sailor
+     A traffic officer
+   evidence: Morse code was invented by Samuel Morse in the 1830s.
+   explanation shown to the child: Morse code was invented by Samuel Morse in the 1830s.
+[mc-12] In Morse code, what is a “dot”?
+   * One short click
+     A long flash of light
+     A loud foghorn blast
+     A wave of the hand
+   evidence: A “dot” is one short click.
+   explanation shown to the child: A “dot” is one short click.
+[mc-13] Through what could the clicking sounds of Morse code be sent?
+   * Electrical wires
+     Glass windows
+     Paper
+     Rocks
+   evidence: The sounds can be sent through electrical wires.
+   explanation shown to the child: The sounds can be sent through electrical wires.
+[mc-14] What is a signal?
+   * The way that a word, symbol, or code is sent over a distance
+     A picture carved in rock
+     A smile
+     A letter of the alphabet
+   evidence: A signal is the way that a word, symbol, or code is sent over a distance.
+   explanation shown to the child: A signal is the way that a word, symbol, or code is sent over a distance.
+[mc-15] What is the source of the light waves from a lighthouse?
+   * The lighthouse’s lamp
+     The sailors’ boat
+     The moon
+     The foghorn
+   evidence: The lighthouse’s lamp is the source of the light waves.
+   explanation shown to the child: The lighthouse’s lamp is the source of the light waves.
+[mc-16] How do sailors decode a lighthouse signal and find their exact location?
+   * They look at a chart
+     They call the lighthouse
+     They count the waves
+     They follow a traffic light
+   evidence: Sailors look at a chart to help them decode each signal and find out their exact location.
+   explanation shown to the child: Sailors look at a chart to help them decode each signal and find out their exact location.
+[mc-17] What do the colors of a traffic light let drivers know?
+   * Whether they should stop, go, or begin to slow down
+     How fast sound travels
+     Where the nearest lighthouse is
+     What time it is
+   evidence: These colors let drivers know whether they should stop, go, or begin to slow down.
+   explanation shown to the child: These colors let drivers know whether they should stop, go, or begin to slow down.
+[mc-ap12.1-lighthouse] A lighthouse’s flashing lamp sends its signal using which kind of wave?
+   * Light waves
+     Sound waves
+     Radio waves
+     Water waves
+   evidence: The light from a lighthouse is a signal, sent as light waves, that keeps boats safe as they approach shore.
+   explanation shown to the child: The light from a lighthouse is a signal, sent as light waves.
+[mc-ap12.1-traffic] A traffic signal uses which kind of wave?
+   * Light waves
+     Sound waves
+     Radio waves
+     Water waves
+   evidence: Light waves are employed in communicating an idea. A traffic light is another kind of signal.
+   explanation shown to the child: A traffic light is a signal you can see. It flashes red, green, or yellow light.
+[mc-18] Why does every lighthouse also have a foghorn?
+   * So sailors can hear the signal when they can’t see the light
+     To make the lamp brighter
+     To stop the traffic
+     To send text messages
+   evidence: But what about during the day or on foggy nights when sailors can’t see the light? Every lighthouse also has a foghorn.
+   explanation shown to the child: During the day or on foggy nights, sailors can’t see the light, so every lighthouse also has a foghorn.
+[mc-19] What does each foghorn make?
+   * Its own unique pattern of sounds
+     The same sound as every other foghorn
+     A flashing light
+     Radio waves
+   evidence: Each foghorn makes its own unique pattern of sounds.
+   explanation shown to the child: Each foghorn makes its own unique pattern of sounds.
+[mc-20] What is a telegraph?
+   * A device that moves electrical signals from one place to another through wires
+     A kind of lighthouse
+     A gesture
+     A traffic light
+   evidence: A telegraph is a device that moves electrical signals from one place to another through wires.
+   explanation shown to the child: A telegraph is a device that moves electrical signals from one place to another through wires.
+[mc-ap12.1-morse] Morse code keys send their message using which kind of wave?
+   * Sound waves
+     Light waves
+     Water waves
+     No waves at all
+   evidence: The dots and dashes are translated into a pattern of long or short clicking sounds.
+   explanation shown to the child: The dots and dashes are translated into a pattern of long or short clicking sounds.
+[mc-21] When you speak into a telephone, what do the sounds change into?
+   * Electrical energy that can travel through wires
+     Light flashes
+     Rock carvings
+     Gestures
+   evidence: These sounds transform to electrical energy that can travel through wires.
+   explanation shown to the child: These sounds transform to electrical energy that can travel through wires.
+[mc-22] When the electrical energy reaches the phone on the other end, what happens?
+   * It changes back to sound
+     It turns into light
+     It stops completely
+     It becomes a symbol on a rock
+   evidence: When the electrical energy reaches the phone on the other end, it changes back to sound.
+   explanation shown to the child: When the electrical energy reaches the phone on the other end, it changes back to sound.
+[mc-ap12.1-radio] A two-way radio sends your voice using which kind of wave?
+   * Radio waves
+     Light waves
+     Water waves
+     Sound only, through wires
+   evidence: When you speak, the two-way radio changes the sound energy from your voice to radio waves.
+   explanation shown to the child: When you speak, the two-way radio changes the sound energy from your voice to radio waves.
+[mc-ap12.1-cell] A cell phone sends your voice using which kind of wave?
+   * Radio waves
+     Light waves
+     Water waves
+     Clicking sounds through wires
+   evidence: They also change sound energy to radio waves.
+   explanation shown to the child: Cell phones also change sound energy to radio waves.
+[mc-23] How is a two-way radio different from a telephone?
+   * There are no wires to carry the sound energy
+     It only works with light
+     It uses rock carvings
+     It cannot carry voices
+   evidence: When you use a two-way radio, you use it like a telephone, but there are no wires to carry the sound energy from one place to another.
+   explanation shown to the child: You use a two-way radio like a telephone, but there are no wires to carry the sound energy from one place to another.
+[mc-24] Why can a cell phone reach someone on the other side of the world?
+   * The radio waves bounce from place to place until they reach the person
+     It is very loud
+     It uses a foghorn
+     It flashes a bright light
+   evidence: That is because the radio waves bounce from place to place until they reach the person you are talking to.
+   explanation shown to the child: The radio waves bounce from place to place until they reach the person you are talking to.
+[mc-25] A signal transfers a pattern. Often, what is this pattern made up of?
+   * Light waves or sound waves
+     Rocks
+     Paper
+     Smiles
+   evidence: Often, this pattern is made up of light waves or sound waves.
+   explanation shown to the child: Often, this pattern is made up of light waves or sound waves.
+
+== TRAPS ("Wait, is that true?"; confirm every marked answer) ==
+[trap-1] myth: You can only communicate by talking.
+   Sam says, “You can only communicate by talking.” What does the book say?
+   * Smiling, nodding, headshaking, and waving are gestures that communicate
+     Only talking can communicate
+   evidence: Smiling, nodding, headshaking, and waving are gestures. (p. 27, panel 4)
+   explanation shown to the child: Gestures, symbols, codes and signals all communicate too.
+[trap-2] myth: A code has to be something you can see.
+   Ana says, “A code has to be something you can see.” What does the book say?
+     Codes are only things you see
+   * Codes can also be something that you hear, such as the clicking sounds of Morse code
+   evidence: Codes can be patterns that you see, such as letters or numbers, or something that you hear, such as the clicking sounds of Morse code. (p. 29, panel 11)
+   explanation shown to the child: Codes can be patterns you see or patterns you hear.
+[trap-3] myth: All lighthouses flash the same way.
+   Max says, “All lighthouses flash the same way.” What does the book say?
+   * Every lighthouse uses a unique pattern of flashes
+     All lighthouses flash in the same pattern
+   evidence: Every lighthouse uses a unique pattern of flashes. (p. 30, panel 18)
+   explanation shown to the child: Each lighthouse has its own pattern, so sailors can tell where they are.
+[trap-4] myth: A foghorn is useless because you can’t see it in fog.
+   Zoe says, “A foghorn is useless because you can’t see it in fog.” What does the book say?
+     A foghorn cannot help in fog
+   * Sailors can listen to the foghorn signal and figure out their location
+   evidence: Sailors can listen to the signal and figure out their location. (p. 31, panel 22)
+   explanation shown to the child: The foghorn sends a sound signal, so sailors can hear it even when they can’t see the light.
+[trap-5] myth: A two-way radio needs wires, just like an old telephone.
+   Leo says, “A two-way radio needs wires, just like an old telephone.” What does the book say?
+   * There are no wires to carry the sound energy from one place to another
+     A two-way radio needs wires
+   evidence: When you use a two-way radio, you use it like a telephone, but there are no wires to carry the sound energy from one place to another. (p. 32, panel 26)
+   explanation shown to the child: A two-way radio changes your voice to radio waves; no wires are needed.
+[trap-6] myth: A symbol has to be a letter.
+   Kim says, “A symbol has to be a letter.” What does the book say?
+     Only letters are symbols
+   * A symbol is a visible object or mark that stands for something else
+   evidence: A symbol is a visible object or mark that stands for something else. (p. 28, panel 8)
+   explanation shown to the child: Letters are symbols, but so are other marks, like symbols carved into rock.
+
+== TRY IT YOURSELF (safe to do alone? does the result match the Reader sentence?) ==
+[try-1] Talk without words
+   1. With a grown-up, take turns sending a message using only a gesture: a smile, a nod, a head shake, a wave.
+   2. The other person says what the message means.
+   3. Can you make up a new gesture?
+   notice: Smiling, nodding, headshaking, and waving are gestures.
+   evidence: Smiling, nodding, headshaking, and waving are gestures. (p. 27)
+[try-2] Click a pattern
+   1. Tap a table: one short tap, then one tap followed by a pause as long as two more taps.
+   2. Make up a short pattern of short and long taps.
+   3. Ask a grown-up to tap your pattern back.
+   notice: A “dot” is one short click. A “dash” is a click followed by a pause the length of two more clicks.
+   evidence: A “dot” is one short click. A “dash” is a click followed by a pause the length of two more clicks. (p. 29)
+[try-3] Flashlight signals
+   1. In a dark room, flash a flashlight in a pattern: for example, two quick flashes, then a pause.
+   2. Ask a grown-up to make a different pattern.
+   3. Can you tell whose pattern is whose?
+   notice: Every lighthouse uses a unique pattern of flashes.
+   evidence: Every lighthouse uses a unique pattern of flashes. (p. 30)
+[try-4] Sound signals
+   1. Stand in another room from a grown-up.
+   2. Clap a pattern, for example clap-clap, pause, clap.
+   3. Can they clap it back exactly?
+   notice: This is an example of sound waves sent out in a pattern to communicate information.
+   evidence: This is an example of sound waves sent out in a pattern to communicate information. (p. 31)
+
+== PROBES (grown-up page) ==
+[probe-1] ask: What is the difference between a symbol and a code?
+   listen for: A symbol is a visible object or mark that stands for something else. A code is a pattern of symbols.
+   common wrong: Saying they are the same.
+   fix: Show the symbol and code diagrams.
+   evidence: A code is a pattern of symbols. (p. 29, panel 11)
+[probe-2] ask: How does Morse code send a message?
+   listen for: Patterns of dots and dashes stand for letters and numbers; they are sent as long or short clicking sounds, through electrical wires (by telegraph).
+   common wrong: Only "dots and dashes", with no idea that they stand for letters.
+   fix: Do the click-a-pattern try-it.
+   evidence: Morse code uses patterns of dots and dashes that stand for letters and numbers. (p. 29, panel 13)
+[probe-3] ask: How do sailors know where they are at night? And in fog?
+   listen for: At night: each lighthouse has a unique pattern of flashes, decoded with a chart. In fog: each foghorn has a unique pattern of sounds.
+   common wrong: Only mentioning the light.
+   fix: Show the lighthouse and foghorn panels.
+   evidence: Every lighthouse uses a unique pattern of flashes. (p. 30, panel 18)
+[probe-4] ask: Match each to its wave: Morse code key, lighthouse, traffic light, two-way radio, cell phone.
+   listen for: Morse code: sound waves. Lighthouse and traffic light: light waves. Two-way radio and cell phone: radio waves.
+   common wrong: Saying a cell phone uses sound waves only.
+   fix: This is the Teacher Guide’s Activity Page 12.1; use the "Which wave" quiz items.
+   evidence: They also change sound energy to radio waves. (p. 32, panel 28)
+[probe-5] ask: How is a two-way radio different from a telephone?
+   listen for: A telephone sends electrical energy through wires; a two-way radio has no wires and changes your voice to radio waves.
+   common wrong: "They are the same."
+   fix: Show the telephone and two-way radio diagrams.
+   evidence: When you use a two-way radio, you use it like a telephone, but there are no wires to carry the sound energy from one place to another. (p. 32, panel 26)
+
+== FACT OR FIB ==
+[tf-1] If you nod, your friend knows that you mean “no.”  -> False   evidence: If you nod, your friend knows that you mean “yes.”
+[tf-2] Waving your hand as you leave means “goodbye.”  -> True   evidence: If you wave your hand as you leave, your friend understands that it means “goodbye.”
+[tf-3] Smiling, nodding, headshaking, and waving are gestures.  -> True   evidence: Smiling, nodding, headshaking, and waving are gestures.
+[tf-4] You have to be close to someone to communicate.  -> False   evidence: You don’t even have to be close to communicate.
+[tf-5] Each letter in the alphabet is a symbol.  -> True   evidence: Each letter in the alphabet is a symbol.
+[tf-6] Codes can be patterns that you see or something that you hear.  -> True   evidence: Codes can be patterns that you see, such as letters or numbers, or something that you hear, such as the clicking sounds of Morse code.
+[tf-7] Morse code was invented by Samuel Morse in the 1830s.  -> True   evidence: Morse code was invented by Samuel Morse in the 1830s.
+[tf-8] People used Morse code only after telephones were invented.  -> False   evidence: People used Morse code to communicate over long distances before radio communication and telephones were invented.
+[tf-9] Every lighthouse uses the same pattern of flashes.  -> False   evidence: Every lighthouse uses a unique pattern of flashes.
+[tf-10] Traffic lights help keep traffic flowing.  -> True   evidence: They also help keep traffic flowing.
+[tf-11] A foghorn makes a loud sound that can be heard far from land.  -> True   evidence: A foghorn makes a loud sound that can be heard far from land.
+[tf-12] Samuel Morse worked with other inventors to develop the telegraph in 1836.  -> True   evidence: Samuel Morse worked with other inventors to develop the telegraph in 1836.
+[tf-13] Telephones use light energy to carry your voice through the wires.  -> False   evidence: Items such as telephones use electrical energy.
+[tf-14] A two-way radio changes the sound energy from your voice to radio waves.  -> True   evidence: When you speak, the two-way radio changes the sound energy from your voice to radio waves.
+[tf-15] Many handheld two-way radios usually only work over short distances.  -> True   evidence: Many handheld two-way radios usually only work over short distances.
+[tf-16] With a cell phone you can only talk to someone in the same room.  -> False   evidence: But with a cell phone, you can talk to someone on the other side of the world.
+[tf-17] A dash is a click followed by a pause the length of two more clicks.  -> True   evidence: A “dash” is a click followed by a pause the length of two more clicks.
+[tf-18] Symbols represent ideas.  -> True   evidence: Symbols represent ideas.
+[tf-19] The radio waves from a cell phone travel straight to the other person without bouncing.  -> False   evidence: That is because the radio waves bounce from place to place until they reach the person you are talking to.
+
+== ORDER ==
+  You speak into the two-way radio.
+     evidence: When you speak, the two-way radio changes the sound energy from your voice to radio waves.
+  The radio changes your voice to radio waves.
+     evidence: When you speak, the two-way radio changes the sound energy from your voice to radio waves.
+  The radio waves travel to another two-way radio nearby.
+     evidence: The waves, which are a signal, travel to another two-way radio that is nearby.
+  That radio changes the waves back to sound energy.
+     evidence: That radio receives the waves, and the radio waves change back to sound energy.
+  Your friend hears your voice.
+     evidence: Then your friend can hear your voice.
+
+== CAUSE -> EFFECT ==
+  You smile at a friend  =>  The friend knows that you are happy
+     evidence: If you smile at a friend, the friend knows that you are happy.
+  Sailors can’t see the light during the day or on foggy nights  =>  Every lighthouse also has a foghorn
+     evidence: But what about during the day or on foggy nights when sailors can’t see the light? Every lighthouse also has a foghorn.
+  You speak into a two-way radio  =>  It changes the sound energy from your voice to radio waves
+     evidence: When you speak, the two-way radio changes the sound energy from your voice to radio waves.
+  The electrical energy reaches the phone on the other end  =>  It changes back to sound
+     evidence: When the electrical energy reaches the phone on the other end, it changes back to sound.
+
+== DEEP QUESTIONS ==
+[why] Why does every lighthouse use its own unique pattern of flashes?
+   premise: Every lighthouse uses a unique pattern of flashes. (p. 30)
+   premise: Sailors look at a chart to help them decode each signal and find out their exact location. (p. 30)
+   starter: Each lighthouse has its own pattern because...
+   checklist: Sailors recognize patterns as symbols or codes. (p. 30)
+   checklist: A chart helps them decode each signal. (p. 30)
+   checklist: That tells them their exact location. (p. 30)
+   talk: If two lighthouses flashed the same way, what problem might sailors have?
+[compare] How are a lighthouse and a foghorn alike, and how are they different?
+   premise: A lighthouse projects a bright, flashing light out to sea. (p. 30)
+   premise: A foghorn makes a loud sound that can be heard far from land. (p. 31)
+   starter: They are alike because... They are different because...
+   checklist: Both send a unique pattern that sailors use to find their location. (p. 31)
+   checklist: A lighthouse sends light waves. (p. 30)
+   checklist: A foghorn sends sound waves, which help when sailors can’t see the light. (p. 31)
+   talk: Which one would help more on a foggy night? Why?
+[whatif] What if there were no written symbols? How might people share ideas over long distances and over time?
+   premise: Because of written symbols, people can communicate over long distances and even over time. (p. 28)
+   starter: Without written symbols, people might...
+   checklist: People might have to be close to communicate with gestures or speech. (p. 28)
+   checklist: Ideas might be lost over time. (p. 28)
+   checklist: They might use other codes, like sounds or flashes of light. (p. 29)
+   talk: Invent a simple code with a grown-up: a pattern of claps that means one word.
+[judge] Which is the best way to send a message to a friend far away: a letter, a two-way radio, or a cell phone? Use facts from the book.
+   premise: The most familiar way you might know to do this is to use written words in a letter, an e-mail, or a text message. (p. 28)
+   premise: Many handheld two-way radios usually only work over short distances. (p. 32)
+   premise: But with a cell phone, you can talk to someone on the other side of the world. (p. 32)
+   starter: I think the best way is... because...
+   checklist: A letter uses written symbols. (p. 28)
+   checklist: Many handheld two-way radios usually only work over short distances. (p. 32)
+   checklist: A cell phone can reach the other side of the world. (p. 32)
+   talk: Which fact from the book is your best reason?
+
+== PANELS ==
+--- panel 1 (Reader p. 27)
+  caption: People communicate in many ways. A  smile  sends a message: it tells your friend you are happy.
+  alt text: In a sunny playground a girl smiles warmly at a friend, who smiles back.
+  Mia: I smiled, and she smiled back!
+  Ms. Reyes: Your smile sent a message without any words.
+--- panel 2 (Reader p. 27)
+  caption: A  nod  means yes. Shaking your head from side to side means no.
+  alt text: At a kitchen table a girl nods yes while her younger brother shakes his head no.
+  Mia: Nod means yes.
+  Ms. Reyes: And a head shake means no.
+--- panel 3 (Reader p. 27)
+  caption: Waving your hand as you leave means  goodbye .
+  alt text: At a front door a girl waves goodbye to a friend walking away, who waves back.
+  Mia: Bye! See you tomorrow!
+  Ms. Reyes: Your wave means goodbye.
+--- panel 4 (Reader p. 27)
+  caption: Smiling, nodding, headshaking and waving are  gestures . A gesture is a movement of part of the body to communicate an idea or emotion.
+  alt text: A smiling grandmother gives a big thumbs-up.
+  Mia: She looks so happy!
+  Ms. Reyes: That is a gesture. What is she trying to communicate?
+--- panel 5 (Reader p. 28)
+  caption: Another way to communicate is to  speak . Your voice makes sounds that you and your listener understand as words.
+  alt text: Two children talk on a park bench; one is in mid-sentence while the other listens.
+  Mia: Talking is communicating too!
+  Ms. Reyes: Your words carry your ideas.
+--- panel 6 (Reader p. 28)
+  caption: Written words use  symbols . The alphabet is a set of letters, and each letter is a symbol.
+  alt text: The letters C, A and T in three boxes. The words say each letter is a symbol, and letters are symbols that form words.
+  Mia: Letters make words.
+  Ms. Reyes: Each letter is a symbol.
+--- panel 7 (Reader p. 28)
+  caption: You do not even have to be close to communicate. You can send  written words  in a letter, an e-mail or a text message.
+  alt text: A girl writes a letter with a pencil at a desk; a laptop and a phone lie beside her.
+  Mia: I am writing to my cousin far away.
+  Ms. Reyes: Written words travel far.
+--- panel 8 (Reader p. 28)
+  caption: A  symbol  is a visible object or mark that stands for something else. Symbols represent ideas.
+  alt text: A simple house-shaped mark with an arrow to a picture of a real house. The words say a symbol is a visible object or mark that stands for something else.
+  Mia: A mark can stand for something else?
+  Ms. Reyes: Yes. Symbols represent ideas.
+  test note: A symbol is a visible object or mark that stands for something else.
+--- panel 9 (Reader p. 28)
+  caption: Thousands of years ago, some people  carved symbols into rock  to communicate ideas.
+  alt text: An ancient desert rock wall carved with simple shapes of animals, people and spirals.
+  Mia: Someone carved these long ago!
+  Ms. Reyes: Symbols carved into rock carried ideas.
+--- panel 10 (Reader p. 28)
+  caption: Because of written symbols, people can communicate  over long distances  and even  over time .
+  alt text: A cozy library corner full of colorful books, with children reading on cushions.
+  Mia: Some of these books are very old.
+  Ms. Reyes: Symbols let ideas travel over time.
+--- panel 11 (Reader p. 29)
+  caption: A  code  is a pattern of symbols. Codes can be patterns you  see , like letters or numbers, or patterns you  hear .
+  alt text: A row of dots and dashes. The words say a code is a pattern of symbols, patterns you see or hear.
+  Mia: Dots and dashes make a pattern.
+  Ms. Reyes: A pattern of symbols is a code.
+--- panel 12 (Reader p. 29)
+  caption: Morse code sends dots and dashes as  long or short clicking sounds . The sounds can be sent through electrical wires.
+  alt text: A hand presses an old brass telegraph key on a wooden desk; coiled wires run away from it.
+  Mia: Click, click-click!
+  Ms. Reyes: Those clicks travel through the wires.
+--- panel 13 (Reader p. 29)
+  caption:  Morse code  uses patterns of dots and dashes that stand for letters and numbers.
+  alt text: A dot and a dash, labeled. The words say Morse code uses patterns of dots and dashes that stand for letters and numbers.
+  Mia: So dots and dashes make letters?
+  Ms. Reyes: And numbers too.
+--- panel 14 (Reader p. 29)
+  caption: Morse code was invented by  Samuel Morse  in the  1830s . People used it to talk over long distances before radio and telephones.
+  alt text: An inventor in 1830s clothes tests a clicking device connected by wires in his workshop.
+  Mia: That was a long time ago!
+  Ms. Reyes: Before radio and telephones were invented.
+--- panel 15 (Reader p. 29)
+  caption: A  dot  is one short click. A  dash  is a click followed by a pause the length of two more clicks.
+  alt text: A dot is one yellow click. A dash is one click followed by two empty boxes for a pause.
+  Mia: A dash has a long pause.
+  Ms. Reyes: The length of two more clicks.
+--- panel 16 (Reader p. 30)
+  caption: A  signal  is the way a word, symbol or code is sent over a distance. A lighthouse projects a bright, flashing light out to sea.
+  alt text: A lighthouse on a rocky shore shines a bright beam far out over the dark sea toward a small boat.
+  Mia: That light is a signal?
+  Ms. Reyes: It is sent as light waves to keep boats safe.
+--- panel 17 (Reader p. 30)
+  caption: Sailors watch the flashes and recognize the  pattern  as a code. They use a chart to  decode  the signal and find out exactly where they are.
+  alt text: Two sailors in a boat cabin look at a distant flashing lighthouse while one points at a sea chart.
+  Mia: They are reading the light!
+  Ms. Reyes: The chart helps them decode the signal.
+--- panel 18 (Reader p. 30)
+  caption: Every lighthouse uses a  unique pattern  of flashes.
+  alt text: Two rows of on and off flashes over time, labeled lighthouse 1 and lighthouse 2, each with a different pattern.
+  Mia: Their patterns are different.
+  Ms. Reyes: Every lighthouse has its own.
+--- panel 19 (Reader p. 30)
+  caption: A  traffic light  is another kind of signal. It helps drivers move safely and keeps traffic flowing.
+  alt text: At a city corner a red traffic light glows; the cars wait at the line while people cross.
+  Mia: The cars are all waiting.
+  Ms. Reyes: A traffic light is a signal too.
+--- panel 20 (Reader p. 30)
+  caption: A traffic light flashes red, green or yellow. These colors tell drivers whether to  stop ,  go , or  begin to slow down .
+  alt text: A traffic light with red, yellow and green lights. The words say the colors let drivers know whether they should stop, go, or begin to slow down.
+  Mia: The colors tell drivers what to do.
+  Ms. Reyes: Stop, go, or begin to slow down.
+--- panel 21 (Reader p. 31)
+  caption: What if sailors cannot see the light, in the day or on foggy nights? Every lighthouse also has a  foghorn  that makes a loud sound.
+  alt text: A thick fog hides a lighthouse; a big horn on its wall points out to sea toward a faint boat.
+  Mia: The fog hides the light!
+  Ms. Reyes: So the foghorn sends a sound instead.
+--- panel 22 (Reader p. 31)
+  caption: Each foghorn makes its own  unique pattern of sounds . Sailors listen to it to figure out where they are.
+  alt text: A horn sends out groups of sound waves in a pattern.
+  Mia: A sound pattern, like the light pattern.
+  Ms. Reyes: Sound waves sent out in a pattern.
+--- panel 23 (Reader p. 31)
+  caption: Morse code is sent by  telegraph , a device that moves electrical signals through wires. Samuel Morse helped develop it in  1836 .
+  alt text: An operator in an old telegraph office taps a key while wires run out of the window to tall poles.
+  Mia: The wires go all the way outside.
+  Ms. Reyes: The telegraph sends signals through wires.
+--- panel 24 (Reader p. 31)
+  caption: Telephones use  electrical energy . When you speak into a phone, your voice makes sounds.
+  alt text: A girl on her sofa talks happily into a phone.
+  Mia: Hi, Grandma!
+  Ms. Reyes: Your voice travels to her phone.
+--- panel 25 (Reader p. 31)
+  caption: The sounds change to  electrical energy  that travels through wires. At the other phone, it changes  back to sound .
+  alt text: Boxes: your voice, then electrical energy, then wires, then sound again.
+  Mia: Sound, then electricity, then sound.
+  Ms. Reyes: That is how a telephone works.
+--- panel 26 (Reader p. 32)
+  caption: A  two-way radio  works like a telephone, but with  no wires .
+  alt text: Two children in a backyard talk to each other on handheld two-way radios.
+  Mia: Come in, over!
+  Ms. Reyes: No wires carry your voice this time.
+--- panel 27 (Reader p. 32)
+  caption: The radio changes the sound of your voice into  radio waves . Another radio receives them and changes them back to sound.
+  alt text: Two radios with a wave between them. Labels: sound energy from your voice, radio waves, back to sound energy.
+  Mia: My voice becomes radio waves?
+  Ms. Reyes: And then back to sound for your friend.
+--- panel 28 (Reader p. 32)
+  caption:  Cell phones  also change sound to radio waves. With a cell phone you can talk to someone on the other side of the world!
+  alt text: A girl talks happily on a cell phone in her bedroom at night.
+  Mia: I am talking to my aunt far away.
+  Ms. Reyes: Cell phones use radio waves too.
+--- panel 29 (Reader p. 32)
+  caption: The radio waves  bounce from place to place  until they reach the person you are talking to.
+  alt text: Two phones on a curved Earth with a dashed path bouncing between points above.
+  Mia: The waves bounce around the world.
+  Ms. Reyes: Until they reach the other phone.
+--- panel 30 (Reader p. 32)
+  caption: Gestures, symbols and codes all communicate messages. The  signal transfers a pattern , often made of light waves or sound waves.
+  alt text: Boxes for gestures, symbols and codes point to a box saying a signal transfers a pattern.
+  Mia: It is all about patterns!
+  Ms. Reyes: Patterns of light waves or sound waves.
+--- vocabulary gesture: A gesture is a movement of a part of the body to communicate an idea or emotion.
+--- vocabulary symbol: A visual object or mark that stands for something else.
+--- vocabulary code: A pattern of symbols that can be used to communicate a message.
+--- vocabulary pattern: A regular or repeated way in which something occurs.
+--- vocabulary signal: A symbol sent over a distance.
+--- true/false 1: If you nod, your friend knows that you mean “no.” A fib. A nod means “yes” (p. 27).
+--- true/false 2: Waving your hand as you leave means “goodbye.” Yes (p. 27).
+--- true/false 3: Smiling, nodding, headshaking, and waving are gestures. Yes. They are ways people communicate when they are together (p. 27).
+--- true/false 4: You have to be close to someone to communicate. A fib. You don’t even have to be close to communicate (p. 28).
+--- true/false 5: Each letter in the alphabet is a symbol. Yes. Letters are symbols that form words (p. 28).
+--- true/false 6: Codes can be patterns that you see or something that you hear. Yes. Like letters, or the clicking sounds of Morse code (p. 29).
+--- true/false 7: Morse code was invented by Samuel Morse in the 1830s. Yes (p. 29).
+--- true/false 8: People used Morse code only after telephones were invented. A fib. People used it before radio and telephones were invented (p. 29).
+--- true/false 9: Every lighthouse uses the same pattern of flashes. A fib. Every lighthouse uses a unique pattern of flashes (p. 30).
+--- true/false 10: Traffic lights help keep traffic flowing. Yes. They also help drivers move safely (p. 30).
+--- true/false 11: A foghorn makes a loud sound that can be heard far from land. Yes (p. 31).
+--- true/false 12: Samuel Morse worked with other inventors to develop the telegraph in 1836. Yes (p. 31).
+--- true/false 13: Telephones use light energy to carry your voice through the wires. A fib. Telephones use electrical energy (p. 31).
+--- true/false 14: A two-way radio changes the sound energy from your voice to radio waves. Yes (p. 32).
+--- true/false 15: Many handheld two-way radios usually only work over short distances. Yes. Some can send signals up to 50 miles (p. 32).
+--- true/false 16: With a cell phone you can only talk to someone in the same room. A fib. You can talk to someone on the other side of the world (p. 32).
+--- true/false 17: A dash is a click followed by a pause the length of two more clicks. Yes. A dot is one short click (p. 29).
+--- true/false 18: Symbols represent ideas. Yes (p. 28).
+--- true/false 19: The radio waves from a cell phone travel straight to the other person without bouncing. A fib. The radio waves bounce from place to place (p. 32).
+--- big question: A code is a pattern of symbols that can be used to communicate a message. Signals send codes over a distance, often as patterns of light waves, sound waves or radio waves.
+--- big question reason: Symbols stand for things A symbol is a visible object or mark that stands for something else.
+--- big question reason: A code is a pattern of symbols Codes can be patterns you see, like letters, or hear, like Morse code clicks.
+--- big question reason: Signals send codes far away A signal is the way a word, symbol, or code is sent over a distance.
+--- big question reason: Light, sound and radio carry them Lighthouses flash light, foghorns send sound, and radios send radio waves.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  Grandma
+
+Exceptions applied / notes:

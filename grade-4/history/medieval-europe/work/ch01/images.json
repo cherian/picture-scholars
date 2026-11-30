@@ -1,0 +1,213 @@
+{
+ "01-roads-to-rome": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:01:36"
+ },
+ "02-ideas-and-laws": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:09:11"
+ },
+ "03-messengers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:09:11"
+ },
+ "04-goods-and-taxes": {
+  "note": "The two travelers must carry their goods and taxes INTO Rome, not away from it. Show both travelers FROM BEHIND with their backs toward the viewer, walking away from the foreground toward the Roman city gate in the distance. Exactly two travelers; one carries a goods sack and the other a closed coin pouch. No frontal faces and no other people.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:29:48"
+ },
+ "05-soldiers-on-the-road": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:09:11"
+ },
+ "06-stone-road": {
+  "note": "Completely EMPTY ROAD and landscape. ZERO people and ZERO animals anywhere: no rider, horse, traveler, soldier, silhouette or human figure. A close low view of the fitted road stones is the subject. The reference pictures provide palette and ink style only; do not copy any character from them.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:32:02"
+ },
+ "07-invaders-use-roads": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:12:24"
+ },
+ "08-rival-generals": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:12:24"
+ },
+ "09-trade-interrupted": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:12:42"
+ },
+ "10-too-much-to-pay": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:12:42"
+ },
+ "11-beyond-boundaries": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:12:42"
+ },
+ "12-a-roman-label": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:12:42"
+ },
+ "13-skilled-metal-workers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:01:36"
+ },
+ "14-many-different-groups": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:13:36"
+ },
+ "15-angles-and-saxons": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:13:36"
+ },
+ "16-rome-sacked": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:15:37"
+ },
+ "17-meet-the-huns": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:15:37"
+ },
+ "19-steppe-herds": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:17:26"
+ },
+ "20-new-grazing-land": {
+  "note": "The two Hun herders are ON FOOT, walking with their boots on the grass. Exactly two people, exactly two sheep, exactly one cow. ZERO HORSES: no riding, no saddle, no horse anywhere. The people guide the three named livestock animals from dry grass toward greener grazing land. No other animals or people.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:32:02"
+ },
+ "21-learning-to-ride": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:17:42"
+ },
+ "22-horsemen-and-archers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:18:23"
+ },
+ "23-westward": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:20:02"
+ },
+ "24-two-rulers": {
+  "note": "The low wooden table is completely BARE: show only plain wood grain. No map, paper, scroll, writing, symbols, geographic shapes, tabletop cloth, or diagrams anywhere. Exactly Attila and his brother Bleda sit and talk inside a plain tent; no attendants. Do not add a map or any object resembling one.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:34:42"
+ },
+ "25-attila-alone": {
+  "note": "Attila is the ONLY living being in the entire scene. ZERO animals anywhere: no horses, sheep, cattle, birds or distant animal silhouettes. Exactly one man stands with EMPTY hands outside one plain tent in empty steppe grass. No other people, weapons, buildings or livestock.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:34:13"
+ },
+ "26-crossing-danube": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:21:30"
+ },
+ "27-allies-in-gaul": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:22:11"
+ },
+ "28-toward-rome": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:22:11"
+ },
+ "29-leo-rides-out": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:23:28"
+ },
+ "30-a-legend": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:23:11"
+ },
+ "31-weakened-forces": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:24:48"
+ },
+ "32-huns-retreat": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:25:12"
+ },
+ "33-two-centers": {
+  "note": "The reference images provide palette and ink style ONLY; do not copy their people, school scene, gathering or composition. There is no foreground balcony or teaching scene, just empty architecture and water.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:34:13"
+ },
+ "34-end-in-the-west": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:26:32"
+ },
+ "35-east-continues": {
+  "note": "EMPTY cityscape only, viewed across water. ZERO PEOPLE and ZERO animals anywhere: no teacher, students, emperor, guide, bystanders or silhouettes. No foreground balcony class or gathering. No boats, minarets, Gothic spires or modern structures. Show only Byzantine stone walls, tiled roofs, round arches and sea. The reference images provide palette and ink style ONLY; do not copy their people or composition.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:35:14"
+ }
+}

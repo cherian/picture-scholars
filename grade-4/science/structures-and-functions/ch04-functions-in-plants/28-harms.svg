@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.lab{font:700 44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:10px;stroke-linejoin:round}.labs{font-size:36px;font-weight:600}.labr{fill:#d1432f}.labg{fill:#2e7d3a}.labb{fill:#2f6f9a}.ln{stroke:#1f2f3d;stroke-width:4;fill:none;stroke-linecap:round}.arw{stroke:#d1432f;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}.arwb{stroke:#2f84b8;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-60}}@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.2s ease-in-out infinite}.flow{stroke-dasharray:24 36;animation:flow 1.2s linear infinite}.blink{animation:blink 1.6s ease-in-out infinite}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<path d="M250,496C322,568 334,640 250,640C166,640 178,568 238,532C238,568 262,568 250,496Z" fill="#f28c28" stroke="#c0501a" stroke-width="5"/><path d="M250,568C286,604 286,640 250,640C214,640 214,604 250,568Z" fill="#f1b52f"/>
+<text x="250" y="760" class="lab mid" style="font-size:40px">forest fires</text>
+<path d="M560,560 q30,-24 60,0 t60,0 t60,0 t60,0" stroke="#2f84b8" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M560,600 q30,-24 60,0 t60,0 t60,0 t60,0" stroke="#2f84b8" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M560,640 q30,-24 60,0 t60,0 t60,0 t60,0" stroke="#2f84b8" stroke-width="10" fill="none" stroke-linecap="round"/>
+<text x="680" y="760" class="lab labb mid" style="font-size:40px">floods</text>
+<ellipse cx="1000" cy="600" rx="47.6" ry="33.6" fill="#6d8a3a" stroke="#1f2f3d" stroke-width="4"/><circle cx="1050.4" cy="594.4" r="18.2" fill="#1f2f3d"/><path d="M974.8,628l-11.2,28M974.8,572l-11.2,-28" stroke="#1f2f3d" stroke-width="4" stroke-linecap="round"/><path d="M1000,628l-11.2,28M1000,572l-11.2,-28" stroke="#1f2f3d" stroke-width="4" stroke-linecap="round"/><path d="M1025.2,628l-11.2,28M1025.2,572l-11.2,-28" stroke="#1f2f3d" stroke-width="4" stroke-linecap="round"/>
+<text x="1000" y="760" class="lab mid" style="font-size:40px">insects</text>
+<g transform="translate(1380,600) rotate(-20)"><path d="M-120,0Q0,-110 120,0Q0,110 -120,0Z" fill="#b9c86a" stroke="#3f8f45" stroke-width="5"/><path d="M-120,0L110,0" stroke="#3f8f45" stroke-width="5" fill="none"/></g>
+<circle cx="1340" cy="590" r="14" fill="#8a6a2a"/>
+<circle cx="1400" cy="570" r="14" fill="#8a6a2a"/>
+<circle cx="1420" cy="620" r="14" fill="#8a6a2a"/>
+<text x="1380" y="760" class="lab mid" style="font-size:40px">disease</text>
+<text x="800" y="880" class="lab labr mid" style="font-size:44px">affect a plant’s survival</text>
+</svg>

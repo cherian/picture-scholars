@@ -1,0 +1,71 @@
+{
+ "unitAssessment": "Unit Assessment: Investigating Waves, Teacher Guide printed pp. 148-155 (items) and 159-161 (Teacher Evaluation Guide). Source file: source/CKSci_G4_U2_Investigating-Waves.zip",
+ "items": [
+  {
+   "id": "ua-q8",
+   "ch": 3,
+   "ref": "Unit Assessment Q8 (TG p. 152; key p. 160; 3 points)",
+   "kind": "yes-no",
+   "q": "A light source is an object from which light waves originate. Write yes or no after each: (a) the sun (b) a cell phone (c) a mirror (d) a window (e) a lampshade (f) the moon.",
+   "answer": "Official key: yes, yes, no, no, no, no.",
+   "note": "Her page scores only (a) the sun and (f) the moon, which the Reader states. For (b)-(e) ask her to reason from the definition 'an object that gives off its own light' (p. 14): a phone screen glows by itself; a mirror and a moon reflect; a window is transparent; a lampshade is translucent. The Reader does not name these four.",
+   "pg": 14,
+   "panel": 5
+  },
+  {
+   "id": "ua-q9",
+   "ch": 3,
+   "ref": "Unit Assessment Q9 (TG p. 152; model response p. 160; 3 points)",
+   "kind": "explain",
+   "q": "Which of the following can light waves pass through: empty space, solids, liquids, gases? Using vocabulary words from the unit, explain whether light waves can travel through each and why.",
+   "answer": "Official model response: light can travel through empty space (it does not need particles of matter, unlike sound); through some solids, liquids, and gases depending on how transparent they are; the more opaque, the less light passes.",
+   "note": "The Reader supports: empty space (p. 13), transparent air, water and glass (p. 16), translucent and opaque (p. 17). The model response's 'atoms absorb some of the photons' is not in the Reader; do not expect it.",
+   "pg": 16,
+   "panel": 20
+  },
+  {
+   "id": "ua-q10",
+   "ch": 3,
+   "ref": "Unit Assessment Q10 (TG p. 153; 2 points)",
+   "kind": "explain",
+   "q": "Manuel has made a solar oven with a pot of potatoes, vegetables and water inside. What kind of energy does the solar oven use, and where does it come from?",
+   "answer": "Official: light energy from the sun.",
+   "note": "The Reader says light is a form of energy (p. 13) and sunlight transfers energy from the sun to Earth (p. 14). A solar oven is not in the Reader.",
+   "pg": 14,
+   "panel": 4
+  },
+  {
+   "id": "ua-q11",
+   "ch": 3,
+   "ref": "Unit Assessment Q11 (TG p. 153; 3 points)",
+   "kind": "explain",
+   "q": "What change does Manuel hope to cause by placing the pot in a solar oven?",
+   "answer": "Official: certain wavelengths of light energy heat up the contents of the pot and cook them.",
+   "note": "The Reader says light can cause changes in the materials it contacts (p. 20) and fire gives off light and heat (p. 14); it does not describe cooking with light. Accept 'light energy heats and cooks the food'.",
+   "pg": 20,
+   "panel": 40
+  },
+  {
+   "id": "ua-q7",
+   "ch": 3,
+   "ref": "Unit Assessment Q7 (TG p. 151; rubric p. 160; 5 points)",
+   "kind": "draw",
+   "q": "Draw a model of a sound wave. Label the crest, the trough, the amplitude, and the wavelength. Identify whether the wave's frequency is high or low and say how you know.",
+   "answer": "Official rubric: accurate labeled drawing; frequency judged from the wavelength, with evidence from the lesson.",
+   "note": "Amplitude is now taught: 'The brightness of light is related to the amplitude (height) of its waves' and 'The sound waves with greater amplitude are louder' (p. 19). Crest, trough, wavelength: Chapter 1 (p. 3). Frequency and pitch: Chapter 2 (pp. 7-8).",
+   "pg": 19,
+   "panel": 34
+  },
+  {
+   "id": "ua-q3",
+   "ch": 3,
+   "ref": "Unit Assessment Q3 (TG p. 149; 5 points)",
+   "kind": "draw",
+   "q": "Draw a model of a wave. Label the crest, the trough, and the wavelength. Add labels to show the relationships between frequency and wavelength and between amplitude and the amount of energy the wave has. Does the wave contain high or low energy? Describe how the wave transfers energy.",
+   "answer": "Official rubric: labels and/or clear descriptions of each part of the wave.",
+   "note": "Amplitude and energy: 'Light waves with greater amplitude have more energy than light waves with less amplitude' (p. 19). The Reader never states the frequency-wavelength relationship in words; accept what she can show from the Chapter 2 wave lines.",
+   "pg": 19,
+   "panel": 33
+  }
+ ]
+}

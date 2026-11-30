@@ -1,0 +1,387 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-lackland] Why was John called “John Lackland”?
+   * He had no land of his own.
+     He lived only in cities.
+     He had lost a book.
+     He refused a crown.
+   evidence: As a young man, John was given the nickname “John Lackland” because he did not have any land of his own.
+   explanation shown to the child: John did not have any land of his own. (p. 124)
+[mc-monastery] Where was John sent to be raised when he was very young?
+     A merchant’s shop
+   * A monastery
+     A French army camp
+     A royal law court
+   evidence: In fact, when John was very young, he was sent to be raised in a monastery.
+   explanation shown to the child: John was sent to a monastery. (p. 124)
+[mc-becomes-king] Why did John become king after Richard died?
+     He was the oldest child from birth.
+     The merchants chose him in a vote.
+   * He was Henry II’s sole surviving son.
+     The pope gave him French lands.
+   evidence: When Richard died, the thirty-two-year-old John was the sole surviving son of Henry II, so he became king of England.
+   explanation shown to the child: John became king because he was Henry II’s sole surviving son. (p. 124)
+[mc-lands-attacked] Which lands did the king of France attack?
+     London and Canterbury
+     England and Scotland
+     Aquitaine and Rome
+   * Normandy and Anjou
+   evidence: Five years after John took the throne, the king of France attacked Normandy and Anjou.
+   explanation shown to the child: The king of France attacked Normandy and Anjou. (p. 126)
+[mc-hostages] What did John do if nobles refused or could not pay?
+   * He took hostages if nobles refused or could not pay.
+     He freed all prisoners.
+     He stopped collecting taxes.
+     He gave away his throne.
+   evidence: If nobles refused to pay, or could not pay, King John took hostages.
+   explanation shown to the child: John took hostages if nobles refused to pay or could not pay. (p. 126)
+[mc-merchants] Who ended up on the same side as the angry nobles?
+     The king of France
+   * The merchants
+     John’s older brothers
+     Henry II
+   evidence: This put the merchants on the same side as the angry nobles.
+   explanation shown to the child: John’s taxes put the merchants on the same side as the nobles. (p. 126)
+[mc-churches-close] How did the pope respond when John seized Church property?
+     He gave John more land.
+     He made John an archbishop.
+   * He ordered the churches in England to close.
+     He chose John’s oldest brother as king.
+   evidence: When John seized property that belonged to the Church, the pope responded by sending out an order to close the churches in England.
+   explanation shown to the child: The pope sent an order to close the churches in England. (p. 127)
+[mc-pope-power] How does the Reader describe Pope Innocent III’s power?
+     He had less power than any merchant.
+     He was a powerless prisoner.
+     He had already lost his place in the Church.
+   * He was probably the most powerful man in Europe.
+   evidence: Pope Innocent III was probably the most powerful man in Europe at this time.
+   explanation shown to the child: The Reader says he was probably the most powerful man in Europe. (p. 127)
+[mc-archbishop] What did John finally agree to recognize?
+   * The pope’s choice for archbishop
+     The king of France as pope
+     The merchants’ choice for king
+     The barons’ choice for a monastery
+   evidence: He agreed to recognize the pope’s choice for archbishop.
+   explanation shown to the child: John agreed to recognize the pope’s choice for archbishop. (p. 127)
+[mc-charter-name] What does Magna Carta mean in Latin?
+     Royal War
+   * Great Charter
+     Church Property
+     Landless Son
+   evidence: In 1215, they prepared a list of demands known as Magna Carta, which is Latin for “Great Charter.”
+   explanation shown to the child: Magna Carta means Great Charter. (p. 127)
+[mc-charter-groups] What rules did Magna Carta lay out?
+     Where John should hunt
+     Which older brother should rule
+   * What the king could and could not do to nobles, freemen, and the Church
+     How people should build monasteries
+   evidence: It laid out rules for what the king could and could not do to nobles, freemen, and the Church.
+   explanation shown to the child: The rules said what the king could and could not do to nobles, freemen, and the Church. (p. 127)
+[mc-war-threat] What did the barons threaten if John refused the document?
+     They would give him more taxes.
+     They would close every monastery.
+     They would leave the kingdom.
+   * They would go to war if he did not accept.
+   evidence: The barons said they would go to war against John if he did not accept the document.
+   explanation shown to the child: The barons threatened war if John did not accept the document. (p. 127)
+[mc-seal] How did John show his approval of the document in the meadow?
+   * He placed his seal of approval on it.
+     He burned every copy.
+     He gave it to the French king.
+     He put a crown on it.
+   evidence: At a meeting in a meadow outside London, John placed his seal of approval on the document.
+   explanation shown to the child: John placed his seal of approval on the document. (p. 128)
+[mc-copies] How were copies of Magna Carta made?
+     By a printing press
+   * By hand
+     By carving stone
+     By weaving cloth
+   evidence: Copies of Magna Carta were made by hand and carried all over the kingdom.
+   explanation shown to the child: The copies were made by hand. (p. 128)
+[mc-final-version] Who approved the final version in 1225?
+     Pope Innocent III
+     Richard
+   * John’s son, Henry III
+     The king of France
+   evidence: The final version was approved in 1225 by John’s son, Henry III.
+   explanation shown to the child: John’s son Henry III approved the final version. (p. 128)
+[mc-english-law] When did Magna Carta officially become part of English law?
+     1215
+     1225
+     The year John became king
+   * 1297
+   evidence: In 1297, it officially became part of English law.
+   explanation shown to the child: It officially became part of English law in 1297. (p. 128)
+[mc-future-democracy] Where was modern democracy in the story of Magna Carta?
+   * Still a long way in the future
+     Already used to choose John
+     Already used by all the barons
+     Only part of John’s childhood
+   evidence: Modern democracy, with its emphasis on freedoms and rights, was still a long way in the future.
+   explanation shown to the child: Modern democracy was still a long way in the future. (p. 129)
+[mc-unit-q21] In what way did Magna Carta change the monarchy in England?
+     It made everyone equal to the king.
+     It freed the English king from loyalty to France.
+   * It forced the king to respect the laws concerning certain rights of the nobles.
+     It turned England into a democracy.
+   evidence: In Magna Carta, a king agreed that he had to rule according to laws.
+   explanation shown to the child: Magna Carta limited the king’s power. A king agreed to rule according to laws. (p. 129)
+
+== FACT OR FIB ==
+[tf-youngest] John was Eleanor and Henry II’s youngest child.  -> True   evidence: The youngest child of Eleanor of Aquitaine and Henry II was a boy named John.
+[tf-oldest-son] The throne of England usually went to the youngest living son.  -> False   evidence: The throne of England was usually given to the oldest living son.
+[tf-hardworking] John was intelligent and hardworking.  -> True   evidence: Like other Plantagenet kings, he was intelligent and hardworking, with a strong sense of justice.
+[tf-merchants-tax] John demanded taxes from wealthy merchants in cities.  -> True   evidence: John also demanded taxes from people who lived in cities, especially wealthy merchants.
+[tf-churches-open] The pope ordered the churches in England to open when John seized Church property.  -> False   evidence: When John seized property that belonged to the Church, the pope responded by sending out an order to close the churches in England.
+[tf-charter-date] The list of demands called Magna Carta was prepared in 1225.  -> False   evidence: In 1215, they prepared a list of demands known as Magna Carta, which is Latin for “Great Charter.”
+[tf-meadow] John placed his seal on Magna Carta in a meadow outside London.  -> True   evidence: At a meeting in a meadow outside London, John placed his seal of approval on the document.
+[tf-copies-london] Copies of Magna Carta stayed only in London.  -> False   evidence: Copies of Magna Carta were made by hand and carried all over the kingdom.
+[tf-revised] Magna Carta was revised several times.  -> True   evidence: Over the next eleven years, Magna Carta was revised several times.
+[tf-henry-son] The final version was approved by John’s father, Henry II.  -> False   evidence: The final version was approved in 1225 by John’s son, Henry III.
+[tf-law] In Magna Carta, a king agreed that he had to rule according to laws.  -> True   evidence: In Magna Carta, a king agreed that he had to rule according to laws.
+[tf-democracy-immediate] Modern democracy began as soon as John accepted Magna Carta.  -> False   evidence: Modern democracy, with its emphasis on freedoms and rights, was still a long way in the future.
+
+== ORDER ==
+  The barons and townspeople prepare their demands.
+     evidence: In 1215, they prepared a list of demands known as Magna Carta, which is Latin for “Great Charter.”
+  Henry III approves the final version.
+     evidence: The final version was approved in 1225 by John’s son, Henry III.
+  Magna Carta officially becomes part of English law.
+     evidence: In 1297, it officially became part of English law.
+
+== CAUSE -> EFFECT ==
+  John was the sole surviving son of Henry II.  =>  He became king of England.
+     evidence: When Richard died, the thirty-two-year-old John was the sole surviving son of Henry II, so he became king of England.
+  John demanded taxes from wealthy merchants.  =>  The merchants were on the same side as the angry nobles.
+     evidence: John also demanded taxes from people who lived in cities, especially wealthy merchants. This put the merchants on the same side as the angry nobles.
+  John seized property that belonged to the Church.  =>  The pope sent an order to close the churches in England.
+     evidence: When John seized property that belonged to the Church, the pope responded by sending out an order to close the churches in England.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['fever', 'future', 'hand', 'land', 'laws', 'oldest', 'seal', 'taxes']
+[fill-land] (book, p. 124) As a young man, John was given the nickname “John Lackland” because he did not have any ____ of his own.
+   -> ['land']
+[fill-oldest] (book, p. 124) The throne of England was usually given to the ____ living son.
+   -> ['oldest']
+[fill-taxes] (book, p. 126) John also demanded ____ from people who lived in cities, especially wealthy merchants.
+   -> ['taxes']
+[fill-seal] (book, p. 128) At a meeting in a meadow outside London, John placed his ____ of approval on the document.
+   -> ['seal']
+[fill-hand] (book, p. 128) Copies of Magna Carta were made by ____ and carried all over the kingdom.
+   -> ['hand']
+[fill-fever] (book, p. 128) John died the next year of a ____ as a new war raged through his kingdom.
+   -> ['fever']
+[fill-laws] (book, p. 129) In Magna Carta, a king agreed that he had to rule according to ____.
+   -> ['laws']
+[fill-future] (book, p. 129) Modern democracy, with its emphasis on freedoms and rights, was still a long way in the ____.
+   -> ['future']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-lackland] CORE (sample) Why was John called “Lackland”?
+   model: John did not have any land of his own. Henry II had already given his most valuable fiefs to his other sons. John was the youngest child, and no one expected him to become king.
+   mention: Explain what John lacked. (p. 124)
+   mention: Say what Henry had already given to his other sons. (p. 124)
+[qa-same-side] CORE (sample) How did the nobles and the merchants end up on the same side?
+   model: John asked his nobles to pay higher taxes to cover the costs of war. He also demanded taxes from people in cities, especially wealthy merchants. This put the merchants on the same side as the angry nobles.
+   mention: Describe what John asked the nobles to pay. (p. 126)
+   mention: Explain why merchants were on their side. (p. 126)
+[qa-charter] CORE (sample) What was Magna Carta?
+   model: Magna Carta was a list of demands prepared in 1215. Its name means Great Charter. It laid out rules for what the king could and could not do to nobles, freemen, and the Church. In it, a king agreed to rule according to laws.
+   mention: Name the groups covered by its rules. (p. 127)
+   mention: Explain how the rules limited the king. (p. 129)
+[qa-seal] CORE (sample) Why did King John seal Magna Carta? In other words, why did he accept it?
+   model: The barons said they would go to war against John if he did not accept the document. John saw that he could not defeat them, so he agreed to meet their demands. He placed his seal of approval on the document in a meadow outside London.
+   mention: Explain the barons’ threat. (p. 127)
+   mention: Explain why John agreed to their demands. (p. 127)
+
+== DEEP QUESTIONS ==
+[why] Why did John agree to the barons’ demands?
+   premise: The barons said they would go to war against John if he did not accept the document. (p. 127)
+   premise: John saw that he could not defeat the barons. (p. 127)
+   starter: John agreed because…
+   checklist: Explain the barons’ threat. (p. 127)
+   checklist: Connect John’s choice to his chances in a war. (p. 127)
+   talk: Would a demand without that threat have put the same pressure on him? Explain your thinking.
+[compare] Compare the pope’s way of challenging John with the barons’ way.
+   premise: The pope ordered the churches to close and excommunicated John. (p. 127)
+   premise: The barons said they would go to war if John did not accept their document. (p. 127)
+   starter: The pope… The barons… Both…
+   checklist: Describe the pope’s actions. (p. 127)
+   checklist: Describe the barons’ threat and what John did. (p. 127)
+   talk: How did each group make John change his actions?
+[whatif] What might have happened if copies of Magna Carta had stayed in the meadow?
+   premise: Copies of Magna Carta were made by hand and carried all over the kingdom. (p. 128)
+   premise: The document laid out rules for nobles, freemen, and the Church. (p. 127)
+   starter: If the copies had stayed there, people might…
+   checklist: Maybe people far away would have found it harder to learn the rules. (p. 128)
+   checklist: Explain why that might matter to a group named in the charter. (p. 127)
+   talk: How might carrying copies help the people who lived far from London?
+[judge] Which seems more important to you: making the king follow laws, or the charter’s influence in later years?
+   premise: In Magna Carta, a king agreed that he had to rule according to laws. (p. 129)
+   premise: Many rules lasted, and a few ideas in the United States Constitution can be traced directly to Magna Carta. (p. 129)
+   starter: I think… matters more because…
+   checklist: Use a fact about the king and laws, or about later ideas. (p. 129)
+   checklist: Explain your reason. Either choice can be supported. (p. 129)
+   talk: What is a good reason for the other choice?
+
+== PANELS ==
+--- panel 1 (Reader p. 124)
+  caption: John was the youngest child of Eleanor of Aquitaine and Henry II. He would become Henry’s favorite son.
+  alt text: John was the youngest child of Eleanor of Aquitaine and Henry II. He would become Henry’s favorite son.
+  Guide: John was the youngest child.
+--- panel 2 (Reader p. 124)
+  caption: Henry had already given his most valuable fiefs to his other sons. Young John had no land of his own.
+  alt text: Henry had already given his most valuable fiefs to his other sons. Young John had no land of his own.
+  Guide: His nickname was John Lackland.
+--- panel 3 (Reader p. 124)
+  caption: No one expected John to become king. The throne usually went to the oldest living son.
+  alt text: No one expected John to become king. The throne usually went to the oldest living son.
+  Guide: Older brothers stood ahead of John.
+--- panel 4 (Reader p. 124)
+  caption: When John was very young, he was sent to a monastery. He was supposed to dedicate his life to God.
+  alt text: When John was very young, he was sent to a monastery. He was supposed to dedicate his life to God.
+  Guide: John’s life was expected to follow a different path.
+--- panel 5 (Reader p. 124)
+  caption: John’s older brothers died. When Richard died, John was Henry II’s only surviving son, so John became king.
+  alt text: John’s older brothers died. When Richard died, John was Henry II’s only surviving son, so John became king.
+  Guide: The unexpected son became king.
+--- panel 6 (Reader p. 126)
+  caption: For centuries, historians judged John very harshly. Many now take a different view. He was intelligent and hardworking, but made mistakes.
+  alt text: For centuries, historians judged John very harshly. Many now take a different view. He was intelligent and hardworking, but made mistakes.
+  Guide: A ruler can have strengths and still make mistakes.
+--- panel 7 (Reader p. 126)
+  caption: Five years after John became king, the king of France attacked Normandy and Anjou.
+  alt text: Five years after John became king, the king of France attacked Normandy and Anjou.
+  Guide: John faced an attack from the king of France.
+--- panel 8 (Reader p. 126)
+  caption: Henry II had brought Normandy and Anjou to his marriage with Eleanor. John could not defend these lands.
+  alt text: Henry II had brought Normandy and Anjou to his marriage with Eleanor. John could not defend these lands.
+  Guide: John lost important lands to the French king.
+--- panel 9 (Reader p. 126)
+  caption: After losing land, John asked his nobles for higher taxes to pay the costs of war.
+  alt text: After losing land, John asked his nobles for higher taxes to pay the costs of war.
+  Guide: The war left costs for the nobles to pay.
+--- panel 10 (Reader p. 126)
+  caption: If nobles refused or could not pay, John took hostages. He might hold a relative or important servant prisoner.
+  alt text: If nobles refused or could not pay, John took hostages. He might hold a relative or important servant prisoner.
+  Guide: A hostage could be held until someone paid.
+--- panel 11 (Reader p. 126)
+  caption: John also taxed people in cities, especially wealthy merchants. This put merchants on the angry nobles’ side.
+  alt text: John also taxed people in cities, especially wealthy merchants. This put merchants on the angry nobles’ side.
+  Guide: The taxes brought two angry groups together.
+--- panel 12 (Reader p. 126-127)
+  caption: John disagreed with the pope’s choice for archbishop of Canterbury.
+  alt text: John disagreed with the pope’s choice for archbishop of Canterbury.
+  Guide: John’s next enemy was the pope.
+--- panel 13 (Reader p. 127)
+  caption: Pope Innocent III was probably the most powerful man in Europe at this time.
+  alt text: Pope Innocent III was probably the most powerful man in Europe at this time.
+  Guide: The Reader says probably the most powerful.
+--- panel 14 (Reader p. 127)
+  caption: When John seized Church property, the pope ordered England’s churches to close.
+  alt text: When John seized Church property, the pope ordered England’s churches to close.
+  Guide: The pope answered by closing the churches.
+--- panel 15 (Reader p. 127)
+  caption: With churches closed, priests could not perform many duties. People could not receive a Christian burial.
+  alt text: With churches closed, priests could not perform many duties. People could not receive a Christian burial.
+  Guide: The dispute affected people across England.
+--- panel 16 (Reader p. 127)
+  caption: The pope excommunicated John. John gave in and recognized the pope’s choice for archbishop.
+  alt text: The pope excommunicated John. John gave in and recognized the pope’s choice for archbishop.
+  Guide: John finally accepted the pope’s choice.
+--- panel 17 (Reader p. 127)
+  caption: John’s agreement with the pope did not satisfy the angry barons and townspeople.
+  alt text: John’s agreement with the pope did not satisfy the angry barons and townspeople.
+  Guide: Another dispute was still waiting.
+--- panel 18 (Reader p. 127)
+  caption: In 1215, the barons and townspeople prepared a list of demands called Magna Carta.
+  alt text: In 1215, the barons and townspeople prepared a list of demands called Magna Carta.
+  Guide: Their demands became Magna Carta.
+--- panel 19 (Reader p. 127)
+  caption: Magna Carta is Latin for “Great Charter.” A charter is the document at the center of this story.
+  alt text: Magna Carta is Latin for “Great Charter.” A charter is the document at the center of this story.
+  Guide: Its name means Great Charter.
+--- panel 20 (Reader p. 127)
+  caption: Magna Carta set rules for what the king could and could not do to nobles, freemen, and the Church.
+  alt text: Magna Carta set rules for what the king could and could not do to nobles, freemen, and the Church.
+  Guide: The charter put limits on royal power.
+--- panel 21 (Reader p. 127)
+  caption: The barons said they would go to war against John if he refused their document.
+  alt text: The barons said they would go to war against John if he refused their document.
+  Guide: The barons backed their demands with a threat.
+--- panel 22 (Reader p. 127)
+  caption: John saw that he could not defeat the barons. He agreed to meet their demands.
+  alt text: John saw that he could not defeat the barons. He agreed to meet their demands.
+  Guide: John accepted the demands because he could not win.
+--- panel 23 (Reader p. 128)
+  caption: In a meadow outside London, John placed his seal of approval on Magna Carta.
+  alt text: In a meadow outside London, John placed his seal of approval on Magna Carta.
+  Guide: John used his seal of approval.
+--- panel 24 (Reader p. 128)
+  caption: Copies of Magna Carta were made by hand.
+  alt text: Copies of Magna Carta were made by hand.
+  Guide: Each copy had to be made by hand.
+--- panel 25 (Reader p. 128)
+  caption: The copies were carried all over the kingdom.
+  alt text: The copies were carried all over the kingdom.
+  Guide: The document traveled beyond the meadow.
+--- panel 26 (Reader p. 128)
+  caption: John died the next year of a fever. A new war was raging through his kingdom.
+  alt text: John died the next year of a fever. A new war was raging through his kingdom.
+  Guide: John’s death did not end the charter’s story.
+--- panel 27 (Reader p. 128)
+  caption: Magna Carta was revised several times over the next eleven years.
+  alt text: Magna Carta was revised several times over the next eleven years.
+  Guide: The document changed through several versions.
+--- panel 28 (Reader p. 128)
+  caption: John’s son Henry III approved the final version in 1225.
+  alt text: John’s son Henry III approved the final version in 1225.
+  Guide: John’s son approved the final version.
+--- panel 29 (Reader p. 128)
+  caption: In 1297, Magna Carta officially became part of English law.
+  alt text: In 1297, Magna Carta officially became part of English law.
+  Guide: The charter became part of English law.
+--- panel 30 (Reader p. 129)
+  caption: Magna Carta mattered because a king agreed that he had to rule according to laws.
+  alt text: Magna Carta mattered because a king agreed that he had to rule according to laws.
+  Guide: Even a king had to follow laws.
+--- panel 31 (Reader p. 129)
+  caption: Many of Magna Carta’s rules or laws lasted through the years that followed.
+  alt text: Many of Magna Carta’s rules or laws lasted through the years that followed.
+  Guide: Many of its rules lasted for years.
+--- panel 32 (Reader p. 129)
+  caption: A few ideas in the United States Constitution can be traced directly to Magna Carta.
+  alt text: A few ideas in the United States Constitution can be traced directly to Magna Carta.
+  Guide: The Reader says a few ideas, not every idea.
+--- panel 33 (Reader p. 129)
+  caption: Modern democracy was still far in the future. The Reader calls Magna Carta one of the first steps toward it.
+  alt text: Modern democracy was still far in the future. The Reader calls Magna Carta one of the first steps toward it.
+  Guide: An early step was not yet modern democracy.
+--- vocabulary hostage: a person taken by force and held prisoner, then often later exchanged for money or other demands
+--- vocabulary baron: a lord; a lower rank in the British nobility
+--- vocabulary version: a draft; a form of something, like a document, that is different from other forms of the same thing
+--- vocabulary democracy: a form of government in which people choose their leaders; a country with this form of government
+--- vocabulary right: a legal promise
+--- true/false 1: John was Eleanor and Henry II’s youngest child. True. John was their youngest child. (p. 124)
+--- true/false 2: The throne of England usually went to the youngest living son. Fib. The throne usually went to the oldest living son. (p. 124)
+--- true/false 3: John was intelligent and hardworking. True. John was intelligent and hardworking, but he made mistakes. (p. 126)
+--- true/false 4: John demanded taxes from wealthy merchants in cities. True. John taxed people in cities, especially wealthy merchants. (p. 126)
+--- true/false 5: The pope ordered the churches in England to open when John seized Church property. Fib. The pope ordered the churches to close. (p. 127)
+--- true/false 6: The list of demands called Magna Carta was prepared in 1225. Fib. The list of demands was prepared in 1215. (p. 127)
+--- true/false 7: John placed his seal on Magna Carta in a meadow outside London. True. John used his seal in a meadow outside London. (p. 128)
+--- true/false 8: Copies of Magna Carta stayed only in London. Fib. Copies were made by hand and carried across the kingdom. (p. 128)
+--- true/false 9: Magna Carta was revised several times. True. The document was revised several times. (p. 128)
+--- true/false 10: The final version was approved by John’s father, Henry II. Fib. John’s son, Henry III, approved the final version. (p. 128)
+--- true/false 11: In Magna Carta, a king agreed that he had to rule according to laws. True. The king had to rule according to laws. (p. 129)
+--- true/false 12: Modern democracy began as soon as John accepted Magna Carta. Fib. Modern democracy was still a long way in the future. (p. 129)
+--- big question: Magna Carta limited royal power: a king agreed to follow laws. Its rules concerned nobles, freemen, and the Church. Some ideas lasted, and a few ideas in the United States Constitution can be traced directly to it. Modern democracy was still far in the future.
+--- big question reason: Limits on kings A king agreed to rule according to laws.
+--- big question reason: Rules for named groups The charter set rules concerning nobles, freemen, and the Church.
+--- big question reason: Ideas that lasted A few ideas in the United States Constitution can be traced to Magna Carta.
+--- timeline: 1215 The barons and townspeople prepared Magna Carta. John accepted their demands and placed his seal of approval on the document.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

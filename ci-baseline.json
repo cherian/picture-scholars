@@ -1,0 +1,503 @@
+{
+  "chapters": {
+    "grade-4/history/medieval-europe/ch01-changing-times": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch02-the-not-so-dark-ages": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch03-two-churches": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch04-prayer-and-work": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch05-charlemagne": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch06-a-feudal-society": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch07-to-the-manor-born": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch08-life-in-a-castle": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch09-days-of-a-knight": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch10-a-serf-and-his-turf": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch11-city-life": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch12-women-in-the-middle-ages": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch13-william-the-conqueror": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch14-henry-ii": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch15-thomas-becket": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch16-eleanor-of-aquitaine": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch17-magna-carta": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch18-a-new-kind-of-government": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch19-the-hundred-years-war": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch20-joan-of-arc": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/history/medieval-europe/ch21-the-black-death": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch01-became-an-outlaw": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch02-met-little-john": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch03-turned-butcher": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch04-little-john-sheriffs-service": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch05-three-servants": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch06-met-will-scarlet": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch07-met-friar-tuck": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch08-allan-a-dale": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch09-guy-of-gisborne": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch10-beggar": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch11-queen-eleanor": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch12-kings-tournament": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch13-tinker": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch14-sir-richard": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch15-bishop-dined": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch16-another-shooting-match": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch17-will-stutely": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch18-repaid-debt": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch19-king-richard": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch20-maid-marian": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robin-hood/ch21-met-his-death": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch01-the-first-voyage": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch02-adventures-in-africa": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch03-my-life-as-a-planter": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch04-salvaging-the-wreck": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch05-building-my-home": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch06-after-the-earthquake": {
+      "align": true,
+      "codex-review": true,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch07-making-a-country-house": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch08-ten-years-of-work": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch09-food-and-clothing": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch10-the-savages": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch11-the-rescue-of-friday": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch12-the-savages-return": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/reading/robinson-crusoe/ch13-deliverance": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/science/investigating-waves/ch01-describing-water-waves": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/science/investigating-waves/ch02-sound-energy-and-change": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/science/investigating-waves/ch03-light-waves": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/science/investigating-waves/ch04-invisible-energy": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/science/investigating-waves/ch05-codes-and-signals": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/science/investigating-waves/ch06-using-signals": {
+      "align": true,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": true
+    },
+    "grade-4/science/structures-and-functions/ch01-biological-organization": {
+      "align": false,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": false
+    },
+    "grade-4/science/structures-and-functions/ch02-organs-and-organ-systems": {
+      "align": false,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": false
+    },
+    "grade-4/science/structures-and-functions/ch03-functions-in-animals": {
+      "align": false,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": false
+    },
+    "grade-4/science/structures-and-functions/ch04-functions-in-plants": {
+      "align": false,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": false
+    },
+    "grade-4/science/structures-and-functions/ch05-human-vision-and-hearing": {
+      "align": false,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": false
+    },
+    "grade-4/science/structures-and-functions/ch06-animal-senses": {
+      "align": false,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": false
+    },
+    "grade-4/science/structures-and-functions/ch07-plant-responses": {
+      "align": false,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": false
+    },
+    "grade-4/science/structures-and-functions/ch08-helen-keller-and-louis-braille": {
+      "align": false,
+      "codex-review": false,
+      "qa": true,
+      "qa-check": true,
+      "study": false
+    }
+  },
+  "units": {
+    "grade-4/science/investigating-waves": {
+      "teacher": {
+        "matches": true
+      },
+      "teacher-smoke": true
+    },
+    "grade-4/science/structures-and-functions": {
+      "teacher": {
+        "matches": false,
+        "sha256": "3e2666f1bcfde2ef6c14c9af0f282724e147a69276eaf4ef7dc3630502d74aa5"
+      },
+      "teacher-smoke": true
+    }
+  },
+  "version": 1
+}

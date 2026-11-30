@@ -1,0 +1,32 @@
+[
+  {
+    "file": "grade-4/history/medieval-europe/index.html",
+    "same": true,
+    "owned": false
+  },
+  {
+    "file": "grade-4/reading/robin-hood/index.html",
+    "same": false,
+    "owned": true
+  },
+  {
+    "file": "grade-4/reading/robinson-crusoe/index.html",
+    "same": true,
+    "owned": false
+  },
+  {
+    "file": "grade-4/science/investigating-waves/index.html",
+    "same": true,
+    "owned": false
+  },
+  {
+    "file": "grade-4/science/structures-and-functions/index.html",
+    "same": true,
+    "owned": false
+  },
+  {
+    "file": "index.html",
+    "same": false,
+    "owned": true
+  }
+]

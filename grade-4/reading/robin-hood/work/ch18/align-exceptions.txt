@@ -1,0 +1,6 @@
+vocab|sentinel|Child-level meaning authored from the Reader context, p226; no definition supplied there.
+vocab|curt|Child-level meaning authored from the Reader context, p227; no definition supplied there.
+vocab|falter|Child-level meaning authored from the Reader context, p231; no definition supplied there.
+vocab|menace|Child-level meaning authored from the Reader context, p231; no definition supplied there.
+vocab|quest|Child-level meaning authored from the Reader context, p233; no definition supplied there.
+vocab|gallant|Child-level meaning authored from the Reader context, p229; no definition supplied there.

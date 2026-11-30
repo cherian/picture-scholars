@@ -1,0 +1,6 @@
+vocab|impetuous|Meaning written for this comic, checked in Reader context p204.
+vocab|kinsman|Meaning written for this comic, checked in Reader context p208.
+vocab|amnesty|Meaning written for this comic, checked in Reader context p202.
+vocab|treachery|Meaning written for this comic, checked in Reader context p204.
+vocab|hermitage|Meaning written for this comic, checked in Reader context p208.
+vocab|flinched|Meaning written for this comic, checked in Reader context p209.

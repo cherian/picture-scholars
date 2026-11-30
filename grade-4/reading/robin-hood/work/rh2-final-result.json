@@ -1,0 +1,22 @@
+{
+  "status": "done",
+  "head": "260f3e429cc781201ded889cf61098051fa45ba1",
+  "branch": "codex/robin-hood-11-15/rh2",
+  "git_status_short": "",
+  "unit_path": "/private/tmp/codex-lanes/school-e8b52337/rh2/grade-4/reading/robin-hood/index.html",
+  "commits": {
+    "11": "3737fdc",
+    "12": "c3436b8",
+    "13": "ace8317",
+    "14": "e3f6ec1",
+    "15": "260f3e4"
+  },
+  "accepted_pngs": 211,
+  "redos": 47,
+  "generation_attempts": 258,
+  "unit_review_findings": 0,
+  "preservation_checks": 13,
+  "unverified_required_items": [],
+  "coordinator_questions": [],
+  "recorded_at": "2026-11-09T11:33:24.783939+00:00"
+}

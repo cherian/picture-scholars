@@ -1,0 +1,18 @@
+{
+ "complete": true,
+ "scope": "unit",
+ "fingerprint": "3073b4b89457e006e12ad439c82748bb4f97044fa0b20fd27567355c173cc128",
+ "reviewed_at": "2026-11-15T14:39:47",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "README.md: Where each kind of item comes from — Q&A paragraphs",
+   "problem": "The blanket claim that four Q&A items are marked core contradicts the README's own tables. Chapter 1 marks qa-5, qa-8, qa-11, qa-16 and qa-17 core; Chapter 11 also marks five items core.",
+   "quote": "4 marked core",
+   "page": "",
+   "fix": "State that the number of core questions varies by chapter, or reconcile the chapter selections and regenerate the README.",
+   "id": "F1",
+   "status": "open"
+  }
+ ]
+}

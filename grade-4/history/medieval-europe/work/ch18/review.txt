@@ -1,0 +1,380 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-council] Who ruled until Henry III was old enough?
+   * A council of barons
+     Town citizens alone
+     The king of Scotland
+     Simon’s knights alone
+   evidence: So England was ruled by a council of barons until Henry was old enough to rule.
+   explanation shown to the child: A council of barons (p. 130)
+[mc-judges] How many judges did each circuit have?
+     One judge
+     Two judges
+   * Three judges
+     Six judges
+   evidence: Each circuit had three judges.
+   explanation shown to the child: Three judges (p. 130)
+[mc-laws] What did all the judges enforce?
+     Different laws in each county
+   * The same laws
+     Only laws about castles
+     Only the barons’ decisions
+   evidence: All the judges enforced the same laws, which made governing the country easier.
+   explanation shown to the child: The same laws (p. 130)
+[mc-representatives] Why did groups vote for representatives?
+   * It was not practical for everyone to come.
+     The king wanted more castles.
+     There were no towns.
+     Only serfs were allowed to attend.
+   evidence: Since it was not practical for everyone to come to this meeting, Montfort had each group vote for representatives who would go instead.
+   explanation shown to the child: It was not practical for everyone to come. (p. 132)
+[mc-excluded] Which class was excluded from the historic meeting?
+     Knights
+     Church leaders
+     Nobles
+   * Serfs
+   evidence: This historic meeting was the first time that representatives from all classes, except serfs, met together to make decisions.
+   explanation shown to the child: Serfs (p. 132)
+[mc-length] How long did more than one hundred people meet?
+     Two years
+   * Two months
+     One day
+     Six weeks
+   evidence: More than one hundred people met for two months.
+   explanation shown to the child: Two months (p. 132)
+[mc-year] When did the Model Parliament meet in Westminster?
+     1300
+     Two months
+   * 1295
+     Six circuits
+   evidence: In 1295, what became known as the Model Parliament met in Westminster, now part of London.
+   explanation shown to the child: 1295 (p. 133)
+[mc-elected] How were the representatives chosen?
+   * Elected by groups
+     Chosen by the king alone
+     Chosen through inheritance
+     Chosen through buying jobs
+   evidence: These representatives were elected, not appointed.
+   explanation shown to the child: They were elected. (p. 133)
+[mc-money] What did Parliament agree to give Edward?
+     A new throne
+   * The money he needed
+     Scotland
+     All the towns
+   evidence: Parliament agreed to give the king the money he needed.
+   explanation shown to the child: The money he needed (p. 133)
+[mc-palace] Where do both houses meet in the Reader’s account?
+   * The Palace of Westminster
+     A castle in Wales
+     A county courthouse
+     A French palace
+   evidence: Both houses of Parliament meet in the Palace of Westminster on the River Thames.
+   explanation shown to the child: The Palace of Westminster (p. 135)
+[mc-river] On which river is the Palace of Westminster?
+     The Seine
+     The Rhine
+   * The Thames
+     The Danube
+   evidence: Both houses of Parliament meet in the Palace of Westminster on the River Thames.
+   explanation shown to the child: The Thames (p. 135)
+[mc-monarchy] What does the Reader say about the monarchy’s power?
+   * It has very little power.
+     It controls every decision alone.
+     It collects every tax alone.
+     It prevents every meeting.
+   evidence: There is still a monarchy in the country now known as the United Kingdom, or Britain, though it has very little power.
+   explanation shown to the child: It has very little power. (p. 135)
+[mc-sheriff] Who managed a county’s local affairs?
+   * A sheriff
+     A pope
+     A serf
+     A foreign king
+   evidence: Under Henry II’s system of government, each county had a sheriff who managed local affairs.
+   explanation shown to the child: A sheriff (p. 130)
+[mc-new-way] What did Simon want another way to do?
+     Build castles
+   * Pass laws and run the country
+     Conquer Scotland
+     Choose a pope
+   evidence: He wanted to find another way to pass laws and run the country.
+   explanation shown to the child: Pass laws and run the country (p. 132)
+[mc-two-knights] How many knights came from each county?
+     Three
+     Four
+     Six
+   * Two
+   evidence: It included two knights from each county and two citizens from each city and town.
+   explanation shown to the child: Two (p. 133)
+[mc-lords] Who became the House of Lords?
+   * The nobles
+     The town citizens
+     The serfs
+     The sheriffs alone
+   evidence: The nobles became the House of Lords.
+   explanation shown to the child: The nobles (p. 134)
+[mc-unit-q22] How was the Model Parliament different from just a ruling monarch?
+     The Model Parliament could start wars.
+   * The Model Parliament included representatives.
+     The Model Parliament gave the king full power.
+     The Model Parliament gave serfs power to rule.
+   evidence: He called together representatives from throughout his kingdom.
+   explanation shown to the child: The Model Parliament included representatives. (p. 133)
+[mc-unit-q23] Why did King Edward I decide to call together representatives in another Parliament?
+     Edward was close friends with Simon de Montfort.
+     Edward wanted to involve serfs in helping to run the government.
+   * Edward wanted to earn the goodwill of the nobles to pay for his wars.
+     Edward was held prisoner by a rebellious baron and was forced to reintroduce it.
+   evidence: He realized that he would be more likely to get the money he needed and to avoid bad feelings if he worked with the representatives in Parliament.
+   explanation shown to the child: Edward wanted to earn the goodwill of the nobles to pay for his wars. (p. 133)
+
+== FACT OR FIB ==
+[tf-1] A council of barons ruled until Henry was old enough.  -> True   evidence: So England was ruled by a council of barons until Henry was old enough to rule.
+[tf-2] Each circuit had six judges.  -> False   evidence: Each circuit had three judges.
+[tf-3] Serfs were included in the historic meeting.  -> False   evidence: This historic meeting was the first time that representatives from all classes, except serfs, met together to make decisions.
+[tf-4] The meeting lasted two months.  -> True   evidence: More than one hundred people met for two months.
+[tf-5] The first Parliament was disbanded.  -> True   evidence: Parliament was disbanded.
+[tf-6] The representatives were appointed.  -> False   evidence: These representatives were elected, not appointed.
+[tf-7] The nobles became the House of Lords.  -> True   evidence: The nobles became the House of Lords.
+[tf-8] Both houses meet on the River Seine.  -> False   evidence: Both houses of Parliament meet in the Palace of Westminster on the River Thames.
+
+== CAUSE -> EFFECT ==
+  All the judges enforced the same laws.  =>  Governing the country was easier.
+     evidence: All the judges enforced the same laws, which made governing the country easier.
+  It was not practical for everyone to come.  =>  Montfort had each group vote for representatives.
+     evidence: Since it was not practical for everyone to come to this meeting, Montfort had each group vote for representatives who would go instead.
+  Henry changed his mind.  =>  War broke out between the king and some of the barons.
+     evidence: Then he changed his mind, and war broke out between the king and some of the barons.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['elected', 'money', 'months', 'nobles', 'peace', 'six']
+[fill-peace] (book, p. 130) Instead of hard times, England enjoyed a period of ____.
+   -> ['peace']
+[fill-six] (book, p. 130) The whole country was divided into ____ circuits, or districts.
+   -> ['six']
+[fill-months] (book, p. 132) More than one hundred people met for two ____.
+   -> ['months']
+[fill-money] (book, p. 133) Edward needed a lot of ____.
+   -> ['money']
+[fill-elected] (book, p. 133) These representatives were ____, not appointed.
+   -> ['elected']
+[fill-nobles] (book, p. 134) The ____ became the House of Lords.
+   -> ['nobles']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-money] CORE (sample) Why did King Edward I want to have a parliament?
+   model: Edward needed money. He was fighting a war, building expensive castles in Wales, and trying to conquer Scotland. He hoped to win representatives’ cooperation in raising money for his projects.
+   mention: Describe the projects that needed money. (p. 133)
+   mention: Explain why he wanted cooperation. (p. 133)
+[qa-council] CORE (sample) What was a council? Why was England ruled by a council of barons after King John died?
+   model: A council is a group of people organized to govern. When King John died, his son Henry III was only nine years old. So England was ruled by a council of barons until Henry was old enough to rule.
+   mention: Explain what a council was. (p. 130)
+   mention: Explain why Henry could not rule yet. (p. 130)
+[qa-meeting] CORE (sample) Who was Simon de Montfort?
+   model: Eventually King Henry III was captured by Simon de Montfort, the leader of the barons’ revolt. He called a meeting of landowning nobles, leaders of the Church, knights, and citizens from the towns. Since it was not practical for everyone to come to this meeting, Montfort had each group vote for representatives who would go instead.
+   mention: Explain Simon’s part in the revolt. (p. 132)
+   mention: Describe his meeting of representatives. (p. 132)
+[qa-model] CORE (sample) When and where did the Model Parliament meet?
+   model: In 1295, what became known as the Model Parliament met in Westminster, now part of London.
+   mention: Give the year. (p. 133)
+   mention: Give the place. (p. 133)
+
+== DEEP QUESTIONS ==
+[why] Why did Montfort have groups vote for representatives?
+   premise: Since it was not practical for everyone to come to this meeting, Montfort had each group vote for representatives who would go instead. (p. 132)
+   starter: Montfort had groups vote because…
+   checklist: Explain why everyone could not come. (p. 132)
+   checklist: Explain how representatives helped. (p. 132)
+   talk: How could one person speak for a group?
+[compare] How did Montfort and Edward each use representatives?
+   premise: He wanted to find another way to pass laws and run the country. (p. 132)
+   premise: He hoped to win their cooperation in raising money for his projects. (p. 133)
+   starter: Montfort wanted… Edward wanted…
+   checklist: Describe Montfort’s goal. (p. 132)
+   checklist: Describe Edward’s goal. (p. 133)
+   talk: What was similar about their meetings?
+[whatif] What might change if serfs had also sent representatives?
+   premise: This historic meeting was the first time that representatives from all classes, except serfs, met together to make decisions. (p. 132)
+   starter: If serfs had representatives, they might…
+   checklist: Maybe more people’s concerns could be discussed. (p. 132)
+   checklist: Use the fact that serfs were excluded. (p. 132)
+   talk: This is your reasoning. What might a serf want to discuss?
+[judge] Which was a bigger change: electing representatives or asking Parliament to approve taxes?
+   premise: These representatives were elected, not appointed. (p. 133)
+   premise: Also, they argued that he couldn’t impose taxes without first getting the approval of Parliament. (p. 134)
+   starter: I think… was a bigger change because…
+   checklist: Support your opinion with either fact. (p. 133)
+   checklist: Explain the other choice too. (p. 134)
+   talk: Either answer can work with a clear reason.
+
+== PANELS ==
+--- panel 1 (Reader p. 130)
+  caption: Henry III was only nine when John died.
+  alt text: Henry III was only nine when John died.
+  Guide: Henry III was only nine when John died.
+--- panel 2 (Reader p. 130)
+  caption: A council of barons ruled until Henry was old enough.
+  alt text: A council of barons ruled until Henry was old enough.
+  Guide: A council of barons ruled until Henry was old enough.
+--- panel 3 (Reader p. 130)
+  caption: The barons often settled disputes by talking.
+  alt text: The barons often settled disputes by talking.
+  Guide: The barons often settled disputes by talking.
+--- panel 4 (Reader p. 130)
+  caption: England enjoyed a period of peace.
+  alt text: England enjoyed a period of peace.
+  Guide: England enjoyed a period of peace.
+--- panel 5 (Reader p. 130)
+  caption: Each county had a sheriff to manage local affairs.
+  alt text: Each county had a sheriff to manage local affairs.
+  Guide: Each county had a sheriff to manage local affairs.
+--- panel 6 (Reader p. 130)
+  caption: Each circuit had three judges.
+  alt text: Each circuit had three judges.
+  Guide: Each circuit had three judges.
+--- panel 7 (Reader p. 130)
+  caption: The judges enforced the same laws.
+  alt text: The judges enforced the same laws.
+  Guide: The judges enforced the same laws.
+--- panel 8 (Reader p. 132)
+  caption: Henry challenged existing laws.
+  alt text: Henry challenged existing laws.
+  Guide: Henry challenged existing laws.
+--- panel 9 (Reader p. 132)
+  caption: Henry gave jobs to his wife’s friends and relatives.
+  alt text: Henry gave jobs to his wife’s friends and relatives.
+  Guide: Henry gave jobs to his wife’s friends and relatives.
+--- panel 10 (Reader p. 132)
+  caption: The barons demanded that their council rule.
+  alt text: The barons demanded that their council rule.
+  Guide: The barons demanded that their council rule.
+--- panel 11 (Reader p. 132)
+  caption: Henry changed his mind, and war broke out.
+  alt text: Henry changed his mind, and war broke out.
+  Guide: Henry changed his mind, and war broke out.
+--- panel 12 (Reader p. 132)
+  caption: Simon de Montfort captured Henry III.
+  alt text: Simon de Montfort captured Henry III.
+  Guide: Simon de Montfort captured Henry III.
+--- panel 13 (Reader p. 132)
+  caption: Simon wanted another way to run the country.
+  alt text: Simon wanted another way to run the country.
+  Guide: Simon wanted another way to run the country.
+--- panel 14 (Reader p. 132)
+  caption: Nobles, Church leaders, knights, and citizens were called together.
+  alt text: Nobles, Church leaders, knights, and citizens were called together.
+  Guide: Nobles, Church leaders, knights, and citizens were called together.
+--- panel 15 (Reader p. 132)
+  caption: Each group voted for representatives to go instead.
+  alt text: Each group voted for representatives to go instead.
+  Guide: Each group voted for representatives to go instead.
+--- panel 16 (Reader p. 132)
+  caption: Representatives met together. Serfs were excluded.
+  alt text: Representatives met together. Serfs were excluded.
+  Guide: Representatives met together. Serfs were excluded.
+--- panel 17 (Reader p. 132)
+  caption: More than one hundred people met for two months.
+  alt text: More than one hundred people met for two months.
+  Guide: More than one hundred people met for two months.
+--- panel 18 (Reader p. 132)
+  caption: It was a new idea, though not a modern democracy.
+  alt text: It was a new idea, though not a modern democracy.
+  Guide: It was a new idea, though not a modern democracy.
+--- panel 19 (Reader p. 132–133)
+  caption: Henry escaped; his army defeated the rebels and killed Simon. Parliament was disbanded.
+  alt text: Henry escaped; his army defeated the rebels and killed Simon. Parliament was disbanded.
+  Guide: The first Parliament was short-lived.
+--- panel 20 (Reader p. 133)
+  caption: Edward I learned from earlier kings’ mistakes.
+  alt text: Edward I learned from earlier kings’ mistakes.
+  Guide: Edward I learned from earlier kings’ mistakes.
+--- panel 21 (Reader p. 133)
+  caption: Edward needed a lot of money.
+  alt text: Edward needed a lot of money.
+  Guide: Edward needed a lot of money.
+--- panel 22 (Reader p. 133)
+  caption: War and castle building cost Edward money.
+  alt text: War and castle building cost Edward money.
+  Guide: War and castle building cost Edward money.
+--- panel 23 (Reader p. 133)
+  caption: Edward hoped representatives would cooperate in raising money.
+  alt text: Edward hoped representatives would cooperate in raising money.
+  Guide: Edward hoped representatives would cooperate in raising money.
+--- panel 24 (Reader p. 133)
+  caption: The Model Parliament met in Westminster in 1295.
+  alt text: The Model Parliament met in Westminster in 1295.
+  Guide: The Model Parliament met in Westminster in 1295.
+--- panel 25 (Reader p. 133)
+  caption: Two knights came from each county.
+  alt text: Two knights came from each county.
+  Guide: Two knights came from each county.
+--- panel 26 (Reader p. 133)
+  caption: Two citizens came from each city and town.
+  alt text: Two citizens came from each city and town.
+  Guide: Two citizens came from each city and town.
+--- panel 27 (Reader p. 133)
+  caption: The representatives were elected.
+  alt text: The representatives were elected.
+  Guide: The representatives were elected.
+--- panel 28 (Reader p. 133)
+  caption: Priests, nobles, and bishops also attended.
+  alt text: Priests, nobles, and bishops also attended.
+  Guide: Priests, nobles, and bishops also attended.
+--- panel 29 (Reader p. 133)
+  caption: Later parliaments were based on this model.
+  alt text: Later parliaments were based on this model.
+  Guide: Later parliaments were based on this model.
+--- panel 30 (Reader p. 133)
+  caption: Parliament agreed to give Edward the money.
+  alt text: Parliament agreed to give Edward the money.
+  Guide: Parliament agreed to give Edward the money.
+--- panel 31 (Reader p. 134)
+  caption: People argued that Parliament must approve taxes.
+  alt text: People argued that Parliament must approve taxes.
+  Guide: People argued that Parliament must approve taxes.
+--- panel 32 (Reader p. 134)
+  caption: Parliament divided into two houses in the 1300s.
+  alt text: Parliament divided into two houses in the 1300s.
+  Guide: Parliament divided into two houses in the 1300s.
+--- panel 33 (Reader p. 134)
+  caption: Townspeople formed the Commons; nobles became the Lords.
+  alt text: Townspeople formed the Commons; nobles became the Lords.
+  Guide: Townspeople formed the Commons; nobles became the Lords.
+--- panel 34 (Reader p. 134)
+  caption: Power shifted between Parliament and the king.
+  alt text: Power shifted between Parliament and the king.
+  Guide: Power shifted between Parliament and the king.
+--- panel 35 (Reader p. 135)
+  caption: Both houses meet at the Palace of Westminster.
+  alt text: Both houses meet at the Palace of Westminster.
+  Guide: Both houses meet at the Palace of Westminster.
+--- panel 36 (Reader p. 135)
+  caption: The Reader says Britain still has a monarchy with little power.
+  alt text: The Reader says Britain still has a monarchy with little power.
+  Guide: The Reader says Britain still has a monarchy with little power.
+--- vocabulary council: a group of people organized to govern
+--- vocabulary circuit: an area or district through which a judge travels to hold court sessions
+--- vocabulary citizen: in the Middle Ages, a skilled tradesman, artisan, or important merchant who was a resident of a city
+--- vocabulary representative: a person in government who makes decisions and votes on behalf of a group of people
+--- vocabulary parliament: a group made up of representatives and the monarch, who make the laws for a country; a term used especially in England to describe the lawmaking part of the government
+--- vocabulary house: a building in which people meet for a particular activity; a chamber of Parliament
+--- vocabulary monarch: a king or queen
+--- true/false 1: A council of barons ruled until Henry was old enough. True. So England was ruled by a council of barons until Henry was old enough to rule. (p. 130)
+--- true/false 2: Each circuit had six judges. Fib. Each circuit had three judges. (p. 130)
+--- true/false 3: Serfs were included in the historic meeting. Fib. This historic meeting was the first time that representatives from all classes, except serfs, met together to make decisions. (p. 132)
+--- true/false 4: The meeting lasted two months. True. More than one hundred people met for two months. (p. 132)
+--- true/false 5: The first Parliament was disbanded. True. Parliament was disbanded. (p. 133)
+--- true/false 6: The representatives were appointed. Fib. These representatives were elected, not appointed. (p. 133)
+--- true/false 7: The nobles became the House of Lords. True. The nobles became the House of Lords. (p. 134)
+--- true/false 8: Both houses meet on the River Seine. Fib. Both houses of Parliament meet in the Palace of Westminster on the River Thames. (p. 135)
+--- big question: A monarch is a king or queen. Representatives make decisions and vote on behalf of groups. England’s Parliament brought representatives together with the monarch to make laws. Serfs were excluded from the first meeting, so it was not democratic by modern standards.
+--- big question reason: Groups People make decisions and vote for a group.
+--- big question reason: A monarch A monarch is a king or queen.
+--- big question reason: Sharing power The king and Parliament struggled over power.
+--- timeline: 1295 Edward I called the Model Parliament at Westminster.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  neg mc-elected: The Reader explicitly contrasts elected with not appointed; the answer elected preserves its meaning.

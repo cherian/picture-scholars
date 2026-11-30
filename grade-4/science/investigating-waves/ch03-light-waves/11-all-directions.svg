@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}@keyframes rg{0%{transform:scale(.15);opacity:1}100%{transform:scale(1);opacity:0}}.rg{transform-origin:800px 610px;animation:rg 3s linear infinite}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle class="rg" cx="800" cy="610" r="300" fill="none" stroke="#e0a800" stroke-width="10" style="animation-delay:-0s"/>
+<circle class="rg" cx="800" cy="610" r="300" fill="none" stroke="#e0a800" stroke-width="10" style="animation-delay:-1s"/>
+<circle class="rg" cx="800" cy="610" r="300" fill="none" stroke="#e0a800" stroke-width="10" style="animation-delay:-2s"/>
+<circle cx="800" cy="630" r="99" fill="#f5c518" opacity="0.45"/><g transform="translate(800,630) scale(0.9)"><path d="M-55,10 C-80,-20 -70,-90 0,-95 C70,-90 80,-20 55,10 C40,28 35,40 32,60 H-32 C-35,40 -40,28 -55,10Z" fill="#fffbe6" stroke="#1f2f3d" stroke-width="6"/><path d="M-20,58 V20 L-10,-10 L0,10 L10,-10 L20,20 V58" fill="none" stroke="#e07b00" stroke-width="6"/><rect x="-34" y="60" width="68" height="44" rx="6" fill="#9aa5ad" stroke="#1f2f3d" stroke-width="6"/></g>
+<line class="dim" x1="950" y1="610" x2="1074" y2="610" style="stroke:#e0a800"/><path class="dimh" d="M1100,610L1074,625.6L1074,594.4z" style="fill:#e0a800"/>
+<line class="dim" x1="906.1" y1="694.9" x2="991.8" y2="763.5" style="stroke:#e0a800"/><path class="dimh" d="M1012.1,779.7L982.1,775.6L1001.6,751.3z" style="fill:#e0a800"/>
+<line class="dim" x1="800" y1="730" x2="800" y2="824" style="stroke:#e0a800"/><path class="dimh" d="M800,850L784.4,824L815.6,824z" style="fill:#e0a800"/>
+<line class="dim" x1="693.9" y1="694.9" x2="608.2" y2="763.5" style="stroke:#e0a800"/><path class="dimh" d="M587.9,779.7L598.4,751.3L617.9,775.6z" style="fill:#e0a800"/>
+<line class="dim" x1="650" y1="610" x2="526" y2="610" style="stroke:#e0a800"/><path class="dimh" d="M500,610L526,594.4L526,625.6z" style="fill:#e0a800"/>
+<line class="dim" x1="693.9" y1="525.1" x2="608.2" y2="456.5" style="stroke:#e0a800"/><path class="dimh" d="M587.9,440.3L617.9,444.4L598.4,468.7z" style="fill:#e0a800"/>
+<line class="dim" x1="800" y1="490" x2="800" y2="396" style="stroke:#e0a800"/><path class="dimh" d="M800,370L815.6,396L784.4,396z" style="fill:#e0a800"/>
+<line class="dim" x1="906.1" y1="525.1" x2="991.8" y2="456.5" style="stroke:#e0a800"/><path class="dimh" d="M1012.1,440.3L1001.6,468.7L982.1,444.4z" style="fill:#e0a800"/>
+<text x="800" y="300" class="t tr mid" style="font-size:50px">light waves transfer outward in all directions</text>
+</svg>

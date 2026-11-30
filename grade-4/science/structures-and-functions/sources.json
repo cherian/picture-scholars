@@ -1,0 +1,692 @@
+{
+ "teacherGuide": {
+  "state": "found",
+  "location": "zip",
+  "member": "CKSci_G4_U3_Structure and Functions/CKSci_G4_U3_Structure and Function_TG.pdf",
+  "bytes": 21717544,
+  "sha256": "c5aafeb598f6f6abe57026609e55012e7b37b037ada2eb42c5afc6b7bb30dbb0",
+  "page1": "Plant cells Science Structures and Functions of Living Things Teacher Guide Human hearing Tissues, organs, and organ systems Sensory structures and functions CK",
+  "validation": "pages 1-2 contain the title words and 'Teacher Guide' (find-sources.py rule)",
+  "zipSource": "https://www.coreknowledge.org/free-resource/cksci-unit-3-structures-and-functions/ (zip sha256 ebc1961d1462b4f39aaafaa4a904f54ede4f5c5a526950acb81c76080f7acfee)",
+  "checked": "2026-11-04T18:43:42",
+  "note": "The Teacher Guide ships inside the unit zip, so no download was needed. find-sources.py searches only the web (Core Classics URL patterns); its run on this date returned not-found-after-search, which is kept below as webSearch and does NOT mean the guide is missing.",
+  "webSearch": {
+   "state": "not-found-after-search",
+   "checked": "2026-11-04T18:43:25",
+   "searched": [
+    {
+     "url": "https://www.coreknowledge.org/free-resource/core-classics-teacher-guides/",
+     "kind": "listing",
+     "http": 200,
+     "result": "14 pdf links, 0 match the title"
+    },
+    {
+     "url": "https://www.coreknowledge.org/free-resource/core-classics-series/",
+     "kind": "listing",
+     "http": 200,
+     "result": "20 pdf links, 0 match the title"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2015/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2016/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2017/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2018/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2019/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2020/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2021/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2022/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2023/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2024/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/01/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/02/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/03/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/04/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/05/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/06/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/07/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/08/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/09/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/10/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/11/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    },
+    {
+     "url": "https://www.coreknowledge.org/wp-content/uploads/2025/12/Core-Classics-Structures-and-Functions-of-Living-Things-Teacher-Guide.pdf",
+     "http": 404,
+     "result": "not found"
+    }
+   ]
+  }
+ }
+}

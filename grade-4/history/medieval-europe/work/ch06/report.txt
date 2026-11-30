@@ -1,0 +1,24 @@
+== Medieval Europe, Chapter 6: A Feudal Society ==
+Reader text: 128 lines (pdf p48-54); heading check: OK
+Teacher text: 300 lines (pdf p78-83)
+
+BIG QUESTION: How did the feudal system hold people, communities, and kingdoms together?
+OBJECTIVES: ✓ ✓ Describe the structure of feudalism. (RI.4.1, RI.4.2) ✓ ✓ Understand the meaning of the following domain-specific vocabulary: lord,knight,nobility,feudalism, medieval,vassal,andfief.(RI.4.4)
+
+CORE VOCABULARY (definitions may have lost their spaces in the PDF; check each against the Reader before using):
+  lord (n.): a person with power and influence who controls land given to him by a king
+  knight (n.): a soldier on horseback who serves a king or other ruler
+  nobility (n.): powerful families that held land (fiefs) and had titles
+  feudalism (n.): a system of government in which land is exchanged for loyalty and services
+  medieval (adj.): relating to the Middle Ages in Europe
+  vassal (n.): a person who receives land from a ruler and in return promises to fight for the ruler
+  fief (n.): a plot of land exchanged for loyalty to a ruler
+  [7 entries parsed, 7 with a Reader page number, 7 "Example" lines in the book: match]
+
+ACTIVITY PAGES: none for this chapter
+
+TIMELINE CARDS: 1
+  - King Lesser Lords Lords Knights Ordinary people Big Question: How did the feudal system hold people, communities, and kingdoms together? From the 800s and 900s onward, the feudal system created relationships between people based on loyalty and service.
+
+UNIT ASSESSMENT: 35 questions listed in work/ch06/assessment.txt, 35 official answers found. Likely about this chapter (title words in the question):
+  (none by title words; read assessment.txt and the Big Question)

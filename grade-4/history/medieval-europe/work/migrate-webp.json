@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "unit": "grade-4/history/medieval-europe",
+  "chapters": {
+    "ch01-changing-times": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 34
+    },
+    "ch02-the-not-so-dark-ages": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 33
+    },
+    "ch03-two-churches": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 33
+    },
+    "ch04-prayer-and-work": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 36
+    },
+    "ch05-charlemagne": {
+      "before": "missing",
+      "after": "missing",
+      "converted": 19
+    },
+    "ch06-a-feudal-society": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 32
+    },
+    "ch07-to-the-manor-born": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 36
+    },
+    "ch08-life-in-a-castle": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 37
+    },
+    "ch09-days-of-a-knight": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 34
+    },
+    "ch10-a-serf-and-his-turf": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 32
+    },
+    "ch11-city-life": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 32
+    },
+    "ch12-women-in-the-middle-ages": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 32
+    },
+    "ch13-william-the-conqueror": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 35
+    },
+    "ch14-henry-ii": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 32
+    },
+    "ch15-thomas-becket": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 34
+    },
+    "ch16-eleanor-of-aquitaine": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 36
+    },
+    "ch17-magna-carta": {
+      "before": "stale",
+      "after": "stale",
+      "converted": 33
+    },
+    "ch18-a-new-kind-of-government": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 36
+    },
+    "ch19-the-hundred-years-war": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 33
+    },
+    "ch20-joan-of-arc": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 35
+    },
+    "ch21-the-black-death": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 32
+    }
+  },
+  "checks": {
+    "ch01-changing-times": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":39,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   light 740 {\"imgs\":39,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   light 660 {\"imgs\":39,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nok   light 390 {\"imgs\":39,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nok   dark 1280 {\"imgs\":39,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   dark 740 {\"imgs\":39,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   dark 660 {\"imgs\":39,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nok   dark 390 {\"imgs\":39,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 33 questions (0 choose-all), 1 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 14 core panels\nfill: 1 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (6 section(s), 36 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 2)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch02-the-not-so-dark-ages": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":37,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   light 740 {\"imgs\":37,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   light 660 {\"imgs\":37,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nok   light 390 {\"imgs\":37,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nok   dark 1280 {\"imgs\":37,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   dark 740 {\"imgs\":37,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   dark 660 {\"imgs\":37,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nok   dark 390 {\"imgs\":37,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 36 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 13 core panels\nfill: 1 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (4 section(s), 35 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 3)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch03-two-churches": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":40,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   light 740 {\"imgs\":40,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   light 660 {\"imgs\":40,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nok   light 390 {\"imgs\":40,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nok   dark 1280 {\"imgs\":40,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   dark 740 {\"imgs\":40,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   dark 660 {\"imgs\":40,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nok   dark 390 {\"imgs\":40,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 38 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 14 core panels\nfill: 1 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 1 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (5 section(s), 36 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 4)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch04-prayer-and-work": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":41,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   light 740 {\"imgs\":41,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   light 660 {\"imgs\":41,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   light 390 {\"imgs\":41,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 1280 {\"imgs\":41,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   dark 740 {\"imgs\":41,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   dark 660 {\"imgs\":41,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 390 {\"imgs\":41,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 39 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 14 core panels\nfill: 1 bank(s), 10 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (6 section(s), 37 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 5)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch05-charlemagne": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":29,\"panels\":22,\"bubbles\":42,\"scripts\":0}\nok   light 740 {\"imgs\":29,\"panels\":22,\"bubbles\":42,\"scripts\":0}\nok   light 660 {\"imgs\":29,\"panels\":22,\"bubbles\":0,\"scripts\":21}\nok   light 390 {\"imgs\":29,\"panels\":22,\"bubbles\":0,\"scripts\":21}\nok   dark 1280 {\"imgs\":29,\"panels\":22,\"bubbles\":42,\"scripts\":0}\nok   dark 740 {\"imgs\":29,\"panels\":22,\"bubbles\":42,\"scripts\":0}\nok   dark 660 {\"imgs\":29,\"panels\":22,\"bubbles\":0,\"scripts\":21}\nok   dark 390 {\"imgs\":29,\"panels\":22,\"bubbles\":0,\"scripts\":21}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "nav: line + Contents checked (5 section(s), 22 panels)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 6)\ntrue/false: 9 items checked both ways\nquiz: 6 questions checked both ways\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch06-a-feudal-society": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 740 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 660 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   light 390 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 1280 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 740 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 660 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 390 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 35 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 14 core panels\nfill: 1 bank(s), 9 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (4 section(s), 33 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 7)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch07-to-the-manor-born": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":41,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   light 740 {\"imgs\":41,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   light 660 {\"imgs\":41,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   light 390 {\"imgs\":41,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 1280 {\"imgs\":41,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   dark 740 {\"imgs\":41,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   dark 660 {\"imgs\":41,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 390 {\"imgs\":41,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 38 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 13 core panels\nfill: 1 bank(s), 10 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (5 section(s), 37 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 8)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch08-life-in-a-castle": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":41,\"panels\":38,\"bubbles\":37,\"scripts\":0}\nok   light 740 {\"imgs\":41,\"panels\":38,\"bubbles\":37,\"scripts\":0}\nok   light 660 {\"imgs\":41,\"panels\":38,\"bubbles\":0,\"scripts\":37}\nok   light 390 {\"imgs\":41,\"panels\":38,\"bubbles\":0,\"scripts\":37}\nok   dark 1280 {\"imgs\":41,\"panels\":38,\"bubbles\":37,\"scripts\":0}\nok   dark 740 {\"imgs\":41,\"panels\":38,\"bubbles\":37,\"scripts\":0}\nok   dark 660 {\"imgs\":41,\"panels\":38,\"bubbles\":0,\"scripts\":37}\nok   dark 390 {\"imgs\":41,\"panels\":38,\"bubbles\":0,\"scripts\":37}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 40 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 13 core panels\nfill: 1 bank(s), 10 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (6 section(s), 38 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 9)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch09-days-of-a-knight": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":39,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   light 740 {\"imgs\":39,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   light 660 {\"imgs\":39,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nok   light 390 {\"imgs\":39,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nok   dark 1280 {\"imgs\":39,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   dark 740 {\"imgs\":39,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   dark 660 {\"imgs\":39,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nok   dark 390 {\"imgs\":39,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 38 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 14 core panels\nfill: 1 bank(s), 10 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (6 section(s), 35 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 10)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch10-a-serf-and-his-turf": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 740 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 660 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   light 390 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 1280 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 740 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 660 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 390 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 38 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 14 core panels\nfill: 1 bank(s), 10 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (6 section(s), 33 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 11)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch11-city-life": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":38,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 740 {\"imgs\":38,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 660 {\"imgs\":38,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   light 390 {\"imgs\":38,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 1280 {\"imgs\":38,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 740 {\"imgs\":38,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 660 {\"imgs\":38,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 390 {\"imgs\":38,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 40 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 13 core panels\nfill: 1 bank(s), 10 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (5 section(s), 33 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 12)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch12-women-in-the-middle-ages": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":37,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 740 {\"imgs\":37,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 660 {\"imgs\":37,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   light 390 {\"imgs\":37,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 1280 {\"imgs\":37,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 740 {\"imgs\":37,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 660 {\"imgs\":37,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 390 {\"imgs\":37,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 40 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 15 core panels\nfill: 1 bank(s), 10 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (5 section(s), 33 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 13)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch13-william-the-conqueror": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":40,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   light 740 {\"imgs\":40,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   light 660 {\"imgs\":40,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   light 390 {\"imgs\":40,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 1280 {\"imgs\":40,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   dark 740 {\"imgs\":40,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   dark 660 {\"imgs\":40,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 390 {\"imgs\":40,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 36 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 16 core panels\nfill: 1 bank(s), 9 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (5 section(s), 37 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 14)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch14-henry-ii": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 740 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 660 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   light 390 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 1280 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 740 {\"imgs\":36,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 660 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 390 {\"imgs\":36,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 42 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 15 core panels\nfill: 1 bank(s), 10 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (6 section(s), 33 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 15)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch15-thomas-becket": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":40,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   light 740 {\"imgs\":40,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   light 660 {\"imgs\":40,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nok   light 390 {\"imgs\":40,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nok   dark 1280 {\"imgs\":40,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   dark 740 {\"imgs\":40,\"panels\":35,\"bubbles\":34,\"scripts\":0}\nok   dark 660 {\"imgs\":40,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nok   dark 390 {\"imgs\":40,\"panels\":35,\"bubbles\":0,\"scripts\":34}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 40 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 16 core panels\nfill: 1 bank(s), 10 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 5 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (5 section(s), 35 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 16)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch16-eleanor-of-aquitaine": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":40,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   light 740 {\"imgs\":40,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   light 660 {\"imgs\":40,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   light 390 {\"imgs\":40,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 1280 {\"imgs\":40,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   dark 740 {\"imgs\":40,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   dark 660 {\"imgs\":40,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 390 {\"imgs\":40,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 42 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 14 core panels\nfill: 1 bank(s), 10 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 4 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (5 section(s), 37 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 17)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch17-magna-carta": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":36,\"panels\":34,\"bubbles\":33,\"scripts\":0}\nok   light 740 {\"imgs\":36,\"panels\":34,\"bubbles\":33,\"scripts\":0}\nok   light 660 {\"imgs\":36,\"panels\":34,\"bubbles\":0,\"scripts\":33}\nok   light 390 {\"imgs\":36,\"panels\":34,\"bubbles\":0,\"scripts\":33}\nok   dark 1280 {\"imgs\":36,\"panels\":34,\"bubbles\":33,\"scripts\":0}\nok   dark 740 {\"imgs\":36,\"panels\":34,\"bubbles\":33,\"scripts\":0}\nok   dark 660 {\"imgs\":36,\"panels\":34,\"bubbles\":0,\"scripts\":33}\nok   dark 390 {\"imgs\":36,\"panels\":34,\"bubbles\":0,\"scripts\":33}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 38 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 16 core panels\nfill: 1 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (6 section(s), 34 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 18)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch18-a-new-kind-of-government": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":39,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   light 740 {\"imgs\":39,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   light 660 {\"imgs\":39,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   light 390 {\"imgs\":39,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 1280 {\"imgs\":39,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   dark 740 {\"imgs\":39,\"panels\":37,\"bubbles\":36,\"scripts\":0}\nok   dark 660 {\"imgs\":39,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 390 {\"imgs\":39,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 32 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nfill: 1 bank(s), 6 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (4 section(s), 37 panels)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 19)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch19-the-hundred-years-war": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":36,\"panels\":34,\"bubbles\":33,\"scripts\":0}\nok   light 740 {\"imgs\":36,\"panels\":34,\"bubbles\":33,\"scripts\":0}\nok   light 660 {\"imgs\":36,\"panels\":34,\"bubbles\":0,\"scripts\":33}\nok   light 390 {\"imgs\":36,\"panels\":34,\"bubbles\":0,\"scripts\":33}\nok   dark 1280 {\"imgs\":36,\"panels\":34,\"bubbles\":33,\"scripts\":0}\nok   dark 740 {\"imgs\":36,\"panels\":34,\"bubbles\":33,\"scripts\":0}\nok   dark 660 {\"imgs\":36,\"panels\":34,\"bubbles\":0,\"scripts\":33}\nok   dark 390 {\"imgs\":36,\"panels\":34,\"bubbles\":0,\"scripts\":33}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 34 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nfill: 1 bank(s), 5 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 1 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (6 section(s), 34 panels)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 20)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch20-joan-of-arc": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":38,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   light 740 {\"imgs\":38,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   light 660 {\"imgs\":38,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nok   light 390 {\"imgs\":38,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nok   dark 1280 {\"imgs\":38,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   dark 740 {\"imgs\":38,\"panels\":36,\"bubbles\":35,\"scripts\":0}\nok   dark 660 {\"imgs\":38,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nok   dark 390 {\"imgs\":38,\"panels\":36,\"bubbles\":0,\"scripts\":35}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 34 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 16 core panels\nfill: 1 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (6 section(s), 36 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 21)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch21-the-black-death": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":35,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 740 {\"imgs\":35,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   light 660 {\"imgs\":35,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   light 390 {\"imgs\":35,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 1280 {\"imgs\":35,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 740 {\"imgs\":35,\"panels\":33,\"bubbles\":32,\"scripts\":0}\nok   dark 660 {\"imgs\":35,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nok   dark 390 {\"imgs\":35,\"panels\":33,\"bubbles\":0,\"scripts\":32}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 36 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nfill: 1 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (5 section(s), 33 panels)\npath: header, line at the top, Contents path and chapter end checked (back to History)\nSTUDY CHECK PASSED\n"
+      }
+    }
+  },
+  "complete": true
+}

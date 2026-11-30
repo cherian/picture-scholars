@@ -1,0 +1,1060 @@
+39 LESSON 4 | EXPLORING SOUND
+LESSON 4
+Exploring Sound
+Big Question: What is sound?
+At a Glance
+Learning Objective
+✓ ✓ Describetherelationshipsamongvibrations,
+soundwaves,andenergy.
+Lesson Activities
+• student demonstration
+• video and discussion
+• hands-on activity, discussion
+• vocabulary instruction
+NGSS References
+DisciplinaryCoreIdeaPS4.A:WaveProperties
+Crosscutting Concepts: Energy and Matter
+Energy and Matter interactions are important
+to the lesson because energy moves through
+objects, including air, water, and solid matter, in
+patterns known as waves. These waves include
+sound, which occurs when objects vibrate
+because of energy transfer. Students begin this
+lesson by listening for and identifying sounds, and
+then they discuss ways they can make sounds (by
+applying energy and causing vibrations).
+FordetailedinformationabouttheNGSSReferences,
+followthelinksintheOnlineResourcesGuidefor
+thisunit:
+www.coreknowledge.org/cksci-online-resources
+CoreVocabulary
+CoreVocabularywordsareshowninbluebelow.Duringinstruction,exposestudentsrepeatedlytothese
+terms,whicharenotintendedforuseinisolateddrillormemorization.
+Language of Instruction: TheLanguageofInstructionconsistsofadditionalterms,notconsidereda
+partofCoreVocabulary,thatyoushouldusewhentalkingaboutandexplaininganyconceptsinthis
+lesson.Theintentisforyoutomodeltheuseofthesewordswithouttheexpectationthatstudents
+willuseorexplainthewordsthemselves.AGlossaryonpages162–163listsdefinitionsforbothCore
+VocabularyandLanguageofInstructiontermsandthepagenumberswheretheCoreVocabularywords
+areintroducedintheStudentReader.
+intensity sound wave wave
+pitch vibrate/vibration wavelength
+CKSci_G4Waves_TG.indb 39 6/25/19 12:34 PM
+40 INVESTIGATING WAVES
+The Core Lesson 45 min
+1. Focus student attention on the Big Question. 5 min
+What is sound? Have students be very quiet. Then have them listen for any sounds
+they might hear. These could be the sounds of traffic or birds outside, the chatter of
+people in the distance, the hands of a clock ticking, or something else in or around
+the classroom. Point out that sounds are all around us.
+• Ask students if they can identify the source of the sounds they hear and how
+they know what the sources are.
+• Challenge students to name as many ways that they can make sound as
+possible in one to two minutes, from talking to clapping to walking. Then have
+each student make a sound from his or her desk that isn’t too loud. Encourage
+students to make a different sound than the students before them.
+Consider that some students may have hearing impairments or know people who
+do, and tailor instruction accordingly.
+Instructional Resources
+Activity Pages
+Making a Shoebox Guitar
+(AP 4.1)
+Investigating Sound Waves
+with a Shoebox Guitar (AP 4.2)
+Make sufficient copies for your
+students prior to conducting
+the lesson.
+Materials and Equipment
+Collect or prepare the following:
+• shoebox with lid (1 per student; 1 for teacher
+demonstration)
+• rubber bands (4–6 per student/box)
+• unsharpened pencil (1 per student)
+• scissors (1 per student)
+• internet access and the means to project
+images/videos for whole-class viewing
+• index cards for student vocabulary deck
+(4 per student)
+Prepare the hands-on activity materials in advance
+so you can begin the activity once class starts.
+Before class begins, have one shoebox guitar
+completed for students to look at as an example.
+The remaining materials should be placed in
+bundles/sets for students.
+Students will use their shoebox guitars again
+in Lesson 7 and can use them in Lesson 5 to
+explore sound.
+Activity Pages
+AP 4.1
+AP 4.2
+Core Vocabulary Deck: As a continuous vocabulary instruction strategy, have students develop a deck
+of vocabulary cards that will be used in various activities across this unit as a part of Word Work. The
+deck will include the Core Vocabulary terms designated in blue on the previous page.
+CKSci_G4Waves_TG.indb 40 6/25/19 12:34 PM
+41 LESSON 4 | EXPLORING SOUND
+2. Demonstrate examples and guide discussion. 10 min
+Show a video that explains how sound waves are created. Use this link to download
+the CKSci Online Resources Guide for this unit, where a specific link to this resource
+may be found:
+www.coreknowledge.org/cksci-online-resources
+Remind students of the activities they performed in Lessons 1–3, noting that waves
+can pass through air, liquids, and solids. Lead a discussion that clarifies the concept
+of sound and how it is different from the concept of a sound wave. (See Know the
+Science for support.)
+SUPPORT—Emphasize that what we perceive as sounds are the evidence that
+sound waves are moving through matter. Sounds are the vibrations that travel
+in waves that can be heard when they make parts of your ears vibrate. Sound
+waves are formed whenasoundoccursandcarrythesoundtoyourear.
+3. Preview the investigation. 10 min
+Provide each student with the items needed to make a shoebox guitar. Pass out
+Making a Shoebox Guitar (AP 4.1) to students, and instruct them to complete the
+activity using the materials they have been provided. Provide enough time for
+students to complete the construction of their guitars. Circulate among students
+as they work, encouraging questions and providing assistance as needed.
+Online Resources
+Activity Page
+AP 4.1
+Know the Science
+Howdosoundwavesform?Fromthemotionenergyofvibrations.Whenpeopletalk,airfromtheirlungs
+passesovervocalcords,whichcausesthevocalcordstovibrate.Thevibrationsdisturbthesurroundingair
+tomakesoundwaves.Thesewavestravelthroughairtoourearandaredetected.Wehearthemassound.
+Allsoundwavesoriginateasvibrations.Hence,whentherubberbandsontheshoeboxguitarareplucked,
+theyvibrateandmakesounds.Thewavesfromthevibrationthenenterstudents’earssothatstudentshear
+thewavesassounds.Ourperceptionofsoundisevidenceofsoundwaves.
+Give specific examples of sounds, and ask students to distinguish, in each, the difference between the
+sound and the sound wave. For example:
+• people talking
+• musical drumming
+• a balloon popping
+• a car horn blaring
+• paper crumpling
+Then, in each case, ask them what object is vibrating to produce the sound wave.
+CKSci_G4Waves_TG.indb 41 6/25/19 12:34 PM
+42 INVESTIGATING WAVES
+4. Encourage discussion. 5 min
+Before having students use their shoebox guitars, review with them how sound
+waves form. Discuss vibrations, and have them come up with ways that they can
+make objects vibrate to make sound waves. As a demonstration, gently rap your
+desk with your hand, and explain that energy from your hand entered the desk,
+causing particles in the desk to vibrate. The vibrations caused waves to form and
+travel through the air, and students’ ears picked up these waves and then sent a
+signal to the brain, which then recognized the sound.
+Now, have students gently rap their own desks in unison. Encourage questions, and
+have students come up with other examples to demonstrate how sound waves form.
+SUPPORT—Relate waves that carry sound energy to other types of waves.
+Remind students of different types of waves they have already explored. It is
+the energy that transfers on the waves. The waves carry the energy but are not
+the energy.
+5. Facilitate the investigation. 5 min
+Pass out Investigating Sound Waves with a Shoebox Guitar (AP 4.2) to students, and
+instruct them to complete the activity using the guitars they have built. The activity
+begins with students making a prediction. If students struggle with this, ask guiding
+questions to move them in the right direction. For example:
+• What are vibrations? (quickback-and-forthorside-to-sidemotions)
+• What is a sound? (invisibleenergyvibrations)
+• How are sound waves created? (Whenasoundismade,wavesformtocarrythe
+sound.Whenitreachesanear,thesoundcanbeheard.)
+6. Teach CoreVocabulary. 5 min
+Prepare Core Vocabulary Cards
+Display the following Core Vocabulary words on the board or chart paper. Have
+students write each term in the upper left corner of an index card and underline it
+(one term per card).
+intensity  pitch  sound wave  vibrate/vibration
+Word Work
+Ask students to use each term in a sentence and to write the sentence on the
+appropriate card.
+• intensity: (n. the measurable strength or power of a vibration)
+• pitch: (n. the quality of sound that is described as high or low and is related to a
+wave’s frequency)
+Activity Page
+AP 4.2
+CKSci_G4Waves_TG.indb 42 6/25/19 12:34 PM
+43 LESSON 4 | EXPLORING SOUND
+• sound wave: (n. a transfer of energy through a material as it is disturbed by
+vibrations)
+• vibrate/vibration: (v. to move back and forth quickly)/(n. the motion of an
+object or material that is vibrating) Below the vibration sentence, have them
+draw a diagram showing an object making a sound. They should also show how
+that sound travels to the human ear. Encourage them to use arrows to indicate
+the direction(s) in which the sound moves.
+Have students safely store their deck of Core Vocabulary cards in alphabetical order.
+They will add to the deck in later lessons.
+7. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Key (AP 4.2) for correct answers and sample student
+responses.
+• Collect the completed Activity Pages. Scan the responses to see if students
+understand the following:
+Sound energy travels on waves.
+Sounds are created by a vibration of matter.
+Waves are created by the vibration of matter to carry sound energy from
+the source.
+• Choose one or two questions to present to the class for a brief closing
+discussion. Use the discussion as an opportunity to reinforce main ideas and
+correct misconceptions.
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 43 6/25/19 12:34 PM
+44 INVESTIGATING WAVES
+LESSON 5
+Sound and Matter
+Big Question: How do sound and matter interact?
+At a Glance
+Learning Objectives
+✓ ✓ Compare how sound waves can travel through
+solids, liquids, and gases.
+✓ ✓ Describe the qualities of different sounds
+based on the types of matter energy is
+transferring through.
+Lesson Activities
+• student observation
+• teacher demonstrations
+• discussion
+• vocabulary instruction
+NGSS References
+Disciplinary Core Idea PS4.A: Wave Properties
+Crosscutting Concept: Energy and Matter
+Energy and Matter are the focus of this lesson.
+Students observe and discuss how sound energy
+travels on sound waves through solids, liquids,
+and gases. Sound waves occur when matter
+vibrates because of energy transfer.
+FordetailedinformationabouttheNGSSReferences,
+followthelinksintheOnlineResourcesGuidefor
+thisunit:
+www.coreknowledge.org/cksci-online-resources
+CoreVocabulary
+CoreVocabularywordsareshowninbluebelow.Duringinstruction,exposestudentsrepeatedlytothese
+terms,whicharenotintendedforuseinisolateddrillormemorization.
+Language of Instruction: TheLanguageofInstructionconsistsofadditionalterms,notconsidereda
+partofCoreVocabulary,thatyoushouldusewhentalkingaboutandexplaininganyconceptsinthis
+lesson.Theintentisforyoutomodeltheuseofthesewordswithouttheexpectationthatstudents
+willuseorexplainthewordsthemselves.AGlossaryonpages162–163listsdefinitionsforbothCore
+VocabularyandLanguageofInstructiontermsandthepagenumberswheretheCoreVocabularywords
+areintroducedintheStudentReader.
+intensity sound wave wave
+pitch vibration wavelength
+Core Vocabulary Deck: As a continuous vocabulary instruction strategy, have students develop a deck
+of vocabulary cards, which will be used in various activities across this unit as a part of Word Work. The
+deck will include the Core Vocabulary terms designated in blue above.
+CKSci_G4Waves_TG.indb 44 6/25/19 12:34 PM
+45 LESSON 5 | SOUND AND MATTER
+The Core Lesson 45 min
+1. Focus student attention on the Big Question. 10 min
+How do sound and matter interact?
+• Ask students if they think a sound might be affected by the matter it travels
+through. Distribute a pair of same-size bottles to each student.
+• First have students listen to a sound traveling through air. Have them hold the
+empty water bottle to one ear while they cover the other. Ask their partner to
+tap the bottle with a pencil. Have students describe the sound as you write the
+descriptions on the board.
+• Then ask them to listen to the same sound traveling through water, holding the
+full water bottle against one ear while their partner taps it with the pencil. Have
+students refer to the descriptive words on the board and compare the sounds.
+• Then have pairs of students trade with another pair for a different-size water
+bottle and repeat using the different-size bottles. The groups of four students
+can then compare the sounds between the two different-size bottles.
+Instructional Resources
+Activity Page
+Sound Observations (AP. 5.1)
+Make sufficient copies for your
+students prior to conducting
+the lesson.
+Materials and Equipment
+Collect or prepare the following items:
+• pairs of different-sized water bottles,
+0.5 liter and 2 liter, for example (1 for each
+pair of students)
+• block of wood (1 for each pair of students)
+• cell phone tone or music box
+• books
+• string phone made with paper cups and
+20 feet of string
+• shoebox guitars from previous lesson
+• internet access and the means to project
+images/videos for whole-class viewing
+Prepare the water bottles beforehand by filling
+one with water and leaving the other bottle
+empty. Seal both bottles with their caps.
+Prepare the hands-on activity materials in
+advance so you can begin the observations
+and demonstrations once class starts.
+Activity Page
+AP 5.1
+CKSci_G4Waves_TG.indb 45 6/25/19 12:34 PM
+46 INVESTIGATING WAVES
+• Have pairs of students then repeat, using the block of wood as a solid. After
+completing this, ask students the following:
+» » How did the sound change between what you heard with air and what you
+heard with water? (Thetappingsoundislouderthroughthebottlefilledwith
+waterthanthebottlewithair.)
+» » Howdidthesoundchangebetweenwhatyouheardwithwaterandthesolid?
+(Thesoundislouderthroughthesolidthanthroughthebottleofwater.)
+» » Howdidthesoundchangebetweenwhatyouheardwithairandthesolid?
+(Thesoundthroughthesolidislouderthanthesoundthroughthebottleofair.)
+Encourage students to retry the sounds to help them answer the questions.
+Consider that some students may have hearing impairments or know people who
+do, and tailor instruction accordingly.
+2. Encourage student questions. 5 min
+Relate understanding of the previous lesson about what sound is to the different
+types of sounds students heard through air and water.
+• Discusshowandwhythesoundsweredifferentintheirmodelguitars.Inspirestudents
+togeneratequestionsaboutsoundwavesmovingthroughdifferentmaterials.
+Play videos of dolphin sounds under and above water. Use this link to download the
+CKSci Online Resources Guide for this unit, where a specific link to this resource may
+be found:
+www.coreknowledge.org/cksci-online-resources
+• Compare the different sounds, and discuss how loud the sounds are and how far
+the sounds might travel in waves in the different types of matter.
+SUPPORT—Holding the shoebox guitar students made in the last lesson in
+the air, pluck one string. Then place the guitar on a solid table, and pluck the
+string. Discuss the difference in sounds.
+3. Demonstrate examples and guide discussion. 15 min
+Distribute the Sound Observations (AP 5.1). Prompt students to write their
+observations of the different sounds from the pencil tap activity. They should write
+terms such as loud, louder, loudest, clear, clearer, and clearest in each box to compare
+the sounds. Then, demonstrate at least two of the following sound examples, and
+have students add their observations to the Activity Page.
+• Cell Phone Tone or Music Box
+Holding it in the air, play a sound, and have students listen and then
+describe the sound they hear through air.
+Then place the music box or cell phone on a desk or solid table, and play a
+sound. Compare the sounds.
+Online Resources
+Activity Page
+AP 5.1
+CKSci_G4Waves_TG.indb 46 6/25/19 12:34 PM
+47 LESSON 5 | SOUND AND MATTER
+Next, hold it against a water bottle placed against the ears of different
+students, and have them experience the difference in sound.
+• String Phone
+Choose one student to help demonstrate the string phone. Extend the
+string across the room.
+Play the music box or cell phone tone. Have students in different locations
+in the room describe the sound. Discuss how those closest to the sound can
+hear it most clearly.
+Then hold the two cups so that the string is taut. Play the cell phone tone
+or music box inside the cup you are holding. Ask students to take turns
+listening to the sound in the other cup.
+As a class, compare the sound of the music box or cell phone through air
+and the sound through the string phone.
+As you play the music box through the string phone, ask students to take
+turns touching the string and feeling the sound vibrations. Discuss what
+happens to the sound in the cup when the string is held.
+• Whale Song
+Play a video of a whale song. Use this link to download the CKSci Online
+Resources Guide for this unit, where a specific link to this resource may
+be found:
+www.coreknowledge.org/cksci-online-resources
+Explain that a whale’s low-frequency sounds can travel many miles through
+the water, so they can communicate through vast distances. Discuss how far
+the sound would travel through air.
+Explain that sound travels even faster and farther through solids than through
+water. Ask students to compare plucking their shoebox guitars in air, against the
+water bottle, and on a table. Discuss how an earthquake or explosion can be
+detected even far away. (See Know the Science 1.)
+Online Resources
+Know the Science
+1. How do sound waves interact with different forms of matter? Soundwavesmovemostquickly
+throughsolids,lessquicklythroughliquids,andslowestthroughgases. All types of matter can
+vibrate! Molecules in solids are much denser than in water and even more dense than in air. Sound
+waves vibrate from molecule to molecule in solids faster than in other types of matter. The closeness of
+the molecules in a solid requires less energy to cause the wave of vibration to travel through it than in
+a liquid or gas. Sound waves travel about thirteen times faster through solids than in air (depending on
+the properties of the solid). In water, sound waves travel four times faster and farther than they do in air.
+The closer the molecules in matter, the faster the waves travel as the molecules vibrate in patterns as
+energy is transferred through the medium.
+CKSci_G4Waves_TG.indb 47 6/25/19 12:34 PM
+48 INVESTIGATING WAVES
+SUPPORT—Emphasize that sound waves move through matter,
+whether the matter is solid, liquid, or gas. In space, where there is no air
+and almost no matter, energy cannot be transferred by sound waves
+because there is almost nothing that can vibrate.
+4. Encourage discussion. 5 min
+Discuss each of the following experiences. Ask students to identify and explain the
+type of matter through which sound waves are traveling. Then ask them to predict
+the characteristics of the sound they would hear as a result.
+• In a thunderstorm, do you see, hear, or feel the thunder first? How does thunder
+as a phenomenon show that sound travels differently through different states
+of matter? (Youmayfeelavibrationaroundyouorunderyourfeetbecausesound
+travelsfasterthroughthegroundthanthroughtheair;youhearthethunderafter
+thisvibrationbecausesoundtravelsmoreslowlythroughair.)
+• Think of dropping a marble in a bowl of water. How would the sound be
+different under and above the water?
+» » Which direction(s) do sound waves travel from their source? (Soundwaves
+spreadoutfromthesourcethatisvibrating,liketheripplesfromapebble
+droppedinwater.)
+• Think of a fire engine with siren blaring passing by the school. How does the
+distance between the source of a sound wave and you change the characteristics
+of the sound you hear? Make predictions about why. (Thefartherthewavesgo,
+theweakertheybecome,untiltheyfadecompletelyregardlessofthestateofmatter
+theyaretravelingthrough. [See KnowtheScience2forsupport.])
+SUPPORT—Show the first two minutes of the video to introduce students
+to the Doppler effect. Use this link to download the CKSci Online Resources
+Guide for this unit, where a specific link to this resource may be found:
+www.coreknowledge.org/cksci-online-resources
+Ask students to describe and imitate the sound of an ambulance going by to
+reinforce how sound waves travel to your ear from their source.
+Online Resources
+Know the Science
+2. What is the Doppler effect? Soundwavestraveloutwardlyfromtheirsource,butthewaves
+changeifanobjectismoving. A fire alarm sends waves through the air just like a marble causes
+ripples if you drop it in a bowl of water. As long as you don’t move, the alarm will sound the same until
+it is turned off. If you stand next to a parked fire truck with the siren going off, you will have the same
+experience. But if the truck moves, the sound will seem to get louder and have a higher pitch as it
+comes closer and get quieter and have a lower pitch as it drives past. Inside the truck, the siren doesn’t
+change. The sound waves in front of the moving truck bunch up with less space between them. That’s
+the Doppler effect.
+CKSci_G4Waves_TG.indb 48 6/25/19 12:34 PM
+49 LESSON 5 | SOUND AND MATTER
+5. Revisit CoreVocabulary 5 min
+Word Work
+Havestudentspullouttheirvocabularycardsforthewordsintensityandsoundwave.
+• sound wave: (n. a transfer of energy through a material as it is disturbed by
+vibrations) Ask students to write descriptions of what they have learned about
+how sound waves travel through different states of matter. Their cards should
+include descriptions of sound waves interacting differently in different types of
+matter, including solids, liquids, and gases. If time allows, challenge students to
+add examples or drawings to help illustrate their understanding of sound waves
+and different examples of sounds that they perceive.
+• intensity:(n.themeasurablestrengthorpowerofavibration)Explainthat
+somethingthatisintenseissomethingwithalotofforce.Askstudentstothinkof
+somethingtheycandescribethatcanbedonewithintensity,suchasrunningand
+runningveryfast.Thenaskstudentstoexplainwhatitmightmeanifsoundhas
+moreintensity.Encouragestudentstouseexamples.Thenhavestudentswritethe
+definitionintheirownwordsontheirvocabularycard.
+Have students safely store their deck of Core Vocabulary cards in alphabetical order.
+They will add to the deck in later lessons.
+6. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Key (AP 5.1) for correct answers and sample student
+responses.
+• Collect the completed Sound Observations (AP 5.1). Scan the observations
+to see that students understand how sound waves interact differently with
+different states of matter. Students should have observed that sounds are louder
+and clearer through solids, such as the string phone, and softer and less clear
+through air.
+• Scan students’ conclusions about how sound waves travel through different
+types of matter. Check for misconceptions about the following concepts
+students may have:
+Energy, whether sound, light, or motion, is moving in waves. Waves
+transport energy through matter.
+Liquid, gas, and solid matter vibrate when waves move through the matter,
+but the matter is not transported by waves.
+Sound waves travel at different rates through different types of matter. They
+travel faster in solids than in liquids. They travel faster in liquids than in air.
+• Choose one or two questions to present to the class for a brief closing
+discussion. Use the discussion as an opportunity to reinforce main ideas and
+correct misconceptions.
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 49 6/25/19 12:34 PM
+50 INVESTIGATING WAVES
+LESSON 6
+Sound, Energy, and Change
+Big Question: What is the relationship among vibration, sound, and energy?
+At a Glance
+Learning Objectives
+✓ ✓ Describe the relationship between vibration,
+sound, and energy.
+✓ ✓ Discuss how sound waves can travel through
+solids, liquids, and gases.
+✓ ✓ Provide examples of changes caused by the
+energy of sound waves.
+Lesson Activities
+• teacher demonstration
+• student observation
+• reading
+• discussion
+• vocabulary instruction
+NGSS References
+Disciplinary Core Idea PS4.A: Wave Properties
+Crosscutting Concept: Patterns
+Patterns are important to this lesson because
+they teach students that the observable qualities
+of sound can be described and measured to
+better understand the natural phenomena caused
+by sound waves. Students will read about sound
+waves and the characteristics of volume and pitch
+and build an early understanding of the speed of
+sound through experiential examples.
+FordetailedinformationabouttheNGSSReferences,
+followthelinksintheOnlineResourcesGuidefor
+thisunit:
+www.coreknowledge.org/cksci-online-resources
+CoreVocabulary
+CoreVocabularywordsareshowninbluebelow.Duringinstruction,exposestudentsrepeatedlytothese
+terms,whicharenotintendedforuseinisolateddrillormemorization.
+Language of Instruction: TheLanguageofInstructionconsistsofadditionalterms,notconsidereda
+partofCoreVocabulary,thatyoushouldusewhentalkingaboutandexplaininganyconceptsinthis
+lesson.Theintentisforyoutomodeltheuseofthesewordswithouttheexpectationthatstudents
+willuseorexplainthewordsthemselves.AGlossaryonpages162–163listsdefinitionsforbothCore
+VocabularyandLanguageofInstructiontermsandthepagenumberswheretheCoreVocabularywords
+areintroducedintheStudentReader.
+frequency pitch vibrate volume
+intensity sound wave vibration
+Core Vocabulary Deck: As a continuous vocabulary instruction strategy, have students develop a deck
+of vocabulary cards that will be used in various activities across this unit as a part of Word Work. The
+deck will include the Core Vocabulary terms designated in blue above.
+CKSci_G4Waves_TG.indb 50 6/25/19 12:34 PM
+51 LESSON 6 | SOUND, ENERGY, AND CHANGE
+The Core Lesson 45 min
+1. Focus student attention on the Big Question. 10 min
+What is the relationship among vibration, sound, and energy? Introduce the
+directions for What Does It Sound Like? (AP 6.1).Let students know that they will
+be listening to a variety of sounds and describing what they hear to answer the
+questions. Before playing each sound, ask the following questions:
+» » What are examples of sounds? (clockticking,talking,siren)
+» » How can sounds be different? (high,low,loud,soft)
+» » What causes/creates a sound? (vibration)
+» » Can sounds cause changes? (Soundwavescausechangesinearsthatallow
+youtohearsounds.)
+• Make a variety of sounds for students using the musical chimes/bell and rattle/
+musical shaker.
+Use the cup or pitcher to pour water into a container or bowl, and allow
+students to listen to the sound of poured water.
+Drop a textbook on the desk to make a loud thump.
+Additionally, make shhh noises and whispers to give students examples of
+soft sounds.
+Activity Page
+AP 6.1
+Instructional Resources
+Student Reader, Chapter 2
+“Sound, Energy, and Change”
+Activity Pages
+WhatDoesItSoundLike?(AP6.1)
+Lesson 6 Check (AP 6.2)
+Make sufficient copies for your
+students prior to conducting
+the lesson.
+Materials and Equipment
+Collect or prepare the following items:
+• medium-size container
+• water
+• cup or pitcher
+• musical chimes or bell
+• rattle or musical shaker
+• textbook
+• variety of recorded sounds and an electronic
+device for playback
+• portable fan or hair dryer
+• internet access and the means to project
+images/videos for whole-class viewing
+• index card for student vocabulary deck
+(1 per student)
+Activity Pages
+AP 6.1
+AP 6.2
+Student Reader
+Ch. 2
+CKSci_G4Waves_TG.indb 51 6/25/19 12:34 PM
+52 INVESTIGATING WAVES
+• Students should record and describe the sounds that they hear with as much
+detail as they can. As students listen to each sound, ask them if the sound came
+from a vibrating object. Then ask whether the sound caused a vibration or
+shaking sensation.
+• Continually emphasize the difference between a sound and a sound wave.
+(See Know the Science 1.)
+Safety Note: Make sure that the sounds are not too loud for students’ ears.
+Preview Core Vocabulary Terms
+Before reading, write the following terms on the board or chart paper:
+frequency pitch vibrate/vibration
+intensity sound wave volume
+Ask students to pay attention to these words as they read. Tell students that you will
+stop and discuss the meaning of each term in context as they read the chapter.
+2. Encourage student questions. 5 min
+Leadadiscussionaboutthesoundexamplesthatstudentsheardanddescribedon
+WhatDoesItSoundLike?(AP6.1).Drawattentiontothetypesofobservationsstudents
+usedtodescribequalitiesofthesounds,andwithoutprompting,recordontheboard
+orchartpaperanykeywordsusedbystudents.Forexample,studentsmayalreadyfeel
+comfortabledescribingsoundsintermsof“loudness,”“softness,”orevenpitch.
+Make a note whether there are any similarities between student responses, such as
+a general focus on just a few properties. Discuss other types of observations that
+could be used to describe sound, such as the following:
+» » Does it sound soothing or screeching?
+» » Does it hurt my ears?
+» » Was it loud enough to make other objects vibrate?
+» » Could you hear it from across the room?
+Draw students’ attention back to the Big Question, and introduce Chapter 2 of the
+Student Reader.
+Know the Science
+1. Whatisthedifferencebetweenasoundandasoundwave? Vibrationsandwaves. As was
+discussed in previous lessons, sound is the evidence that invisible sound waves have carried sound
+energy vibrations from the source of the sound to be heard. The sound is what we hear.
+CKSci_G4Waves_TG.indb 52 6/25/19 12:34 PM
+53 LESSON 6 | SOUND, ENERGY, AND CHANGE
+3. Read and discuss:“Sound, Energy, and Change.” 15 min
+Read together, or have students read independently, ”Sound, Energy, and Change,”
+Chapter 2 in the Student Reader. This selection reinforces the concept of sound
+waves being created by vibrations, as well as other properties of sound, such as
+volume and pitch.
+Guided Reading Supports
+When reading together, pause for discussion of the key terms and questions found
+in the text to check for understanding. Include suggested questions and prompts:
+Page 5 After reading page 5, ask students to place their fingertips against their throats and
+hum. Ask them if they can feel the vibration. Ask students whether they can feel
+(without touching) other students’ humming sounds or just their own.
+SUPPORT—Ifneeded,promptstudentstorereadthesectionthatsayssound
+resultsfromvibrations.Thenask:Whatarefiveobjectsrightnowthatarevibrating
+andproducingasound?Givestudentsoneminute.(SeeKnowtheScience2.)
+SUPPORT—Show a slow-motion video of a tuning fork being placed in water
+to further demonstrate how sounds cause change. Explain that we can’t see the
+vibrations that produce sound but that in water we can see the waves that are
+made from the sound vibrations. Discuss how the vibrations affect the water.
+Use this link to download the CKSci Online Resources Guide for this unit, where a
+specific link to this resource may be found:
+www.coreknowledge.org/cksci-online-resources
+Page 6 Prompt students to consider how sound waves travel through a solid, liquid, or
+gas. Although we are used to hearing sounds traveling through air, students can
+consider whether sounds would be louder or clearer when heard through other
+forms of matter. Ask them to think about the activities they experienced with water
+bottles in Lesson 5 and other experiences, such as putting your ear to a wall and
+hearing sounds through the wall. For example, ask the following questions:
+» » Has anyone ever heard a sound while they were underwater? (Possiblesounds
+mayincludesloshing,themotorofaboat,orsoundsthatareabovethewater.)
+» » What did it sound like? (fuzzy,muffled,notveryloud)
+Student Reader
+Ch. 2
+Online Resources
+Know the Science
+2. Whatissound?Whatwehear!Soundissomethingthatwehearasaresultofsoundwavesentering
+ourears.Vibrationsproducesoundwaves,andlivingthingsperceivethesewavesassoundwhenthewave
+reachestheearcanal(orotherstructuresusedtoaidthesenseofhearing).Thebraintheninterpretsthe
+vibrationasasound.Chapter2oftheStudentReaderconcludeswithabriefdiscussionofstructuresand
+functionsoflivingthingsthataidthesenseofhearing.CKSciGrade4Unit3,StructuresandFunctionsofLiving
+Things,exploreshowtheearworksingreaterdepthtoextendlearningaboutourperceptionofsound.
+CKSci_G4Waves_TG.indb 53 6/25/19 12:34 PM
+54 INVESTIGATING WAVES
+» » How was it different from hearing sounds in air? (Itisdifficulttohearwhatis
+beingsaidbysomeoneabovethewater,buttheboatmotorsoundedveryloud.)
+Show a video of whale sounds, and discuss how sound waves travel through liquids.
+Use this link to download the CKSci Online Resources Guide for this unit, where a
+specific link to this resource may be found:
+www.coreknowledge.org/cksci-online-resources
+SUPPORT—If needed, provide additional support to students by demonstrating
+the concept of vibrations traveling through a solid state of matter. Take students
+outside to the playground equipment, and invite students to press their ears
+against the pole of a swing set. Lightly tap on the pole with a stick, and have
+students tell how the vibrations felt and what they heard. Then tap on the pole
+again, this time with more force (but not too much!). Have students compare
+the heavier tap to the light tap. If playground equipment is not available, this
+activity can also be carried out in the classroom on a large table or using the
+surfaces of a cabinet or bookshelf.
+Pages 7–8 •	 Relate the waves on page 8 to waves students learned about previously. Review
+the parts of the wave, including crest, trough, and frequency.
+• Draw student attention back to the sound wave graphs in the Student
+Reader. Provide four sample sounds for students to try to match with these
+wave line models, such as a chirping cricket, a train engine, a blowing car horn,
+and a piano keystroke.
+• Remind students that the higher and lower the wave line, the louder the sound.
+This means less vertically large wave lines represent a softer sound. For each of
+the sample sounds that you provide, first have students tell whether the sound
+is loud or soft. Then, they can match the sound to the correct sound wave on
+the Student Reader page. (See Know the Standard.)
+SUPPORT—Reinforce that loudness and intensity of sound is the same
+thing. In a graph of sound waves, intensity is shown by the height of the
+crests and troughs. Ask students to identify the sounds with the least
+intensity from among the graphs on the page.
+Online Resources
+Know the Standard
+PropertiesofWavesWeintroduceGrade4studentstotheideathatwavesareregularpatternsofmotion.
+Thepatternsfromsoundwavescanbestudiedandusedtotellushowtosortorclassifysound.TheNGSS
+PerformanceExpectation4-PS4-1doesnotexpectstudentstobeabletoquantifymodelsofamplitude
+andwavelength.However,teachersmayusemodelsofamplitudeandwavelengthtoshowstudentshow
+differentpatternsproducedifferentresultsinnaturalphenomena.Foradditionalinformationaboutthe
+AssessmentBoundariesfor4-PS4-1,pleaserefertotheOnlineResourcesGuideforthisunit:
+www.coreknowledge.org/cksci-online-resources
+CKSci_G4Waves_TG.indb 54 6/25/19 12:34 PM
+55 LESSON 6 | SOUND, ENERGY, AND CHANGE
+Make Connections
+Page 9 •	 Asstudentsreadaboutthespeedofsound,encouragethemtocalculatehowlongit
+wouldtakeasoundtobeheardahalfmileaway.(2.5seconds)Emphasizethatusing
+mathematics,includingdataandgraphs,scientistsmodelscientificphenomena.
+• Explain to students that some objects can travel faster than the speed of sound.
+This is known as supersonic travel. Show students some online examples of
+supersonic vehicles, including cars and planes. (See the Online Resources
+Guide for this lesson for links to suggested images.) Make the point to students
+that when an object travels faster than the speed of sound, it makes a sonic
+boom. A sonic boom is a thunderous sound that results from the sound waves
+when an object goes from the speed of sound to beyond the speed of sound.
+Students should understand that supersonic speeds are very, very fast!
+SUPPORT—Provide additional support calculating how long it would
+take to hear different sounds, such as an explosion that occurred 5 miles
+away. (25seconds) Discuss the importance of the ability to hear alarms and
+sirens quickly in the event of an emergency. Emphasize that scientists use
+mathematics and computational thinking in all kinds of applications.
+Page 10 After reading page 10, show students a video of sound shattering glass. Use this link
+to download the CKSci Online Resources Guide for this unit, where a specific link to
+this resource may be found:
+www.coreknowledge.org/cksci-online-resources
+• Explain that if you tap a crystal wine glass with a pencil, you can hear the natural
+pitch. It will be the same every time you tap it. If you generate a sound that has
+the same pitch of that sound, the glass will vibrate. It will just barely vibrate if
+the pitch is not the same. To break a glass, the sound you generate has to be the
+same pitch and loud enough to make the glass vibrate enough to shatter.
+• Ask students if sound from a voice could break a glass. Explain that if you can
+match the pitch of your voice to that of the glass, the vibrating air will cause the
+glass to vibrate, too. With enough volume at the right pitch, the glass will break.
+SUPPORT—Ask if students have seen a band leader or musician tune
+instruments or use a pitch pipe to find a matching pitch. Demonstrate by
+singing a note and asking students to match your pitch. Then change the
+note, and repeat the exercise. Remind students that in order to break a glass,
+the pitch of the sound has to be the same as the glass.
+Pages 11–12 Show students pictures and/or videos of animals that use vibrations to communicate.
+Use this link to download the CKSci Online Resources Guide for this unit, where a
+specific link to this resource may be found:
+www.coreknowledge.org/cksci-online-resources
+Online Resources
+Online Resources
+CKSci_G4Waves_TG.indb 55 6/25/19 12:34 PM
+56 INVESTIGATING WAVES
+To preview learning in future units and to encourage student wonder, select
+examples of various kinds of animals that use very different structures to help them
+hear sounds. (See the Online Resources Guide for this lesson for links to suggested
+images.) For example:
+• Gardiner’s frog
+• snakes
+• birds
+Explain that these animals do not have eardrums, unlike humans, but depend on
+other structures to allow them to “hear” and sense waves of vibrations in their
+environments.
+4. Demonstrate examples and guide discussion. 5 min
+Use the following or a similar example to stimulate further discussion. Analyze with
+students 1) the different types of matter observed in the “system” and 2) properties
+of matter.
+• Divide students into three groups. Assign each group to represent one of the
+states of matter: gas, solid, and liquid. Have the groups act out how vibrations
+travel through their assigned state of matter by bumping into one another.
+Make sure that they bump into each other gently, and direct them to bump
+shoulders against shoulders. (See Know the Science 3.)
+• Next, ask students in each group to show how one sound wave passes through
+air. Discuss how students are farther apart.
+• Then, ask them to show a sound wave passing through water with students
+closer together.
+• Finally, have them show a sound wave passing through a solid with them
+closest together.
+• Afterward, invite students to discuss their human models.
+» » What happens to the vibrations in the gas group? (Thesoundvibrationsare
+farapartandtakelongertobumptogether.)
+» » What happens to the vibrations in the liquid group? (Thereshouldbemore
+collisionsthanmodeledforthegas.)
+Online Resources
+Know the Science
+3. What are we showing by having students act out states of matter? Vibrations! Sound vibrations
+travel best through solid states of matter. In gases, sound vibrations do not travel as easily. This is
+because gas molecules are spaced farther apart. Students in this group should be standing far apart
+and take longer to bump into each other as the sound vibration travels. Liquid molecules are a little
+better for transferring sound vibrations than gas, as liquid molecules are more closely packed together.
+Solid is the best state for transferring sound vibrations because the molecules are tight together, so the
+vibrations can move easily and quickly.
+CKSci_G4Waves_TG.indb 56 6/25/19 12:34 PM
+57 LESSON 6 | SOUND, ENERGY, AND CHANGE
+» » What happens to the vibrations in the solid group? (Thesolidmoleculesare
+muchclosertogetherandbumpintooneanotherquickly.)
+» » Does sound travel best through gas, liquid, or solid? (solid)
+» » How do the properties of each state of matter affect how vibrations travel
+through them? (Thesoundvibrationstravelslowlyiftheyarefarapartandfast
+iftheyareclosetogether.)
+Show a video of sound and vibrations. Use this link to download the CKSci Online
+Resources Guide for this unit, where a specific link to this resource may be found:
+www.coreknowledge.org/cksci-online-resources
+After watching, you may want to have students experience this activity. Ask what
+students can conclude about sound waves and how they travel through matter.
+» » What is the best type of matter for sound to travel through? (asolid)
+» » What would happen without solid matter? (soundwouldnotbeasloud) Would
+sound still be able to travel? (Yes.Soundalsotravelsthroughairandliquid.)
+Use additional guiding questions to help students link details in this discussion back
+to the Activity Page and the reading selection.
+» » Did you write any observations on your Activity Page that are similar to the
+stereo hanger demonstration? (Studentsshouldbeabletodrawconclusions
+aboutsoundstravelingslowerthroughair,fasterthroughliquids,andevenfaster
+throughsolids.Soundsarelouderthroughliquidsthanairandlouderthrough
+solidsthanliquids.)
+» » How are these examples similar?
+» » Encourage students to ask their own questions and answer others’ questions
+during the discussion.
+» » What changes are caused by the energy of sound waves?
+CHALLENGE—If there is time, challenge students to explain or demonstrate
+how they would test how far a particular sound travels.
+5. Teach CoreVocabulary. 5 min
+Prepare Core Vocabulary Cards
+Direct student attention to the Core Vocabulary words (displayed on the board or
+chart paper earlier in the lesson). Have students prepare a new card for the term
+volume and add additional notes to their existing cards for the other terms.
+frequency pitch vibrate/vibration
+intensity sound wave volume
+Online Resources
+CKSci_G4Waves_TG.indb 57 6/25/19 12:34 PM
+58 INVESTIGATING WAVES
+Word Work
+• pitch: (n. the quality of sound that is described as high or low and is related to a
+wave’s frequency) Point out that pitch is a noun. Students may be familiar with
+the more common use of pitch as a verb meaning throw or toss (as in baseball).
+Have students write the definition of pitch. Then write a sentence on the board:
+Thatscreechingsoundhasahighpitch. Ask volunteers to read the sentence aloud
+and explain how they know pitch is a noun in this sentence.
+• sound wave: (n. a transfer of energy through a material as it is disturbed by
+vibrations) Soundwave is a noun. In day-to-day life, many students may have
+heard the word wave being used as a verb. (Wewavehelloandgoodbyetoour
+friends.Wewavetheflag.) In science, soundwave refers to a wave that carries
+vibrations in patterns through different types of matter. Have students write
+a sentence as you dictate it: “Sound waves start from vibrations.” Then have
+them write their own sentence using the term soundwave. Ensure that they
+are writing about the correct meaning of the term. (Wecannothearvibrations
+withoutsoundwaves.)
+• vibrate/vibration: (v. to move back and forth quickly)/(n. the motion of an
+object or material that is vibrating) Explain to students that these terms mean
+similar things but that vibrate is a verb and vibration is a noun. Make sure
+students can differentiate between the two and their correct uses by having
+them write one sentence that uses vibrate and another that uses vibration(e.g.,
+Theobjectvibrateswhen...;Thevibrationofa createsasound.) Ask
+volunteers to read their sentences aloud, and have other volunteers explain how
+they know whether the term is a noun or a verb in each sentence.
+• volume: (n. the way humans perceive loudness from the intensity of a sound
+wave) Many students may already be familiar with the use of the term volume
+in everyday language, as it relates to things such as music or classroom
+noise. Point out that volume is a noun. Have students write the definition
+of volume. Explain that it is the same as sound intensity. A sound wave with
+greater volume has greater intensity with higher crests and troughs. Then
+write a sentence on the board: PleaseturnthevolumeofthemusicdownsoIcan
+concentrate. Ask a volunteer to tell the meaning of volume in the sentence.
+Have students safely store their deck of Core Vocabulary cards in alphabetical order.
+They will add to the deck in later lessons.
+CKSci_G4Waves_TG.indb 58 6/25/19 12:34 PM
+59 LESSON 6 | SOUND, ENERGY, AND CHANGE
+6. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Key (AP 6.1 and 6.2) for correct answers and sample
+student responses.
+• As students finish the Core Vocabulary task, collect their completed What Does
+It Sound Like? (AP 6.1). Scan the observations that students made of the sounds,
+and review the questions that they had about their examples.
+• Distribute the Lesson 6 Check (AP 6.2) to students, introduce the directions, and
+have them complete it as a formative assessment. Collect the pages, and, either
+during this lesson or before starting Lesson 7, go over the answers with students
+to explore student thinking.
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 59 6/25/19 12:34 PM
+60 INVESTIGATING WAVES
+LESSON 7
+Investigating Sound
+Big Question: What are the characteristics of sound waves?
+At a Glance
+Learning Objective
+✓ ✓ Develop a model of sound waves using the
+terms amplitude, frequency, and wavelength.
+Lesson Activities
+• hands-on modeling activity
+• student observation
+• discussion
+NGSS References
+Disciplinary Core Idea PS4.A: Wave Properties
+Crosscutting Concept: Patterns
+Science and Engineering Practices: Developing
+and Using Models
+PatternsandDevelopingandUsingModelsare
+importanttothislessonbecausesoundenergy
+movesthroughsolids,liquids,andgasesinpatterns
+knownassoundwaves.Inthislesson,students
+considerpatternsofenergytransferastheymake
+modelsofsoundwaves,similartoandextending
+theideasdepictedintheirmodelsofwater
+wavesfromLesson3.Studentsthenconsiderthe
+characteristicsandpropertiesofsoundwaves.
+FordetailedinformationabouttheNGSSReferences,
+followthelinksintheOnlineResourcesGuidefor
+thisunit:
+www.coreknowledge.org/cksci-online-resources
+CoreVocabulary
+Language of Instruction: TheLanguageofInstructionconsistsofadditionalterms,notconsidereda
+partofCoreVocabulary,thatyoushouldusewhentalkingaboutandexplaininganyconceptsinthis
+lesson.Theintentisforyoutomodeltheuseofthesewordswithouttheexpectationthatstudentswill
+useorexplainthewordsthemselves.NonewCoreVocabularytermsareintroducedduringthislesson.
+amplitude pitch wavelength
+frequency vibration
+intensity volume
+CKSci_G4Waves_TG.indb 60 6/25/19 12:34 PM
+61 LESSON 7 | INVESTIGATING SOUND
+Prepare for this lesson by making sure that each student has his or her shoebox guitar on hand. The
+shoebox guitars were constructed during Lesson 4 and will be needed again to help students complete
+Testing Sound Waves (AP 7.3). If any of the shoebox guitars were damaged since the completion of
+Investigating Sound Waves with a Shoebox Guitar (AP 4.2), repair the damage or have students repair
+their guitars before this new lesson begins. Repairing the instruments before this class session starts will
+help keep each step on time.
+Also, display or draw a copy of Sound Words (AP 7.1) for the whole class to reference throughout
+this lesson. Students will use this concept map to scaffold and support their use of terms and Core
+Vocabulary as they build/discuss their models of sound waves.
+The Core Lesson 45 min
+1. Focus student attention on the Big Question. 10 min
+Whatarethecharacteristicsofsoundwaves? Demonstrate or challenge different
+students to demonstrate making different sounds with a shoebox guitar. Have
+students describe the differences in sound: louder, softer, faster, slower, lower, higher.
+Remind students of the difference between sound and sound waves. Sounds
+are vibrations that are carried on sound waves. Hearing a sound is evidence of
+sound waves.
+Remind students that in Part A “Waves Transfer Energy” of this unit, Lessons 1–3,
+they learned about the structure of water waves. Ask them how the structures of
+water waves and sound waves are alike. Provide students with prompts to pique
+their prior knowledge:
+» » What is the crest of the wave? (thehighestpartofawave)
+» » What is the trough of the wave? (thelowestpartofawave)
+» » What is the wavelength of the wave? (thedistancefromonecresttothenextcrest
+ofawave)
+Instructional Resources
+Activity Pages
+Sound Words (AP 7.1)
+Modeling Sound Waves(AP7.2)
+Testing Sound Waves (AP 7.3)
+Make sufficient copies for your
+students prior to conducting
+the lesson.
+Materials and Equipment
+Collect or prepare the following items:
+• shoebox guitars (from Lesson 4)
+Activity Pages
+AP 7.1
+AP 7.2
+AP 7.3
+CKSci_G4Waves_TG.indb 61 6/25/19 12:34 PM
+62 INVESTIGATING WAVES
+Explain that with sound waves, the crest is often called the peak. Previously,
+students learned that the aspects of water waves could vary depending on the
+amount of energy transferred into them. Point out that, in previous lessons, they
+learned about characteristics related to and properties of sound waves, including
+wavelength, pitch, and volume (intensity). (See Know the Science 1.) Ask:
+» » Does the volume (intensity) of a sound wave change depending on the amount
+of energy transferred into it? (Yes,itislouderwhenthereismoreenergy.)
+» » How would you describe the vibrations that cause a lower-volume (intensity)
+sound? (Softer/lessintensesoundsareoftentheresultofslowervibrations;less
+motionenergyoftheobjectthatvibratescreateslessintensesoundwaves.)
+» » Does the pitch of a sound wave change depending on the amount of energy
+transferred into it? (No,itisdependentonthefrequencyofthesoundwavesand
+wavelength,nottheamplitudeofthesoundwaves.)
+Tellstudentsthatinthislesson,theywilldevelopmodelsofsoundwaves,describing
+eachofthewave’sparts.Thentheywilldeterminehowsoundwaveschangewhen
+differentamountsofenergyaretransferredintothevibratingobjectthatmadethem.
+2. Encourage student questions. 5 min
+Use Sound Words (AP 7.1) to lead a discussion about the structure and characteristics
+of a sound wave. Complete the Activity Page as a class to promote discussion and
+understanding. Include definitions of frequency, amplitude, volume (intensity), pitch,
+and wavelength. (See Know the Science 2.) Students will have had these defined
+in previous lessons, but repetition will help them remember the definitions in the
+long term. Students will also need to know these definitions as they complete the
+Activity Pages. Encourage students to ask questions, and allow other students to
+answer them if they can. For questions that other students cannot answer, answer
+them yourself (or capture these on the board or chart paper), and assure students
+Activity Page
+AP 7.1
+Know the Science
+1. How is energy related to sound? Soundisenergy. When more energy is transferred into sound
+waves, as when you hit a drum hard, the sound is louder. A light tap on the drum results in a quieter
+sound. The loudness is related to the amplitude of the sound waves. Pitch is how high or low a sound is.
+2. What is amplitude in a sound wave, and what is its relationship to sound? Itisameasureof
+howfartheparticlesinamediumaredisplacedbythetransferofsoundenergy.The graphic in
+Sound Words (AP 7.1) shows that sound waves have crests (peaks) and troughs, just like water waves
+and other kinds of waves. The distance from the lowest point of the trough to the point of equlibrium
+is the amplitude. (The point of equlibrium is halfway between the crest and the trough of a wave line.)
+Amplitude is a measure of a wave’s intensity, which we perceive as volume.
+The greater the amplitude of the sound, the greater the volume (intensity) of the sound.
+CKSci_G4Waves_TG.indb 62 6/25/19 12:34 PM
+63 LESSON 7 | INVESTIGATING SOUND
+that you will go around the room to answer more questions once they get started
+on the activity. If there is not time to answer all the questions, hold some back for
+the Check for Understanding section of this lesson.
+3. Support student modeling. 25 min
+Introduce Modeling Sound Waves (AP 7.2), and explain to students that they
+will complete this activity individually. Introduce the directions, and answer any
+questions that students have about the criteria for their models. Explain that the
+first wave is a model of a sound wave. Compare it to water waves from previous
+lessons, and have students identify its crest, trough, wavelength, and amplitude.
+Students will draw models of waves that have greater amplitude and greater
+frequency than this model. Circulate throughout the room as students complete the
+activity, providing feedback as necessary.
+SUPPORT—As necessary, return student attention to examples that have been
+explored during previous lessons. Students may benefit from rereading key
+passages from Chapters 1 and 2 in the Student Reader, or you might repeat one
+or two demonstrations, such as the cell phone and/or string phone examples
+introduced in Lesson 5. Returning to these examples can help connect direct
+observations/experiences to the core ideas being explored and extend learning
+for deeper understanding.
+When students have completed their models, briefly review two or three student
+models to ensure that students have labeled them correctly and given careful
+consideration to the questions. If there is anything missing, point it out to students
+so that they can correct the mistake(s). Tell them that they may refer to these models
+while completing the second activity.
+Have students get out the shoebox guitars made during the hands-on activity for
+Lesson 4. Introduce Testing Sound Waves (AP 7.3), and introduce the directions. Tell
+students that they may work with a partner for this activity. Prompt them to keep in
+mind the wave line models drawn for Modeling Sound Waves (AP 7.2). Then, allow
+them time to complete the new activity using their own shoebox guitars.
+(See Know the Science 3.)
+Activity Page
+AP 7.2
+Activity Page
+AP 7.3
+Know the Science
+3. What affects pitch? Changesinthesourceofthesound.As students explore their instruments,
+they can place their fingers on different spots on the rubber bands. A longer rubber band with the
+same tension as a shorter rubber band will have a lower pitch. If they hold a band, like using a fret on a
+guitar, they can change the pitch of the shorter band.
+CKSci_G4Waves_TG.indb 63 6/25/19 12:34 PM
+64 INVESTIGATING WAVES
+SUPPORT—Have partners provide support to each other by going over each
+other’s models, comparing their models in relation to the sounds they made on
+their shoebox guitars. If there are disagreements, have students replicate the
+sound they made for each model, and then ask guiding questions about the
+frequency, pitch, and amplitude (volume/intensity) of the waves.
+4. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Keys (AP 7.1, 7.2, and 7.3) for correct answers and
+sample student responses.
+• Ask students if they have any remaining questions (or refer to any questions
+that were not answered previously and recorded on the board or chart paper),
+and choose one or two to present to the class for a brief closing discussion.
+Use the discussion as an opportunity to reinforce main ideas and to correct
+any remaining misconceptions. Misconceptions may include the idea that
+when more energy is transferred into a sound wave, the wavelength is larger.
+In fact, the opposite is true.
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 64 6/25/19 12:34 PM
+65 PART C | LIGHT WAVES TRANSFER ENERGY
+Light Waves Transfer Energy
+Overview
+Lesson Big Question Advance Preparation
+8. Light What is light? Gather materials for teacher
+demonstration. (See Materials and
+Equipment, page 13.)
+9. Light Waves How does light behave? Read Chapter 3 in the Student
+Reader.
+10.Investigating Light and
+Change (2 days)
+How does light cause
+change?
+Gather materials for hands-on
+investigation. (See Materials and
+Equipment, page 13.)
+11. Invisible Energy What are some different
+kinds of light waves?
+Read Chapter 4 in the Student
+Reader.
+Part C:What’s the Story?
+Light waves, like sound waves, transfer energy from one place to another. As such, light can cause
+changes. This section helps students learn about the characteristics of light and describe the changes
+caused by the energy of light waves.
+In Lesson 8, students begin with an overview of light sources and develop their understanding of light
+through teacher demonstrations. Students learn that different sources emit different varieties of the
+phenomenon we call light and begin to discuss how light interacts with matter.
+In Lesson 9, students read more about light and light waves to pique their interest through engaging
+examples of how light behaves. This lesson elaborates on the qualities of light, including amplitude
+(brightness) and specific frequencies (which humans sense as different colors). Students also consider
+additional examples of how light interacts with matter through absorption and reflection.
+In Lesson 10, students conduct a two-day investigation with solar ovens to explore how light causes
+changes. This lesson also extends learning from CKSci Grade 4 Unit 1 EnergyTransfer andTransformation
+to build understanding of forms of energy and the conversion of one form (light) to another (heat).
+In Lesson 11, students are introduced to observable evidence of the spectrum of light, although
+they will not explore electromagnetism or the spectrum in detail. The goal of this lesson is for
+students to understand that color is an observable property of different waves of light and that
+some wavelengths are invisible to the human eye.
+PART C
+CKSci_G4Waves_TG.indb 65 6/25/19 12:34 PM

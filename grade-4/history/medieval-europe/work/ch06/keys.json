@@ -1,0 +1,30 @@
+{
+  "source": "CKHG Medieval Europe Teacher Guide Unit Assessment Q7 and Q8: printed192/PDF198, official keys printed214/PDF220; full excerpts appended to tg.txt. Q7 is scored; Q8 retained unscored because peasant is not yet taught in Reader Ch6.",
+  "answers": {
+    "mc-unit-q7": 1
+  },
+  "vocab": [
+    "lord",
+    "knight",
+    "nobility",
+    "feudalism",
+    "medieval",
+    "vassal",
+    "fief"
+  ],
+  "bqPoints": 4,
+  "unscoredOfficial": {
+    "Q8": {
+      "q": "Which is the correct order, from highest to lowest?",
+      "options": [
+        "lord, knight, peasant",
+        "knight, serf, lord",
+        "serf, peasant, knight",
+        "peasant, serf, lord"
+      ],
+      "answer": 0,
+      "reason": "Reader Ch6 uses ordinary people in its hierarchy; peasant and serf are taught in Ch7. Preserve exact item and official key without asking an untaught vocabulary question."
+    }
+  },
+  "timelineNote": "The TG timeline card places feudalism from the 800s and 900s onward; no dated interactive timeline is added because these numbers are absent from Reader Ch6."
+}

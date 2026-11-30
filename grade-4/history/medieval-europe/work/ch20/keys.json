@@ -1,0 +1,30 @@
+{
+  "source": "Native CKHG Teacher Guide extract.py report: Chapter 20 Timeline Image Card gives 1429. AP20.1 is a cross-chapter matching activity, official key retained below but not scored here; Unit Assessment Q24 uses official key a.",
+  "answers": {
+    "mc-unit-q24": 0
+  },
+  "vocab": [
+    "turn-tide",
+    "stand-trial",
+    "restore",
+    "dauphin",
+    "courtier",
+    "revive"
+  ],
+  "bqPoints": 3,
+  "timelineYears": [
+    "1429"
+  ],
+  "officialUnscored": {
+    "AP20.1": [
+      "f",
+      "b",
+      "g",
+      "a",
+      "d",
+      "h",
+      "c",
+      "e"
+    ]
+  }
+}

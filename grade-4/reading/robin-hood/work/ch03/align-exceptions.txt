@@ -1,0 +1,17 @@
+# kind|key|reason   (every line read by eye in read.txt / sr.txt, 2026-10-25)
+vocab|stag|kid-level meaning (not a Teacher's Guide word); book p. 31 ("a fine stag") uses it without a definition.
+vocab|uneasy|kid-level meaning; book p. 32 ("Robin grew uneasy. He feared...") uses it without a definition.
+vocab|bargain|kid-level meaning; book p. 34 ("I would strike a bargain") uses it without a definition.
+vocab|goodwill|kid-level meaning; book p. 34 ("your goodwill") uses it without a definition.
+vocab|garments|kid-level meaning; book p. 34 ("We must change garments") uses it without a definition.
+vocab|don|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 34 "he donned the butcher's shirt and apron".
+vocab|profit|kid-level meaning; book p. 37 ("a pretty profit out of the fees") uses it without a definition.
+vocab|jest|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 38 "laughed loudly at his jests".
+vocab|grace|kid-level meaning; book p. 38 ("to say grace", then "After grace was said") uses it without a definition.
+vocab|cattle|kid-level meaning; book pp. 38-39 ("many head of cattle", "five hundred head") uses it without a definition.
+vocab|greed|kid-level meaning; book p. 39 ("the Sheriff's greed began to rise") uses it without a definition.
+vocab|betray|kid-level meaning; book p. 40 ("Would he betray him?") uses it without a definition.
+vocab|pantry|kid-level meaning; book p. 41 ("Meet me in the pantry tonight") uses it without a definition.
+neg|mc-17|the evidence's "I cannot easily do that" is about driving the herd to market; "grazing ... over near Gamewell" is stated positively.
+neg|tf-2|the evidence's "did not know where they had gone" is the second clause; "he saw him talking with a beggar" is stated positively.
+vocab|pomp|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 37 "come into the banqueting room with great pomp".

@@ -1,0 +1,30 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "33b788c11b9ce92a59a214e5db0c438fd25bdac78a31716721320577a9dade56",
+ "reviewed_at": "2026-11-15T22:00:12",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "scene:23-shore-people | scene:24-corn-meat | scene:26-leopard | scene:27-exchange",
+   "problem": "The prompts explicitly dress the people on shore in woven wraps, contradicting the book’s description.",
+   "quote": "We could see they were black and stark naked.",
+   "page": "p. 17",
+   "fix": "Remove “in modest simple woven wraps” and “in modest simple wraps” from these prompts. Add: “Use distant silhouettes or framing that leaves clothing and anatomical details out of view.”",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "The user/coordinator explicitly requires dignified African people in modest simple wraps, never naked. This approved age-appropriate visual adaptation intentionally takes precedence over the Reader clothing description; do not remove the wraps."
+  },
+  {
+   "severity": "medium",
+   "item": "aside-slavery",
+   "problem": "The aside adds an unsupported historical generalization: “In Crusoe’s time, people on many sides captured others and sold them as slaves.” The book describes particular events, not this general claim.",
+   "quote": "I was kept by the pirate captain and made his slave.",
+   "page": "p. 13",
+   "fix": "Replace the first sentence with “The pirate captain makes Crusoe his slave at Sallee.”",
+   "id": "R2",
+   "status": "rejected",
+   "reason": "This is the exact historical framing explicitly approved by the user/coordinator for Chapter2. It is visibly labelled What Crusoe thinks, and what we know and recorded in tg-edits.md. User instructions prohibit adding other history claims but specifically authorize this sentence."
+  }
+ ]
+}

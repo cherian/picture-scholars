@@ -1,0 +1,16 @@
+{
+ "source": "CKSci G4 'Investigating Waves' Teacher Guide (TG_WEB.pdf), Activity Pages Answer Key p. 150 (printed): AP 12.1 Decoding: 'Morse code key: sound waves; lighthouse: light waves; traffic signal: light waves; two-way radio: radio waves; cell phone: radio waves'. All five agree with the Reader (pp. 29-32) and are scored 'Unit test' items mc-ap12.1-morse/-lighthouse/-traffic/-radio/-cell (option 0 is the keyed wave). AP 12.1's symbol list (recycling, scissors, poison...) is not in the Reader. Vocabulary = the Reader's Vocabulary sidebar entries for pp. 28-30.",
+ "answers": {
+  "mc-ap12.1-morse": 0,
+  "mc-ap12.1-lighthouse": 0,
+  "mc-ap12.1-traffic": 0,
+  "mc-ap12.1-radio": 0,
+  "mc-ap12.1-cell": 0
+ },
+ "vocab": [
+  "symbol",
+  "code",
+  "pattern",
+  "signal"
+ ]
+}

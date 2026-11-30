@@ -1,0 +1,25 @@
+{
+  "source": "Bundled CKHG Medieval Europe Teacher Guide: Unit Assessment Q21, printed p. 194/PDF 200; official answer c at printed p. 214/PDF 220. Full assessment page and key appended to tg.txt. Chapter 17 Timeline Image Card in report.txt supplies 1215. No activity page exists for this chapter.",
+  "answers": {
+    "mc-unit-q21": 2
+  },
+  "vocab": [
+    "hostage",
+    "baron",
+    "version",
+    "democracy",
+    "right"
+  ],
+  "bqPoints": 3,
+  "timelineYears": [
+    "1215"
+  ],
+  "officialTimelineCards": [
+    {
+      "year": "1215",
+      "text": "In 1215, King John was forced to sign a list of demands known as Magna Carta.",
+      "displayed": false,
+      "reason": "The Reader says John placed his seal of approval on the document, and the Teacher Guide explains sealing. The displayed timeline follows the Reader and says seal, not sign."
+    }
+  ]
+}

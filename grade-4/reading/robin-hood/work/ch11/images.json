@@ -1,0 +1,260 @@
+{
+ "01-hunting-disguise": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:03:16"
+ },
+ "02-thinking-of-marian": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:06:31"
+ },
+ "03-stag-in-glade": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:07:52"
+ },
+ "04-page-appears": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:07:52"
+ },
+ "05-bold-answer": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:07:52"
+ },
+ "06-familiar-voice": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:10:25"
+ },
+ "07-defend-yourself": {
+  "note": "L5/I3 definite prop duplication: Marian is holding her drawn sword, but the first candidate also left a second complete gold-pommeled sword hilt sticking out of her belt scabbard. Marian has exactly ONE sword, the one in her hand. Her belt scabbard must be EMPTY, showing only its open mouth with absolutely no handle, grip, pommel or crossguard. Preserve the existing roles and fencing action, Robin\u2019s stained face and ragged brown cloak, Marian\u2019s page disguise, two people only, no injuries, no text, no frame.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T22:38:08"
+ },
+ "08-parrying": {
+  "note": "L5/I3 definite prop duplication: Marian is holding her drawn sword, but the first candidate also left a second complete gold-pommeled sword hilt sticking out of her belt scabbard. Marian has exactly ONE sword, the one in her hand. Her belt scabbard must be EMPTY, showing only its open mouth with absolutely no handle, grip, pommel or crossguard. Preserve the existing roles and fencing action, Robin\u2019s stained face and ragged brown cloak, Marian\u2019s page disguise, two people only, no injuries, no text, no frame.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T22:39:01"
+ },
+ "09-tired-page": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:11:54"
+ },
+ "10-ending-fight": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:11:54"
+ },
+ "11-richard-partington": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:11:54"
+ },
+ "12-lace-handkerchief": {
+  "note": "L5/I3 definite prop and ownership error: Marian wipes a sword lying across Robin\u2019s knees while a second complete gold-pommeled sword remains in her belt scabbard. Marian must clean her own single sword: hold its hilt herself in one hand and carefully wipe the flat of its lowered blade with the lace handkerchief in her other hand. Her belt scabbard must be EMPTY, with no handle, grip, pommel or crossguard. Robin\u2019s sword must remain sheathed or outside the crop, never resting across his knees. Keep exactly Robin and Marian, muddy-faced Robin in his ragged brown cloak, Marian in page disguise, no wound or blood, no text or frame.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T22:39:01"
+ },
+ "13-golden-arrow": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:15:40"
+ },
+ "14-happy-reunion": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:15:40"
+ },
+ "15-handkerchief-bandage": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:16:22"
+ },
+ "16-offered-cloak": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:16:22"
+ },
+ "17-hours-of-stories": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:16:22"
+ },
+ "18-remembered-message": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:18:16"
+ },
+ "19-queens-invitation": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:18:16"
+ },
+ "20-queens-ring": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:18:16"
+ },
+ "21-kissed-ring": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:20:46"
+ },
+ "22-welcome-in-camp": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:21:13"
+ },
+ "23-arrow-in-hair": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:21:13"
+ },
+ "24-three-cheers": {
+  "note": "L5/I3 source-action mismatch: the Reader says the yeomen rise to their feet for the cheers and toasts, but the candidate seated Robin, Allan, and Will Scarlet. Show all FIVE men clearly STANDING on their feet while raising plain cups: Robin, the much taller broad fair-bearded Little John, dark-haired Will Stutely, long-blond-haired Will Scarlet in rich scarlet, and Allan in simple scarlet. Use a medium-wide view that clearly shows their upright hips and legs; no seated person, no chairs or benches under them, no partial seated pose. Preserve exactly these five men and no Marian or other people; forest setting, ordinary clothing before departure, no text, no frame, no drinking action.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T22:39:01"
+ },
+ "25-chosen-archers": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:22:08"
+ },
+ "26-getting-ready": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:22:08"
+ },
+ "27-seven-depart": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:24:41"
+ },
+ "28-kings-high-road": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:24:41"
+ },
+ "29-london-gates": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:26:48"
+ },
+ "30-king-at-field": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:24:41"
+ },
+ "31-queens-wager": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:26:48"
+ },
+ "32-marian-at-palace": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:26:48"
+ },
+ "33-marian-reports": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:26:48"
+ },
+ "34-unexpected-visitors": {
+  "note": "L5/I3 clothing contradiction: the candidate wrongly dressed Robin Hood in green along with the four companions. Robin MUST wear a fine SCARLET-RED velvet tunic and SCARLET-RED breeches, the same red outfit used in the travel and kneeling scenes. Only his FOUR male companions wear Lincoln green. Keep the eight people exactly: Queen Eleanor in gold gown and veil; Marian in blue gown; Robin in RED; tall fair-bearded Little John in green; dark-haired Will Stutely in green; long-blond-haired Will Scarlet in green; Allan in green; golden-haired Mistress Dale in an elegant gown without wedding veil or flowers. Five male black hats and white feathers. Preserve delighted welcome, private palace room, no extra people, no text, no frame.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T22:41:34"
+ },
+ "35-gentle-manners": {
+  "note": "L5/I3 scene count and identity defect: the scene requires Robin ALONE, but the candidate added a second person, a seated blonde queen in blue. Render exactly ONE person: young clean-shaven light-brown-haired Robin standing gracefully in fine scarlet-red velvet tunic and breeches, holding his black hat with one white feather at his side. No Queen, Marian, throne occupant, attendant, background person, portrait or reflected face. Keep a close private-palace-room crop with empty architectural background. Do not change Robin\u2019s correct scarlet clothing or graceful posture. Full bleed, no frame, no text.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-08T22:41:34"
+ },
+ "36-kneeling-before-queen": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:29:16"
+ },
+ "37-welcome-lockesley": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:29:16"
+ },
+ "38-kind-greetings": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:31:04"
+ },
+ "39-wear-her-colors": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:31:04"
+ },
+ "40-quiet-promise": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:31:04"
+ },
+ "41-stories-for-queen": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:33:56"
+ },
+ "42-allans-songs": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-08T22:33:56"
+ }
+}

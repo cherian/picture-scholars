@@ -1,0 +1,416 @@
+[
+  {
+    "panel": 2,
+    "image": "02-grace-and-mass.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 16
+      },
+      "x": {
+        "before": 54,
+        "after": 3
+      }
+    }
+  },
+  {
+    "panel": 4,
+    "image": "04-scarlet-minstrel.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 41
+      }
+    }
+  },
+  {
+    "panel": 6,
+    "image": "06-bring-him-to-me.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 32
+      }
+    }
+  },
+  {
+    "panel": 7,
+    "image": "07-changed-singer.png",
+    "bubble": 0,
+    "changes": {
+      "w": {
+        "before": 49,
+        "after": 44
+      },
+      "x": {
+        "before": 3,
+        "after": 54
+      }
+    }
+  },
+  {
+    "panel": 8,
+    "image": "08-stand-off.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 32
+      }
+    }
+  },
+  {
+    "panel": 9,
+    "image": "09-put-down-your-bow.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 61
+      },
+      "w": {
+        "before": 43,
+        "after": 55
+      },
+      "x": {
+        "before": 54,
+        "after": 8
+      }
+    }
+  },
+  {
+    "panel": 10,
+    "image": "10-sad-tale.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 36
+      }
+    }
+  },
+  {
+    "panel": 10,
+    "image": "10-sad-tale.png",
+    "bubble": 1,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 55
+      }
+    }
+  },
+  {
+    "panel": 11,
+    "image": "11-land-and-title.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 37
+      },
+      "x": {
+        "before": 50,
+        "after": 3
+      }
+    }
+  },
+  {
+    "panel": 12,
+    "image": "12-could-not-reach-him.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 41
+      }
+    }
+  },
+  {
+    "panel": 13,
+    "image": "13-seven-year-ring.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 47
+      }
+    }
+  },
+  {
+    "panel": 14,
+    "image": "14-allan-pledges-service.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 64
+      }
+    }
+  },
+  {
+    "panel": 15,
+    "image": "15-plympton-orders.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 45
+      },
+      "w": {
+        "before": 49,
+        "after": 46
+      },
+      "x": {
+        "before": 3,
+        "after": 27
+      }
+    }
+  },
+  {
+    "panel": 16,
+    "image": "16-porridge-order.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 25
+      }
+    }
+  },
+  {
+    "panel": 17,
+    "image": "17-wedding-clothes.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 34
+      }
+    }
+  },
+  {
+    "panel": 18,
+    "image": "18-friars-order.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 40
+      }
+    }
+  },
+  {
+    "panel": 21,
+    "image": "21-three-tunes.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 38
+      }
+    }
+  },
+  {
+    "panel": 22,
+    "image": "22-old-knight-arrives.png",
+    "bubble": 0,
+    "changes": {
+      "x": {
+        "before": 3,
+        "after": 54
+      }
+    }
+  },
+  {
+    "panel": 25,
+    "image": "25-courage-lady.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 37
+      },
+      "y": {
+        "before": 4,
+        "after": 0
+      }
+    }
+  },
+  {
+    "panel": 26,
+    "image": "26-walk-to-altar.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 39
+      }
+    }
+  },
+  {
+    "panel": 27,
+    "image": "27-three-bugle-notes.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 32
+      }
+    }
+  },
+  {
+    "panel": 29,
+    "image": "29-altar-rail.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 24
+      }
+    }
+  },
+  {
+    "panel": 30,
+    "image": "30-stutely-enters.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 52
+      },
+      "x": {
+        "before": 3,
+        "after": 16
+      }
+    }
+  },
+  {
+    "panel": 32,
+    "image": "32-her-choice.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 22
+      }
+    }
+  },
+  {
+    "panel": 33,
+    "image": "33-banns-objection.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 78
+      }
+    }
+  },
+  {
+    "panel": 34,
+    "image": "34-borrowed-frock.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 32
+      },
+      "w": {
+        "before": 44,
+        "after": 34
+      }
+    }
+  },
+  {
+    "panel": 35,
+    "image": "35-john-cries-banns.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 64
+      },
+      "w": {
+        "before": 49,
+        "after": 53
+      },
+      "x": {
+        "before": 3,
+        "after": 43
+      },
+      "y": {
+        "before": 4,
+        "after": 0
+      }
+    }
+  },
+  {
+    "panel": 36,
+    "image": "36-tuck-steps-forward.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 62
+      },
+      "w": {
+        "before": 43,
+        "after": 49
+      },
+      "x": {
+        "before": 3,
+        "after": 47
+      }
+    }
+  },
+  {
+    "panel": 37,
+    "image": "37-before-the-friar.png",
+    "bubble": 0,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 63
+      },
+      "w": {
+        "before": 44,
+        "after": 26
+      },
+      "x": {
+        "before": 3,
+        "after": 53
+      },
+      "y": {
+        "before": 4,
+        "after": 0
+      }
+    }
+  },
+  {
+    "panel": 37,
+    "image": "37-before-the-friar.png",
+    "bubble": 1,
+    "changes": {
+      "sx": {
+        "before": null,
+        "after": 18
+      },
+      "w": {
+        "before": 43,
+        "after": 39
+      },
+      "x": {
+        "before": 54,
+        "after": 3
+      },
+      "y": {
+        "before": 4,
+        "after": 0
+      }
+    }
+  }
+]

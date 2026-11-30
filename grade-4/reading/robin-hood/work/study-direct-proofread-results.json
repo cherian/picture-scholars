@@ -1,0 +1,119 @@
+{
+  "16": [
+    {
+      "attempt": 1,
+      "exit": 1,
+      "started": "2026-11-15T15:55:07-08:00 Ch16 original study.js attempt 1"
+    },
+    {
+      "attempt": 2,
+      "exit": 1,
+      "started": "2026-11-15T15:56:29-08:00 Ch16 original study.js attempt 2"
+    },
+    {
+      "attempt": 3,
+      "exit": 1,
+      "started": "2026-11-15T15:57:47-08:00 Ch16 original study.js attempt 3"
+    },
+    {
+      "attempt": 4,
+      "exit": 1,
+      "started": "2026-11-15T15:59:07-08:00 Ch16 original study.js attempt 4"
+    },
+    {
+      "attempt": 5,
+      "exit": 0,
+      "started": "2026-11-15T16:00:26-08:00 Ch16 original study.js attempt 5"
+    }
+  ],
+  "17": [
+    {
+      "attempt": 1,
+      "exit": 1,
+      "started": "2026-11-15T16:01:44-08:00 Ch17 original study.js attempt 1"
+    },
+    {
+      "attempt": 2,
+      "exit": 1,
+      "started": "2026-11-15T16:03:00-08:00 Ch17 original study.js attempt 2"
+    },
+    {
+      "attempt": 3,
+      "exit": 1,
+      "started": "2026-11-15T16:04:19-08:00 Ch17 original study.js attempt 3"
+    },
+    {
+      "attempt": 4,
+      "exit": 1,
+      "started": "2026-11-15T16:05:41-08:00 Ch17 original study.js attempt 4"
+    },
+    {
+      "attempt": 5,
+      "exit": 1,
+      "started": "2026-11-15T16:06:59-08:00 Ch17 original study.js attempt 5"
+    },
+    {
+      "attempt": 6,
+      "exit": 1,
+      "started": "2026-11-15T16:08:15-08:00 Ch17 original study.js attempt 6"
+    }
+  ],
+  "18": [
+    {
+      "attempt": 1,
+      "exit": 1,
+      "started": "2026-11-15T16:09:35-08:00 Ch18 original study.js attempt 1"
+    },
+    {
+      "attempt": 2,
+      "exit": 1,
+      "started": "2026-11-15T16:10:49-08:00 Ch18 original study.js attempt 2"
+    },
+    {
+      "attempt": 3,
+      "exit": 0,
+      "started": "2026-11-15T16:12:01-08:00 Ch18 original study.js attempt 3"
+    }
+  ],
+  "19": [
+    {
+      "attempt": 1,
+      "exit": 1,
+      "started": "2026-11-15T16:13:14-08:00 Ch19 original study.js attempt 1"
+    },
+    {
+      "attempt": 2,
+      "exit": 1,
+      "started": "2026-11-15T16:14:31-08:00 Ch19 original study.js attempt 2"
+    },
+    {
+      "attempt": 3,
+      "exit": 1,
+      "started": "2026-11-15T16:15:51-08:00 Ch19 original study.js attempt 3"
+    },
+    {
+      "attempt": 4,
+      "exit": 0,
+      "started": "2026-11-15T16:17:14-08:00 Ch19 original study.js attempt 4"
+    }
+  ],
+  "20": [
+    {
+      "attempt": 1,
+      "exit": 0,
+      "started": "2026-11-15T16:18:33-08:00 Ch20 original study.js attempt 1"
+    }
+  ],
+  "21": [
+    {
+      "attempt": 1,
+      "exit": 1,
+      "started": "2026-11-15T16:19:52-08:00 Ch21 original study.js attempt 1"
+    },
+    {
+      "attempt": 2,
+      "exit": 0,
+      "started": "2026-11-15T16:21:04-08:00 Ch21 original study.js attempt 2"
+    }
+  ]
+}

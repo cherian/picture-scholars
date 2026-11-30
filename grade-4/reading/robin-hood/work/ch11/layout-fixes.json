@@ -1,0 +1,214 @@
+{
+  "05-bold-answer": {
+    "0": {
+      "sx": 42
+    },
+    "1": {
+      "sx": 67
+    }
+  },
+  "06-familiar-voice": {
+    "0": {
+      "x": 53,
+      "y": 1
+    }
+  },
+  "07-defend-yourself": {
+    "0": {
+      "sx": 70
+    }
+  },
+  "10-ending-fight": {
+    "0": {
+      "y": 0,
+      "sx": 56
+    },
+    "1": {
+      "y": 0,
+      "sx": 37
+    }
+  },
+  "11-richard-partington": {
+    "0": {
+      "y": 0,
+      "sx": 67
+    }
+  },
+  "12-lace-handkerchief": {
+    "0": {
+      "y": 0,
+      "sx": 62
+    }
+  },
+  "13-golden-arrow": {
+    "0": {
+      "sx": 34
+    }
+  },
+  "14-happy-reunion": {
+    "0": {
+      "x": 59,
+      "y": 1,
+      "w": 38,
+      "sx": 56
+    },
+    "1": {
+      "x": 3,
+      "y": 1,
+      "w": 40,
+      "sx": 42
+    }
+  },
+  "15-handkerchief-bandage": {
+    "0": {
+      "x": 3,
+      "sx": 38
+    }
+  },
+  "16-offered-cloak": {
+    "0": {
+      "y": 0,
+      "sx": 33
+    }
+  },
+  "18-remembered-message": {
+    "0": {
+      "x": 3,
+      "y": 1,
+      "sx": 38
+    }
+  },
+  "19-queens-invitation": {
+    "0": {
+      "x": 3,
+      "y": 0,
+      "w": 50,
+      "sx": 32
+    }
+  },
+  "20-queens-ring": {
+    "0": {
+      "x": 3,
+      "y": 1,
+      "sx": 35
+    }
+  },
+  "21-kissed-ring": {
+    "0": {
+      "x": 53,
+      "y": 0,
+      "sx": 61
+    }
+  },
+  "22-welcome-in-camp": {
+    "0": {
+      "x": 3,
+      "y": 0,
+      "sx": 29
+    }
+  },
+  "24-three-cheers": {
+    "0": {
+      "x": 3,
+      "y": 0,
+      "w": 25,
+      "sx": 18
+    }
+  },
+  "26-getting-ready": {
+    "0": {
+      "x": 35,
+      "y": 0,
+      "w": 62,
+      "sx": 43
+    }
+  },
+  "27-seven-depart": {
+    "0": {
+      "x": 34,
+      "y": 0,
+      "w": 36,
+      "sx": 49
+    }
+  },
+  "28-kings-high-road": {
+    "0": {
+      "x": 40,
+      "y": 1,
+      "w": 42
+    }
+  },
+  "29-london-gates": {
+    "0": {
+      "x": 50,
+      "y": 1,
+      "w": 47
+    }
+  },
+  "30-king-at-field": {
+    "0": {
+      "x": 53,
+      "y": 1
+    }
+  },
+  "32-marian-at-palace": {
+    "0": {
+      "x": 36,
+      "y": 0,
+      "w": 61,
+      "sx": 70
+    }
+  },
+  "33-marian-reports": {
+    "0": {
+      "sx": 35
+    }
+  },
+  "34-unexpected-visitors": {
+    "0": {
+      "w": 38
+    }
+  },
+  "35-gentle-manners": {
+    "0": {
+      "x": 53
+    }
+  },
+  "36-kneeling-before-queen": {
+    "0": {
+      "sx": 32
+    }
+  },
+  "37-welcome-lockesley": {
+    "0": {
+      "x": 40,
+      "y": 0,
+      "w": 28,
+      "sx": 72
+    }
+  },
+  "38-kind-greetings": {
+    "0": {
+      "sx": 82
+    }
+  },
+  "39-wear-her-colors": {
+    "0": {
+      "sx": 71
+    }
+  },
+  "40-quiet-promise": {
+    "0": {
+      "x": 48,
+      "y": 0,
+      "w": 49,
+      "sx": 62
+    }
+  },
+  "42-allans-songs": {
+    "0": {
+      "x": 51,
+      "y": 1
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# kind|key|reason   (every line read by eye in sr.txt / read.txt, 2026-10-12)
+book|inafewmonthsireceivedale-d783d7c5|p. 179: the extracted text prints the pound sign as "p" ("settled on me p5,000 of money"); the printed book reads £5,000. The panel quotes it with the pound sign; every other word is verbatim.
+neg|mc-2|the evidence's "not" is in "I did not know what business an English ship had" (Crusoe's doubt); the answer is the reason the sentence gives: "where the English rarely came". No meaning flipped.
+neg|mc-12|the evidence's "no" is in "When there was no answer" (the situation); the answer is what they did next: "let go a volley of their pistols".
+neg|mc-13|the evidence's "not" is in "could not reach the boat again before dark" (the result); the answer is the means the sentence states: "by hollering and answering".
+neg|mc-19|the evidence's "Never" is emphatic ("Never was anything in the world so unpleasant and awkward"): it says the clothes WERE unpleasant and awkward, which is the marked answer.
+neg|tf-5|the evidence's "no" is in "where there was no danger of them being heard" (why the cave); the TRUE statement is the main clause "I sent Friday with the prisoners to our cave".
+vocab|gallows|TG List 4 definition G word for word except one spelling fix: the TG prints "publically"; the card says "publicly".
+vocab|volley|first sentence is a kid-level restatement; the second quotes the TG List 4 definition K word for word.
+vocab|rogue|first sentence is a kid-level restatement; the second quotes the TG List 4 definition M word for word.
+vocab|incorrigible|the book's own word box on p. 176 ("INCORRIGIBLE / Someone who refuses to be corrected or reformed."), word for word; the extracted text interleaves the box with the main column ("Someone who / incorrigible. The captain said they were / refuses to be / ...") so the sentence is not contiguous in sr.txt.
+vocab|governor|kid-level meaning; the book uses the word (p. 174, "They called me governor.") without defining it.
+vocab|deliverance|kid-level meaning; book p. 163 uses the word without defining it.
+vocab|league|kid-level meaning; book p. 161 ("a league's distance") uses the word without defining it.
+vocab|longboat|kid-level meaning; book p. 162 uses the word without defining it.
+vocab|marksman|kid-level meaning; book p. 164 uses the word without defining it.
+vocab|mercy|kid-level meaning; book p. 167 uses the word without defining it.
+vocab|boatswain|kid-level meaning plus pronunciation; book p. 169 / p. 173 uses the word ("the boatswain, their chief officer") without defining it.
+vocab|hatches|kid-level meaning; book p. 175 uses the word without defining it.
+vocab|liberty|kid-level meaning; book p. 177 uses the word without defining it.
+vocab|anniversary|kid-level meaning (same as Chapter 7's card); book p. 177 uses the word without defining it.
+vocab|plantation|kid-level meaning; book p. 179 uses the word without defining it.
+vocab|estate|kid-level meaning; book p. 179 uses the word without defining it.
+vocab|colony|kid-level meaning; book p. 179 uses the word without defining it.
+num|23|deliberate quiz distractor in mc-23 ("About how many years...": 28 / 35 / 23 / 10); 23 is not a fact claimed by the page.
+vocab|ambush|first sentence is the TG List 4 definition J word for word; the second gives the book's meaning on p. 173 ("I drew my ambush nearer": the hidden attackers), added after Codex review finding 20.
+vocab|mate|kid-level meaning; book p. 166 ("my mate and a passenger") uses the word without defining it.
+vocab|uninhabited|kid-level meaning; book p. 166 uses the word without defining it.

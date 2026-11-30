@@ -1,0 +1,231 @@
+{
+ "01-scene": {
+  "note": "King Richard is the ONLY standing person. Robin Hood and EVERY ONE of the other outlaws are KNEELING on one knee before him. No standing outlaws anywhere. Show exactly Richard standing, Robin kneeling, and four unnamed outlaws all kneeling; ensure their knees and ground contact are visible. No extra men.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:22:04"
+ },
+ "02-scene": {
+  "note": "Exactly FOUR men: Little John, Will Stutely, and two unnamed outlaws, all in green, ALL KNEELING on one knee looking toward the King who is outside the crop to the right. No standing people. NO ROBIN HOOD, no young beardless archer, no handshake. Show knees touching ground. John much taller and broader than others even while kneeling.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:48:13"
+ },
+ "03-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:26:15"
+ },
+ "04-scene": {
+  "note": "Exactly ONE person: King Richard still dressed as the Black Knight in black mail and plumed helmet, alone in close portrait against woodland. No Robin, no outlaws, no handshake, no extra people. He looks thoughtful and pleased at what he has heard.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:49:48"
+ },
+ "05-scene": {
+  "note": "Exactly TWO people: Robin Hood and Little John, BOTH KNEELING on one knee, speaking toward the King entirely outside the crop. No King, no crown, no royal mantle, no third person. John a full head taller and much broader than Robin even while kneeling. No handshake.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:49:48"
+ },
+ "06-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:27:51"
+ },
+ "07-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:27:51"
+ },
+ "08-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:27:51"
+ },
+ "09-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "10-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "11-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "12-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "13-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:30:02"
+ },
+ "14-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:32:21"
+ },
+ "15-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:32:21"
+ },
+ "16-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:32:21"
+ },
+ "17-scene": {
+  "note": "Exactly Allan-a-Dale in Lincoln green speaking to King Richard in black mail. Allan carries NO instrument in this close conversation. No lute, guitar or other invented instrument; crop at chest level if necessary. No extra person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:49:48"
+ },
+ "18-scene": {
+  "note": "Allan-a-Dale in Lincoln green listens gratefully to King Richard in black mail. Exactly these two men in close conversation, no instrument being played or carried. NO lute, guitar or invented instrument. Hands relaxed; no extra person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:51:49"
+ },
+ "19-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:34:52"
+ },
+ "20-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:35:58"
+ },
+ "21-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:34:52"
+ },
+ "22-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:35:58"
+ },
+ "23-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:39:26"
+ },
+ "24-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:39:26"
+ },
+ "25-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:39:26"
+ },
+ "26-scene": {
+  "note": "Exactly FIVE named people at a woodland campfire as NIGHT draws on: Allan-a-Dale in Lincoln green plays his HARP;King Richard,Robin Hood,Marian in page clothes,and Little John listen. NO sixth person, no red-clothed extra singer. No lute or guitar. Dark blue evening sky, firelit faces, woodland shadows.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:51:49"
+ },
+ "27-scene": {
+  "note": "Robin alone looking thoughtfully at a LOW campfire after NIGHT has fallen. Dark blue woodland, stars glimpsed above, firelight on his face. No sunlight or daytime forest. No extra person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:51:49"
+ },
+ "28-scene": {
+  "note": "Exactly THREE people:King Richard,Robin Hood,and Little John ALL ASLEEP lying comfortably under blankets outside under the stars beside a low fire. All eyes CLOSED, no conversation, no sitting upright awake. Clearly peaceful sleeping living people, no injury or bodies. No extra person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:51:49"
+ },
+ "29-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:41:22"
+ },
+ "30-scene": {
+  "note": "The setting is Nottingham MARKETPLACE only, enclosed by simple market stalls and ordinary medieval town houses. NO CASTLE anywhere, no palace, battlemented towers or hilltop fortress in the background. Crop tightly enough that no distant landmark is visible. Keep all named people and roles from the original scene; no extra people beyond that scene.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:51:49"
+ },
+ "31-scene": {
+  "note": "The setting is Nottingham MARKETPLACE only, enclosed by simple market stalls and ordinary medieval town houses. NO CASTLE anywhere, no palace, battlemented towers or hilltop fortress in the background. Crop tightly enough that no distant landmark is visible. Keep all named people and roles from the original scene; no extra people beyond that scene.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:59:26"
+ },
+ "32-scene": {
+  "note": "King Richard and the Bishop in Nottingham MARKETPLACE only. NO hilltop castle, palace, battlemented towers, fortress or distant landmark. Background is close simple market stalls and ordinary medieval town houses. Exactly two people,King and Bishop; retain stern demand or bowing posture specified in original scene.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:59:26"
+ },
+ "33-scene": {
+  "note": "King Richard and the Bishop in Nottingham MARKETPLACE only. NO hilltop castle, palace, battlemented towers, fortress or distant landmark. Background is close simple market stalls and ordinary medieval town houses. Exactly two people,King and Bishop; retain stern demand or bowing posture specified in original scene.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:59:26"
+ },
+ "34-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:42:50"
+ },
+ "35-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:43:27"
+ },
+ "36-scene": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:42:50"
+ }
+}

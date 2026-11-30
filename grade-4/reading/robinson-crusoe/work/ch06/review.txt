@@ -1,0 +1,438 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What first crumbled down over Crusoe?
+   * Earth from his cave roof and hill
+     Wood from the poles of his tent
+     Stones from the top of his wall
+     Sand from the deck of the wreck
+   evidence: All of a sudden, I found the earth came crumbling down from the roof of my cave and the hill over my head.
+   explanation shown to the child: Earth from his cave roof and hill (p. 56).
+[mc-2] How many times did the ground shake?
+   * Three times, eight minutes apart
+     Twice, about a day apart
+     Four times, about a week apart
+     Once, for most of the day
+   evidence: The ground shook three times, about eight minutes apart, with such shocks as would have overturned the strongest buildings on earth.
+   explanation shown to the child: Three times, eight minutes apart (p. 57).
+[mc-3] What did the motion of the earthquake make him feel?
+   * Sick, like one tossed at sea
+     Hungry, as after a long walk
+     Sleepy, as after a day of labor
+     Cold, as in a shivering fit
+   evidence: The motion of the earth made my stomach sick like one tossed at sea.
+   explanation shown to the child: Sick, like one tossed at sea (p. 57).
+[mc-4] What followed the hurricane?
+   * Very hard rain
+     Snow on the shore
+     A calm dry month
+     A ship sailing into the creek
+   evidence: This went on for about three hours and then it began to rain very hard.
+   explanation shown to the child: Very hard rain (p. 58).
+[mc-5] Why did Crusoe go into the cave despite his fear?
+   * The violent rain threatened his tent
+     A new earthquake shook the shore
+     The wind blew away his supplies
+     His dog ran back into it
+   evidence: I went in and sat in my tent, but the rain was so violent that my tent was ready to be beaten down with it. I was forced to go into my cave, though I was very much afraid it would fall on my head.
+   explanation shown to the child: The violent rain threatened his tent (p. 58).
+[mc-6] What made him reluctant to move?
+   * His home was orderly, concealed and safe
+     His tools were too heavy to carry
+     The open ground was covered with sand
+     The tent had already been washed away
+   evidence: Still, when I looked about and saw how everything was put in order and how well-concealed I was, how safe from danger, it made me reluctant to move.
+   explanation shown to the child: His home was orderly, concealed and safe (p. 58).
+[mc-7] What did his plan call for around the tent?
+   * A circle of poles and ropes
+     A circle of stones and sand
+     A double row of growing trees
+     A deep ditch filled with water
+   evidence: I decided that I would go to work with all speed to build a wall of poles and ropes, in a circle, and would set up my tent inside it once it was finished. In the meantime I would stay where I was.
+   explanation shown to the child: A circle of poles and ropes (p. 59).
+[mc-8] What let Crusoe keep both hands free at the grindstone?
+   * A wheel turned by his foot
+     A handle turned by his dog
+     A stream flowing over the stone
+     A heavy weight pulling a rope
+   evidence: At length I contrived a wheel, with a string to turn it with my foot, that let me have both hands at liberty.
+   explanation shown to the child: A wheel turned by his foot (p. 59).
+[mc-9] How much biscuit did Crusoe allow himself each day?
+   * One biscuit
+     Three biscuits
+     A whole sack
+     Two loaves
+   evidence: Seeing my bread is low, I reduced myself to one biscuit a day.
+   explanation shown to the child: One biscuit (p. 61).
+[mc-10] When could he walk up to the wreck?
+   * When the tide was out
+     When the tide came in
+     When the hurricane began blowing
+     When the rain beat hardest
+   evidence: I could now walk up to her when the tide was out.
+   explanation shown to the child: When the tide was out (p. 61).
+[mc-11] What did he find inside the barrel?
+   * Wet gunpowder caked hard as stone
+     Rice and barley ready for planting
+     Dry powder ready for his gun
+     Fresh water kept in glass bottles
+   evidence: The barrel was full of gunpowder, but it had gotten wet and was caked as hard as stone.
+   explanation shown to the child: Wet gunpowder caked hard as stone (p. 61).
+[mc-12] What floated out without coming ashore?
+   * Several casks and two seamen’s chests
+     Several planks and the ship’s boat
+     His old tent and its poles
+     His wooden table and two chairs
+   evidence: I loosened some things so much with the crowbar that with the first strong tide several casks and two seamen’s chests floated out, but did not come to shore.
+   explanation shown to the child: Several casks and two seamen’s chests (p. 63).
+[mc-13] What did he find in the turtle?
+   * 60 eggs
+     A hundred barley seeds
+     Three small fish
+     A piece of iron
+   evidence: I cooked the turtle and found 60 eggs in her.
+   explanation shown to the child: 60 eggs (p. 63).
+[mc-14] Why could he not stew his food?
+   * He had no pot
+     He had no fire
+     He had no meat
+     He had no wood
+   evidence: I would have preferred to stew it, but I have no pot.
+   explanation shown to the child: He had no pot (p. 64).
+[mc-15] What did Crusoe put within reach of his bed?
+   * A bottle of water and rum
+     A pot of broth and meat
+     A bag of biscuits and rice
+     A chest of tools and powder
+   evidence: I filled a square bottle with water, put it within reach of my bed and mixed some rum in it.
+   explanation shown to the child: A bottle of water and rum (p. 66).
+[mc-16] What moved Crusoe to kneel and give thanks?
+   * He had been delivered from sickness
+     A ship had arrived near the island
+     He had received a message from home
+     His new home had survived another storm
+   evidence: It did occur to me that I had been delivered from sickness. This touched my heart and I knelt down and thanked God for my recovery.
+   explanation shown to the child: He had been delivered from sickness (p. 68).
+[mc-17] How did Crusoe’s greatest wish change?
+   * He wished more to be free from sin
+     He wished more to build a larger home
+     He wished more to find gold in the wreck
+     He wished more to grow a larger crop
+   evidence: The island was certainly a prison to me, but now I looked back on my past life with such horror that I wished more for deliverance from sin than from suffering.
+   explanation shown to the child: He wished more to be free from sin (p. 68).
+
+== FACT OR FIB ==
+[tf-1] The earthquake shook the ground three times.  -> True   evidence: The ground shook three times, about eight minutes apart, with such shocks as would have overturned the strongest buildings on earth.
+[tf-2] Crusoe felt happy and cheerful after the hurricane.  -> False   evidence: All this time I sat on the ground very terrified and dejected.
+[tf-3] Crusoe planned to stay where he was while a new wall was built.  -> True   evidence: In the meantime I would stay where I was.
+[tf-4] Crusoe used his foot to turn his new grindstone wheel.  -> True   evidence: At length I contrived a wheel, with a string to turn it with my foot, that let me have both hands at liberty.
+[tf-5] The floating chests reached the shore.  -> False   evidence: I loosened some things so much with the crowbar that with the first strong tide several casks and two seamen’s chests floated out, but did not come to shore.
+[tf-6] The frightening figure was in Crusoe’s dream.  -> True   evidence: I cannot describe the impression that remained in my mind after I woke up and found it was but a dream.
+[tf-7] Crusoe recovered all his strength in one day.  -> False   evidence: I did not recover my strength for some weeks.
+[tf-8] At the end, Crusoe wished more for freedom from sin than from suffering.  -> True   evidence: The island was certainly a prison to me, but now I looked back on my past life with such horror that I wished more for deliverance from sin than from suffering.
+
+== ORDER ==
+  Earth crumbles down inside the cave.
+     evidence: All of a sudden, I found the earth came crumbling down from the roof of my cave and the hill over my head.
+  Crusoe runs to his ladder and gets over the wall.
+     evidence: From fear I would be buried inside, I ran to my ladder and got over my wall.
+  As he steps down, he feels the earthquake.
+     evidence: I no sooner stepped down on the ground than I felt a terrible earthquake.
+  After the third shock, he begins to take courage.
+     evidence: After the third shock was over and I felt no more for some time, I began to take courage.
+  While he sits outside, a hurricane rises.
+     evidence: While I sat, the sky grew cloudy and soon the wind rose, and in half an hour it blew a dreadful hurricane.
+  After about three hours, heavy rain begins.
+     evidence: This went on for about three hours and then it began to rain very hard.
+
+== CAUSE -> EFFECT ==
+  He feared being buried inside.  =>  He ran to his ladder and got over his wall.
+     evidence: From fear I would be buried inside, I ran to my ladder and got over my wall.
+  His bread was low.  =>  He reduced himself to one biscuit a day.
+     evidence: Seeing my bread is low, I reduced myself to one biscuit a day.
+  He had been delivered from sickness.  =>  He knelt down and thanked God for his recovery.
+     evidence: It did occur to me that I had been delivered from sickness. This touched my heart and I knelt down and thanked God for my recovery.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['dejected', 'foot', 'hurricane', 'ladder', 'powder', 'recovery', 'turtle']
+bank book-food: words = ['biscuit', 'dejected', 'hurricane']
+bank book-dream: words = ['dream', 'foot', 'ladder']
+bank today: words = ['dejected', 'foot', 'ladder']
+[fill-l2e3-7] (book, TG List 2, Exercise 3, item 7, p. 58) All this time I sat on the ground very terrified and ___.
+   -> ['dejected']
+[fill-b-ladder] (book, p. 57) From fear I would be buried inside, I ran to my ___ and got over my wall.
+   -> ['ladder']
+[fill-b-hurricane] (book, p. 57) While I sat, the sky grew cloudy and soon the wind rose, and in half an hour it blew a dreadful ___.
+   -> ['hurricane']
+[fill-b-foot] (book, p. 59) At length I contrived a wheel, with a string to turn it with my ___, that let me have both hands at liberty.
+   -> ['foot']
+[fill-b-turtle] (book, p. 63) I cooked the ___ and found 60 eggs in her.
+   -> ['turtle']
+[fill-b-recovery] (book, p. 68) It did occur to me that I had been delivered from sickness. This touched my heart and I knelt down and thanked God for my ___.
+   -> ['recovery']
+[fill-b-biscuit] (book, p. 61) Seeing my bread is low, I reduced myself to one ___ a day.
+   -> ['biscuit']
+[fill-b-dream] (book, p. 65) I cannot describe the impression that remained in my mind after I woke up and found it was but a ___.
+   -> ['dream']
+[fill-l2e2-11] (tg, TG List 2, Exercise 2, item 11, p. 58) After losing the city championship on penalty kicks, the soccer team members were all ___.
+   -> ['dejected']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) What details does Defoe use to show how frightening the earthquake was?
+   model: He said the ground shook three times, about eight minutes apart. He believed the shocks were stronger under the water. The motion made his stomach sick like one tossed at sea. He also feared the hill would fall on his tent and goods.
+   mention: Three shocks, about eight minutes apart. (p. 57)
+   mention: His stomach felt sick like one tossed at sea. (p. 57)
+   mention: He feared the hill falling on his tent and goods. (p. 57)
+   TEACHER GUIDE ORIGINAL: 1. What details does Defoe use to show how frightening the earthquake was? He is very specific with numbers: "the ground shook three times, about eight minutes apart." Crusoe realizes the motion is even stronger under the water. He uses a vivid simile when Crusoe says the motion "made my stomach sick like one tossed at sea." Finally he emphasizes his fear of the hill collapsing and trapping him.
+[qa-2] (tg) Why does Crusoe consider moving his home from its current location?
+   model: He realized a cave could be dangerous if the island was subject to earthquakes: he feared being buried alive. He planned to put his tent in an open place inside a wall of poles and ropes, but would stay where he was in the meantime.
+   mention: The cave could fall during an earthquake. (p. 58)
+   mention: He planned a wall around a tent in an open place. (p. 58-59)
+   TEACHER GUIDE ORIGINAL: 2. Why does Crusoe consider moving his home from its current location? He realizes being inside a cave would be dangerous if the island is prone to earthquakes. (Notice that he thinks this through for two days; Crusoe is becoming much less rash and eventually comes up with an intelligent compromise of building a tent inside a wall of poles and ropes.)
+[qa-3] CORE (tg) Describe Crusoe’s illness. How does he react to it?
+   model: He had fever, chills and pain in his head. He was so weak that at one point he could not stand up and was ready to perish from thirst. He was frightened to death and prayed to God.
+   mention: Fever, chills, head pain and feeling very weak. (p. 63-64)
+   mention: He was frightened and prayed. (p. 64)
+   TEACHER GUIDE ORIGINAL: 3. Describe Crusoe's illness. How does he react to being sick? He seems to have severe fever and chills that make him very weak and cause him to lose his appetite. He says he is frightened to death and prays to God. (Note that the account of the illness comes during an extended passage taken from his journal. You might ask students what the effect of this switch in narrative style is. Do they feel more immediately connected to Crusoe because they are reading his thoughts from the time of the illness? What effect do the short sentences and fragments have on the tone of this section?)
+[qa-4] (sample) Who do you think is the figure in Crusoe’s dream? What is the figure trying to tell Crusoe?
+   model: One possible answer is that the figure seemed like an angel, because he came from a black cloud in a bright flame and he was bright as flame. But his dreadful face and threatening spear made him frightening too. His words seemed to tell Crusoe to repent for past sins. Another answer can work with details from the dream.
+   mention: You said who the figure might be. (p. 65)
+   mention: You explained your idea with details from the dream. (p. 65)
+   mention: The figure said his troubles had not brought him to repentance. (p. 65)
+   TEACHER GUIDE ORIGINAL: 4. Who do you think is the figure in Crusoe's dream? What is the figure trying to tell Crusoe? Students' answers will vary, of course, but they should pick up on the contrast between what resembles an angel (coming from the sky, the flame of fire too bright for Crusoe to watch) and what is more sinister (the black cloud, the "dreadful" face, the return of an earthquake motion, and the threatening spear). The figure seems to be asking Crusoe to repent for past sins if he hopes to save his life.
+[qa-5] (tg) What effect do the dream-figure’s words seem to have on Crusoe?
+   model: He said he could not describe the impression that remained in his mind after the dream. He seemed deeply moved, and afterward he felt sad. He could have been sad from the dream as well as his illness.
+   mention: He could not describe the impression after the dream. (p. 65)
+   mention: He felt sad when he walked back from the sea. (p. 66)
+   TEACHER GUIDE ORIGINAL: 5. What effect do the dream-figure's words seem to have on Crusoe? 44 He says the impression is indescribable, but clearly he is deeply moved by it. His actions seem chastened and sad, not the result of illness alone.
+[qa-6] CORE (tg) Why does the Bible verse Crusoe first reads seem to have a particularly important message for him?
+   model: It promised deliverance to people who called on God in a day of trouble and then glorified him. Crusoe was in trouble from sickness and captivity. He thought about the words, and later thanked God for delivering him from sickness.
+   mention: The verse spoke about deliverance in trouble. (p. 66-68)
+   mention: Crusoe was sick and a prisoner on the island. (p. 64-68)
+   mention: He thanked God for recovery. (p. 68)
+   TEACHER GUIDE ORIGINAL: 6. Why does the Bible verse Crusoe first reads seem to have a particularly important message for him? It refers to God's promise to "deliver" people if they call on him in their times of trouble and afterwards glorify him. (You might discuss with students the various meanings of "deliver." Early in the book Crusoe is referring to his physical rescue from the island, but from this point on the word carries with it connotations of spiritual salvation as well. He also uses it later in reference to his ability of "deliver" Friday and the Europeans.)
+[qa-7] (sample) What might be the “past wickedness” to which Crusoe refers before he prays sincerely?
+   model: One possible answer is his rebellion against his parents, participation in slavery, selling Xury, and selfishness. These are possible past deeds he might have meant. His heart was deeply affected by his past wickedness, but he did not say which deeds here.
+   mention: You said what past deeds he might have meant. (p. 68)
+   mention: You explained that these are possible deeds, not a list he gave here. (p. 68)
+   TEACHER GUIDE ORIGINAL: 7. What might be the "past wickedness" to which Crusoe refers before he prays sincerely? Again, answers will vary, but his rebellion against his parents, participation in slavery, selling of Xury, and general selfishness should all be noted.
+[qa-8] CORE (tg) How does this experience mark a major turning point in Crusoe’s attitudes and goals?
+   model: He began reading the Bible seriously every morning and night and prayed with new hope. He now wished more for deliverance from sin than from suffering. He no longer expected rescue from the island, but he felt thankful for recovery from sickness.
+   mention: He read the Bible morning and night and prayed with hope. (p. 68)
+   mention: He wished more for deliverance from sin. (p. 68)
+   mention: He no longer expected rescue. (p. 68-69)
+   TEACHER GUIDE ORIGINAL: 8. How does this experience mark a major turning point in Crusoe's attitudes and goals? He now wishes more for "deliverance from sin than from suffering" and sees that he may be imprisoned on the island as punishment for past sins. By the end of the chapter he seems convinced there is no possibility of rescue. (Note that this occurs after ten months on the island. The vast majority of Crusoe's time is spent after what many critics call his religious "conversion," helping Defoe place more emphasis on these concerns as Crusoe debates his new ideas and analyzes them.) 45
+
+== DEEP QUESTIONS ==
+[why] Why did Crusoe think of moving, even though his home had seemed so safe?
+   premise: He feared the cave would fall on his head. (p. 58)
+   premise: He thought the island might be subject to earthquakes. (p. 58)
+   starter: He considered moving because...
+   checklist: The cave could fall and bury him. (p. 58)
+   checklist: A tent in an open place could avoid the hill above him. (p. 58)
+   talk: Can a place be safe from one danger and exposed to another?
+[compare] Compare what “deliverance” meant for Crusoe before and after his illness.
+   premise: He no longer expected rescue from the island. (p. 68)
+   premise: He now wished more for deliverance from sin than from suffering. (p. 68)
+   starter: At first he wanted... but now...
+   checklist: Rescue from the island would end his captivity. (p. 68)
+   checklist: Now he wished more for deliverance from sin. (p. 68)
+   talk: How can the same word have two meanings in a story?
+[whatif] What might Crusoe have done if he had never found a way to turn the grindstone with his foot?
+   premise: He could not turn the grindstone and hold his tools too. (p. 59)
+   premise: His axes and hatchets were dull and notched. (p. 59)
+   starter: Without his foot-powered wheel, he might...
+   checklist: He might have spent longer thinking of another way. (p. 59)
+   checklist: Dull tools might have made chopping harder. (p. 59)
+   talk: How does a small invention change a difficult job?
+[judge] Was Crusoe wise to stay in his home for the time being? Use two facts, and accept that either answer can work.
+   premise: He feared being buried alive in the cave. (p. 58)
+   premise: His goods were in order and his home was well-concealed. (p. 58)
+   starter: I think staying for the time being was / was not wise because...
+   checklist: You said what you think. (p. 58)
+   checklist: You used one fact about the danger of the cave. (p. 58)
+   checklist: You used a second fact about why he was reluctant to move. (p. 58)
+   checklist: You explained how the facts support your view. Either side is welcome. (p. 58)
+   talk: What would you have wanted to know before deciding?
+
+== PANELS ==
+--- panel 1 (Reader p. 56)
+  caption: The day after Crusoe finishes his wall,  earth crumbles  from the roof of his cave.
+  alt text: The day after Crusoe finishes his wall, earth crumbles from the roof of his cave.
+  Crusoe: What is happening above me?
+--- panel 2 (Reader p. 56-57)
+  caption: Two posts crack. Afraid of being buried, he races to his  ladder  and gets over the wall.
+  alt text: Two posts crack. Afraid of being buried, he races to his ladder and gets over the wall.
+  Crusoe: Out of the cave!
+--- panel 3 (Reader p. 57)
+  caption: As he reaches the ground, he feels a terrible  earthquake . The ground shakes three times, about eight minutes apart.
+  alt text: As he reaches the ground, he feels a terrible earthquake. The ground shakes three times, about eight minutes apart.
+  Crusoe: Even the ground is moving!
+--- panel 4 (Reader p. 57)
+  caption: The sea moves violently. Crusoe  believes  the shocks are even stronger under the water.
+  alt text: The sea moves violently. Crusoe believes the shocks are even stronger under the water.
+  Crusoe: The sea is moving too.
+--- panel 5 (Reader p. 57)
+  caption: The motion makes his stomach feel sick, like being tossed at sea. Falling rock makes him fear for his home and goods.
+  alt text: The motion makes his stomach feel sick, like being tossed at sea. Falling rock makes him fear for his home and goods.
+  Crusoe: What if the hill falls on my tent?
+--- panel 6 (Reader p. 57)
+  caption: After the third shock he slowly takes courage. Still, he is too afraid to go back inside.
+  alt text: After the third shock he slowly takes courage. Still, he is too afraid to go back inside.
+  Crusoe: Is it safe to go back?
+--- panel 7 (Reader p. 57-58)
+  caption: Then clouds gather and a dreadful  hurricane  rises. Foam covers the sea, water covers the shore and trees are uprooted.
+  alt text: Then clouds gather and a dreadful hurricane rises. Foam covers the sea, water covers the shore and trees are uprooted.
+  Crusoe: Now a storm too!
+--- panel 8 (Reader p. 58)
+  caption: After about three hours, heavy rain begins. Crusoe sits terrified and  dejected .
+  alt text: After about three hours, heavy rain begins. Crusoe sits terrified and dejected.
+  Crusoe: I do not know what to do.
+--- panel 9 (Reader p. 58)
+  caption: He thinks the rain means the earthquake is over. But the tent nearly gives way under the rain, so he shelters in the cave despite his fear.
+  alt text: He thinks the rain means the earthquake is over. But the tent nearly gives way under the rain, so he shelters in the cave despite his fear.
+  Crusoe: I am afraid, but I need shelter.
+--- panel 10 (Reader p. 58)
+  caption: While it rains all night and much of the next day, he thinks: a cave may be dangerous if earthquakes happen here.
+  alt text: While it rains all night and much of the next day, he thinks: a cave may be dangerous if earthquakes happen here.
+  Crusoe: Perhaps I should move into the open.
+--- panel 11 (Reader p. 58)
+  caption: He spends two days considering a move. Yet his home is orderly, hidden and safe from other dangers. He feels  reluctant  to leave.
+  alt text: He spends two days considering a move. Yet his home is orderly, hidden and safe from other dangers. He feels reluctant to leave.
+  Crusoe: I worked so hard to make this safe.
+--- panel 12 (Reader p. 59)
+  caption: He plans a circular wall of poles and ropes, then a tent inside.  For now , he will stay where he is.
+  alt text: He plans a circular wall of poles and ropes, then a tent inside. For now, he will stay where he is.
+  Crusoe: First the wall, then the tent.
+--- panel 13 (Reader p. 59)
+  caption: His axes and hatchets are dull and notched from hard wood. He has a grindstone, but cannot turn it and hold a tool at once.
+  alt text: His axes and hatchets are dull and notched from hard wood. He has a grindstone, but cannot turn it and hold a tool at once.
+  Crusoe: I need both hands free.
+--- panel 14 (Reader p. 59)
+  caption: He  contrives  a wheel and string he can turn with his foot, leaving both hands free. It takes a week to perfect.
+  alt text: He contrives a wheel and string he can turn with his foot, leaving both hands free. It takes a week to perfect.
+  Crusoe: My foot can turn it!
+--- panel 15 (Reader p. 59)
+  caption: He spends two days  grinding his tools . Careful thinking turns a problem into something he can do.
+  alt text: He spends two days grinding his tools. Careful thinking turns a problem into something he can do.
+  Crusoe: Now I can sharpen these properly.
+--- panel 16 (Reader p. 61)
+  caption: His bread is running low. He cuts his ration to  one biscuit a day .
+  alt text: His bread is running low. He cuts his ration to one biscuit a day.
+  Crusoe: I must make the bread last.
+--- panel 17 (Reader p. 61)
+  caption: On May 1 he sees a barrel and pieces of wreck driven ashore by the hurricane. The barrel’s powder is wet and hard as stone.
+  alt text: On May 1 he sees a barrel and pieces of wreck driven ashore by the hurricane. The barrel’s powder is wet and hard as stone.
+  Crusoe: More pieces from the wreck!
+--- panel 18 (Reader p. 61)
+  caption: The ship has moved. At low tide he can  walk up to it . This makes him put off his plan to move.
+  alt text: The ship has moved. At low tide he can walk up to it. This makes him put off his plan to move.
+  Crusoe: I can reach the ship on foot now.
+--- panel 19 (Reader p. 61-62)
+  caption: Sand blocks the inside. He decides to take apart whatever he can, believing anything may be useful.
+  alt text: Sand blocks the inside. He decides to take apart whatever he can, believing anything may be useful.
+  Crusoe: Every piece may help me.
+--- panel 20 (Reader p. 62)
+  caption: One day he catches no fish he can eat. He says he often catches fish without hooks, dries them in the sun and eats them dry.
+  alt text: One day he catches no fish he can eat. He says he often catches fish without hooks, dries them in the sun and eats them dry.
+  Crusoe: No fish I can eat today.
+--- panel 21 (Reader p. 62)
+  caption: He cuts beams and brings away planks, iron bolts and other ironwork. The work makes him very tired.
+  alt text: He cuts beams and brings away planks, iron bolts and other ironwork. The work makes him very tired.
+  Crusoe: Hard work, but useful iron.
+--- panel 22 (Reader p. 63)
+  caption: He loosens parts with his crowbar. A strong tide floats casks and two chests out, but they do not reach shore.
+  alt text: He loosens parts with his crowbar. A strong tide floats casks and two chests out, but they do not reach shore.
+  Crusoe: They are floating away.
+--- panel 23 (Reader p. 63)
+  caption: In June he finds a large  turtle , the first he has seen. He later learns there are hundreds on the other side of the island.
+  alt text: In June he finds a large turtle, the first he has seen. He later learns there are hundreds on the other side of the island.
+  Crusoe: My first turtle here!
+--- panel 24 (Reader p. 63)
+  caption: The book says he cooks the turtle and finds  60 eggs . Its meat seems the best he has ever tasted.
+  alt text: The book says he cooks the turtle and finds 60 eggs. Its meat seems the best he has ever tasted.
+  Crusoe: Food after all that work.
+--- panel 25 (Reader p. 63-64)
+  caption: Soon he feels chilly, then very ill, with shivering, headache and  fever . He is frightened and prays.
+  alt text: Soon he feels chilly, then very ill, with shivering, headache and fever. He is frightened and prays.
+  Crusoe: I am so sick, and alone.
+--- panel 26 (Reader p. 64)
+  caption: During a better spell he cooks goat meat, but he cannot stew it: he has  no pot .
+  alt text: During a better spell he cooks goat meat, but he cannot stew it: he has no pot.
+  Crusoe: I wish I could make stew.
+--- panel 27 (Reader p. 64)
+  caption: Another shivering fit keeps him in bed all day. He is terribly thirsty and too weak to stand.
+  alt text: Another shivering fit keeps him in bed all day. He is terribly thirsty and too weak to stand.
+  Crusoe: Even standing is too hard.
+--- panel 28 (Reader p. 64-65)
+  caption: He has a frightening  dream  of a bright figure with a spear. The figure says his troubles have not brought him to repentance. Then Crusoe wakes.
+  alt text: He has a frightening dream of a bright figure with a spear. The figure says his troubles have not brought him to repentance. Then Crusoe wakes.
+  Crusoe: It was only a dream—but so frightening.
+--- panel 29 (Reader p. 65-66)
+  caption: During a better spell he prepares for another bad day. He puts a bottle of water mixed with rum within reach of his bed.
+  alt text: During a better spell he prepares for another bad day. He puts a bottle of water mixed with rum within reach of his bed.
+  Crusoe: Keep something to drink within reach.
+--- panel 30 (Reader p. 66)
+  caption: He eats three turtle eggs roasted in ashes. When he tries to walk, he can hardly carry his gun.
+  alt text: He eats three turtle eggs roasted in ashes. When he tries to walk, he can hardly carry his gun.
+  Crusoe: A little food, then a little walk.
+--- panel 31 (Reader p. 66)
+  caption: He walks only a little way and sits looking at the calm sea. Sad and still weak, he returns home.
+  alt text: He walks only a little way and sits looking at the calm sea. Sad and still weak, he returns home.
+  Crusoe: The sea is calm, but I am still weak.
+--- panel 32 (Reader p. 66)
+  caption: Back home, he lights his lamp. Looking in a chest for tobacco, he takes out a  Bible  too.
+  alt text: Back home, he lights his lamp. Looking in a chest for tobacco, he takes out a Bible too.
+  Crusoe: I will open this book.
+--- panel 33 (Reader p. 66-68)
+  caption: He reads words about calling on God in trouble. He often thinks about them. He thinks he slept through the next day and night. When he gets up, he is hungry and stronger.
+  alt text: He reads words about calling on God in trouble. He often thinks about them. He thinks he slept through the next day and night. When he gets up, he is hungry and stronger.
+  Crusoe: Those words stay in my mind.
+--- panel 34 (Reader p. 68)
+  caption: His strength takes weeks to return. He realizes he has been  delivered from sickness  and kneels to thank God.
+  alt text: His strength takes weeks to return. He realizes he has been delivered from sickness and kneels to thank God.
+  Crusoe: I have recovered from sickness.
+--- panel 35 (Reader p. 68-69)
+  caption: He begins reading the Bible morning and night. He now wishes more for freedom from sin than from suffering. After ten months here, he has stopped expecting rescue.
+  alt text: He begins reading the Bible morning and night. He now wishes more for freedom from sin than from suffering. After ten months here, he has stopped expecting rescue.
+  Crusoe: I want to change the way I live.
+--- vocabulary dejected: very sorrowful, depressed
+--- vocabulary earthquake: A sudden shaking of the ground.
+--- vocabulary hurricane: A very violent windstorm.
+--- vocabulary reluctant: Unwilling or slow to do something.
+--- vocabulary grindstone: A stone wheel used to sharpen tools.
+--- vocabulary contrived: Thought out and made a way to do something.
+--- vocabulary biscuit: Here, a hard, dry bread that keeps on a ship.
+--- vocabulary fever: An illness in which the body becomes unusually hot.
+--- vocabulary repentance: Regret for past wrong actions.
+--- vocabulary retreat: A place to go back to for shelter.
+--- vocabulary delivered: Freed or rescued.
+--- vocabulary reckoning: A way of counting or calculating.
+--- vocabulary captivity: Being kept as a prisoner.
+--- true/false 1: The earthquake shook the ground three times. Fact. The shocks were about eight minutes apart (p. 57).
+--- true/false 2: Crusoe felt happy and cheerful after the hurricane. Fib. He sat terrified and dejected (p. 58).
+--- true/false 3: Crusoe planned to stay where he was while a new wall was built. Fact. In the meantime he would stay where he was (p. 59).
+--- true/false 4: Crusoe used his foot to turn his new grindstone wheel. Fact. That let him have both hands at liberty (p. 59).
+--- true/false 5: The floating chests reached the shore. Fib. The chests and casks did not come to shore (p. 63).
+--- true/false 6: The frightening figure was in Crusoe’s dream. Fact. He woke and found it was only a dream (p. 65).
+--- true/false 7: Crusoe recovered all his strength in one day. Fib. He did not recover his strength for some weeks (p. 68).
+--- true/false 8: At the end, Crusoe wished more for freedom from sin than from suffering. Fact. He wished more for deliverance from sin (p. 68).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab earthquake: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab hurricane: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab reluctant: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab grindstone: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab contrived: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab biscuit: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab fever: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab repentance: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab retreat: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab delivered: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab reckoning: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  vocab captivity: Kid-level meaning for a word used without a definition in Reader Ch6, pp.56-69.
+  neg mc-12: The casks and chests floated OUT; the negative says they did not reach shore, not that they did not float out.
+  neg tf-6: The negative is in cannot describe the impression; the sentence confirms it was only a dream.

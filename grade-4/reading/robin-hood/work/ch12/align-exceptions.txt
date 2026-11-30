@@ -1,0 +1,7 @@
+# Child-level definitions; no factual or evidence waivers.
+vocab|pennant|Authored child-level definition grounded in company pennants on pp.141–142; neither source supplies a definition.
+vocab|herald|Authored child-level definition from his trumpet and public announcement of rules and prizes on pp.143–144.
+vocab|wager|Authored child-level definition from the King’s and Queen’s bet on pp.146–148.
+vocab|amnesty|Authored child-level definition grounded in the royal promise and its explicit forty-day limit on p.151; not a permanent pardon.
+vocab|invincible|TG List 2 word; p.147 the Bishop claims the King’s men cannot be beaten, disproved by pp.156–158. Neither source defines it.
+vocab|sinister|TG List 2 word; p.158 the angry King gives the archers a sinister look. Child-level definition and context.

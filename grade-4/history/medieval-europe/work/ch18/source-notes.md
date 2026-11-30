@@ -1,0 +1,2 @@
+Reader pp130–135 governs all content. TG-only 1265 date omitted. TG general claims about representation better meeting people’s needs are not taught as Reader facts. Reader excludes serfs and says first meeting was not democratic by modern standards. Q22 and Q23 retain official wording/options/keys. Present-day details are explicitly the Reader’s account; no current officeholders are named.
+Official Q23 stem is adapted to remove its claim that Henry III dismissed Parliament: Reader only says it was disbanded. Original four options and official answer c remain unchanged.

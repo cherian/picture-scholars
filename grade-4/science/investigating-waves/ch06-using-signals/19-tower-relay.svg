@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<g transform="translate(180,650) scale(1.1)"><rect x="-45" y="-80" width="90" height="160" rx="16" fill="#25313b" stroke="#1f2f3d" stroke-width="5"/><rect x="-35" y="-65" width="70" height="120" rx="6" fill="#bfe3f5"/></g>
+<path d="M560,820 L620,440 L680,820" fill="none" stroke="#d1432f" stroke-width="10"/><path d="M580,706.0 H660 M595,592.0 H645" stroke="#d1432f" stroke-width="8"/><circle cx="620" cy="440" r="12" fill="#d1432f"/>
+<path d="M960,820 L1020,440 L1080,820" fill="none" stroke="#d1432f" stroke-width="10"/><path d="M980,706.0 H1060 M995,592.0 H1045" stroke="#d1432f" stroke-width="8"/><circle cx="1020" cy="440" r="12" fill="#d1432f"/>
+<g transform="translate(1420,650) scale(1.1)"><rect x="-45" y="-80" width="90" height="160" rx="16" fill="#25313b" stroke="#1f2f3d" stroke-width="5"/><rect x="-35" y="-65" width="70" height="120" rx="6" fill="#bfe3f5"/></g>
+<line x1="240" y1="470" x2="560" y2="470" stroke="#4fa8dc" stroke-width="7" stroke-dasharray="20 12"/>
+<line x1="680" y1="470" x2="960" y2="470" stroke="#4fa8dc" stroke-width="7" stroke-dasharray="20 12"/>
+<line x1="1080" y1="470" x2="1360" y2="470" stroke="#4fa8dc" stroke-width="7" stroke-dasharray="20 12"/>
+<text x="800" y="320" class="t tr mid" style="font-size:48px">the tower relays the signal</text>
+<text x="800" y="880" class="t tm mid" style="font-size:38px">to another tower or directly to the receiving cell phone</text>
+</svg>

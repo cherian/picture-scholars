@@ -1,0 +1,82 @@
+{
+  "qa-freedmen": [
+    [
+      74,
+      "Since they had been enslaved all their lives, they were generally poor."
+    ],
+    [
+      74,
+      "Even if they could buy land, they probably would not have been able to protect themselves against warring tribes and powerful lords."
+    ],
+    [
+      74,
+      "Therefore, around the 900s, many freedmen began to trade freedom for security by placing themselves under the protection of a feudal lord. This is how many freedmen became serfs."
+    ]
+  ],
+  "qa-rights": [
+    [
+      72,
+      "In fact, if a manor estate was taken over by a new lord, the serfs had to remain there to serve the new lord."
+    ],
+    [
+      72,
+      "If you’re thinking that being a serf sounds something like being an enslaved person, you’re right."
+    ],
+    [
+      74,
+      "It’s important to note that medieval serfs had some rights that many enslaved people did not."
+    ],
+    [
+      74,
+      "They could not be sold apart from the land."
+    ],
+    [
+      74,
+      "And they had the right to keep what was left over after paying whatever they owed to their lord."
+    ],
+    [
+      74,
+      "In addition, serfs could pass property on to their children."
+    ]
+  ],
+  "qa-choice": [
+    [
+      74,
+      "Since they had been enslaved all their lives, they were generally poor."
+    ],
+    [
+      74,
+      "Even if they could buy land, they probably would not have been able to protect themselves against warring tribes and powerful lords."
+    ],
+    [
+      74,
+      "Therefore, around the 900s, many freedmen began to trade freedom for security by placing themselves under the protection of a feudal lord."
+    ],
+    [
+      72,
+      "In fact, if a manor estate was taken over by a new lord, the serfs had to remain there to serve the new lord."
+    ]
+  ],
+  "qa-holidays": [
+    [
+      76,
+      "In fact, the word holiday comes from the “holy days” that were part of the calendar in the Middle Ages."
+    ],
+    [
+      77,
+      "With Sundays, saints’ days, and other holidays, there were about a hundred days each year when people did little work."
+    ],
+    [
+      77,
+      "On the holy days, the whole manor attended church."
+    ],
+    [
+      77,
+      "People held parties with music and dancing."
+    ],
+    [
+      77,
+      "They watched jugglers and magicians and listened to traveling troubadours and minstrels."
+    ]
+  ]
+}

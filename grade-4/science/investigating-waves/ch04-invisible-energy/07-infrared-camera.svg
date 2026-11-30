@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<rect x="200" y="380" width="1200" height="460" rx="20" fill="#1c2f6b" stroke="#1f2f3d" stroke-width="6"/>
+<path d="M420,540 h220 v220 q0,40 -40,40 h-140 q-40,0 -40,-40z" fill="#f28c28" stroke="#1f2f3d" stroke-width="5"/><path d="M640,590 q70,0 70,60 q0,60 -70,60" fill="none" stroke="#f28c28" stroke-width="22"/>
+<rect x="950" y="600" width="170" height="170" rx="20" fill="#5aa0d8" stroke="#1f2f3d" stroke-width="5"/>
+<text x="530" y="510" text-anchor="middle" style="font:700 40px system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#fff">warmer</text>
+<text x="1035" y="570" text-anchor="middle" style="font:700 40px system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#fff">cooler</text>
+<text x="800" y="320" class="t tr mid" style="font-size:44px">infrared cameras let us see warmer and cooler objects</text>
+</svg>

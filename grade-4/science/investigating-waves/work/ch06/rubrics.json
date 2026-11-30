@@ -1,0 +1,16 @@
+{
+ "unitAssessment": "Teacher Guide answer key p. 150 (printed).",
+ "items": [
+  {
+   "id": "ap14.1",
+   "ch": 6,
+   "ref": "Activity Page 14.1 Develop Models of Signals (TG answer key p. 150)",
+   "kind": "draw",
+   "q": "Draw a model of how each method uses a signal: a cell phone, a fiber optic cable, and GPS.",
+   "answer": "Official: cell phone: cell phone, tower, tower, cell phone. Fiber optic cable: computer or television, cable box, fiber optic cable, cable lines to another location. GPS: GPS transmitter, three satellites, a signal from each to the transmitter.",
+   "note": "The Reader supports: phone, tower, another tower or the friend's phone (p. 37); transmitter, flashes of light, cable, receiver (p. 40); a phone and three satellites, waves there and back (pp. 38-39). The 'cable box' in the key is not in the Reader; accept 'transmitter' and 'receiver'.",
+   "pg": 37,
+   "panel": 19
+  }
+ ]
+}

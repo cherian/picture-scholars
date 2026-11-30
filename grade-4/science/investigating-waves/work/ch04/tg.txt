@@ -1,0 +1,203 @@
+90 INVESTIGATING WAVES
+LESSON 11
+Invisible Energy
+Big Question: What are some different kinds of light waves?
+At a Glance
+Learning Objective
+✓ ✓ Recognizethatenergywavesexistbeyondthe
+spectrumofvisiblelight.
+Lesson Activities
+• demonstration
+• reading
+• discussion and writing
+NGSS References
+Disciplinary Core Idea PS4.A: Wave Properties
+Crosscutting Concept: Patterns
+Patterns are important to this lesson because
+wavelengths are an example of repeating
+patterns. The length of a light wave determines
+whether people can see it as visible light. Light
+waves that people cannot see have shorter or
+longer wavelengths than visible light waves that
+people can see. Collectively, these are known
+as electromagnetic radiation. In this lesson,
+students will learn about these light waves of
+all wavelengths (the electromagnetic spectrum)
+and how scientists and engineers use various
+wavelengths to benefit people.
+FordetailedinformationabouttheNGSSReferences,
+followthelinksintheOnlineResourcesGuidefor
+thisunit:
+www.coreknowledge.org/cksci-online-resources
+CoreVocabulary
+Language of Instruction: TheLanguageofInstructionconsistsofadditionalterms,notconsidereda
+partofCoreVocabulary,thatyoushouldusewhentalkingaboutandexplaininganyconceptsinthis
+lesson.Theintentisforyoutomodeltheuseofthesewordswithouttheexpectationthatstudentswill
+useorexplainthewordsthemselves.NonewCoreVocabularytermsareintroducedinthislesson.
+electromagnetic light wave reflect
+light radiation
+CKSci_G4Waves_TG.indb 90 6/25/19 12:35 PM
+91 LESSON 11 | INVISIBLE ENERGY
+The Core Lesson 45 min
+1. Focus student attention on the Big Question. 5 min
+What are some different kinds of light waves? Open the lesson with a short
+demonstration of a microwave oven. If you do not have a microwave oven in class,
+bring a small one from home, or if there’s time, take students to an area of the
+school where there is one available. Place a piece of food or a cup of liquid in the
+microwave oven, and turn the oven on. Ask:
+» » Whatdoyouthinkwillhappentothefoodorliquidplacedinthemicrowaveoven?
+(Itwillheatup.Ifitheatstoolong,itmayburnorboil.)
+» » How do you know? (That’swhathappensathomewhenIusethemicrowave.)
+» » What do you think causes the changes to the food or liquid? (Itmustusesome
+kindofwavesbecauseitiscalledamicrowave.Afewstudentsmayunderstandthat
+itusesradiowavesthatgenerateheatwhenappliedtoanobject.)
+Have students keep the demonstration in mind as they go through the remainder
+of the lesson. They will be asked to compare what they have learned in the
+demonstration to what they will learn from their Student Reader.
+2. Read and discuss:“Invisible Energy.” 20 min
+Read together, or have students read independently, “Invisible Energy,” Chapter 4 in
+the Student Reader. The selection reinforces the idea that not all waves in the light
+spectrum can be seen by the human eye.
+Guided Reading Supports
+When reading aloud together as a class, always prompt students to follow along.
+Pause for discussion. Include suggested questions and prompts:
+Student Reader
+Ch. 4
+Instructional Resources
+Student Reader, Chapter 4
+“Invisible Energy”
+Activity Page
+Invisible Energy (AP 11.1)
+Make sufficient copies for your
+students prior to conducting
+the lesson.
+Materials and Equipment
+Collect or prepare the following items:
+• microwave
+• food item or liquid in a cup
+• internet access and the means to project
+images/video for whole-class viewing
+For the demonstration, have a food item that is
+easy to prepare and not messy, or a liquid such as
+water in a cup, ready to use in the microwave. Do
+not allow students to taste, eat, or drink the item.
+Student Reader
+Ch. 4
+Activity Page
+AP 11.1
+CKSci_G4Waves_TG.indb 91 6/25/19 12:35 PM
+92 INVESTIGATING WAVES
+Pages 23–24 After students have read page24,askthemtolookattheinfrared image ofthe
+person on the bicycle.Pointoutthattheimagerevealsthatthebackwheeliswarmer
+than the front, as istheairaround thebackwheel.Askstudentswhytheythinkthis
+is. (Thecenterofgravityisnothalfwaybetweenthefrontandbackofthebicycle,which
+meansthatthereismoreweightpressingonthebacktire.Thismeansthatthattirehas
+morecontactwiththeground,resultinginmorefrictionforceactingonit.Also,torque,
+akindoftwistingforcethatcausesrotation,isactingonthebacktire,helpingwarmthe
+airaroundthebicycle.)Havevolunteersdiscussreasonswhytheycannotsee thisheat
+in real life, only in picturesfrominfraredcameras.Alsoaskthefollowing:
+» » Whatdoeswavelengthhavetodowithwhetherlightwavesarevisibleorinvisible?
+(Thehumaneyecanonlyseelightthatiswithinacertainrangeofwavelengths.)
+» » Canlightofanywavelengthcauseachange?(yes,becauseallareformsofenergy)
+Page 25 Prompt students to think about how wavelength affects what can be achieved with
+each type of wave. Ask the following:
+» » Which type of waves are most often used for communicating? (radiowaves)
+SUPPORT—Most students will be unfamiliar with radio waves. Explain that
+radio waves have been used for many things in the past and continue to be
+used for radio broadcasting, satellite communication, radar, and so on. (Note
+that students will learn more about radio waves and radar in the support for
+page 26.)
+Page 26 Have students continue their discussion about the benefits of electromagnetic
+radiation by naming other devices and technology that use invisible light energy.
+(See Know the Science 1.) Ask the following:
+» » Do you or members of your family own any of these devices? If so, which ones?
+» » How do you use them and why?
+SUPPORT—As a result of the reading so far, some students may come away
+believing that all electromagnetic radiation is helpful. Be sure to point them
+to the last paragraph on the page as well as to the example on page 24 of
+how too much ultraviolet light can cause sunburn. Have them name other
+ways that electromagnetic radiation can be harmful, but be aware of any
+issues that students may have and keep the conversation light.
+Know the Science
+1. Whatisradar? Radarisaradio-basedelectromagneticsystemthatdetectsobjects! The word
+radar is an acronym, or a name made up of the first letters of each word in a longer name. Radar stands
+for RAdio Detecting And Ranging. Note that the capitalized and boldfaced letters, when added
+together, form the word radar. Radar devices have a transmitter and a receiver. The transmitter sends out
+electromagnetic radiation, which may be radio waves or microwaves. These waves bounce off objects
+and return to the receiver. The receiver can then tell the operator of the radar system how large the
+object is, how far away it is, how fast it is moving, and in which direction it is moving. Radar is used for
+locating many things, including aircraft, ships, interstellar objects, and landmarks.
+CKSci_G4Waves_TG.indb 92 6/25/19 12:35 PM
+93 LESSON 11 | INVISIBLE ENERGY
+3. Encourage discussion. 15 min
+Introduce Invisible Energy (AP 11.1). Explain to students that they will complete the
+Activity Page based on what they have learned so far in the lesson. Allow them to
+consult their Student Reader if they struggle to complete the activity. Encourage
+students to compare the different types of electromagnetic radiation and to discuss
+their pros and cons.
+If possible, project the image of the electromagnetic spectrum onto the board or
+chart paper.
+Use this link to download the CKSci Online Resources Guide for this unit, where a
+specific link to this resource may be found:
+www.coreknowledge.org/cksci-online-resources
+SUPPORT—Remind students of the microwave oven demonstration from the
+beginning of the lesson, and ask them what kind of electromagnetic radiation
+it used. (microwaves) Have them again describe what happened to the food or
+liquid and why, and have them compare their new answers with the answers
+they gave at the beginning of the lesson.
+Leadadiscussionabouttheexamplesstudentsdescribedintheirtables.Ask
+volunteerstosharetheirexamples.Useadditionalguidingquestionstohelpstudents
+linkdetailsinthisdiscussionbacktotheActivityPageandthereadingselection.
+» » What are some of the ways that waves can be helpful? (Wavescansupplyheat,
+light,andradiosignals.)
+» » What are some of the ways that waves can be harmful? (Wavesthataretoo
+powerfulcancauseproblemssuchastoomuchheatandradiationburns.)
+4. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Key (AP 11.1) for correct answers and sample
+student responses.
+• Collect the completed Invisible Energy (AP 11.1). Scan the tables that students
+completed. If students misidentified waves and what they are used for, engage
+in further discussion, emphasizing the correct information for what they got
+wrong.
+Activity Page
+AP 11.1
+Online Resources
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 93 6/25/19 12:35 PM
+94 INVESTIGATING WAVES
+People Use Waves to
+Transfer Information
+Overview
+Lesson Big Question Advance Preparation
+12.Codes and Signals What is a code? Read Chapter 5 in the
+Student Reader.
+13. Investigating Transfer of Information
+(3 days)
+How can signals transfer
+information?
+Gather materials for
+hands-on activity.
+(See Materials and
+Equipment, page 13.)
+14.Using Signals How are waves used to
+send signals?
+Read Chapter 6 in the
+Student Reader.
+Part D:What’s the Story?
+Patterns of sound and light waves can transfer information. This section builds on what students have
+already learned about sound waves and light waves to focus on how information can be sent by these
+waves of energy.
+In Lesson 12, we start by focusing on wave patterns. Students read about light and sound transmitted
+over distance, as well as the physical symbols that are used to represent messages. The goal of this
+lesson is to emphasize patterns and describe what a code is.
+In Lesson 13, students spend three days investigating how information is transferred through signals.
+They learn that people can cause waves to occur in patterns and then use these waves to communicate
+information. The goal of this lesson is for students to develop a code based on patterns that are tested
+and communicated and then transfer it over a distance using a signal.
+In Lesson 14, students apply their knowledge of codes and signals to real-life uses of these
+communication techniques. They will look at different types of signals used in the everyday world, such
+as radio, binary codes, and fiber optics.
+PART D
+CKSci_G4Waves_TG.indb 94 6/25/19 12:35 PM

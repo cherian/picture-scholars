@@ -1,0 +1,11 @@
+{
+ "source": "CKSci G4 'Investigating Waves' Teacher Guide (TG_WEB.pdf). The TG has NO letter-keyed activity pages for Reader Chapter 1 (its activity pages are hands-on). The only letter-keyed Unit Assessment item touching Chapter 1 is Q1 (official: a, c), which is deliberately NOT used as a scored 'Unit test' item: its option d ('Objects move in the direction of the wave') is supported by the Reader (p. 2: 'The surfer moves forward as the wave pushes the board toward the shore'), so scoring it wrong would punish a correct reading. See rubrics.json and the unit README. Vocabulary words are the Reader's Vocabulary sidebar entries for pp. 1-4 (wave, crest, trough, wavelength, wave height); 'disturbance' is the Reader's Word to Know.",
+ "answers": {},
+ "vocab": [
+  "wave",
+  "crest",
+  "trough",
+  "wavelength",
+  "waveheight"
+ ]
+}

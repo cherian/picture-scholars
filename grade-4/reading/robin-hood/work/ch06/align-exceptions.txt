@@ -1,0 +1,17 @@
+# kind|key|reason   (every line read by eye in read.txt / sr.txt, 2026-10-29)
+vocab|indispensable|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 76 "He thought the fellow indispensable in managing the estate".
+vocab|irk|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 76 "it irked me to see the fellow strut about".
+vocab|impudent|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 76 "Take that for your impudence!".
+vocab|quench|kid-level meaning; book p. 67 ("to quench their thirst") uses it without a definition.
+vocab|scabbard|kid-level meaning; book p. 68 ("its scabbard all embossed") uses it without a definition.
+vocab|shilling|kid-level meaning; book p. 69 ("my longbow against a shilling") uses it without a definition.
+vocab|saunter|kid-level meaning; book p. 69 ("sauntered straight ahead") uses it without a definition.
+vocab|rogue|kid-level meaning; book p. 71 ("every rogue who asks to see it") uses it without a definition.
+vocab|cudgel|kid-level meaning; book p. 72-73 ("a common oak cudgel", "cudgels pounding") uses it without a definition.
+vocab|sapling|kid-level meaning; book p. 72 ("Choosing from among the saplings") uses it without a definition.
+vocab|steward|kid-level meaning; book p. 76 ("He had a steward, a surly fellow") uses it without a definition.
+vocab|plumage|kid-level meaning; book p. 77 ("decked out in all your plumage") uses it without a definition; the caption explains Robin's joke.
+neg|mc-1|the evidence's "not far from the footbridge" is where they passed; "to quench their thirst" is stated positively.
+neg|mc-7|the evidence's "My name does not matter" is a different clause; "I am a public tax gatherer" is stated positively.
+neg|mc-15|the evidence's "not long after the great shooting match" is when Will saw Marian; "you won her the golden arrow" is stated positively.
+neg|mc-16|the evidence's "she can never forget the happy days" is a second clause; "she must return to Queen Eleanor's court" is stated positively.

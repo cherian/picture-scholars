@@ -1,0 +1,495 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did Tuck know that helped Much make a tasty stew?
+     How to build a stone oven
+   * Herbs and woodland things that flavored a stew
+     Where the bishop kept his gold
+     Songs for a tournament
+   evidence: Tuck was mightily pleased when he found a man in the forest who cooked so well, while Much marveled at the friar’s knowledge of herbs and woodland things that flavored a stew greatly.
+   explanation shown to the child: Much marveled at the friar’s knowledge of herbs and woodland things that flavored a stew (p. 92).
+[mc-2] What did the band always have on Sundays after Tuck joined?
+     An archery contest
+     A visit from the Sheriff
+   * Mass
+     A journey to town
+   evidence: And from then on they always had Mass on Sundays.
+   explanation shown to the child: From then on they always had Mass on Sundays (p. 93).
+[mc-3] What kind of person did the singing stranger seem to be?
+   * A strolling minstrel
+     A wandering bishop
+     A royal tax collector
+     A returning Crusader
+   evidence: He seemed to be a strolling minstrel.
+   explanation shown to the child: He seemed to be a strolling minstrel (p. 93).
+[mc-4] What did Robin wish for the singer and his love?
+     A place in the Sheriff’s army
+     A fine new sword
+     A great estate from the King
+   * Their wedding to be a happy one
+   evidence: “May their wedding be a happy one.”
+   explanation shown to the child: Robin wished that their wedding would be a happy one (p. 94).
+[mc-5] How had the minstrel changed by the next day?
+     He wore a golden crown and laughed
+   * He came drooping along in tatters and sighed
+     He rode proudly on a white horse
+     He carried a basket of fresh flowers
+   evidence: But now he came drooping along, his clothes all in tatters, and at every step he sighed.
+   explanation shown to the child: He came drooping along, his clothes in tatters, and sighed at every step (p. 94).
+[mc-6] What did the old Crusader covet?
+     Allan’s harp
+     Robin’s longbow
+   * The land where the lady dwelt
+     Little John’s frock
+   evidence: This old Crusader coveted the land where my lady dwells.
+   explanation shown to the child: The old Crusader coveted the land where the lady dwelt (p. 95).
+[mc-7] What did Allan promise Robin if Robin helped him?
+   * He would serve Robin truly forever
+     He would become the new bishop
+     He would give Robin the church
+     He would give up singing forever
+   evidence: “And if you give me back my love, I swear I will serve you truly forever.”
+   explanation shown to the child: Allan promised, “I swear I will serve you truly forever” (p. 96).
+[mc-8] Where was the wedding to take place?
+     At Gamewell Lodge
+     At Nottingham Castle
+     In Sherwood Forest
+   * At Plympton Church
+   evidence: “At Plympton Church, scarcely five miles from here, at three o’clock in the afternoon.”
+   explanation shown to the child: The wedding was at Plympton Church, scarcely five miles away (p. 97).
+[mc-9] What job did Robin give Much?
+     Call the banns
+   * Cook up some porridge for the youth
+     Borrow the bishop’s frock
+     Guard the church door alone
+   evidence: Much, cook up some porridge for this youth!
+   explanation shown to the child: Robin told Much to cook up some porridge for the youth (p. 97).
+[mc-10] What was Will Scarlet to help Allan do?
+     Write a song for the bishop
+     Hide in a water barrel
+   * Dress for his wedding
+     Carry the knight’s cane
+   evidence: Will Scarlet, you will see to dressing him for his wedding.
+   explanation shown to the child: Robin told Will Scarlet to see to dressing Allan for his wedding (p. 97).
+[mc-11] Whose harp had Robin borrowed?
+   * Allan’s
+     Sir Stephen’s
+     The bishop’s
+     Much’s
+   evidence: It was Robin Hood, who had borrowed Allan’s harp.
+   explanation shown to the child: Robin Hood had borrowed Allan’s harp (p. 97).
+[mc-12] How did the old knight approach the church?
+     Running with a drawn sword
+     Dancing behind the minstrel
+     Riding in a covered wagon
+   * Slowly, leaning on a cane
+   evidence: Then up the lane to the church came the old knight slowly, leaning on a cane, followed by ten archers outfitted in scarlet and gold.
+   explanation shown to the child: The old knight came slowly, leaning on a cane (p. 98).
+[mc-13] What did one maid hold off the ground?
+     The knight’s longbow
+   * The bride’s gown
+     Robin’s bugle
+     The bishop’s book
+   evidence: One held the bride’s gown off the ground, the other carried flowers.
+   explanation shown to the child: One held the bride’s gown off the ground; the other carried flowers (p. 99).
+[mc-14] What did Robin play when the bishop told him to begin?
+     A silver flute
+     A wooden drum
+   * His bugle
+     The church bells
+   evidence: And he drew his bugle from underneath his green cloak and blew three notes that made the church rafters ring.
+   explanation shown to the child: Robin drew his bugle from under his green cloak and blew three notes (p. 101).
+[mc-15] What blocked the archers as they rushed forward?
+   * Onlookers who rose from their pews and crowded the aisles
+     A fallen oak tree across the doorway
+     A pile of empty water barrels
+     A pack of hunting dogs
+   evidence: But they were blocked by the onlookers, who rose from their pews in alarm and crowded the aisles.
+   explanation shown to the child: The onlookers rose from their pews in alarm and crowded the aisles (p. 101).
+[mc-16] Who led Robin’s men into the church?
+     Friar Tuck
+     Sir Stephen
+     The bride’s brother
+   * Will Stutely
+   evidence: Then there was another great commotion at the door, and Robin’s men came marching in, with Will Stutely at their head.
+   explanation shown to the child: Robin’s men marched in with Will Stutely at their head (p. 102).
+[mc-17] Who came with Allan as his best man?
+     Much
+   * Will Scarlet
+     Little John
+     The Bishop of Hereford
+   evidence: Then in came Allan-a-Dale with Will Scarlet for his best man.
+   explanation shown to the child: Allan-a-Dale came in with Will Scarlet for his best man (p. 102).
+[mc-18] What did Little John call out in the church?
+     The names of the captured archers
+     The rules of an archery contest
+   * The banns for the marriage of the maid and Allan-a-Dale
+     A demand for the knight’s gold
+   evidence: So Little John climbed awkwardly into the choir and he called the banns for the marriage of the maid and Allan-a-Dale once, twice, and thrice.
+   explanation shown to the child: Little John called the banns for the marriage of the maid and Allan-a-Dale (p. 103).
+[mc-19] What position did Allan and the bride take before the friar?
+   * They kneeled before him
+     They sat on the altar rail
+     They hid behind the pews
+     They stood at the back door
+   evidence: Allan and his maid kneeled before him, while the old knight, held unwilling as a witness, gnashed his teeth in helpless rage.
+   explanation shown to the child: Allan and his maid kneeled before the friar (p. 104).
+[mc-20] What happened to Allan and the bride at the end?
+     They were sent to separate towns
+     They left before the ceremony began
+     They were taken as prisoners
+   * They were declared man and wife
+   evidence: And so the two were declared man and wife.
+   explanation shown to the child: The two were declared man and wife (p. 104).
+
+== FACT OR FIB ==
+[tf-1] Tuck and Much cooked a steaming stew together.  -> True   evidence: Friar Tuck and Much, the miller’s son, became good friends over the steaming stew they cooked together for the merry men that evening.
+[tf-2] The singing minstrel was dressed in Lincoln green when Robin first saw him.  -> False   evidence: Like Will Scarlet, this fellow was clad in scarlet, though he did not look quite as fine a gentleman.
+[tf-3] The estate was not large, but it was all the lady’s own.  -> True   evidence: The estate is not large, but it is all her own.
+[tf-4] Allan had kept a little ring of the lady’s for seven long years.  -> True   evidence: “I have a little ring of hers which I have kept for seven long years.”
+[tf-5] Robin told Friar Tuck to be ready at the church with his book.  -> True   evidence: And Friar Tuck, be ready, good book in hand, at the church—perhaps you had better go ahead of us all.
+[tf-6] Robin put Much in charge of dressing Allan for the wedding.  -> False   evidence: Will Scarlet, you will see to dressing him for his wedding.
+[tf-7] The bride had two maids with her.  -> True   evidence: She had two maids with her.
+[tf-8] The bride came to the church on Little John’s arm.  -> False   evidence: After them came a sweet lass, leaning on her brother’s arm.
+[tf-9] Robin let the bride choose whom she would marry.  -> True   evidence: We shall have one, but the bride shall choose her own groom!
+[tf-10] The bride chose Sir Stephen when Robin asked her.  -> False   evidence: She answered not in words but smiled with a glad light in her eyes, walked over to Allan, and clasped her arms about his neck.
+[tf-11] Little John wore the bishop’s frock to call the banns.  -> True   evidence: “Come here, Little John,” called Robin impatiently, and he pulled off the bishop’s frock from his back and put it on Little John. “You’re the finest bishop that ever I saw in my life,” said Robin. “Now, cry the banns.”
+[tf-12] The old knight was delighted to be a witness at Allan’s wedding.  -> False   evidence: Allan and his maid kneeled before him, while the old knight, held unwilling as a witness, gnashed his teeth in helpless rage.
+
+== ORDER ==
+  Robin hears the happy singer and lets him pass.
+     evidence: Robin let the singer pass.
+  The next day, Little John and Much find the sad minstrel.
+     evidence: The very next day his wish was answered. Little John and Much, the miller’s son, were out together on a hunting expedition when they spied the same young man—at least they thought it must be he, for he was clad in scarlet and carried a harp in his hand.
+  At the church, Robin blows three bugle notes.
+     evidence: And he drew his bugle from underneath his green cloak and blew three notes that made the church rafters ring.
+  Robin’s men march into the church.
+     evidence: Then there was another great commotion at the door, and Robin’s men came marching in, with Will Stutely at their head.
+  Allan enters with Will Scarlet as his best man.
+     evidence: Then in came Allan-a-Dale with Will Scarlet for his best man.
+  Allan and his chosen bride are declared man and wife.
+     evidence: And so the two were declared man and wife.
+
+== BOOK QUOTES ("real words") ==
+[quote-help] "Tell me your tale" said by Robin (p. 95)
+   attribution sentence: “Tell me your tale,” said Robin; “perhaps I can help you.”
+[quote-shillings] "I have only five shillings" said by Allan (p. 96)
+   attribution sentence: “I have only five shillings,” said Allan.
+[quote-welcome] "Then welcome, minstrel" said by The Bishop (p. 98)
+   attribution sentence: “Then welcome, minstrel,” said the Bishop.
+[quote-choose] "Before a maiden weds, she chooses" said by Robin (p. 102)
+   attribution sentence: “Before a maiden weds, she chooses,” said Robin.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['Mass', 'bugle', 'chooses', 'flowers', 'harp', 'porridge', 'ring', 'tatters', 'wife']
+bank list2: words = ['coveted', 'minstrel', 'vicinity']
+[fill-mass] (book, p. 93) And from then on they always had ___ on Sundays.
+   -> ['Mass']
+[fill-tatters] (book, p. 94) But now he came drooping along, his clothes all in ___, and at every step he sighed.
+   -> ['tatters']
+[fill-ring] (book, p. 96) I have a little ___ of hers which I have kept for seven long years.
+   -> ['ring']
+[fill-porridge] (book, p. 97) Much, cook up some ___ for this youth!
+   -> ['porridge']
+[fill-harp] (book, p. 97) It was Robin Hood, who had borrowed Allan’s ___.
+   -> ['harp']
+[fill-bugle] (book, p. 101) And he drew his ___ from underneath his green cloak and blew three notes that made the church rafters ring.
+   -> ['bugle']
+[fill-chooses] (book, p. 102) “Before a maiden weds, she ___,” said Robin.
+   -> ['chooses']
+[fill-wife] (book, p. 104) And so the two were declared man and ___.
+   -> ['wife']
+[fill-vicinity] (book, p. 97) All the gentry in the ___ were to attend.
+   -> ['vicinity']
+[fill-coveted] (book, p. 95) This old Crusader ___ the land where my lady dwells.
+   -> ['coveted']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (sample) Give two reasons the Friar’s presence is good for the band.
+   model: Friar Tuck knew herbs and woodland things that made the stew taste good, so he and Much cooked a fine meal together. He also said grace over the food, and from then on the band always had Mass on Sundays.
+   mention: He helps Much make tasty food with his knowledge of herbs (p. 92)
+   mention: He says grace and the band has Mass on Sundays (p. 93)
+   TEACHER GUIDE ORIGINAL: 1. Give two reasons the Friar’s presence is good for the band.
+[qa-2] (sample) Describe the man Robin sees in the woods.
+   model: He was a sturdy yeoman with an honest face, dressed in scarlet though less finely than Will Scarlet. He seemed to be a strolling minstrel. He carried a harp, which he strummed, while his sweet tenor voice rang out with words about the woman he would wed.
+   mention: Sturdy, with an honest face and scarlet clothes (p. 93)
+   mention: A strolling minstrel with a harp and a sweet voice (p. 93)
+   TEACHER GUIDE ORIGINAL: 2. Describe the man Robin sees in the woods.
+[qa-3] CORE (sample) Why does Robin not stop the minstrel the way he usually stops a stranger. What order concerning the minstrel does he give his men?
+   model: After his meal Robin’s heart was full of love for other men. A memory of Marian came back to him, and he did not want to disturb a lover, so he let the minstrel pass. Back at camp he told his men to bring the minstrel to him if they saw him again, because he wanted to talk to him.
+   mention: Robin’s heart is full of love, and a memory of Marian comes back to him (p. 93-94)
+   mention: He does not want to disturb a lover (p. 94)
+   mention: He orders his men to bring the minstrel if they see him again (p. 94)
+   TEACHER GUIDE ORIGINAL: 3. Why does Robin not stop the minstrel the way he usually stops a stranger. What order concerning the minstrel does he give his men?
+[qa-4] CORE (sample) What is the minstrel’s problem?
+   model: The minstrel had been pledged to a young woman and expected to marry her soon. Now she was being made to marry an old knight that very day, although she loved Allan.
+   mention: He expected to marry the woman he loves (p. 95)
+   mention: She is being made to marry an old knight that day (p. 95)
+   mention: She still loves Allan (p. 96)
+   TEACHER GUIDE ORIGINAL: 4. What is the minstrel’s problem?
+[qa-5] (sample) Why is the lady being forced to marry the old knight?
+   model: The old Crusader coveted the land where the lady dwelt. Her estate was not large, but it was all her own. Her brother said she must marry a nobleman with a title, and he and the old knight had fixed it up for that day.
+   mention: The knight wants her land (p. 95)
+   mention: Her brother wants her to marry a titled nobleman (p. 95)
+   mention: The brother and knight fixed it up for that day (p. 95)
+   TEACHER GUIDE ORIGINAL: 5. Why is the lady being forced to marry the old knight?
+[qa-6] CORE (sample) What orders does Robin give his men after he hears the minstrel’s tale?
+   model: Robin told Will Stutely to bring twenty-four men to Plympton Church at three that afternoon. Much was to cook porridge for Allan, and Will Scarlet was to help him dress for his wedding. Friar Tuck was to be ready at the church with his book, perhaps going ahead of them all.
+   mention: Will Stutely: twenty-four men at Plympton Church at three (p. 97)
+   mention: Much: porridge for Allan (p. 97)
+   mention: Will Scarlet: dress Allan for the wedding (p. 97)
+   mention: Friar Tuck: be ready at church with his book (p. 97)
+   TEACHER GUIDE ORIGINAL: 6. What orders does Robin give his men after he hears the minstrel’s tale?
+[qa-7] (sample) When the bishop asks Robin what tunes he can play, what is Robin’s response?
+   model: Robin says he can play a merry tune that makes a sad lover forget he is jilted, another that makes a bride leave her lord at the altar, and another that brings loving souls together even when they are five miles away from each other.
+   mention: A tune to cheer a jilted lover (p. 98)
+   mention: A tune to make a bride leave her lord at the altar (p. 98)
+   mention: A tune to bring loving souls together from five miles away (p. 98)
+   TEACHER GUIDE ORIGINAL: 7. When the bishop asks Robin what tunes he can play, what is Robin’s response?
+[qa-8] CORE (sample) How does Robin change the wedding plans in the middle of the ceremony? Explain what happens after the bride and groom appear.
+   model: Robin whispered courage to the bride and walked by her side up to the altar. He then blew three notes on his bugle. The bishop yelled for the men to seize him, but the archers were blocked by the onlookers. Robin leaped over the altar rail, drew his bow and said the bride would choose her own groom. His men seized the archers and her brother. Allan came in with Will Scarlet, and the bride walked over to Allan and clasped her arms about his neck. The bishop protested about the banns, so Little John called them three times in the bishop’s frock. Friar Tuck began the ceremony, with the bishop and old knight as witnesses; Robin answered that he gave the bride. The two were then declared man and wife.
+   mention: Robin blew his bugle and drew his bow by the altar (p. 101-102)
+   mention: His men seize the archers and the bride’s brother (p. 102)
+   mention: The bride chooses Allan (p. 102)
+   mention: Little John calls the banns (p. 103)
+   mention: Friar Tuck began the ceremony (p. 103-104)
+   TEACHER GUIDE ORIGINAL: 8. How does Robin change the wedding plans in the middle of the ceremony? Explain what happens after the bride and groom appear. QUESTIONS FOR FURTHER DISCUSSION 1. In some countries even today women are not allowed to choose their husbands; their families, particularly their male relatives, choose for them. What do you think of the custom? Do you think your parents should select your future spouse? What would be the advantages and disadvantages of this custom? 2. Why do you think Robin is so ready to help Allan-a-Dale even though the minstrel is too poor to pay him?
+
+== DEEP QUESTIONS ==
+[why] Why did Robin let the singing stranger pass the first evening?
+   premise: Robin walked with his stomach full and his heart full of love for other men. (p. 93)
+   premise: A memory of Marian came back to him, and he wished the lovers a happy wedding. (p. 94)
+   starter: Robin let the singer pass because...
+   checklist: You used Robin’s kind mood after his meal. (p. 93)
+   checklist: You connected the love song with Robin’s memory of Marian. (p. 94)
+   checklist: You explained why he wished the lovers a happy wedding. (p. 94)
+   talk: How can remembering your own feelings help you understand someone else?
+[compare] Compare Allan on the first evening with Allan on the next day. What changed, and why?
+   premise: The minstrel strummed his harp while his tenor voice rang out about the lassie who would wed him. (p. 93)
+   premise: The next day he came drooping along in tatters and sighed at every step. (p. 94)
+   premise: The woman he stood pledged to was to become an old knight’s bride that day. (p. 95)
+   starter: At first Allan... but the next day he... because...
+   checklist: You described his happy song on the first evening. (p. 93)
+   checklist: You described his torn clothes and sad manner the next day. (p. 94)
+   checklist: You linked the change to the wedding arranged for the old knight. (p. 95)
+   talk: Which details show his feelings without naming them?
+[whatif] What might have happened if the onlookers had stayed in their pews when the archers rushed forward?
+   premise: The archers were blocked by onlookers who rose from their pews and crowded the aisles. (p. 101)
+   premise: Meanwhile Robin leaped over the altar rail and stationed himself by the altar. (p. 101)
+   starter: If the aisles had stayed clear, the archers might have...
+   checklist: You explained how the crowd blocked the archers in the book. (p. 101)
+   checklist: You suggested what the archers might have done with a clear aisle. (p. 101)
+   checklist: You considered how Robin might have had to change his plan. (p. 101-102)
+   talk: Which parts of Robin’s plan depended on other people’s reactions?
+[judge] Was Robin right to interrupt the wedding? Give your view and support it with two facts.
+   premise: The old Crusader coveted the lady’s land, and her brother wanted her to marry a nobleman with a title. (p. 95)
+   premise: Robin drew his bow and threatened the first man to pass the altar rail. (p. 101-102)
+   premise: When asked whom she would choose, the bride walked over to Allan and clasped her arms about his neck. (p. 102)
+   starter: I think Robin was right / wrong, or partly right, because...
+   checklist: You stated your view; either side can be supported. (p. 95-104)
+   checklist: You used a fact about the arranged wedding or the bride’s choice. (p. 95-102)
+   checklist: You used another fact, perhaps Robin’s threat with his bow. (p. 101-102)
+   checklist: You explained how your two facts support your view. (p. 95-104)
+   talk: Can you approve of someone’s purpose and still question how they act?
+
+== PANELS ==
+--- panel 1 (Reader p. 92-93)
+  caption: Friar Tuck and Much became friends over the stew pot. Much knew how to cook; Tuck knew herbs and woodland things that made a stew taste good. Together they made a meal the men could hardly stop eating!
+  alt text: Friar Tuck and Much cook a steaming stew together.
+  Much: You know your herbs, good friar!
+  Friar Tuck: And you cook well!
+--- panel 2 (Reader p. 93)
+  caption: Tuck helped in another way too. He said  grace  over the food, and Robin answered, “Amen!” From then on the band always had  Mass on Sundays .
+  alt text: Friar Tuck says grace while Robin and the men sit by their meal.
+  Robin Hood: Amen!
+--- panel 3 (Reader p. 93)
+  caption: After supper, Robin walked through the wood with a full stomach and a kind heart. This time he did not stop the first passerby. He slipped behind a tree and listened.
+  alt text: Robin steps behind an oak tree to listen to a singer.
+  Robin Hood: Someone is singing.
+--- panel 4 (Reader p. 93)
+  caption: The stranger wore  scarlet , like Will Scarlet, but his clothes were less fine. He had an honest face and a sweet voice. This  minstrel  played a harp and sang about the young woman he hoped to marry.
+  alt text: A cheerful young minstrel in scarlet sings and strums his harp.
+  Allan-a-Dale: She will wed me, back in town!
+--- panel 5 (Reader p. 93-94)
+  caption: The song reminded Robin of Marian. He let the singer pass and wished the lovers a happy wedding. Even an outlaw could leave a happy lover in peace.
+  alt text: Robin watches the happy minstrel pass along the forest path.
+  Robin Hood: May their wedding be a happy one.
+--- panel 6 (Reader p. 94)
+  caption: Back at camp, Robin told the men about the singer. If they saw him again, they were to bring him to Robin. Robin wanted to talk to him.
+  alt text: Robin tells his men about the minstrel at the forest camp.
+  Robin Hood: If you see him, bring him to me.
+--- panel 7 (Reader p. 94)
+  caption: The very next day, Little John and Much spotted a man in scarlet carrying a harp. But what a change! His clothes were in  tatters , his head drooped, and every step brought a sigh.
+  alt text: Little John and Much see the minstrel drooping along in torn clothes.
+  Little John: Could that be the same singer?
+--- panel 8 (Reader p. 94)
+  caption: When the stranger saw them, he bent his bow and pulled an arrow back to his ear. He wanted them to stand back.
+  alt text: The worried minstrel draws his bow when he sees the two men.
+  Allan-a-Dale: Stand off! What do you want with me?
+--- panel 9 (Reader p. 94)
+  caption: Much promised that they would not harm him. The minstrel put down his bow and went with the two men to Robin’s oak tree.
+  alt text: The minstrel lowers his bow as Much reassures him.
+  Much: We will not harm you. Come to our master.
+--- panel 10 (Reader p. 95)
+  caption: Yesterday the minstrel expected to marry the woman he loved. Today she was being made to marry an old knight instead. Robin listened and offered to help.
+  alt text: Allan tells Robin that his promised bride is to marry an old knight.
+  Robin Hood: Perhaps I can help you.
+  Allan-a-Dale: She is to marry another today.
+--- panel 11 (Reader p. 95)
+  caption: Allan said the old Crusader  coveted  the lady’s land. Her small  estate  belonged to her. Her brother wanted her to marry a nobleman with a title, so he and the knight had arranged the wedding.
+  alt text: Allan explains why the knight and the bride’s brother arranged the marriage.
+  Allan-a-Dale: Her brother says she must marry a nobleman with a title.
+--- panel 12 (Reader p. 96)
+  caption: Allan had tried to reach the knight. He had thrown one  varlet  into a thorn hedge, another into a water barrel, and a third into a ditch. Yet he said he had not managed to do any fighting at all! The knight himself remained out of reach.
+  alt text: Allan tells Robin how he tried to reach the old knight.
+  Allan-a-Dale: But the old knight cannot be reached.
+--- panel 13 (Reader p. 96)
+  caption: Robin asked whether the lady loved him. She did, Allan said. He had kept a little ring of hers for  seven long years .
+  alt text: Allan holds the little ring he has kept for seven years.
+  Allan-a-Dale: I have kept her ring for seven long years.
+--- panel 14 (Reader p. 96)
+  caption: His name was  Allan-a-Dale . Robin asked what he could pay for help. Allan had only five shillings, but when he recognized Robin he promised something else: if Robin helped him, he would serve him faithfully forever.
+  alt text: Allan asks Robin for help and offers his loyal service.
+  Allan-a-Dale: Then you, if anyone, can aid me!
+--- panel 15 (Reader p. 97)
+  caption: The wedding was at  Plympton Church , scarcely five miles away, at three that afternoon. Robin sprang into action. Will Stutely was to bring  twenty-four men  to the church at three.
+  alt text: Robin gives Will Stutely orders for the afternoon at Plympton Church.
+  Robin Hood: Will Stutely, have the men at Plympton at three!
+--- panel 16 (Reader p. 97)
+  caption: Much had a job too: cook some  porridge  for the unhappy young man. Robin’s plan began with feeding him.
+  alt text: Robin tells Much to cook porridge for Allan.
+  Robin Hood: Much, cook up some porridge for this youth!
+--- panel 17 (Reader p. 97)
+  caption: Will Scarlet would help Allan dress for his wedding. Robin was planning for Allan to stand at the altar that day.
+  alt text: Robin asks Will Scarlet to help Allan dress for his wedding.
+  Robin Hood: Will Scarlet, see to dressing him for his wedding.
+--- panel 18 (Reader p. 97)
+  caption: And Friar Tuck? He was to be at the church, ready with his good book. Robin suggested that the friar go ahead of them all.
+  alt text: Robin tells Friar Tuck to be ready at the church with his book.
+  Robin Hood: Be ready at the church, good book in hand.
+--- panel 19 (Reader p. 97)
+  caption: At Plympton, the Bishop of Hereford was full of  pomp . He was to marry old Sir Stephen, a returned Crusader, to a young woman. The local  gentry  would attend, and the church was decorated with flowers.
+  alt text: The Bishop of Hereford waits in the flower-decorated church.
+  Bishop of Hereford: A fine ceremony today.
+--- panel 20 (Reader p. 97)
+  caption: A minstrel in green walked boldly up to the church door. It was Robin! He had borrowed Allan’s harp and would try his luck as a musician.
+  alt text: Robin arrives at the church with Allan’s harp.
+  Robin Hood: A strolling musician, at your service.
+--- panel 21 (Reader p. 98)
+  caption: Robin bowed humbly. His tunes, he said, could cheer a jilted lover, make a bride leave her lord at the altar, or bring true lovers together from five miles apart! The bishop welcomed him. But Robin would wait for the bride and groom before playing.
+  alt text: Robin bows to the bishop while holding the borrowed harp.
+  Robin Hood: My tunes can bring loving souls together.
+--- panel 22 (Reader p. 98)
+  caption: Sir Stephen arrived slowly, leaning on a cane. Behind him came  ten archers  dressed in scarlet and gold.
+  alt text: Old Sir Stephen approaches the church leaning on his cane.
+  Robin Hood: Here comes the old knight.
+--- panel 23 (Reader p. 99)
+  caption: The bride came on her brother’s arm. Her hair shone like gold, and her eyes were blue like violets. Her flushed face looked as if she had been crying. Yet she walked proudly, as though the world could not crush her spirit.
+  alt text: The young bride arrives on her brother’s arm, sad but proud.
+  Robin Hood: She has a proud spirit.
+--- panel 24 (Reader p. 99)
+  caption: Two maids attended the bride. One held her long gown off the ground; the other carried flowers.
+  alt text: One maid carries the bride’s gown and another carries flowers.
+  A maid: A gown held high, and flowers ready.
+--- panel 25 (Reader p. 99)
+  caption: Robin let the knight and his archers pass, then approached the bride. He whispered that another minstrel was near. She saw kindness in his face and brightened.
+  alt text: Robin quietly reassures the bride, who looks at him gratefully.
+  Robin Hood: Courage, lady! Another minstrel is near.
+--- panel 26 (Reader p. 101)
+  caption: Her brother angrily told Robin to stand aside. Robin laughed and said he brought the bride good fortune. He was allowed to walk beside her all the way to the altar.
+  alt text: Robin walks beside the bride toward the altar.
+  Robin Hood: I bring good fortune to the bride.
+--- panel 27 (Reader p. 101)
+  caption: The bishop ordered him to play. Robin asked to choose his instrument. Out came his  bugle  from beneath his green cloak—and three notes rang through the rafters!
+  alt text: Robin draws out his bugle and blows it inside the church.
+  Robin Hood: Sometimes the horn makes the merriest music!
+--- panel 28 (Reader p. 101)
+  caption: “Seize him!” shouted the bishop. The ten archers rushed from the back of the church, but alarmed onlookers stood up and crowded the aisles. The archers were blocked.
+  alt text: Alarmed wedding guests rise from their pews and crowd the aisles.
+  A wedding guest: What is happening?
+--- panel 29 (Reader p. 101-102)
+  caption: Robin leaped over the altar rail and drew his bow. He threatened the first man who crossed the rail and told the guests to stay seated. There would still be a wedding—but  the bride would choose her own groom .
+  alt text: Robin stands in a nook by the altar with his bow drawn.
+  Robin Hood: The bride shall choose her own groom!
+--- panel 30 (Reader p. 102)
+  caption: Then Robin’s men marched in with Will Stutely at their head. They seized the ten archers and the bride’s angry brother and bound them as prisoners.
+  alt text: Will Stutely leads Robin’s men into the church.
+  Will Stutely: This way, men!
+--- panel 31 (Reader p. 102)
+  caption: Now came Allan-a-Dale, with Will Scarlet as his  best man . Together they walked solemnly down the aisle and stood at the altar.
+  alt text: Allan and Will Scarlet walk solemnly down the aisle.
+  Allan-a-Dale: At last, I am here.
+--- panel 32 (Reader p. 102)
+  caption: Robin asked the bride whom she would choose. She answered without words: she smiled, walked to Allan, and clasped her arms around his neck.  Her choice was Allan. 
+  alt text: The bride smiles, walks to Allan and embraces him.
+  Robin Hood: Whom will you have as your husband?
+--- panel 33 (Reader p. 103)
+  caption: Robin told the bishop to marry the true lovers. The bishop objected: the  banns , the announcement of a proposed marriage, had to be called three times in church.
+  alt text: The bishop objects when Robin asks him to continue the ceremony.
+  Bishop of Hereford: The banns must be cried three times!
+--- panel 34 (Reader p. 103)
+  caption: Robin called Little John. He took the bishop’s frock and put it on the giant. “Now, cry the banns,” he told him.
+  alt text: Robin puts the bishop’s outer frock on the much taller Little John.
+  Robin Hood: Now, cry the banns.
+--- panel 35 (Reader p. 103)
+  caption: Little John climbed awkwardly into the  choir  and called the banns for Allan and the bride: once, twice, and three times.
+  alt text: Little John calls out the banns from the choir.
+  Little John: The marriage of this maid and Allan-a-Dale!
+--- panel 36 (Reader p. 103-104)
+  caption: Robin spotted the friar, who had been waiting in a back corner all along. Tuck would conduct the service. The bishop would witness it and seal the papers.
+  alt text: Friar Tuck comes forward from his place at the back of the church.
+  Robin Hood: Good friar, bless this pair.
+--- panel 37 (Reader p. 104)
+  caption: Allan and his bride  knelt before Tuck . Sir Stephen had to witness the ceremony and was furious. When Tuck asked who gave the woman, Robin stepped forward and answered, “I do!”
+  alt text: Allan and the bride kneel before Friar Tuck as Robin speaks.
+  Friar Tuck: Who gives this woman?
+  Robin Hood: I do! I, Robin Hood of Sherwood!
+--- panel 38 (Reader p. 104)
+  caption: Tuck completed the ceremony. The two lovers were declared  man and wife . The bride had chosen Allan, and Robin’s plan had brought them together.
+  alt text: Allan and the bride kneel together as Friar Tuck completes their marriage.
+  Allan-a-Dale: Together at last.
+--- vocabulary mass: The religious service of the Roman Catholic Church.
+--- vocabulary minstrel: Minstrels were traveling singers and poets who usually also played the harp.
+--- vocabulary varlet: A servant of bad character.
+--- vocabulary banns: An announcement in church of a proposed marriage, usually made weekly for three weeks.
+--- vocabulary grace: A prayer of thanks before a meal.
+--- vocabulary yeoman: A man below the rank of a nobleman, often a farmer.
+--- vocabulary tatters: Torn, ragged pieces of cloth.
+--- vocabulary pledged: Bound by a promise. Here, promised to marry someone.
+--- vocabulary covet: To want something that belongs to someone else very much.
+--- vocabulary estate: Land and property belonging to someone.
+--- vocabulary pomp: A grand show of ceremony or importance.
+--- vocabulary gentry: People of high social rank, below the nobility.
+--- vocabulary vicinity: The area near a place; the neighborhood.
+--- vocabulary bugle: A horn used to sound a call.
+--- vocabulary choir: Here, the part of a church where the singers sit.
+--- true/false 1: Tuck and Much cooked a steaming stew together. True. They became good friends over the steaming stew they cooked together (p. 92).
+--- true/false 2: The singing minstrel was dressed in Lincoln green when Robin first saw him. Fib. He was clad in scarlet, like Will Scarlet (p. 93).
+--- true/false 3: The estate was not large, but it was all the lady’s own. True. The estate was all her own (p. 95).
+--- true/false 4: Allan had kept a little ring of the lady’s for seven long years. True. He had kept her little ring for seven long years (p. 96).
+--- true/false 5: Robin told Friar Tuck to be ready at the church with his book. True. Robin told the friar to be ready, good book in hand, at the church (p. 97).
+--- true/false 6: Robin put Much in charge of dressing Allan for the wedding. Fib. Robin told Will Scarlet to see to dressing him for his wedding (p. 97).
+--- true/false 7: The bride had two maids with her. True. She had two maids with her (p. 99).
+--- true/false 8: The bride came to the church on Little John’s arm. Fib. She came leaning on her brother’s arm (p. 99).
+--- true/false 9: Robin let the bride choose whom she would marry. True. Robin said the bride shall choose her own groom (p. 102).
+--- true/false 10: The bride chose Sir Stephen when Robin asked her. Fib. She walked over to Allan and clasped her arms about his neck (p. 102).
+--- true/false 11: Little John wore the bishop’s frock to call the banns. True. Robin put the bishop’s frock on Little John, then told him to cry the banns (p. 103).
+--- true/false 12: The old knight was delighted to be a witness at Allan’s wedding. Fib. The old knight gnashed his teeth in helpless rage (p. 104).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab grace: Child-level meaning of "said grace ... over the food" on Reader p. 93; the Reader uses the word without defining it.
+  vocab yeoman: Child-level meaning of "a sturdy yeoman" on Reader p. 93; the Reader uses the word without defining it. It describes the term generally and does not claim Allan farms.
+  vocab tatters: Child-level meaning of "his clothes all in tatters" on Reader p. 94.
+  vocab pledged: Child-level meaning of "stood pledged to a maid and thought I would marry her soon" on Reader p. 95.
+  vocab pledged: Child-level meaning of "stood pledged to a maid and thought I would marry her soon" on Reader p. 95.
+  vocab covet: Teacher Guide List 2 word; child-level definition. Reader p. 95 has the inflection "coveted the land where my lady dwells". The guide asks pupils to find a definition; the fill-in here is a Reader sentence, not a TG exercise.
+  vocab estate: Child-level meaning of the lady's land, "The estate is not large, but it is all her own" on Reader p. 95.
+  vocab pomp: Child-level meaning of "full of pomp" on Reader p. 97; no definition appears there.
+  vocab gentry: Child-level meaning of "All the gentry in the vicinity were to attend" on Reader p. 97; no definition appears there.
+  vocab vicinity: Teacher Guide List 2 word; child-level definition. Reader p. 97 uses "in the vicinity"; official List 2 Part II item 4 confirms neighborhood = vicinity. No TG exercise is scored here.
+  vocab bugle: Child-level meaning of Robin's horn (Reader p. 101 says "horn" then "bugle").
+  vocab choir: Child-level meaning of the church location Little John climbs into on Reader p. 103; not the group of singers.
+  comicSays speakers (confirm each is one person): Allan-a-Dale, Bishop of Hereford, Little John, Much, Robin Hood, Will Stutely

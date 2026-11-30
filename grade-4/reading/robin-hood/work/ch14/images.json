@@ -1,0 +1,247 @@
+{
+ "01-winter-cave": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:01:03"
+ },
+ "02-seasons-pass": {
+  "note": "Remove the parchment/map completely. Robin and only a few outlaws simply gather in the summer forest. Show no paper, maps, scrolls, diagrams, writing, inscriptions, insignia or planning props. Keep the approved character identities and full-bleed illustration.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T02:45:58"
+ },
+ "03-henrys-successor": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:07:53"
+ },
+ "04-royal-foresters": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:08:59"
+ },
+ "05-bad-tidings": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:07:53"
+ },
+ "06-marians-peril": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:08:59"
+ },
+ "07-autumn-thoughts": {
+  "note": "Robin must be shown full-body clearly WALKING MID-STRIDE along the near edge of the glade: upright with his weight on his feet and one foot advancing. NO seated, kneeling, leaning, crouching, rock-resting or hand-under-chin pose. He is the solitary human, thoughtful in his green-and-gold tunic. A group of does feeds at the far edge; early-autumn leaves just turn gold. No stag yet. Preserve the full-bleed forest setting, character identity, no buildings, text, border or injury.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T03:18:18"
+ },
+ "08-sudden-stag": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:10:32"
+ },
+ "09-behind-tree": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:10:32"
+ },
+ "10-page-in-bushes": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:10:32"
+ },
+ "11-blocked-shot": {
+  "note": "Correct the pre-charge spatial order to Robin, then the live stag, then Marian. Robin stays by the oak at near left, with bow held undrawn; the stag is in the middle distance BETWEEN him and Marian; Marian stands farther away at the bushes. The stag faces toward Marian and has not yet charged her. Maintain clear gaps, two people only, no arrow release, contact, wound or injury. Do not copy the superseded Robin\u2013Marian\u2013stag arrangement.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T02:49:27"
+ },
+ "12-marian-in-danger": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:13:15"
+ },
+ "13-down-marian": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:13:15"
+ },
+ "14-cool-brook": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:14:56"
+ },
+ "15-recognition": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:14:56"
+ },
+ "16-on-her-feet": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:14:56"
+ },
+ "17-unwanted-proposal": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:16:31"
+ },
+ "18-page-escape": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:16:31"
+ },
+ "19-queens-sword": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:16:31"
+ },
+ "20-greenwood-welcome": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:17:55"
+ },
+ "21-watching-road": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:18:04"
+ },
+ "22-sad-knight": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:19:39"
+ },
+ "23-invitation": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:19:39"
+ },
+ "24-marian-recognizes": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:21:18"
+ },
+ "25-forest-dinner": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:21:18"
+ },
+ "26-knight-brightens": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:21:18"
+ },
+ "27-expected-payment": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:22:41"
+ },
+ "28-ten-pennies": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:24:16"
+ },
+ "29-counting-silver": {
+  "note": "Show EXACTLY TEN visible silver coins on John's spread green cloak, separated clearly in TWO ROWS OF FIVE coins. Count five in the top row and five in the bottom row. Do not hide, overlap or crop any coin; no extra coin anywhere. Silver only, no gold, numerals, labels or writing. Keep only Robin, Little John and Sir Richard, with John's empty pouch above the cloak and the knight's worn gear laid aside. Preserve the approved identities and scene.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T02:50:11"
+ },
+ "30-worn-armor": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:25:41"
+ },
+ "31-saxon-family": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:25:41"
+ },
+ "32-sons-accident": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:27:16"
+ },
+ "33-castle-at-risk": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:27:16"
+ },
+ "34-quiet-word": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:27:16"
+ },
+ "35-marian-consults": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:28:59"
+ },
+ "36-gallant-robin": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:30:44"
+ },
+ "37-band-agrees": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:29:12"
+ },
+ "38-bag-of-gold": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:30:44"
+ },
+ "39-loan-for-debt": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-09T02:32:37"
+ },
+ "40-steadfast-friend": {
+  "note": "Remove the constructed wooden lean-to/shelter completely. The handshake takes place among natural forest trees and foliage, with only natural rocks or the known woodland cave if background shelter is needed. NO huts, lean-tos, roofs, buildings, poles, wooden walls, bridges or other constructed structures. Keep exactly Robin at left and poor Sir Richard at right warmly shaking hands, the knight's torn clothes and laid-aside worn mail/bent helmet clearly visible. No horse, guide, extra person, text or border.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-09T02:49:27"
+ }
+}

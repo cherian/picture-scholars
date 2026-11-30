@@ -1,0 +1,66 @@
+{
+  "qa-roads": [
+    [
+      2,
+      "These roads allowed the emperor to spread Roman ideas and laws throughout the vast empire."
+    ],
+    [
+      2,
+      "With the system of roads, the emperor could send messengers to carry instructions to the regional governors."
+    ],
+    [
+      2,
+      "Roads also allowed goods and taxes to travel across the empire into Rome."
+    ],
+    [
+      2,
+      "More important, perhaps, was that Roman soldiers used the roads. Their job was to enforce the law and put down any rebellions or attacks on the empire."
+    ],
+    [
+      4,
+      "The same roads that carried the Roman army out of Rome made it easy for outside invaders to march into the city."
+    ]
+  ],
+  "qa-generals": [
+    [
+      4,
+      "Powerful Roman generals were fighting each other."
+    ],
+    [
+      4,
+      "This conflict was harmful for the health and well-being of the empire."
+    ]
+  ],
+  "qa-attila-character": [
+    [
+      7,
+      "He killed his brother and became the sole king and leader of the Huns."
+    ],
+    [
+      7,
+      "Attila became known as a brilliant but cruel general."
+    ],
+    [
+      7,
+      "He led the Huns westward, conquering other groups and leaving a trail of destruction."
+    ]
+  ],
+  "qa-attila": [
+    [
+      7,
+      "But, as the legend goes, in a dramatic face-to-face meeting, Attila thought he saw a halo above the pope’s head."
+    ],
+    [
+      8,
+      "Modern historians note, however, that Attila’s forces were very weak at this point."
+    ],
+    [
+      8,
+      "Attila may also have been aware that Roman armies were approaching from the east."
+    ],
+    [
+      8,
+      "Regardless of the reasons, Attila decided not to attack Rome."
+    ]
+  ]
+}

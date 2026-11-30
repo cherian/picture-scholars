@@ -1,0 +1,65 @@
+[
+  {
+    "name": "30-ostrogoths-locations",
+    "key": "ostrogoths",
+    "title": "Central Europe: pins locate modern places named in the Reader. Dashed country borders are modern reference lines. No historical settlement boundary or migration route is shown.",
+    "bbox": [
+      4,
+      43,
+      28,
+      56
+    ],
+    "parallels": [
+      44,
+      54
+    ],
+    "rotate": [
+      -16,
+      0
+    ],
+    "outline": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "medallion": "locations-symbol",
+    "medPos": [
+      135,
+      760,
+      65
+    ],
+    "labels": [
+      {
+        "t": "CENTRAL EUROPE",
+        "x": 810,
+        "y": 275,
+        "cls": "cty"
+      }
+    ],
+    "pins": [
+      {
+        "n": 1,
+        "lon": 15.4,
+        "lat": 49.8,
+        "text": "The Czech Republic: one modern place named to locate the Ostrogoths’ move.",
+        "cap": false
+      },
+      {
+        "n": 2,
+        "lon": 19.3,
+        "lat": 47.2,
+        "text": "Hungary: the other modern place named to locate the Ostrogoths’ move.",
+        "cap": false
+      }
+    ]
+  }
+]

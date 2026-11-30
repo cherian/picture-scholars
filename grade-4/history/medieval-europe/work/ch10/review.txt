@@ -1,0 +1,377 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-majority] Who were most people in medieval Europe?
+     Lords with great estates
+     Knights in tournament contests
+   * Peasants, or common people
+     Kings ruling kingdoms
+   evidence: They were peasants, or common people.
+   explanation shown to the child: Most people were peasants, or common people. (p. 72)
+[mc-most-peasants] How did most peasants live?
+   * As serfs on manor estates, working for a lord
+     As nobles ruling kingdoms
+     As knights training for tournaments
+     As traveling performers at every holiday
+   evidence: Most peasants were serfs who lived on the manor estates and worked for a lord.
+   explanation shown to the child: Most peasants were serfs who worked for a lord. (p. 72)
+[mc-new-lord] What happened to serfs when a new lord took over their estate?
+     They became knights at a ceremony.
+     They moved into the king’s castle.
+     They chose a new estate every year.
+   * They had to remain and serve the new lord.
+   evidence: In fact, if a manor estate was taken over by a new lord, the serfs had to remain there to serve the new lord.
+   explanation shown to the child: The serfs stayed on the estate and served its new lord. (p. 72)
+[mc-freedmen] What happened to many enslaved people as the Church opposed enslaving Christians?
+     They all became feudal lords.
+   * Many people who had been enslaved were freed.
+     They all trained as knights.
+     They became professional physicians.
+   evidence: As a result, many people who had been enslaved were freed.
+   explanation shown to the child: Many enslaved people were freed; the Reader calls these men freedmen. (p. 74)
+[mc-security] Why did many freedmen place themselves under a feudal lord’s protection?
+     To learn tournament games
+     To become traveling minstrels
+   * To trade freedom for security
+     To train as professional physicians
+   evidence: Therefore, around the 900s, many freedmen began to trade freedom for security by placing themselves under the protection of a feudal lord.
+   explanation shown to the child: They traded freedom for security under a lord’s protection. (p. 74)
+[mc-property] To whom could serfs pass property?
+   * Their children
+     Only their lord
+     Only village healers
+     Only the king
+   evidence: In addition, serfs could pass property on to their children.
+   explanation shown to the child: Serfs could pass their property on to their children. (p. 74)
+[mc-house-walls] What typically filled the spaces between the wooden beams of a serf’s house?
+     Large sheets of glass
+   * A mixture of mud and straw
+     Polished marble blocks
+     Thick steel plates
+   evidence: The house of a serf typically had a simple wood frame, with a mixture of mud and straw spread in between the wooden beams as walls.
+   explanation shown to the child: Mud and straw filled the spaces in the wooden frame. (p. 75)
+[mc-sleeping] Where did serfs sleep?
+     In large feather beds
+     On raised marble benches
+     Inside covered wagons
+   * On the floor, perhaps with a layer of straw
+   evidence: Serfs slept on the floor, perhaps with a layer of straw to provide a little bit of cushioning and warmth.
+   explanation shown to the child: The Reader says they slept on the floor, perhaps on straw. (p. 75)
+[mc-animals] Which group of animals does the Reader say shared serfs’ homes?
+     Horses, hounds, and hawks
+     Cows, goats, and donkeys
+   * Chickens, sheep, and pigs
+     Oxen, ducks, and geese
+   evidence: They lived with their animals—chickens, sheep, and pigs.
+   explanation shown to the child: The animals were chickens, sheep, and pigs. (p. 75)
+[mc-field-work] What work filled most of a serf’s days for the lord?
+   * Plowing fields, planting seeds, harvesting crops, and stomping grapes
+     Composing songs and performing at parties
+     Practicing jousting and polishing armor
+     Painting shields and building thrones
+   evidence: They spent most of their days working for the lord of the manor: plowing his fields, planting his seeds, harvesting his crops, and stomping grapes to make his wine.
+   explanation shown to the child: The Reader lists field work and stomping grapes as work for the lord. (p. 75)
+[mc-wool] What work did women do with the master’s sheep and their wool?
+     Paint the sheep and decorate shields
+     Train the sheep to pull war wagons
+     Trade every sheep for a castle
+   * Shear sheep, spin wool into yarn, and weave it into cloth
+   evidence: They would shear the master’s sheep, spin the wool into yarn, and weave it into cloth.
+   explanation shown to the child: Women would shear sheep, spin wool into yarn, and weave cloth. (p. 75)
+[mc-family-work] What family tasks did women also do?
+     Prepare knights for battle and lead armies
+   * Tend the vegetable garden and care for children
+     Build every castle and rule kingdoms
+     Write laws and choose new kings
+   evidence: Women also had the job of tending the family vegetable garden and caring for the children.
+   explanation shown to the child: They tended the family garden and cared for the children. (p. 75)
+[mc-simple-food] Which foods were part of serfs’ simple diet?
+   * Bread and vegetables
+     Meat pies and sugar sweets at every meal
+     Only roasted game birds
+     Only seafood from distant oceans
+   evidence: Serfs lived on a very simple diet that included bread and vegetables.
+   explanation shown to the child: Their simple diet included bread and vegetables. (p. 76)
+[mc-womens-diets] What did historians notice about women’s diets after about 1000?
+     They became only meat.
+     They stopped including vegetables.
+   * They seemed to improve.
+     They were the same as every lord’s diet.
+   evidence: Interestingly, historians have noted that women’s diets seemed to improve after about the year 1000.
+   explanation shown to the child: Historians noted that women’s diets seemed to improve. (p. 76)
+[mc-healers] Who treated sick serfs, and what did they use?
+     Knights using tournament weapons
+     Minstrels using dancing shoes
+     Kings using steel armor
+   * Village healers using local herbs
+   evidence: If serfs got sick, they depended on village healers, who used local herbs to treat illnesses.
+   explanation shown to the child: Village healers used local herbs to treat illnesses. (p. 76)
+[mc-holy-days] What did the whole manor do on holy days?
+     March to war
+   * Attend church
+     Move to a new estate
+     Crown a new king
+   evidence: On the holy days, the whole manor attended church.
+   explanation shown to the child: The whole manor attended church on holy days. (p. 77)
+[mc-days-of-little-work] What gave people about a hundred days of little work each year?
+     Daily tournaments lasting all year
+     A new king’s arrival every week
+   * Sundays, saints’ days, and other holidays
+     A harvest that lasted every month
+   evidence: With Sundays, saints’ days, and other holidays, there were about a hundred days each year when people did little work.
+   explanation shown to the child: Sundays and other holy days gave people days with little work. (p. 77)
+[mc-entertainers] Which entertainers did people enjoy on holidays?
+   * Jugglers, magicians, traveling troubadours, and minstrels
+     Castle builders, blacksmiths, and millers
+     Kings reading every law aloud
+     Physicians giving cures to every lord
+   evidence: They watched jugglers and magicians and listened to traveling troubadours and minstrels.
+   explanation shown to the child: People enjoyed jugglers, magicians, troubadours, and minstrels. (p. 77)
+
+== FACT OR FIB ==
+[tf-majority] Most people in medieval Europe were knights.  -> False   evidence: Most people in medieval Europe were not lords, ladies, or knights. They were peasants, or common people.
+[tf-free-peasants] Some peasants chose to work freely and not serve a lord.  -> True   evidence: Some peasants, though, chose to work freely and not serve a lord.
+[tf-sold-apart] Serfs could not be sold apart from the land.  -> True   evidence: They could not be sold apart from the land.
+[tf-property] Serfs could pass property on to their children.  -> True   evidence: In addition, serfs could pass property on to their children.
+[tf-roof] The roof of a serf’s house was made of steel plates.  -> False   evidence: The roof of the house was made of straw, and the floor was dirt.
+[tf-fireplace] A serf’s house had a fireplace built into the wall.  -> False   evidence: There was no fireplace—just a hearth in the middle of the floor, with smoke drifting up through a hole in the roof.
+[tf-livestock] Women were often in charge of small livestock.  -> True   evidence: Women were often in charge of small livestock. They would shear the master’s sheep, spin the wool into yarn, and weave it into cloth.
+[tf-herbs] Village healers used tournament lances to treat illnesses.  -> False   evidence: If serfs got sick, they depended on village healers, who used local herbs to treat illnesses.
+[tf-holy-days] People did their usual full day of work on every holy day.  -> False   evidence: With Sundays, saints’ days, and other holidays, there were about a hundred days each year when people did little work.
+[tf-sports] Bowling and wrestling were among the sports people enjoyed on holidays.  -> True   evidence: They took part in sports such as bowling and wrestling.
+
+== CAUSE -> EFFECT ==
+  The Church became opposed to enslaving Christians.  =>  Many who had been enslaved were freed.
+     evidence: However, as more and more people became Christian, the Church became opposed to enslaving Christians. As a result, many people who had been enslaved were freed.
+  Women’s diets seemed to improve after about the year 1000.  =>  Women could live longer and have more children.
+     evidence: Interestingly, historians have noted that women’s diets seemed to improve after about the year 1000. This helped them live longer and have more children, contributing to the population boom of the High Middle Ages.
+  Jugglers, magicians, troubadours, and minstrels entertained people on holidays.  =>  These holidays gave people something to look forward to and lightened the load of serfdom.
+     evidence: They watched jugglers and magicians and listened to traveling troubadours and minstrels. These holidays gave people something to look forward to and lightened the load of serfdom.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['children', 'church', 'dancing', 'freedmen', 'herbs', 'livestock', 'peasants', 'security', 'smoke', 'straw']
+[fill-peasants] (book, p. 72) They were ____, or common people.
+   -> ['peasants']
+[fill-freedmen] (book, p. 74) As a result, many people who had been enslaved were freed. These men were known as ____.
+   -> ['freedmen']
+[fill-security] (book, p. 74) Therefore, around the 900s, many freedmen began to trade freedom for ____ by placing themselves under the protection of a feudal lord.
+   -> ['security']
+[fill-children] (book, p. 74) In addition, serfs could pass property on to their ____.
+   -> ['children']
+[fill-straw] (book, p. 75) The roof of the house was made of ____, and the floor was dirt.
+   -> ['straw']
+[fill-smoke] (book, p. 75) There was no fireplace—just a hearth in the middle of the floor, with ____ drifting up through a hole in the roof.
+   -> ['smoke']
+[fill-livestock] (book, p. 75) Women were often in charge of small ____.
+   -> ['livestock']
+[fill-herbs] (book, p. 76) If serfs got sick, they depended on village healers, who used local ____ to treat illnesses.
+   -> ['herbs']
+[fill-church] (book, p. 77) On the holy days, the whole manor attended ____.
+   -> ['church']
+[fill-dancing] (book, p. 77) People held parties with music and ____.
+   -> ['dancing']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-freedmen] CORE (sample) How did a population of freedmen in Europe become a population of serfs?
+   model: Freedmen were generally poor. Even if they could buy land, they probably could not protect themselves against warring tribes and powerful lords. Around the 900s, many traded freedom for security by placing themselves under a feudal lord’s protection. This is how many freedmen became serfs.
+   mention: Explain the poverty and danger many freedmen faced. (p. 74)
+   mention: Explain how many traded freedom for a lord’s protection. (p. 74)
+[qa-rights] CORE (sample) How were serfs similar to and different from the earlier enslaved people?
+   model: Serfs had to remain on the estate and serve its lord. Being a serf was something like being an enslaved person. But serfs had some rights that many enslaved people did not. They could not be sold apart from the land, could keep what remained after paying their lord, and could pass property on to their children.
+   mention: Explain why serfs had to remain on the estate. (p. 72)
+   mention: Describe rights that serfs had. (p. 74)
+[qa-choice] CORE (sample) Do you think it was a smart choice for freedmen to become serfs?
+   model: For many poor freedmen, protection was important. They probably could not protect themselves against warring tribes and powerful lords. I think trading freedom for that protection was a good choice. But serfs had to remain on the estate, even with a new lord. Answers can differ when they use facts from the Reader.
+   mention: Explain the poverty and danger many freedmen faced. (p. 74)
+   mention: Discuss freedom and the fact that serfs had to remain on the estate. (p. 72)
+[qa-holidays] CORE (sample) Serfs did little or no work for about a quarter of the year. Why?
+   model: The Church was part of everyday life, and the calendar included many holy days. With Sundays, saints’ days, and other holidays, people did little work about a hundred days each year. They attended church and also enjoyed sports and entertainment.
+   mention: Describe Sundays, saints’ days, and other holidays. (p. 77)
+   mention: Explain what people did on holy days. (p. 77)
+
+== DEEP QUESTIONS ==
+[why] Why did many freedmen trade freedom for a lord’s protection?
+   premise: Freedmen were generally poor. (p. 74)
+   premise: Even if they could buy land, they probably could not protect themselves against warring tribes and powerful lords. (p. 74)
+   starter: Many freedmen wanted… because…
+   checklist: Explain the danger and poverty they faced. (p. 74)
+   checklist: Explain what security from a lord offered. (p. 74)
+   talk: What did they gain, and what did they give up?
+[compare] How did an ordinary working day differ from a holy day for a serf?
+   premise: Serfs spent most of their days working for the lord of the manor. (p. 75)
+   premise: On holy days the manor attended church, and people enjoyed sports and entertainment. (p. 77)
+   starter: On an ordinary day… On a holy day…
+   checklist: Give an example of work for the lord. (p. 75)
+   checklist: Compare it with worship and a holiday activity. (p. 77)
+   talk: Why might a holiday be especially welcome after hard work?
+[whatif] Imagine a rainy week in a serf’s home. What might be uncomfortable?
+   premise: In wet weather, the dirt floor turned to mud. (p. 75)
+   premise: Serfs slept on the floor, perhaps with a layer of straw. (p. 75)
+   starter: During a rainy week, the family might…
+   checklist: The muddy floor might make moving around the house harder. (p. 75)
+   checklist: Sleeping on the floor might feel less comfortable; explain your reasoning. (p. 75)
+   talk: Which detail in the Reader helped you imagine that problem?
+[judge] Which better explains “close to the land”: serfs’ daily work or the rule that they stayed with the estate?
+   premise: Serfs had to remain on an estate when a new lord took it over. (p. 72)
+   premise: Serfs spent most of their days plowing, planting, harvesting, and stomping grapes to make the lord’s wine. (p. 75)
+   starter: I think… is the stronger example because…
+   checklist: Use the rule about remaining on the estate. (p. 72)
+   checklist: Use a fact about work on the land. Either choice can be supported. (p. 75)
+   talk: Can both examples help explain the phrase in different ways?
+
+== PANELS ==
+--- panel 1 (Reader p. 72)
+  caption: Most people in medieval Europe were peasants, or common people.
+  alt text: Most people in medieval Europe were peasants, or common people.
+  Guide: The story of medieval Europe includes these workers.
+--- panel 2 (Reader p. 72)
+  caption: Most peasants were serfs. They lived on manor estates and worked for a lord.
+  alt text: Most peasants were serfs. They lived on manor estates and worked for a lord.
+  Guide: Most peasants served a lord.
+--- panel 3 (Reader p. 72)
+  caption: Some peasants chose to work freely instead of serving a lord.
+  alt text: Some peasants chose to work freely instead of serving a lord.
+  Guide: The Reader says some peasants worked freely.
+--- panel 4 (Reader p. 72)
+  caption: When a new lord took over a manor estate, its serfs had to stay and serve him.
+  alt text: When a new lord took over a manor estate, its serfs had to stay and serve him.
+  Guide: The serfs remained with the estate.
+--- panel 5 (Reader p. 74)
+  caption: As Christianity spread, the Church opposed enslaving Christians. Many enslaved people were freed; these men were called freedmen.
+  alt text: As Christianity spread, the Church opposed enslaving Christians. Many enslaved people were freed; these men were called freedmen.
+  Guide: The Reader calls these men freedmen.
+--- panel 6 (Reader p. 74)
+  caption: Freedmen were generally poor after lives spent enslaved. Freedom did not solve all their difficulties.
+  alt text: Freedmen were generally poor after lives spent enslaved. Freedom did not solve all their difficulties.
+  Guide: Many freedmen still faced great difficulties.
+--- panel 7 (Reader p. 74)
+  caption: Even if freedmen could buy land, they probably could not protect themselves from warring tribes and powerful lords.
+  alt text: Even if freedmen could buy land, they probably could not protect themselves from warring tribes and powerful lords.
+  Guide: Owning land did not promise safety.
+--- panel 8 (Reader p. 74)
+  caption: Around the 900s, many freedmen placed themselves under a feudal lord’s protection. They traded freedom for security.
+  alt text: Around the 900s, many freedmen placed themselves under a feudal lord’s protection. They traded freedom for security.
+  Guide: This is how many freedmen became serfs.
+--- panel 9 (Reader p. 74)
+  caption: Serfs had some rights that many enslaved people lacked. Serfs could not be sold apart from the land.
+  alt text: Serfs had some rights that many enslaved people lacked. Serfs could not be sold apart from the land.
+  Guide: Serfs were bound to the land.
+--- panel 10 (Reader p. 74)
+  caption: After paying what they owed the lord, serfs had the right to keep what was left.
+  alt text: After paying what they owed the lord, serfs had the right to keep what was left.
+  Guide: What remained could belong to the serfs.
+--- panel 11 (Reader p. 74)
+  caption: Serfs could pass property on to their children.
+  alt text: Serfs could pass property on to their children.
+  Guide: Their children could receive their property.
+--- panel 12 (Reader p. 74-75)
+  caption: Lords were supposed to protect serfs. Serfs could do little about unfair treatment and kept little from their hard work.
+  alt text: Lords were supposed to protect serfs. Serfs could do little about unfair treatment and kept little from their hard work.
+  Guide: Serfs had little power when a lord treated them unfairly.
+--- panel 13 (Reader p. 75)
+  caption: By around 1000, wood was scarce in parts of Europe. A serf’s house typically used a wood frame with mud-and-straw walls.
+  alt text: By around 1000, wood was scarce in parts of Europe. A serf’s house typically used a wood frame with mud-and-straw walls.
+  Guide: The house used simple materials.
+--- panel 14 (Reader p. 75)
+  caption: The roof was straw and the floor was dirt. In wet weather, that floor turned to mud.
+  alt text: The roof was straw and the floor was dirt. In wet weather, that floor turned to mud.
+  Guide: Wet weather could make the floor muddy.
+--- panel 15 (Reader p. 75)
+  caption: Serfs slept on the floor, perhaps on straw that gave a little cushioning and warmth.
+  alt text: Serfs slept on the floor, perhaps on straw that gave a little cushioning and warmth.
+  Guide: The Reader says there might be straw bedding.
+--- panel 16 (Reader p. 75)
+  caption: Serfs shared their homes with chickens, sheep, and pigs.
+  alt text: Serfs shared their homes with chickens, sheep, and pigs.
+  Guide: People and farm animals shared the space.
+--- panel 17 (Reader p. 75)
+  caption: There was no fireplace. A hearth sat in the middle of the floor, and smoke drifted through a roof hole.
+  alt text: There was no fireplace. A hearth sat in the middle of the floor, and smoke drifted through a roof hole.
+  Guide: Smoke escaped through a hole in the roof.
+--- panel 18 (Reader p. 75)
+  caption: Serfs built their few pieces of furniture, sewed their clothes, and grew or raised their food.
+  alt text: Serfs built their few pieces of furniture, sewed their clothes, and grew or raised their food.
+  Guide: They made most things they needed.
+--- panel 19 (Reader p. 75)
+  caption: Serfs spent most of their days working for the lord. Plowing his fields was one of their jobs.
+  alt text: Serfs spent most of their days working for the lord. Plowing his fields was one of their jobs.
+  Guide: Much of the day belonged to the lord’s work.
+--- panel 20 (Reader p. 75)
+  caption: Planting the lord’s seeds and harvesting his crops also filled the serfs’ days.
+  alt text: Planting the lord’s seeds and harvesting his crops also filled the serfs’ days.
+  Guide: The crops took work from planting to harvest.
+--- panel 21 (Reader p. 75)
+  caption: Serfs also stomped grapes to make the lord’s wine.
+  alt text: Serfs also stomped grapes to make the lord’s wine.
+  Guide: This was another job done for the lord.
+--- panel 22 (Reader p. 75)
+  caption: Women often cared for small livestock. They sheared the master’s sheep, spun yarn, and wove cloth.
+  alt text: Women often cared for small livestock. They sheared the master’s sheep, spun yarn, and wove cloth.
+  Guide: Sheep’s wool could become yarn and cloth.
+--- panel 23 (Reader p. 75)
+  caption: Women also tended the family vegetable garden and cared for the children.
+  alt text: Women also tended the family vegetable garden and cared for the children.
+  Guide: Work for the family also needed attention.
+--- panel 24 (Reader p. 75-76)
+  caption: Serfs had very little for themselves. Their diet was mostly bread, vegetables, and ale or beer.
+  alt text: Serfs had very little for themselves. Their diet was mostly bread, vegetables, and ale or beer.
+  Guide: Their everyday food was simple.
+--- panel 25 (Reader p. 76)
+  caption: Historians note that women’s diets seemed to improve after about 1000. This helped women live longer and have more children.
+  alt text: Historians note that women’s diets seemed to improve after about 1000. This helped women live longer and have more children.
+  Guide: The Reader links better diets with population growth.
+--- panel 26 (Reader p. 76)
+  caption: Sick serfs depended on village healers, who used local herbs to treat illnesses.
+  alt text: Sick serfs depended on village healers, who used local herbs to treat illnesses.
+  Guide: Local herbs were part of a healer’s work.
+--- panel 27 (Reader p. 76)
+  caption: Lords might have physicians, though their cures were probably no more advanced. Many lords knew hard work required reasonably healthy serfs.
+  alt text: Lords might have physicians, though their cures were probably no more advanced. Many lords knew hard work required reasonably healthy serfs.
+  Guide: A lord’s work depended on healthy workers.
+--- panel 28 (Reader p. 76-77)
+  caption: Holiday comes from holy days. With Sundays, saints’ days, and other holidays, people did little work about a hundred days a year.
+  alt text: Holiday comes from holy days. With Sundays, saints’ days, and other holidays, people did little work about a hundred days a year.
+  Guide: Holy days brought the manor together at church.
+--- panel 29 (Reader p. 77)
+  caption: Knightly tournaments often took place on holidays.
+  alt text: Knightly tournaments often took place on holidays.
+  Guide: There could be more than worship on a holy day.
+--- panel 30 (Reader p. 77)
+  caption: People held parties with music and dancing.
+  alt text: People held parties with music and dancing.
+  Guide: A party could brighten a hard life.
+--- panel 31 (Reader p. 77)
+  caption: Bowling and wrestling were among the sports people enjoyed.
+  alt text: Bowling and wrestling were among the sports people enjoyed.
+  Guide: Sports were part of the celebrations.
+--- panel 32 (Reader p. 77)
+  caption: People watched jugglers and magicians and listened to minstrels. Holidays gave them something to look forward to.
+  alt text: People watched jugglers and magicians and listened to minstrels. Holidays gave them something to look forward to.
+  Guide: Holidays lightened the load of serfdom.
+--- vocabulary peasant: a person of low social rank, usually a farmer or unskilled worker
+--- vocabulary security: safety, freedom from danger
+--- vocabulary hearth: the bottom of a fireplace
+--- vocabulary livestock: the animals kept on a farm
+--- vocabulary healer: a person who cures the sick
+--- true/false 1: Most people in medieval Europe were knights. Fib. Most were peasants, or common people. (p. 72)
+--- true/false 2: Some peasants chose to work freely and not serve a lord. True. The Reader says some peasants made this choice. (p. 72)
+--- true/false 3: Serfs could not be sold apart from the land. True. This was one of the rights the Reader describes. (p. 74)
+--- true/false 4: Serfs could pass property on to their children. True. Serfs had this right. (p. 74)
+--- true/false 5: The roof of a serf’s house was made of steel plates. Fib. The roof was made of straw. (p. 75)
+--- true/false 6: A serf’s house had a fireplace built into the wall. Fib. There was no fireplace, just a hearth in the middle of the floor. (p. 75)
+--- true/false 7: Women were often in charge of small livestock. True. Women often cared for small livestock, including the master’s sheep. (p. 75)
+--- true/false 8: Village healers used tournament lances to treat illnesses. Fib. They used local herbs. (p. 76)
+--- true/false 9: People did their usual full day of work on every holy day. Fib. There were about a hundred days each year when people did little work. (p. 77)
+--- true/false 10: Bowling and wrestling were among the sports people enjoyed on holidays. True. The Reader describes both sports. (p. 77)
+--- big question: Serfs were tied to their estate. They used materials from the land, grew or raised food, and spent most days working for the lord.
+--- big question reason: The same estate Serfs had to stay when a new lord took over.
+--- big question reason: Bound to the land Serfs could not be sold apart from the land.
+--- big question reason: Homes and food Their houses used simple materials, and they grew or raised their own food.
+--- big question reason: Daily work Most days were spent working for the lord in fields and other tasks.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book lordsweresupposedtoprote-ea45feea: The exact sentence spans printed pp74–75. The raw extract inserts the security Vocabulary sidebar and printed page number between “about” and “it.” Verified directly in reader-page-080.png and reader-page-081.png; wording is unchanged.
+  book theylivedmostlyonbreadve-548b3a61: The exact sentence spans printed pp75–76. The raw extract inserts the p75 Vocabulary sidebar, p76 illustration caption and page number between “and” and “ale or beer.” Both page renders were checked by eye; wording is unchanged.

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.lab{font:700 44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:10px;stroke-linejoin:round}.labs{font-size:36px;font-weight:600}.labr{fill:#d1432f}.labg{fill:#2e7d3a}.labb{fill:#2f6f9a}.ln{stroke:#1f2f3d;stroke-width:4;fill:none;stroke-linecap:round}.arw{stroke:#d1432f;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}.arwb{stroke:#2f84b8;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-60}}@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.2s ease-in-out infinite}.flow{stroke-dasharray:24 36;animation:flow 1.2s linear infinite}.blink{animation:blink 1.6s ease-in-out infinite}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<rect x="0" y="780" width="1600" height="120" fill="#8fcf72"/>
+<path d="M980,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1014,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1048,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1082,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1116,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1150,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1184,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1218,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1252,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1286,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1320,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M1354,790 q-8,-60 6,-110" stroke="#3f8f45" stroke-width="8" fill="none" stroke-linecap="round"/>
+<g transform="translate(760,600) scale(1)"><path d="M-60,-220 Q40,-260 80,-160 L190,40 Q210,90 160,110 L60,120 Q10,120 -10,60 L-90,-120 Q-110,-200 -60,-220Z" fill="#8a5a3b" stroke="#1f2f3d" stroke-width="6"/><path d="M-50,-215 L-40,-290 L0,-225Z" fill="#8a5a3b" stroke="#1f2f3d" stroke-width="5"/><circle cx="40" cy="-120" r="13" fill="#1f2f3d"/><ellipse cx="160" cy="60" rx="12" ry="9" fill="#1f2f3d"/></g>
+<rect x="880" y="684" width="22" height="26" rx="5" fill="#fff" stroke="#1f2f3d" stroke-width="3"/><rect x="905" y="684" width="22" height="26" rx="5" fill="#fff" stroke="#1f2f3d" stroke-width="3"/><rect x="930" y="684" width="22" height="26" rx="5" fill="#fff" stroke="#1f2f3d" stroke-width="3"/>
+<text x="340" y="600" class="lab labr mid">mouth</text>
+<path class="arw" d="M430,610L830,650"/><path class="arw" d="M805.6,658.9L830,650L807.8,636.4"/>
+<text x="340" y="740" class="lab labr mid" style="font-size:42px">tooth structures</text>
+<path class="arw" d="M500,720L870,706"/><path class="arw" d="M847,718.2L870,706L846.2,695.6"/>
+<text x="1250" y="360" class="lab labg mid" style="font-size:44px">nip and chew grasses</text>
+</svg>

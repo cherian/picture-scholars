@@ -1,0 +1,67 @@
+{
+  "bank": [
+    {
+      "word": "money",
+      "scroll": 79,
+      "client": 79
+    },
+    {
+      "word": "months",
+      "scroll": 85,
+      "client": 85
+    },
+    {
+      "word": "nobles",
+      "scroll": 79,
+      "client": 79
+    },
+    {
+      "word": "peace",
+      "scroll": 74,
+      "client": 74
+    },
+    {
+      "word": "elected",
+      "scroll": 85,
+      "client": 85
+    },
+    {
+      "word": "three",
+      "scroll": 68,
+      "client": 68
+    }
+  ],
+  "blanks": [
+    {
+      "word": "elected",
+      "scroll": 83,
+      "client": 83
+    },
+    {
+      "word": "elected",
+      "scroll": 83,
+      "client": 83
+    },
+    {
+      "word": "elected",
+      "scroll": 83,
+      "client": 83
+    },
+    {
+      "word": "elected",
+      "scroll": 83,
+      "client": 83
+    },
+    {
+      "word": "elected",
+      "scroll": 83,
+      "client": 83
+    },
+    {
+      "word": "elected",
+      "scroll": 83,
+      "client": 83
+    }
+  ],
+  "side": false
+}

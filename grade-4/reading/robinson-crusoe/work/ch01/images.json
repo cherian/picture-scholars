@@ -1,0 +1,221 @@
+{
+ "01-york": {
+  "note": "failed twice (see logs)",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-15T19:58:12"
+ },
+ "02-name": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T19:59:46"
+ },
+ "03-brothers": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:00:39"
+ },
+ "04-rambling": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:00:39"
+ },
+ "05-misery": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:00:39"
+ },
+ "06-father": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:01:47"
+ },
+ "07-middle": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:01:47"
+ },
+ "08-resolve": {
+  "note": "The setting is INDOORS in Crusoe's family home in YORK, ENGLAND in 1651, not on a tropical island. Exactly two people, the elderly father from Bremen in his dark coat sitting and his young clean-shaven son Crusoe in shirt, waistcoat and breeches listening in an ordinary English room. Wooden table, plain plaster wall and small window. Absolutely no sea, sand, rocks, palm trees or outdoor vegetation anywhere.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:13:34"
+ },
+ "09-wears-off": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:02:53"
+ },
+ "10-mother": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:02:53"
+ },
+ "11-refusal": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:02:53"
+ },
+ "12-warning": {
+  "note": "This is INDOORS IN YORK, ENGLAND in1651. Exactly Crusoe's mother and elderly father from Bremen in their family room. Crusoe is NOT present. Plaster wall, wooden table and small window. No coast, no sand, no rocks, no palm trees, no island or tropical vegetation.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:13:34"
+ },
+ "13-hull": {
+  "note": "This chapter takes place on the coast of ENGLAND in1651, at Hull and then on the voyage toward London. A temperate English river estuary or North Sea coast. NO palm trees, tropical island, mountains or jungle. No buildings in the background; no skyline, cathedral, town, houses or bridge. Show only the named ship or ships, the named people, dock if named, and water/sky.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:13:34"
+ },
+ "14-no-word": {
+  "note": "This chapter takes place on the coast of ENGLAND in1651, at Hull and then on the voyage toward London. A temperate English river estuary or North Sea coast. NO palm trees, tropical island, mountains or jungle. No buildings in the background; no skyline, cathedral, town, houses or bridge. Show only the named ship or ships, the named people, dock if named, and water/sky.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:13:34"
+ },
+ "15-aboard": {
+  "note": "This chapter takes place on the coast of ENGLAND in1651, at Hull and then on the voyage toward London. A temperate English river estuary or North Sea coast. NO palm trees, tropical island, mountains or jungle. No buildings in the background; no skyline, cathedral, town, houses or bridge. Show only the named ship or ships, the named people, dock if named, and water/sky.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:15:18"
+ },
+ "16-waves": {
+  "note": "This chapter takes place on the coast of ENGLAND in1651, at Hull and then on the voyage toward London. A temperate English river estuary or North Sea coast. NO palm trees, tropical island, mountains or jungle. No buildings in the background; no skyline, cathedral, town, houses or bridge. Show only the named ship or ships, the named people, dock if named, and water/sky.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:15:18"
+ },
+ "17-sick": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:05:41"
+ },
+ "18-conscience": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:05:41"
+ },
+ "19-vow": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:05:41"
+ },
+ "20-calm": {
+  "note": "This scene takes place off the coast of ENGLAND in1651, on the North Sea near Yarmouth. Temperate English coast if any land appears; NO palm trees, tropical island, mountains or jungle. No town, houses, cathedral or bridge. Keep only the named vessels and people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:05:41"
+ },
+ "21-punch": {
+  "note": "Reject the tropical island visible behind the men. Show ONLY open NorthSea water and sky behind this English merchant ship in1651. No land at all, no trees, no palms, no island or mountains. Exactly young Crusoe and his dark-haired companion on deck.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:15:18"
+ },
+ "22-anchor": {
+  "note": "Remove the tropical vegetation and palm trees. Yarmouth Roads is a grey NorthSea anchorage off flat temperate ENGLAND. One merchant ship at anchor on open grey water under overcast sky, no foreground land, no trees, no island, no beach or mountain.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:15:18"
+ },
+ "23-real-storm": {
+  "note": "This scene takes place off the coast of ENGLAND in1651, on the North Sea near Yarmouth. Temperate English coast if any land appears; NO palm trees, tropical island, mountains or jungle. No town, houses, cathedral or bridge. Keep only the named vessels and people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:06:34"
+ },
+ "24-leak": {
+  "note": "This scene takes place off the coast of ENGLAND in1651, on the North Sea near Yarmouth. Temperate English coast if any land appears; NO palm trees, tropical island, mountains or jungle. No town, houses, cathedral or bridge. Keep only the named vessels and people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:06:34"
+ },
+ "25-pump": {
+  "note": "This scene takes place off the coast of ENGLAND in1651, on the North Sea near Yarmouth. Temperate English coast if any land appears; NO palm trees, tropical island, mountains or jungle. No town, houses, cathedral or bridge. Keep only the named vessels and people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:08:22"
+ },
+ "26-help": {
+  "note": "A WIDE DISTANT view of ONE tiny rescue rowing boat with exactly FOUR anonymous small seamen inside it. Not five. Do not show faces or close figures. Boat approaches stern of ONE large merchant ship. Only ONE second sailing ship far in background; exactly three vessels in total. Rough grey sea under storm clouds off England. No land.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:15:18"
+ },
+ "27-rope": {
+  "note": "The previous picture invented several people. This is a tight OBJECT-ONLY detail of a taut rope between the high wooden STERN of the merchant ship and the bow rim of a small rescue rowing boat below. Both boats cropped so no occupants can be seen. ZERO PEOPLE, no hands, heads, bodies, arms or faces anywhere. Stormy dark grey sky and rough grey sea; no coastline.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:15:18"
+ },
+ "28-ship-sinks": {
+  "note": "Show the merchant ship visibly SINKING far away: ONLY its tilted stern and mast tips project above rough grey water, the rest submerged. A tiny rescue rowboat far in the foreground heads toward distant flat English shore, occupants merely tiny indistinct marks, not foreground portraits. No close-up faces or large people, no swimmers or bodies. No other ships.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:15:18"
+ },
+ "29-safe": {
+  "note": "This scene takes place off the coast of ENGLAND in1651, on the North Sea near Yarmouth. Temperate English coast if any land appears; NO palm trees, tropical island, mountains or jungle. No town, houses, cathedral or bridge. Keep only the named vessels and people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:08:50"
+ },
+ "30-melancholy": {
+  "note": "Remove the extra sailing ship in background. Exactly THREE people on a quiet English shore: young clean-shaven brown-haired Crusoe, his sad clean-shaven dark-haired companion, and the middle-aged ship's master with short grey beard/dark coat/cap. Behind them ONLY empty open NorthSea water and sky. ZERO vessels: no ships and no boats anywhere.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:16:37"
+ },
+ "31-calling": {
+  "note": "Remove the extra sailing ship in the background. Exactly two people on the quiet English shore: the middle-aged ship's master in a dark seaman's coat and cap speaks to clean-shaven young Crusoe in shirt/waistcoat/breeches. Behind them ONLY open NorthSea water and sky. ZERO ships or boats of any kind visible. No palms or tropical scenery.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T20:16:37"
+ },
+ "32-london": {
+  "note": "This is the road to London in ENGLAND in1651, temperate green countryside, not a tropical island. Only modest seventeenth-century brick houses in distant London as the scene names. NO palm trees or tropical vegetation; no dome of StPaul's Cathedral (not built yet), no BigBen, modern landmark or bridge.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:10:08"
+ },
+ "33-looking-back": {
+  "note": "This is the road to London in ENGLAND in1651, temperate green countryside, not a tropical island. Only modest seventeenth-century brick houses in distant London as the scene names. NO palm trees or tropical vegetation; no dome of StPaul's Cathedral (not built yet), no BigBen, modern landmark or bridge.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T20:10:08"
+ }
+}

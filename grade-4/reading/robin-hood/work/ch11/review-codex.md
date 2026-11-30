@@ -1,0 +1,5 @@
+# Codex review (full) 2026-11-08T22:37:01
+
+1 finding(s).
+
+- **R1 medium** `deep-loyalty` [rejected]: Likelihood 5/5; impact 3/5. The premise that Robin mocks, tricks, and steals from the Sheriff is not stated in the supplied Reader chapter. The question genuinely comes from the Teacher’s Guide, but its attribution does not satisfy the book-only factual requirement. Book: "Then Robin took the ring, bowed his head, and kissed it loyally." (p. 133). Fix: Change the question to ‘Robin kisses the Queen’s ring and swears loyalty to her. Why do you think this is?’ Change its source to ‘Adapted from Teacher’s Guide, Chapter 11, Questions for Further Discussion 1.’ In qa.intro, replace the sentence claiming all three discussion questions appear word for word with ‘Two of its Questions for Further Discussion appear word for word in Think deep; Question 1 is adapted.’ Replace this item’s second look point with ‘You explained an idea about Robin’s loyalty and supported it with the book’s account of his actions.’

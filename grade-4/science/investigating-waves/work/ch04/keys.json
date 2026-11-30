@@ -1,0 +1,9 @@
+{
+ "source": "CKSci G4 'Investigating Waves' Teacher Guide (TG_WEB.pdf), Activity Pages Answer Key p. 149 (printed): AP 11.1 Invisible Energy: 'Radio waves: used to communicate; ... Microwaves: used for cooking and radar; ... X-rays: used for medical purposes; ... Gamma rays: used for medical purposes'. Only the uses that agree with the Reader (p. 25) are scored, as 'Unit test' items mc-ap11.1-radio / -microwaves / -xrays / -gamma (option 0 is the keyed use). The key's 'microwaves ... radar' contradicts the Reader (radar uses radio waves, p. 26) and its harms column goes beyond the Reader; both are on the grown-up page (rubrics.json). No Vocabulary sidebar in Reader pp. 23-26; her cards use the Reader's own defining sentences.",
+ "answers": {
+  "mc-ap11.1-radio": 0,
+  "mc-ap11.1-microwaves": 0,
+  "mc-ap11.1-xrays": 0,
+  "mc-ap11.1-gamma": 0
+ }
+}

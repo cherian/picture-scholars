@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<g transform="translate(170,600) scale(1.6)"><path d="M40,-70 C-40,-80 -60,0 -20,40 C0,60 -10,80 10,90 C40,100 60,60 50,20 C45,0 70,-20 60,-45 C55,-62 48,-68 40,-70Z" fill="#f2c9a5" stroke="#1f2f3d" stroke-width="6" stroke-linejoin="round"/><path d="M30,-40 C0,-40 -10,0 15,15" fill="none" stroke="#1f2f3d" stroke-width="5" stroke-linecap="round"/></g>
+<rect x="300" y="565" width="330" height="70" rx="30" fill="#f2c9a5" stroke="#1f2f3d" stroke-width="6"/>
+<ellipse cx="660" cy="600" rx="22" ry="110" fill="#f7b6a0" stroke="#1f2f3d" stroke-width="6"/>
+<rect x="700" y="520" width="300" height="160" rx="40" fill="#bfe3f5" stroke="#1f2f3d" stroke-width="6"/>
+<path d="M1290,600L1266.1,652.8L1221.7,682L1173.4,682.7L1136.5,659.8L1119.9,624.8L1124.7,591.2L1144.3,569.4L1168.3,563.8L1186.8,571.8L1194.2,585.9L1190.7,597.5" fill="none" stroke="#1f2f3d" stroke-width="22" stroke-linecap="round"/><path d="M1290,600L1266.1,652.8L1221.7,682L1173.4,682.7L1136.5,659.8L1119.9,624.8L1124.7,591.2L1144.3,569.4L1168.3,563.8L1186.8,571.8L1194.2,585.9L1190.7,597.5" fill="none" stroke="#bfe3f5" stroke-width="12" stroke-linecap="round"/>
+<line x1="1250" y1="600" x2="1272" y2="600" stroke="#d1432f" stroke-width="5"/>
+<line x1="1233.5" y1="645.1" x2="1250.4" y2="659.3" stroke="#d1432f" stroke-width="5"/>
+<line x1="1191.9" y1="669" x2="1195.6" y2="690.7" stroke="#d1432f" stroke-width="5"/>
+<line x1="1144.7" y1="660.4" x2="1133.6" y2="679.4" stroke="#d1432f" stroke-width="5"/>
+<line x1="1114" y1="623.4" x2="1093.3" y2="630.8" stroke="#d1432f" stroke-width="5"/>
+<line x1="1114.4" y1="575.4" x2="1093.8" y2="567.7" stroke="#d1432f" stroke-width="5"/>
+<line x1="1145.7" y1="539" x2="1134.9" y2="519.8" stroke="#d1432f" stroke-width="5"/>
+<line x1="1193.1" y1="531.2" x2="1197.2" y2="509.6" stroke="#d1432f" stroke-width="5"/>
+<line x1="1234.3" y1="555.8" x2="1251.4" y2="541.9" stroke="#d1432f" stroke-width="5"/>
+<line class="dim" x1="300" y1="470" x2="1274" y2="470"/><path class="dimh" d="M1300,470L1274,485.6L1274,454.4z"/>
+<text x="800" y="430" class="t tr mid" style="font-size:48px">sound moves along</text>
+<text x="170" y="790" class="t tm mid" style="font-size:40px">the ear</text>
+<text x="170" y="838" class="t tm mid" style="font-size:40px">funnels sound</text>
+<text x="465" y="790" class="t tm mid" style="font-size:40px">the ear</text>
+<text x="465" y="838" class="t tm mid" style="font-size:40px">canal</text>
+<text x="660" y="790" class="t tm mid" style="font-size:40px">the</text>
+<text x="660" y="838" class="t tm mid" style="font-size:40px">eardrum</text>
+<text x="850" y="790" class="t tm mid" style="font-size:40px">fluid</text>
+<text x="1180" y="790" class="t tm mid" style="font-size:40px">hairs in</text>
+<text x="1180" y="838" class="t tm mid" style="font-size:40px">the cochlea</text>
+<text x="800" y="320" class="t tm mid" style="font-size:44px">sound goes from air to liquid before we hear</text>
+</svg>

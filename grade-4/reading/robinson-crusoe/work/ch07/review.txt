@@ -1,0 +1,543 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Once his home was safe, what did Crusoe want to do?
+   * Make a complete search of the island
+     Build a boat and sail away
+     Plant a big field of corn
+     Find a better cave to live in
+   evidence: Having made my dwelling perfectly safe, I had a desire to make a complete search of the island to see what else I might find.
+   explanation shown to the child: He had a desire to make a complete search of the island to see what else he might find (p. 70).
+[mc-2] What did Crusoe find growing on the rising parts of the meadows?
+   * Tobacco, green and growing on very great stalks
+     Corn with yellow ears
+     Cotton bushes
+     Pumpkins
+   evidence: On the rising parts of them I found a great deal of tobacco, green and growing to a very great stalk.
+   explanation shown to the child: On the rising parts of the meadows he found a great deal of tobacco (p. 71).
+[mc-3] Why did Crusoe eat only a few grapes at first?
+   * He remembered that eating grapes killed men by throwing them into fevers
+     He did not like the taste
+     The grapes were still green
+     He wanted to save them all to sell
+   evidence: I was exceedingly glad, but ate sparingly, remembering that eating grapes killed several of our men when they were slaves in Barbary by throwing them into fevers.
+   explanation shown to the child: He ate sparingly because he remembered that grapes had thrown some men into fevers that killed them (p. 71).
+[mc-4] What was the excellent use Crusoe found for the grapes?
+   * Dry them in the sun as raisins
+     Make them into grape juice
+     Feed them to his goats
+     Plant their seeds
+   evidence: I found that an excellent use for these grapes was to dry them in the sun as raisins and keep them for when no grapes were to be had.
+   explanation shown to the child: He dried them in the sun as raisins to keep for when there were no grapes (pp. 71-72).
+[mc-5] Where did Crusoe sleep on his first night away from home?
+   * Up in a tree
+     In a cave by the sea
+     Inside his bower
+     On the sand of the beach
+   evidence: I got up in a tree, where I slept well, and the next morning went on with my discovery, traveling another four miles up the valley.
+   explanation shown to the child: He got up in a tree, where he slept well (p. 72).
+[mc-6] What did Crusoe say the valley looked like?
+   * a planted garden
+     a thick forest
+     a grassy meadow
+     a wild jungle
+   evidence: The country appeared so fresh, so green, so flourishing, that it looked like a planted garden.
+   explanation shown to the child: The country was so fresh, so green, so flourishing, that it looked like a planted garden (p. 72).
+[mc-7] Which fruit's juice did Crusoe mix with water to make a cool, refreshing drink?
+   * Limes
+     Lemons
+     Grapes
+     Oranges
+   evidence: The limes I gathered were not only pleasant to eat, but wholesome, and their juice mixed with water was very cool and refreshing.
+   explanation shown to the child: The limes were pleasant and wholesome, and their juice mixed with water was very cool and refreshing (p. 72).
+[mc-8] What happened to the grapes Crusoe carried home?
+   * The grapes spoiled before he got there
+     He ate them all on the way
+     Birds stole them from his bag
+     They turned into raisins
+   evidence: Before I got there, having spent three days on this journey, the grapes spoiled.
+   explanation shown to the child: His whole journey took three days, and the grapes he carried spoiled before he got home (p. 74).
+[mc-9] When Crusoe went back with two bags, what had happened to his heap of grapes?
+   * They were spread about, walked on to pieces and many eaten
+     They had dried into raisins
+     They were still in a neat heap
+     They had been washed away by the rain
+   evidence: I was surprised when I came to my heap of grapes to find them all spread about, walked on to pieces and many eaten.
+   explanation shown to the child: His grapes were all spread about, walked on to pieces and many eaten (p. 74).
+[mc-10] Why did Crusoe decide to keep his home by the sea?
+   * At the seaside something might happen to his advantage
+     The valley was too cold
+     He was afraid of the wild creatures
+     His cats would not move
+   evidence: But when I came to study it closer, I saw that at the seaside something might happen to my advantage.
+   explanation shown to the child: He saw that at the seaside something might happen to help him: other people might come (p. 74).
+[mc-11] What did Crusoe build in the valley?
+   * A bower with a strong fence like a double hedge
+     A second cave dug into a hill
+     A tent made from a sail
+     A hut on wooden poles
+   evidence: I built a bower there, surrounded by a strong fence, like a double hedge filled with brushwood, and stayed two or three nights at a time, always going in it over a ladder.
+   explanation shown to the child: He built a bower there, surrounded by a strong fence like a double hedge (p. 75).
+[mc-12] How many bunches of raisins did Crusoe have?
+   * More than 200 bunches
+     About a dozen bunches
+     Just one bunch
+     Exactly fifty bunches
+   evidence: I had more than 200 bunches of them, and they were the best part of my winter food.
+   explanation shown to the child: He had more than 200 bunches, the best part of his winter food (p. 75).
+[mc-13] What astonished Crusoe at the end of August?
+   * His lost cat came home with three kittens
+     A ship sailed past the island
+     His raisins were stolen
+     A parrot spoke to him
+   evidence: To my astonishment, she came home at the end of August with three kittens.
+   explanation shown to the child: The cat he thought was dead came home with three kittens (p. 75).
+[mc-14] How did Crusoe find out he had been on the island for 365 days?
+   * He counted up the notches on his post
+     He read it in his journal
+     He counted the raisins
+     He looked at the moon
+   evidence: I counted up the notches on my post and found I have been here 365 days.
+   explanation shown to the child: He counted up the notches on his post (p. 76).
+[mc-15] Why did Crusoe write down only the most remarkable events?
+   * His ink began to fail him
+     He was too busy to write
+     He lost his pen
+     He did not like writing
+   evidence: A little after this my ink began to fail me, and so I used it only to write down the most remarkable events.
+   explanation shown to the child: His ink began to fail, so he used it only for the most remarkable events (p. 76).
+[mc-16] What happened to the grain Crusoe sowed after the rains?
+   * Not one grain came up until the wet season came again
+     It grew tall in one week
+     Birds ate all of it
+     It turned into rice and barley right away
+   evidence: It was great comfort to me that I did so, for not one grain of what I sowed this time ever came up at all until the wet season came again, and then it grew as if it had just been sown.
+   explanation shown to the child: Not one grain came up until the wet season came again (p. 76).
+[mc-17] What smart thing did Crusoe do while he was sowing?
+   * He saved a handful of each kind of grain
+     He sowed it all in one day
+     He planted it in the valley instead
+     He planted it by the brook
+   evidence: Accordingly, I dug up a piece of ground, but as I was sowing, it casually occurred to me not to sow it all at first, so I saved a handful of each.
+   explanation shown to the child: It occurred to him not to sow it all at first, so he saved a handful of each (p. 76).
+[mc-18] What had happened to the stakes of the hedge at his bower?
+   * They were all shot out with long branches
+     They had rotted away
+     Wild creatures had knocked them down
+     Someone had pulled them out
+   evidence: The hedge I had made was not only firm, but the stakes, which I had cut from trees nearby, were all shot out with long branches.
+   explanation shown to the child: The stakes had shot out long branches: young trees were growing (p. 77).
+[mc-19] Why could Crusoe not make a basket at first?
+   * All the twigs he could get proved too brittle
+     He did not know how to weave
+     He had no knife
+     It rained too much
+   evidence: I tried many ways to make myself a basket, but all the twigs I could get proved too brittle.
+   explanation shown to the child: All the twigs he could get proved too brittle (p. 77).
+[mc-20] How did Crusoe know how to make wicker baskets?
+   * As a boy he watched the basket maker in his town
+     He read about it in a book from the ship
+     A sailor taught him on the ship
+     He made it up himself
+   evidence: When I was a boy, I used to delight in standing by the basket maker in my town and watching the manner in which he worked, sometimes lending a hand.
+   explanation shown to the child: As a boy he used to delight in standing by the basket maker in his town and watching him work (pp. 77-78).
+[mc-21] What was the second thing Crusoe wished to have at the end of the chapter?
+   * A tobacco pipe
+     A second cat
+     A boat
+     A new hat
+   evidence: The second thing I wished to have was a tobacco pipe.
+   explanation shown to the child: The second thing he wished to have was a tobacco pipe (p. 79).
+
+== FACT OR FIB ==
+[tf-1] Crusoe found tobacco growing near the brook.  -> True   evidence: On the rising parts of them I found a great deal of tobacco, green and growing to a very great stalk.
+[tf-2] Crusoe found the cassava root he was looking for.  -> False   evidence: I searched for the cassava root, which the Indians in this climate make their bread out of, but could find none.
+[tf-3] In the valley, Crusoe felt he was king of all this country.  -> True   evidence: To think that this was all my own, that I was king of all this country.
+[tf-4] Crusoe moved his home to the valley.  -> False   evidence: Therefore, I decided not to move.
+[tf-5] Crusoe's lost cat came home with five kittens.  -> False   evidence: To my astonishment, she came home at the end of August with three kittens.
+[tf-6] By September 30, Crusoe had been on the island for 365 days.  -> True   evidence: September 30 I now come to the unhappy anniversary of my landing. I counted up the notches on my post and found I have been here 365 days.
+[tf-7] Crusoe's first baskets were very handsome.  -> False   evidence: I did not finish them handsomely, but I made them serve my purpose.
+[tf-8] The stakes Crusoe cut for his fence grew into young trees.  -> True   evidence: I was surprised and very pleased to see young trees growing.
+[tf-9] Crusoe learned exactly when the proper time to sow was.  -> True   evidence: By this experiment I became the master of my business and knew exactly when the proper time to sow was.
+
+== ORDER ==
+  He walks up the creek and finds fresh water.
+     evidence: On the 15th of July, I went up the creek where I had first brought my rafts ashore.
+  He goes farther and finds melons and grapes.
+     evidence: The next day I went the same way, only somewhat farther.
+  He spends his first night away from home, sleeping in a tree.
+     evidence: I spent all that evening there and did not go home, which was the first night I had ever done so.
+  He finds the green valley and feels like its king.
+     evidence: I got up in a tree, where I slept well, and the next morning went on with my discovery, traveling another four miles up the valley.
+  The grapes he carries home spoil.
+     evidence: Before I got there, having spent three days on this journey, the grapes spoiled.
+  He goes back with two small bags and finds his heap of grapes trampled.
+     evidence: The next day I went back with two small bags.
+
+== CAUSE -> EFFECT ==
+  The fruits were very ripe.  =>  They were easily bruised and good for nothing.
+     evidence: The ripeness of the fruits made them easily bruised, and they were good for nothing.
+  A sack would crush the grapes by their own weight.  =>  He hung the grapes in the branches to dry in the sun.
+     evidence: Since there was no way to carry the grapes in a sack without them being crushed by their own weight, I hung them in the branches of the trees to dry in the sun.
+  His ink began to fail him.  =>  He wrote down only the most remarkable events.
+     evidence: A little after this my ink began to fail me, and so I used it only to write down the most remarkable events.
+  The stakes at his bower grew into trees and shade.  =>  He made a hedge around the wall of his first dwelling too.
+     evidence: In three years, they covered a circle 25 yards in diameter in complete shade. This made me resolve to cut more stakes and make a hedge around the wall of my first dwelling.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['bower', 'brittle', 'ladder', 'pruned', 'remarkable', 'sow', 'sparingly', 'vale', 'wholesome']
+bank today: words = ['bower', 'brittle', 'sow', 'wholesome']
+[fill-l2e3-8] (book, TG List 2, Exercise 3, item 8, p. 75) I built a ___ there, surrounded by a strong fence, like a double hedge filled with brushwood, and stayed two or three nights at a time, always going in it over a ladder.
+   -> ['bower']
+[fill-l2e3-9] (book, TG List 2, Exercise 3, item 9, p. 76) I thought it proper to ___ after the rains.
+   -> ['sow']
+[fill-b-vale] (book, p. 72) I went down into this delicious ___, looking on it with a secret kind of pleasure.
+   -> ['vale']
+[fill-b-wholesome] (book, p. 72) The limes I gathered were not only pleasant to eat, but ___, and their juice mixed with water was very cool and refreshing.
+   -> ['wholesome']
+[fill-b-sparingly] (book, p. 71) I was exceedingly glad, but ate ___, remembering that eating grapes killed several of our men when they were slaves in Barbary by throwing them into fevers.
+   -> ['sparingly']
+[fill-b-brittle] (book, p. 77) I tried many ways to make myself a basket, but all the twigs I could get proved too ___.
+   -> ['brittle']
+[fill-b-pruned] (book, p. 77) I ___ them and led them to grow as I liked.
+   -> ['pruned']
+[fill-b-remarkable] (book, p. 76) A little after this my ink began to fail me, and so I used it only to write down the most ___ events.
+   -> ['remarkable']
+[fill-l2e2-10] (tg, TG List 2, Exercise 2, item 10, p. 75) On hot summer afternoons, Maggie liked to take a soda and a book to the ___ she created in the woods.
+   -> ['bower']
+[fill-l2e2-14] (tg, TG List 2, Exercise 2, item 14, p. 76) It's important to water seeds regularly after you ___ them so that they will sprout.
+   -> ['sow']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-2] CORE (tg) How is the western side of the island different from the side where Crusoe lives?
+   model: He describes it as a kind of paradise: "so fresh, so green, so flourishing" that it "looked like a planted garden." He calls it a "delicious vale" and feels pleasure to think that he is "king" of all this. On the way there he finds melons and grapes in the woods, and in the valley there are cocoa, orange, lemon and lime trees. His home is by the seaside, where something might happen to his advantage.
+   mention: You said how the two places are different: the valley and his home by the sea (p. 72-74)
+   mention: The valley is fresh, green and flourishing, like a planted garden (p. 72)
+   mention: The valley has fruit trees and is safe from storms (p. 72-74)
+   TEACHER GUIDE ORIGINAL: 2. How is the western side of the island different from the side where Crusoe lives? He describes it as a kind of paradise: "so fresh, so green, so flourishing that it looked like a planted garden." He calls it a "delicious vale" and feels pleasure to know that he is "king" of all this. He also finds an abundance of fruit. (Some critics see this setting as a kind of temptation presented Crusoe after his conversion to see if he can hold fast to his insights into moderation and accepting God's plans.)
+[qa-4] CORE (tg) Why does Crusoe decide not to move his home to the western side of the island?
+   model: By the sea, something might happen to his advantage: the ill fate that brought him there might bring other people too, perhaps in another shipwreck. The valley is in the middle of the island, shut in by hills and woods, so it would be unlikely that anything might happen for him there.
+   mention: At the seaside something might happen to his advantage (p. 74)
+   mention: Other people might come, the way he did (p. 74)
+   mention: In the hills and woods nothing would be likely to happen for him (p. 75)
+   TEACHER GUIDE ORIGINAL: 4. Why does Crusoe decide not to move his home to the western side of the island? In his original position he is closer to the side of the island where other people might be likely to come, perhaps in another shipwreck. The western side is more surrounded by hills and woods, so it would be less likely that Crusoe would notice a ship or other activity while he was there.
+[qa-6] CORE (tg) How does Crusoe use trees to improve the defense of both his houses?
+   model: He noticed that the stakes of the fence at his bower had taken root and grown long branches. So he cut more stakes and made a hedge around his first home too. The young trees grew into a fine cover and later served for a defense.
+   mention: The stakes at the bower grew into young trees (p. 77)
+   mention: He planted a hedge of stakes around his first home (p. 77)
+   mention: The trees became a fine cover and a defense (p. 77)
+   TEACHER GUIDE ORIGINAL: 6. How does Crusoe use trees to improve the defense of both his houses? He notices that the stakes he had made from trees at the bower have taken root and begun to branch out, so he forms a similar hedge at his other home. These provide not only security but a kind of camouflage as well, for from a distance they look like vegetation instead of a barrier surrounding a dwelling. 46
+[qa-7] CORE (tg) How is Crusoe finally able to make a basket?
+   model: He already knew how, from watching the basket maker in his town when he was a boy, but the twigs he found were too brittle. Then he thought that twigs from the trees his stakes grew from might be as tough as willow. He cut plenty of them at his country house, dried them, and made baskets. They were not handsome, but they served his purpose.
+   mention: He watched a basket maker as a boy (p. 77-78)
+   mention: The first twigs were too brittle (p. 77)
+   mention: Twigs from the trees his stakes grew from worked (p. 79)
+   TEACHER GUIDE ORIGINAL: 7. How is Crusoe finally able to make a basket? He already knows the technique from watching basket makers as a boy, but he lacks the proper materials until he realizes that the twigs from the trees he uses as stakes might be strong enough. He brings some back from the bower and they work, even if he admits that the baskets aren't attractive.
+[qa-1] (tg) What does Crusoe decide to do with the grapes he finds?
+   model: He decides to dry them so he will have raisins in the seasons when there are no grapes to be had.
+   mention: He dries them in the sun (p. 71-72)
+   mention: Raisins keep for when there are no grapes (p. 72)
+   TEACHER GUIDE ORIGINAL: 1. What does Crusoe decide to do with the grapes he finds? He decides to dry them so he will have raisins in the seasons when there are no grapes to be had.
+[qa-3] (tg) What happens to the fruit that he tries to bring back from the western side?
+   model: The grapes spoil because they are so ripe and therefore easily bruised.
+   mention: The grapes he carried spoiled before he got home (p. 74)
+   mention: They were so ripe that they bruised easily (p. 74)
+   TEACHER GUIDE ORIGINAL: 3. What happens to the fruit that he tries to bring back from the western side? It spoils because it was so ripe and therefore easily bruised
+[qa-5] (tg) What compromise does he come up with that enables him to enjoy the western valley as well?
+   model: He keeps his main home by the sea, but he builds a bower with a strong fence in the valley, where he can spend the night safely whenever he visits what he now calls his "country house."
+   mention: He keeps his main home by the sea (p. 75)
+   mention: He builds a bower with a strong fence in the valley (p. 75)
+   mention: He stays there two or three nights at a time (p. 75)
+   TEACHER GUIDE ORIGINAL: 5. What compromise does he come up with that enables him to enjoy the western valley as well? He builds a fortified "bower" where he can spend the night securely whenever he wants to visit what he now calls his "country house."
+[qa-8] (sample) Choose one sentence from this chapter that tells how Crusoe is feeling at this point in his "captivity." Explain your choice.
+   model: Answers will vary. For example: "I went down into this delicious vale, looking on it with a secret kind of pleasure." This shows Crusoe is feeling glad and pleased, because he thinks of the valley as all his own. Another choice: "I now come to the unhappy anniversary of my landing." This shows he is sad to have been alone on the island for a whole year.
+   mention: You found one sentence in the chapter (p. 70-79)
+   mention: You said what feeling it shows (glad, pleased, unhappy, surprised...) (p. 70-79)
+   mention: You explained how the sentence shows that feeling (p. 70-79)
+   TEACHER GUIDE ORIGINAL: 8. Choose one sentence from this chapter that tells how Crusoe is feling at this point in his “captivity.” Answers will vary. 47
+
+== DEEP QUESTIONS ==
+[why] Why did Crusoe hang his grapes in the trees instead of carrying them home in a sack?
+   premise: The ripe grapes he carried home spoiled on the way (p. 74). (p. 74)
+   premise: A sack would crush the grapes by their own weight (p. 74). (p. 74)
+   starter: Crusoe hung his grapes in the trees because...
+   checklist: A sack would crush the ripe grapes under their own weight. (p. 74)
+   checklist: In the trees they could dry in the sun. (p. 74)
+   checklist: The dried raisins became the best part of his winter food. (p. 75)
+   talk: Can you think of a time you had to change your plan after it went wrong the first time?
+[compare] Compare Crusoe's country house in the valley with his seacoast house.
+   premise: The valley was fresh, green and flourishing, with fruit trees, and safe from storms (pp. 72-74). (p. 72-74)
+   premise: At the seaside, something might happen to his advantage (p. 74). (p. 74)
+   starter: The country house is... but the seacoast house is...
+   checklist: The valley has fruit and is safe from storms. (p. 74)
+   checklist: By the sea, other people might come, the way he did. (p. 74)
+   checklist: The bower is a place for two or three nights; the seacoast house is his main home. (p. 75)
+   talk: If you had a country house and a seacoast house, which would you like better? Why?
+[whatif] What if Crusoe had sown ALL of his barley and rice the first time?
+   premise: He had only a few grains of barley and rice (p. 76). (p. 76)
+   premise: Not one grain he sowed came up until the wet season came again (p. 76). (p. 76)
+   starter: If Crusoe had sown all of his grain, then...
+   checklist: He would have had no seed left over in reserve. (p. 76)
+   checklist: The seed in the ground could still come up when the wet season came again, but he would have had to wait and hope. (p. 76)
+   checklist: Saving a handful was a small choice that made him feel safer ("great comfort"). (p. 76)
+   talk: Why is it smart to "save a handful" when you try something new?
+[judge] Crusoe calls himself "king of all this country." Is that a good way to describe a man living alone on an island? Use two facts from the book.
+   premise: He thought the valley was all his own, and that he was king of all this country (p. 72). (p. 72)
+   premise: On the anniversary of his landing he prayed to God to have mercy on him (p. 76). (p. 76)
+   starter: I think "king" is / is not a good word, because...
+   checklist: You said whether "king" is a good word, yes or no. (p. 72)
+   checklist: You used one fact, such as his feeling that he was "king of all this country." (p. 72)
+   checklist: You used a second fact, such as the "unhappy anniversary" of his landing. (p. 76)
+   checklist: You explained how your two facts support what you think. Either side can be a good answer. (p. 70-79)
+   talk: Would you rather be "king" of an island alone, or live with other people? Why?
+
+== PANELS ==
+--- panel 1 (Reader p. 70)
+  caption: Crusoe has made his home safe. Now he wants to  search the whole island  to see what else he can find.
+  alt text: Crusoe walks away from his fenced home at the foot of a rocky hill, carrying a gun, ready to explore.
+  Crusoe: What else is on my island?
+--- panel 2 (Reader p. 70)
+  caption: On the 15th of July he walks up the  creek  where he first brought his rafts ashore. About two miles up, it turns into a little  brook  of fresh, good water.
+  alt text: Crusoe walks along a creek that narrows into a small brook of clear fresh water.
+  Crusoe: Fresh water, not salty sea water!
+--- panel 3 (Reader p. 71)
+  caption: It is the  dry season , so parts of the brook have hardly any water. Along its banks are pleasant meadows, smooth and covered with grass.
+  alt text: Wide, smooth grassy meadows beside a shallow brook in the dry season.
+  Crusoe: Such pleasant meadows.
+--- panel 4 (Reader p. 71)
+  caption: On the higher ground he finds a great deal of  tobacco , green and growing on very tall stalks.
+  alt text: Crusoe stands among tall green tobacco plants with very large leaves.
+  Crusoe: Tobacco, growing wild!
+--- panel 5 (Reader p. 71)
+  caption: He searches for  cassava  root, which people in this part of the world make bread from, but finds none. He sees big  aloe  plants and wild sugar canes, but he does not know what they are good for.
+  alt text: Crusoe searches among plants: spiky aloe plants and tall wild sugar canes.
+  Crusoe: Where is the cassava root?
+--- panel 6 (Reader p. 71)
+  caption: He wishes he knew which plants are good. When he lived in  Brazil , he paid so little notice to the plants in the fields that now he does not know how to use them.
+  alt text: A memory: a younger Crusoe walks past a farm field in Brazil without looking at the plants.
+  Crusoe: I should have paid more attention in Brazil!
+--- panel 7 (Reader p. 71)
+  caption: The next day he goes farther, into woodier country. He finds  melons  on the ground and  grapes  spread over the trees, very ripe.
+  alt text: Melons lie on the ground and big ripe bunches of purple grapes hang over the trees.
+  Crusoe: Melons! And so many grapes!
+--- panel 8 (Reader p. 71)
+  caption: He is very glad, but he eats  sparingly . He remembers that eating grapes once gave some men fevers that killed them, when they were slaves in Barbary.
+  alt text: Crusoe eats only a few grapes, holding back, remembering men who became sick.
+  Crusoe: Only a few. Grapes once made men very sick.
+--- panel 9 (Reader p. 71-72)
+  caption: He has a great idea: dry the grapes in the sun as  raisins , to keep for the times of year when there are no grapes.
+  alt text: Crusoe holds up a bunch of grapes to the sun, smiling with an idea.
+  Crusoe: Raisins for later!
+--- panel 10 (Reader p. 72)
+  caption: For the first time, he does not go home at night. He climbs a  tree  and sleeps well.
+  alt text: At night Crusoe sleeps up in the branches of a big tree.
+  Crusoe: My first night away from home.
+--- panel 11 (Reader p. 72)
+  caption: Four miles further on he reaches an opening. The land slopes down to the  west , and a spring of fresh water runs the other way, to the  east .
+  alt text: Crusoe stands at an opening where the land slopes down to the west and a spring runs east.
+  Crusoe: The land goes down to the west.
+--- panel 12 (Reader p. 72)
+  caption: The land is so fresh, so green, so  flourishing  that it looks like a planted garden.
+  alt text: A fresh, green, flourishing valley that looks like a planted garden.
+  Crusoe: It looks like a garden someone planted!
+--- panel 13 (Reader p. 72)
+  caption: He walks down into this  delicious vale  (a delightful valley) with a secret kind of pleasure. He thinks of it as all his own, and feels like the  king  of all this country.
+  alt text: Crusoe looks over the valley with quiet pride, as if he were its king.
+  Crusoe: All this is mine. I am king of it all!
+--- panel 14 (Reader p. 72)
+  caption: He sees many  cocoa , orange, lemon and lime trees, but few of them have any fruit.
+  alt text: Cocoa, orange, lemon and lime trees in the valley, with only a little fruit.
+  Crusoe: Lemons and limes, here and there.
+--- panel 15 (Reader p. 72)
+  caption: The  limes  are pleasant to eat and  wholesome . Their juice mixed with water makes a cool, refreshing drink.
+  alt text: Crusoe squeezes lime juice into a glass bottle of water and looks refreshed.
+  Crusoe: Cool and refreshing!
+--- panel 16 (Reader p. 72)
+  caption: The wet season is coming, so he decides to store up fruit. He makes a heap of grapes in one place and a heap of lemons and limes in another.
+  alt text: A heap of grapes in one place and a heap of lemons and limes in another.
+  Crusoe: A store of fruit for the wet season.
+--- panel 17 (Reader p. 72-74)
+  caption: He takes a few of each fruit and heads home. He plans to come back with a  sack .
+  alt text: Crusoe walks home carrying some of each kind of fruit.
+  Crusoe: Next time I will bring a sack.
+--- panel 18 (Reader p. 74)
+  caption: His whole journey has taken three days, and the grapes he carries spoil before he gets home. They are so  ripe  that they bruise easily and are good for nothing.
+  alt text: Close-up of squashed, bruised, spoiled grapes.
+  Crusoe: Ruined! They were too ripe.
+--- panel 19 (Reader p. 74)
+  caption: He goes back with two small bags. His heap of grapes is spread about, walked on and many are eaten. He thinks wild creatures did it, but he does not know which ones.
+  alt text: The heap of grapes lies scattered, walked on and partly eaten.
+  Crusoe: Some wild creatures must have done this.
+--- panel 20 (Reader p. 74)
+  caption: A sack would crush the grapes under their own weight. So he  hangs them in the branches  of the trees to dry in the sun.
+  alt text: Bunches of grapes hang from tree branches to dry in the sun.
+  Crusoe: They can dry up here, safe from crushing.
+--- panel 21 (Reader p. 74)
+  caption: At home he thinks happily about the fruitful valley and how it is safe from storms. He begins to think about  moving  there.
+  alt text: Back home, Crusoe sits thinking about moving to the valley.
+  Crusoe: Should I move my home to the valley?
+--- panel 22 (Reader p. 74)
+  caption: But he thinks harder. By the  seaside , something might happen to help him. The  ill fate  (bad luck) that brought him here might bring other unhappy people too.
+  alt text: Crusoe stands on the beach looking out at the empty sea.
+  Crusoe: Maybe someday others will come here, like I did.
+--- panel 23 (Reader p. 75)
+  caption: Hidden among the hills and woods in the middle of the island, nothing would be likely to happen for him. So he  decides not to move .
+  alt text: Crusoe walks back toward his seaside home, his mind made up.
+  Crusoe: I will stay by the sea.
+--- panel 24 (Reader p. 75)
+  caption: He loves the vale, though. He builds a  bower  there, with a strong double-hedge fence filled with brushwood. He climbs in and out over a  ladder .
+  alt text: In the valley, a small shelter inside a strong double hedge fence, with a ladder over it.
+  Crusoe: My bower: safe for a few nights at a time.
+--- panel 25 (Reader p. 75)
+  caption: Now he likes to think he has two homes: a  country house  and a  seacoast house .
+  alt text: Split picture: the seaside home on one side and the country bower on the other.
+  Crusoe: My country house and my seacoast house!
+--- panel 26 (Reader p. 75)
+  caption: In early August the grapes he hung up have dried into excellent  raisins . He has more than 200 bunches, the best part of his winter food.
+  alt text: Crusoe takes down dried raisins from the tree branches.
+  Crusoe: More than 200 bunches of raisins!
+--- panel 27 (Reader p. 75)
+  caption: Just after he takes them down, the  rain  begins. It rains more or less every day until the middle of October, sometimes so hard he cannot leave his cave for days.
+  alt text: Heavy rain pours outside the mouth of Crusoe's cave while he stays inside.
+  Crusoe: Just in time! The rain would have spoiled them.
+--- panel 28 (Reader p. 75)
+  caption: One of his two cats had run away, and he thought she was dead. At the end of August she comes home with  three kittens !
+  alt text: A mother cat walks up with three kittens, and Crusoe kneels in surprise.
+  Crusoe: She is alive, and she has kittens!
+--- panel 29 (Reader p. 75-76)
+  caption: This surprises him, because both of his cats were females. Later there are so many cats that he drives them away from his home. The book says he even had to kill some of them.
+  alt text: Many cats crowd around Crusoe's home and he waves them away.
+  Crusoe: Too many cats! Shoo!
+--- panel 30 (Reader p. 76)
+  caption: On September 30 he counts the  notches  on his post. He has been on the island for 365 days: one whole year. He prays to God to have mercy on him.
+  alt text: Crusoe counts the notches cut in his wooden post.
+  Crusoe: One whole year on this island.
+--- panel 31 (Reader p. 76)
+  caption: Soon his  ink  begins to run out. He saves it to write only the most  remarkable  events.
+  alt text: Crusoe looks at a nearly empty ink bottle beside his journal.
+  Crusoe: I must save my ink for important things.
+--- panel 32 (Reader p. 76)
+  caption: He learns that the year has a  rainy season  and a  dry season , and to get ready for each. But he learns some things the hard way first.
+  alt text: Split picture: the dry season and the rainy season on the island.
+  Crusoe: Rainy season, dry season. I must plan for both.
+--- panel 33 (Reader p. 76)
+  caption: He has only a few grains of  barley  and  rice . He decides to  sow  them after the rains, and digs up a piece of ground.
+  alt text: Crusoe scatters a few grains of barley and rice on a dug patch of ground.
+  Crusoe: Time to plant my barley and rice.
+--- panel 34 (Reader p. 76)
+  caption: While he is sowing, he has a thought: do not sow it all at once. He  saves a handful  of each grain.
+  alt text: Crusoe holds back a small handful of grain in a pouch.
+  Crusoe: I will keep a handful, just in case.
+--- panel 35 (Reader p. 76)
+  caption: Not one grain comes up, until the wet season comes again. He is very glad he saved some seed!
+  alt text: The planted patch stays bare and dry while Crusoe looks at it sadly.
+  Crusoe: Nothing! Good thing I saved a handful.
+--- panel 36 (Reader p. 76-77)
+  caption: When the wet season comes again, the grain finally grows. From this experiment he learns exactly when the right time to sow is.
+  alt text: In the rain of the wet season, green shoots finally come up in the dug patch.
+  Crusoe: Now I know when to plant!
+--- panel 37 (Reader p. 77)
+  caption: When the rains are over, about  November , he visits his bower again. He has not been there for months, and everything is as he left it.
+  alt text: In November Crusoe walks back up into the valley toward his bower.
+  Crusoe: My country house, just as I left it.
+--- panel 38 (Reader p. 77)
+  caption: Surprise! The  stakes  he cut for the fence have "shot out with long branches": they have sprouted and become  young trees !
+  alt text: The wooden stakes of the bower fence have sprouted long leafy branches.
+  Crusoe: My fence posts are growing!
+--- panel 39 (Reader p. 77)
+  caption: He  prunes  them and helps them grow the way he wants. In three years they shade a circle 25 yards across.
+  alt text: Years later, the young trees make a wide circle of shade.
+  Crusoe: A whole circle of shade.
+--- panel 40 (Reader p. 77)
+  caption: So he cuts more stakes and plants a  hedge  around the wall of his first home too, about eight yards out. They grow into a fine cover and later help  defend  it.
+  alt text: Crusoe plants a ring of stakes outside the wall of his first home by the sea.
+  Crusoe: A living hedge for my seaside home.
+--- panel 41 (Reader p. 77)
+  caption: He has learned that being out in the rain is bad for him. In the wet months he stays inside and works hard to make the many things he needs.
+  alt text: Crusoe works indoors in his cave during the wet months.
+  Crusoe: Plenty of work to do indoors.
+--- panel 42 (Reader p. 77)
+  caption: He tries to make a  basket , but every twig he finds is too  brittle . It snaps.
+  alt text: Twigs snap in Crusoe's hands as he tries to weave a basket.
+  Crusoe: Snap! These twigs break too easily.
+--- panel 43 (Reader p. 77-78)
+  caption: When he was a boy, he loved to stand by the  basket maker  in his town and watch him work. Sometimes he even helped.
+  alt text: A memory: a boy watches a basket maker weave in an English town.
+  Crusoe: I used to watch the basket maker.
+--- panel 44 (Reader p. 78-79)
+  caption: So he knows how to make  wicker  things. He only needs the right materials. Then he thinks: twigs from the trees his stakes grew from might be as tough as  willow .
+  alt text: Crusoe looks at the trees his stakes grew from, getting an idea.
+  Crusoe: Those twigs might be as tough as willow!
+--- panel 45 (Reader p. 79)
+  caption: He goes to his country house with a  hatchet , cuts plenty of twigs and sets them up to dry.
+  alt text: Crusoe cuts bundles of twigs with a hatchet and sets them up to dry.
+  Crusoe: Plenty of twigs. Now let them dry.
+--- panel 46 (Reader p. 79)
+  caption: When they are ready, he makes  baskets  in his cave. They are not handsome, but they do the job. After that, he always keeps some.
+  alt text: Crusoe weaves plain, sturdy baskets inside his cave.
+  Crusoe: Not pretty, but they work!
+--- panel 47 (Reader p. 79)
+  caption: Now he wants two more things. First, a  vessel  to hold liquids. He has some glass bottles, but no pot to boil things in or make broth.
+  alt text: Crusoe looks at a few glass bottles but has no pot for cooking.
+  Crusoe: If only I had a pot for broth.
+--- panel 48 (Reader p. 79)
+  caption: Second, he wants a tobacco  pipe . Making one seems impossible, but in the end he finds a solution for that too.
+  alt text: Crusoe holds a tobacco leaf and thinks about a pipe.
+  Crusoe: A pipe seems impossible... or is it?
+--- vocabulary brook: A small stream of fresh water.
+--- vocabulary cassava: A plant with a root that people in hot places like this one make bread from.
+--- vocabulary sparingly: In small amounts.
+--- vocabulary flourishing: Growing very well, healthy and full of life.
+--- vocabulary vale: A valley.
+--- vocabulary wholesome: Good for your health.
+--- vocabulary wretches: Very unhappy or unlucky people.
+--- vocabulary bower: A shady place to stay outdoors, often hidden by plants. The Teacher's Guide says: an outdoor retreat, often hidden by vegetation.
+--- vocabulary astonishment: Very great surprise.
+--- vocabulary pestered: Bothered again and again.
+--- vocabulary anniversary: The same date, one year (or more) after something happened.
+--- vocabulary remarkable: Important or unusual enough to be noticed.
+--- vocabulary sow: to plant seeds
+--- vocabulary stakes: Strong pointed sticks pushed into the ground, for example to make a fence.
+--- vocabulary pruned: Cut off some branches so a plant grows the way you want.
+--- vocabulary brittle: Hard but easy to break or snap.
+--- vocabulary wicker: Thin, bendy twigs woven together to make things like baskets.
+--- vocabulary vessels: Containers for holding liquids, like pots, jugs or bottles.
+--- true/false 1: Crusoe found tobacco growing near the brook. Fact. He found a great deal of tobacco on the rising parts of the meadows (p. 71).
+--- true/false 2: Crusoe found the cassava root he was looking for. Fib. He searched for the cassava root but could find none (p. 71).
+--- true/false 3: In the valley, Crusoe felt he was king of all this country. Fact. He thought that this was all his own, that he was king of all this country (p. 72).
+--- true/false 4: Crusoe moved his home to the valley. Fib. He decided not to move, and built a bower in the valley instead (p. 75).
+--- true/false 5: Crusoe's lost cat came home with five kittens. Fib. She came home with three kittens (p. 75).
+--- true/false 6: By September 30, Crusoe had been on the island for 365 days. Fact. He counted the notches on his post and found he had been there 365 days (p. 76).
+--- true/false 7: Crusoe's first baskets were very handsome. Fib. He did not finish them handsomely, but they served his purpose (p. 79).
+--- true/false 8: The stakes Crusoe cut for his fence grew into young trees. Fact. He was surprised and very pleased to see young trees growing (p. 77).
+--- true/false 9: Crusoe learned exactly when the proper time to sow was. Fact. By this experiment he knew exactly when the proper time to sow was (pp. 76-77).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book iintendedtocomeagainandb-dd58b77e: p. 72-74: "I / intended to come again and bring a sack." is split by the p. 73 illustration caption (I GATHERED A HEAP OF GRAPES ... IN ANOTHER).
+  book wheniwasaboyiusedtodelig-9bc5fbf3: p. 77-78: "When I was a boy, I / used to delight..." is split by the p. 78 illustration caption (DURING THE NEXT SEASON I MADE BASKETS.).
+  vocab brook: kid-level meaning; the book uses "brook" (p. 70) without defining it.
+  vocab cassava: kid-level meaning; the second sentence restates the book's own clause (p. 71) in plain words.
+  vocab sparingly: kid-level meaning; the book uses the word (p. 71) without defining it.
+  vocab flourishing: kid-level meaning; book p. 72 uses it without a definition.
+  vocab vale: kid-level meaning; book p. 72 uses it without a definition.
+  vocab wholesome: kid-level meaning; book p. 72 uses it without a definition.
+  vocab wretches: kid-level meaning; book p. 74 uses it without a definition.
+  vocab bower: first sentence is a kid-level restatement; the second quotes the TG List 2 definition (C) word for word.
+  vocab bower: first sentence is a kid-level restatement; the second quotes the TG List 2 definition (C) word for word.
+  vocab astonishment: kid-level meaning; book p. 75 uses it without a definition.
+  vocab pestered: kid-level meaning; book p. 76 uses it without a definition.
+  vocab anniversary: kid-level meaning; book p. 76 uses it without a definition.
+  vocab remarkable: kid-level meaning; book p. 76 uses it without a definition.
+  vocab stakes: kid-level meaning; book p. 77 uses it without a definition.
+  vocab pruned: kid-level meaning; book p. 77 uses it without a definition.
+  vocab brittle: kid-level meaning; book p. 77 uses it without a definition.
+  vocab wicker: kid-level meaning; book p. 78 ("wicker ware") uses it without a definition.
+  vocab vessels: kid-level meaning; book p. 79 uses it without a definition.
+  neg mc-4: the evidence's "no" is in "when no grapes were to be had" (the purpose of raisins), not a negation of drying them.
+  neg mc-7: the evidence's "not" is in "not only pleasant to eat, but wholesome": an addition, not a negation.
+  neg mc-17: the evidence says it occurred to him "not to sow it all at first, so I saved a handful of each": the answer is the positive half.
+  neg mc-18: the evidence's "not" is in "not only firm, but the stakes ... were all shot out with long branches": an addition.
+  evidence wheniwasaboyiusedtodelig-9bc5fbf3: same sentence as above (mc-20 evidence), split by the p. 78 caption.

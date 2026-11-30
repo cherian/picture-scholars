@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 16: How the Sheriff Held Another Shooting Match ==
+Reader text: 196 lines (pdf p215-224); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

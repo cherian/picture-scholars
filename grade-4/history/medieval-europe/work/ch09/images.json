@@ -1,0 +1,209 @@
+{
+ "01-across-the-drawbridge": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:09:57"
+ },
+ "02-serving-lord-and-king": {
+  "note": "Remove the unrequested map and every parchment or paper from the table. No map, diagram, chart, document, book, writing, marks or labels anywhere. The table is bare wood. Preserve exactly one standing lord and one standing chain-mail knight, with the lord gesturing and the knight listening; no crown or extra people.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T17:28:35"
+ },
+ "03-defending-people-and-land": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:09:57"
+ },
+ "04-leaders-on-horseback": {
+  "note": "Remove every distant house, village, town, building, roof and pale architectural speck from the riverbanks and far horizon. Background must be uninterrupted trees, fields, hills and water only, even in the far distance. Preserve exactly three knights on exactly three horses, all in chain mail, with the foremost knight pointing and the others listening.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T17:28:35"
+ },
+ "05-leaving-home-to-train": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:11:36"
+ },
+ "06-a-page-at-table": {
+  "note": "The foreground bowl contains round spotted tubers that look like potatoes, which do not belong in this medieval European scene. Remove that bowl of tubers and any potato-like food anywhere. Show one unmistakable sliced loaf of crusty bread with visible crumb instead. Keep the boy standing and setting down one plain serving dish for exactly one seated nobleman. No extra people, writing or new objects.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T17:28:35"
+ },
+ "07-learning-to-ride": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:11:36"
+ },
+ "08-first-fake-swords": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:12:57"
+ },
+ "09-a-squire-at-twelve": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:12:58"
+ },
+ "10-caring-for-equipment-and-horse": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:12:58"
+ },
+ "11-helping-with-armor": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:15:27"
+ },
+ "12-when-a-squire-was-ready": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:15:27"
+ },
+ "13-a-night-of-prayer": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:15:27"
+ },
+ "14-gifts-for-a-new-knight": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:15:43"
+ },
+ "15-the-sponsor-dubs-a-knight": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:15:43"
+ },
+ "16-bravery-could-bring-knighthood": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:15:44"
+ },
+ "17-armor-in-battle": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:16:08"
+ },
+ "18-linked-rings-of-mail": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:15:44"
+ },
+ "19-leather-under-the-mail": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:16:59"
+ },
+ "20-steel-plates-by-1400": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:16:59"
+ },
+ "21-heavy-suit-and-a-helper": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:17:10"
+ },
+ "22-tournaments-in-peacetime": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:18:18"
+ },
+ "23-designs-on-shields-and-banners": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:18:18"
+ },
+ "24-guests-in-fine-robes": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:18:38"
+ },
+ "25-jousting-with-lances": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:20:13"
+ },
+ "26-watching-a-favorite-knight": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:20:13"
+ },
+ "27-lords-could-feel-threatened": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:20:13"
+ },
+ "28-rules-for-knightly-behavior": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:22:04"
+ },
+ "29-fair-fighting-and-surrender": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:22:04"
+ },
+ "30-a-ladys-scarf": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:22:04"
+ },
+ "31-songs-of-knights-and-ladies": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:23:51"
+ },
+ "32-traveling-entertainers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:23:52"
+ },
+ "33-mounted-soldiers-remained": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:23:52"
+ },
+ "34-skills-that-lasted": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:23:52"
+ }
+}

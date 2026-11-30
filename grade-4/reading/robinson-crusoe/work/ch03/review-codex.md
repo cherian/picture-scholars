@@ -1,0 +1,7 @@
+# Codex review (full) 2026-11-15T22:24:49
+
+3 finding(s).
+
+- **F1 medium** `picfix:24-boat` [open]: The prompt places the abandoned ship a league away while illustrating the men getting into the boat. The book places the league of rowing later, just before the wave overturns them. Book: "After we had rowed for a league, a raging wave, mountain-high, came rolling up from behind us." (p. 27). Fix: Replace "The abandoned merchant ship is tiny on the far offshore horizon, a league away. No nearby shore." with "The men have just boarded the small boat beside the stranded merchant ship."
+- **R2 medium** `aside:slavery` [rejected]: The aside adds historical claims absent from the book and presents Crusoe’s moral attitude as established fact. The moral judgment should be explicitly framed as a viewpoint. Book: "They listened closely, especially to that part about buying slaves." (p. 22). Fix: Replace the aside text with: "<p>Crusoe describes buying enslaved people as part of his business plans. We believe buying and selling people is wrong. How do you judge his plan?</p>"
+- **R3 medium** `aside:savages` [rejected]: The claims about historical usage and the assertion that the word is not used today are not stated in the book. Book: "into the danger of being devoured by savages." (p. 25). Fix: Replace the aside text with: "<p>Crusoe calls the people he fears &ldquo;savages.&rdquo; This passage gives his view of them. What does his choice of words suggest about his attitude?</p>"

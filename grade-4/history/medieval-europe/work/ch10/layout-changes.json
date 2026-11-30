@@ -1,0 +1,52 @@
+[
+  {
+    "n": 17,
+    "before": [
+      {
+        "who": "Guide",
+        "kind": "speech",
+        "text": "Smoke escaped through a hole in the roof.",
+        "x": 6,
+        "y": 5,
+        "w": 88,
+        "notail": true
+      }
+    ],
+    "after": [
+      {
+        "who": "Guide",
+        "kind": "speech",
+        "text": "Smoke escaped through a hole in the roof.",
+        "x": 4,
+        "y": 5,
+        "w": 36,
+        "notail": true
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "before": [
+      {
+        "who": "Guide",
+        "kind": "speech",
+        "text": "Much of the day belonged to the lord’s work.",
+        "x": 6,
+        "y": 5,
+        "w": 88,
+        "notail": true
+      }
+    ],
+    "after": [
+      {
+        "who": "Guide",
+        "kind": "speech",
+        "text": "Much of the day belonged to the lord’s work.",
+        "x": 48,
+        "y": 5,
+        "w": 46,
+        "notail": true
+      }
+    ]
+  }
+]

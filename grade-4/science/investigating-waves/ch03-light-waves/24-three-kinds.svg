@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<path d="M80,540 L220,500 L220,580Z" fill="#1f2f3d"/><rect x="40" y="520" width="50" height="40" rx="6" fill="#1f2f3d"/>
+<path d="M220,500 L290,460 L290,620 L220,580Z" fill="#e0a800" opacity=".5"/>
+<rect x="290" y="430" width="34" height="220" fill="#e3f2fb" stroke="#1f2f3d" stroke-width="5"/>
+<path d="M324,460 L460,420 L460,660 L324,620Z" fill="#e0a800" opacity="0.50"/>
+<rect x="460" y="420" width="20" height="240" fill="#fff" stroke="#1f2f3d" stroke-width="4"/>
+<text x="310" y="740" class="t tr mid" style="font-size:46px">transparent</text>
+<text x="310" y="795" class="t tm mid" style="font-size:34px">light fully passes</text>
+<path d="M580,540 L720,500 L720,580Z" fill="#1f2f3d"/><rect x="540" y="520" width="50" height="40" rx="6" fill="#1f2f3d"/>
+<path d="M720,500 L790,460 L790,620 L720,580Z" fill="#e0a800" opacity=".5"/>
+<rect x="790" y="430" width="34" height="220" fill="#f2e6c9" stroke="#1f2f3d" stroke-width="5"/>
+<path d="M824,460 L960,420 L960,660 L824,620Z" fill="#e0a800" opacity="0.23"/>
+<rect x="960" y="420" width="20" height="240" fill="#fff" stroke="#1f2f3d" stroke-width="4"/>
+<rect x="960" y="490" width="20" height="100" fill="#14202b" opacity="0.35"/>
+<text x="810" y="740" class="t tr mid" style="font-size:46px">translucent</text>
+<text x="810" y="795" class="t tm mid" style="font-size:34px">some light, slight shadow</text>
+<path d="M1080,540 L1220,500 L1220,580Z" fill="#1f2f3d"/><rect x="1040" y="520" width="50" height="40" rx="6" fill="#1f2f3d"/>
+<path d="M1220,500 L1290,460 L1290,620 L1220,580Z" fill="#e0a800" opacity=".5"/>
+<rect x="1290" y="430" width="34" height="220" fill="#8a6a44" stroke="#1f2f3d" stroke-width="5"/>
+<rect x="1460" y="420" width="20" height="240" fill="#fff" stroke="#1f2f3d" stroke-width="4"/>
+<rect x="1460" y="490" width="20" height="100" fill="#14202b" opacity="0.95"/>
+<text x="1310" y="740" class="t tr mid" style="font-size:46px">opaque</text>
+<text x="1310" y="795" class="t tm mid" style="font-size:34px">no light, sharper shadow</text>
+<text x="800" y="330" class="t tm mid" style="font-size:50px">how much light passes through?</text>
+</svg>

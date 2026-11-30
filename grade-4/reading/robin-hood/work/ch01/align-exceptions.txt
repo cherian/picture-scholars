@@ -1,0 +1,20 @@
+# kind|key|reason   (every line read by eye in read.txt / sr.txt, 2026-10-25)
+vocab|outlaw|kid-level meaning (not a Teacher's Guide word; the book uses "outlaw" from p. 2 on without a definition).
+vocab|tournament|kid-level meaning; book p. 6 ("an archers' tournament") uses it without a definition.
+vocab|bauble|kid-level meaning; book p. 6 ("a useless bauble") uses it without a definition.
+vocab|forester|kid-level meaning drawn from the book: the King's Foresters guarded the forests set aside for the King's hunting (pp. 1-2).
+vocab|wager|kid-level meaning; book p. 9 ("He who made the wager") uses it without a definition.
+vocab|oath|kid-level meaning; book pp. 11 and 21 ("an oath of loyalty", "solemn oaths") use it without a definition.
+vocab|disguise|kid-level meaning; book pp. 12 and 16 ("disguise himself", "despite his disguise") use it without a definition.
+vocab|beggar|kid-level meaning; book p. 12 ("a beggar, a sorry looking fellow") uses it without a definition.
+vocab|herald|kid-level meaning drawn from the book: the herald announced the rules of the contest (p. 14) and summoned Rob (p. 17).
+vocab|bullseye|kid-level meaning; book p. 14 ("true to the bull's-eye") uses it without a definition.
+vocab|lull|kid-level meaning; book p. 16 ("a lull in the breeze") uses it without a definition.
+vocab|venison|kid-level meaning; book p. 19 ("roasting venison") uses it without a definition.
+neg|mc-20|the evidence's "no" is in "serve no other chief but you"; it names the speaker, Will Stutely, plainly.
+neg|tf-3|the evidence's "without warning" describes the eviction; Rob's age (nineteen) is stated positively.
+num|1066|deliberate quiz distractor (mc-2): a wrong year for Rob's birth (the book says 1160, p. 2).
+num|1190|deliberate quiz distractor (mc-2): a wrong year for Rob's birth (the book says 1160, p. 2).
+num|1215|deliberate quiz distractor (mc-2): a wrong year for Rob's birth (the book says 1160, p. 2).
+vocab|kinsman|Teacher's Guide List 1 word (the guide gives no definitions: "Look up each word in a dictionary"); kid-level meaning; book p. 5 "their only kinsman, Squire George of Gamewell".
+vocab|ruddy|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 21 "the ruddy blaze" of the campfire.

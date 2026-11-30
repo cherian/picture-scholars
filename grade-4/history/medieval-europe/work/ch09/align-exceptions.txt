@@ -1,0 +1,4 @@
+# Verified literal PDF interruptions only. Source body wording is unchanged.
+book|hecleanedtheknightsarmor-9083cb3f|Reader p66 ends with He cleaned the knight’s armor and; p67 begins weapons, and cared for his horse. A printed page numeral interrupts the raw extract. Checked visually at PDF pp72–73.
+evidence|hecleanedtheknightsarmor-9083cb3f|The same complete sentence crosses printed pp66–67 with a page numeral in the raw extract; its exact text and both pages are retained.
+book|lordsandladiesworetheirf-a3c70f60|Reader p68 ends with Lords and ladies wore their finest robes; the sentence resumes on p70 after the glossary and full-page illustration on p69. Checked visually at PDF pp74–76.

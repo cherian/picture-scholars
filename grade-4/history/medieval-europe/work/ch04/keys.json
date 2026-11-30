@@ -1,0 +1,31 @@
+{
+  "source": "CKHG Medieval Europe Teacher Guide: Unit Assessment Q5, printed p. 191 (PDF p. 197); AP4.1 exercise, printed p. 207 (PDF p. 213); official Q5 and AP4.1 answer keys, printed p. 214 (PDF p. 220). Validated against the bundled PDF, work/.cache/h1-teacher-raw.txt, and work/ch04/report.txt. Exact Q5 and key excerpts are appended to work/ch04/tg.txt under OFFICIAL SOURCE APPENDIX.",
+  "answers": {
+    "mc-unit-q5": 0
+  },
+  "vocab": [
+    "monk",
+    "monastery",
+    "scripture",
+    "abbot",
+    "convent",
+    "missionary",
+    "manuscript"
+  ],
+  "bqPoints": 5,
+  "activityKeys": {
+    "AP4.1": {
+      "1": "bishop",
+      "2": "Roman",
+      "3": "Catholic",
+      "4": "Orthodox",
+      "5": "monastery",
+      "6": "rules",
+      "7": "books",
+      "8": "schools, hospitals (in either order)"
+    }
+  },
+  "activityNotes": {
+    "AP4.1": "The official sheet combines Chapters 3 and 4. Its full key is preserved here. The interactive fill-ins are separately labeled Reader practice, using Chapter 4 sentences; they are not a rewritten or invented official exercise."
+  }
+}

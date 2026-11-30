@@ -1,0 +1,213 @@
+{
+ "01-a-teenage-hero": {
+  "note": "Remove the entire distant town and all architecture: this scene is Joan alone in an open grassy field, with only natural sky, grass, hills, trees. ZERO buildings, walls, towers, roofs, castles, towns or churches anywhere, even far away. Do not copy architecture from the style references.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 4,
+  "ts": "2026-11-15T12:48:38"
+ },
+ "02-a-peasant-girl": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:50:37"
+ },
+ "03-france-loses-hope": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:52:07"
+ },
+ "04-a-traditional-battle": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:52:07"
+ },
+ "05-a-new-determination": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:52:07"
+ },
+ "06-joan-s-belief": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:53:43"
+ },
+ "07-domr-my": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:53:43"
+ },
+ "08-voices-and-visions": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:53:43"
+ },
+ "09-live-a-good-life": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:53:43"
+ },
+ "10-seventeen": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:55:09"
+ },
+ "11-an-urgent-mission": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:55:09"
+ },
+ "12-two-goals": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:55:09"
+ },
+ "13-outside-the-castle": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:55:09"
+ },
+ "14-supporters-help": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:57:06"
+ },
+ "15-permission-to-travel": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:57:06"
+ },
+ "16-a-difficult-journey": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:57:06"
+ },
+ "17-a-crowded-hall": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:49"
+ },
+ "18-a-story-called-legend": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:49"
+ },
+ "19-practice-and-leadership": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:49"
+ },
+ "20-an-army-follows": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:49"
+ },
+ "21-night-of-arrival": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:49"
+ },
+ "22-the-white-banner": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:49"
+ },
+ "23-back-after-injury": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:33"
+ },
+ "24-victory-at-orl-ans": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:33"
+ },
+ "25-reims": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:33"
+ },
+ "26-a-change-of-heart": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:01"
+ },
+ "27-charles-vii": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:01"
+ },
+ "28-secret-deals": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:01"
+ },
+ "29-captured": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:01"
+ },
+ "30-a-trial-for-heresy": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:03:33"
+ },
+ "31-her-answers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:03:33"
+ },
+ "32-france-succeeds": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:03:33"
+ },
+ "33-an-unfair-trial": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:05:05"
+ },
+ "34-remembered": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:05:05"
+ },
+ "35-declared-a-saint": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:05:05"
+ }
+}

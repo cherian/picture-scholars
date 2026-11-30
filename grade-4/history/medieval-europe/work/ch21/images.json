@@ -1,0 +1,194 @@
+{
+ "01-a-market-in-florence": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:45:52"
+ },
+ "02-an-errand": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:47:54"
+ },
+ "03-worried-voices": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:49:27"
+ },
+ "04-a-question": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:49:27"
+ },
+ "05-a-warning": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:49:27"
+ },
+ "06-serious-illness": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:50:10"
+ },
+ "07-florence-was-struck": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:50:10"
+ },
+ "08-an-uncertain-beginning": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:50:10"
+ },
+ "09-fleas-and-rodents": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:51:54"
+ },
+ "10-aboard-ships": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:51:54"
+ },
+ "11-farther-inland": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:51:54"
+ },
+ "12-beyond-the-south": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:51:54"
+ },
+ "13-four-terrible-years": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:52:50"
+ },
+ "14-a-changed-europe": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:52:50"
+ },
+ "15-uneven-losses": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:52:50"
+ },
+ "16-villages-disappeared": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:54:12"
+ },
+ "17-survivors-move": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:54:12"
+ },
+ "18-a-long-recovery": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:54:12"
+ },
+ "19-rebuilding-communities": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:56:56"
+ },
+ "20-too-few-workers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:56:56"
+ },
+ "21-bargaining-for-better-conditions": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:56:56"
+ },
+ "22-land-and-freedom": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:56:56"
+ },
+ "23-serfdom-fades": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:59:33"
+ },
+ "24-new-mills": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:59:33"
+ },
+ "25-science-and-medicine": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:59:33"
+ },
+ "26-care-and-hospitals": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:59:33"
+ },
+ "27-weaker-feudal-ties": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:59:33"
+ },
+ "28-keeping-order": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:59:33"
+ },
+ "29-town-governments": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:57"
+ },
+ "30-more-places-to-study": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:57"
+ },
+ "31-the-renaissance-begins": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:57"
+ },
+ "32-new-times": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:57"
+ }
+}

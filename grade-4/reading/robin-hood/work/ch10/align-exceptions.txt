@@ -1,0 +1,17 @@
+# Definitions written for this comic; each word and context checked in read.txt/sr.txt.
+vocab|accost|Teacher Guide List 2 word, defined for a child; the Reader opening rhyme on p. 116 says “Good Robin accost him in his way.” No definition is supplied in the Reader or TG.
+vocab|solitary|Child-level definition; p. 116 has “a solitary beggar” and says no one else was in sight.
+vocab|staff|Child-level definition; p. 116 calls it a stout staff, p. 118 shows it used in fighting.
+vocab|bulging|Child-level definition; p. 117 describes the heavy, bulging bag without defining the word.
+vocab|tarry|Child-level definition; p. 117 Robin tells the beggar to tarry because he wishes to speak to him. Also a TG List 1 word, but no List 1 key is used.
+vocab|boast|Child-level definition; p. 118 says the beggar answered boast with boast.
+vocab|drubbing|Child-level definition; p. 119 contrasts taking a sound drubbing with a hasty retreat.
+vocab|retreat|Child-level definition; p. 119 immediately shows Robin scurrying back into the wood.
+vocab|valiantly|Child-level definition; p. 120 the captured beggar bravely offers to fight all three at once.
+vocab|bargain|Child-level definition; pp. 120–121 the beggar offers his bag’s contents in exchange for freedom.
+vocab|brisk|Child-level definition for the wind on p. 121, which helps spread the flour on p. 123.
+vocab|jesting|Child-level definition; p. 126 the tale is a jesting ballad that the outlaws dislike hearing.
+vocab|ballad|Child-level definition; p. 126 the adventure is told about in a jesting ballad.
+neg|mc-13|The evidence contrasts “not shining gold” with the positive answer “handfuls of fine flour.” The answer preserves that contrast exactly.
+neg|mc-18|The positive answer gives Robin’s request to keep the laugh to themselves; the evidence adds that no one else need be wiser.
+neg|mc-19|The answer names the jesting ballad; the evidence’s “did not like to hear” describes the outlaws’ reaction and does not negate the answer.

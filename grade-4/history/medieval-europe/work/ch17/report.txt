@@ -1,0 +1,22 @@
+== Medieval Europe, Chapter 17: Magna Carta ==
+Reader text: 142 lines (pdf p130-136); heading check: OK
+Teacher text: 364 lines (pdf p158-165)
+
+BIG QUESTION: Why is Magna Carta so important?
+OBJECTIVES: ✓ ✓ Describe some of the problems and events that led to the creation of Magna Carta. (RI.4.1, RI.4.2, RI.4.3) ✓ ✓ Identify Magna Carta and explain its significance in the history of law. (RI.4.1, RI.4.2, RI.4.3) ✓ ✓ Understand the meaning of the following domain-specific vocabulary: hostage,baron,version, democracy, and right. (RI.4.4)
+
+CORE VOCABULARY (definitions may have lost their spaces in the PDF; check each against the Reader before using):
+  hostage (n.): a person taken by force and held prisoner, often later exchanged for money or other demands
+  baron (n.): a lord; a lower rank in the British nobility
+  version (n.): a draft; a form of something, like a document, that is different from other forms of the same thing
+  democracy (n.): a form of government in which people choose their leaders; a country with this form of government
+  right (n.): a legal promise
+  [5 entries parsed, 5 with a Reader page number, 5 "Example" lines in the book: match]
+
+ACTIVITY PAGES: none for this chapter
+
+TIMELINE CARDS: 1
+  - Big Question: Why is Magna Carta so important? In 1215, King John was forced to sign a list of demands known as Magna Carta.
+
+UNIT ASSESSMENT: 35 questions listed in work/ch17/assessment.txt, 35 official answers found. Likely about this chapter (title words in the question):
+  Q21 [OFFICIAL ANSWER: c] In what way did Magna Carta change the monarchy in England?

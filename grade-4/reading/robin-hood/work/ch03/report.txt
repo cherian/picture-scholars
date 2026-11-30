@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 3: How Robin Hood Turned Butcher and Entered the Sheriff's Service ==
+Reader text: 248 lines (pdf p45-56); heading check: OK
+
+NO TEACHER'S GUIDE: no official keys or assessment. tg.txt is empty. Practice items need Reader evidence; keys.json gets "answers": {}.

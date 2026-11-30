@@ -1,0 +1,11 @@
+vocab|vigorous|Child-level definition authored from the word in Reader context.
+vocab|begrudge|Child-level definition authored from the word in Reader context.
+vocab|clergy|Child-level definition authored from the word in Reader context.
+vocab|tyranny|Child-level definition authored from the word in Reader context.
+vocab|curt|Child-level definition authored from the word in Reader context.
+vocab|chastise|Child-level definition authored from the word in Reader context.
+neg|mc-4|No supper is the knight question, not a denial of his black mail.
+neg|mc-11|Nor have I taken concerns his conduct, not the explicit statement of loyalty.
+neg|mc-2|The conditional states Tuck did pile books on the legs.
+neg|mc-9|Without more ado does not negate that the knight rode.
+neg|mc-18|The negation concerns the friar authority, not the knight representing the King.

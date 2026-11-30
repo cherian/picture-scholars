@@ -1,0 +1,398 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-weak-successors] What did nobles do when they saw that William’s successors were weak?
+   * Tried to seize power
+     Gave up their estates
+     Closed every court
+     Stopped fighting forever
+   evidence: Over time, various nobles, seeing that William’s successors were weak, tried to seize power.
+   explanation shown to the child: Nobles tried to seize power. (p. 104)
+[mc-taxes] Why did lords increase taxes on their estates?
+     To buy flowers for Henry
+   * They needed money to fight their wars.
+     To teach everyone Latin
+     To pay for all the trained birds
+   evidence: Lords needed money to fight their wars, so they increased taxes on their estates.
+   explanation shown to the child: The lords needed money for wars. (p. 104)
+[mc-trade] Why did businesses suffer?
+     All people stopped buying goods.
+     Every lord became a merchant.
+   * Trade could not be conducted safely.
+     The king sold every estate.
+   evidence: Trade could not be conducted safely, so businesses suffered.
+   explanation shown to the child: Trade could not be conducted safely, so businesses suffered. (p. 104)
+[mc-family] How was Henry II related to William the Conqueror?
+     He was William’s father.
+     He was William’s brother.
+     He was William’s cousin.
+   * He was William’s great-grandson.
+   evidence: Henry II was the great-grandson of William the Conqueror.
+   explanation shown to the child: Henry II was William’s great-grandson. (p. 104)
+[mc-cousin] Who took the throne because Henry was very young?
+   * One of Henry’s cousins
+     A traveling judge
+     A merchant
+     A trained falcon
+   evidence: Because of Henry’s young age, the throne was taken by one of his cousins.
+   explanation shown to the child: One of Henry’s cousins took the throne. (p. 104)
+[mc-coronation] Where was Henry II crowned king?
+     In a hunting field
+   * In Westminster Abbey
+     At a merchant’s workshop
+     On a country road
+   evidence: However, when Henry was twenty-one, he won the support of a number of nobles and was crowned King Henry II in Westminster Abbey, in December of 1154.
+   explanation shown to the child: He was crowned in Westminster Abbey. (p. 104)
+[mc-hawking] What did hawking use to capture other birds?
+     Fishing boats
+     Wooden carts
+   * Trained falcons and birds of prey
+     Court administrators
+   evidence: Hawking was a sport that used trained falcons and birds of prey to capture other birds.
+   explanation shown to the child: Hawking used trained birds of prey. (p. 105)
+[mc-glove] Where did Henry’s favorite bird perch while he traveled?
+     On his crown
+     Inside his book
+     On a tax pouch
+   * On his leather glove
+   evidence: Henry loved to travel around with a favorite bird perched on his leather glove.
+   explanation shown to the child: The bird perched on Henry’s leather glove. (p. 105)
+[mc-goal] What did Henry intend the king to be?
+   * Stronger than the lords who served him
+     Less powerful than every lord
+     A servant to every merchant
+     The keeper of every court’s birds
+   evidence: He also intended to make sure the king would always be stronger than the lords who served him.
+   explanation shown to the child: Henry wanted the king to be stronger than the lords. (p. 105)
+[mc-government] Besides a good army, what did Henry need for an orderly kingdom?
+     More banquet treats
+   * Laws and government
+     A different flower badge
+     More hawking gloves
+   evidence: He needed laws and government to make sure the kingdom ran in an orderly manner.
+   explanation shown to the child: Henry needed laws and government. (p. 105)
+[mc-administrators] Who did Henry set up to run the legal system?
+     A group of falconers
+     A group of merchants
+   * A group of administrators
+     A group of castle builders
+   evidence: Henry II set up a group of administrators who could run the legal system.
+   explanation shown to the child: Administrators could run the legal system. (p. 106)
+[mc-judges] What did royally appointed judges travel to do?
+     Train birds
+     Gather flowers
+     Rebuild castles
+   * Hear cases
+   evidence: Royally appointed judges traveled to hear cases.
+   explanation shown to the child: The judges traveled to hear cases. (p. 106)
+[mc-unit-q17] How did the introduction of trial by jury by Henry II help create a fairer legal system?
+     With a jury trial, a king could no longer force lords to go to court.
+     With a jury trial, a king could not use the shield tax.
+     With a jury trial, the king decided whether someone was innocent or guilty.
+   * With a jury trial, a group of people considered the evidence and decided whether someone was innocent or guilty.
+   evidence: (official item)
+   explanation shown to the child: A jury hears evidence and decides whether the accused person is guilty or innocent. (p. 107)
+[mc-first-evidence] What does a jury do first?
+   * Hear evidence
+     Send money to the king
+     Fight a battle
+     Choose a new king
+   evidence: The job of people on a jury is to first hear evidence and then decide whether they think the accused person is guilty or innocent.
+   explanation shown to the child: A jury first hears evidence. (p. 107)
+[mc-shield-tax] What did the shield tax require lords to send?
+     Trained hunting birds
+   * Money instead of soldiers
+     Yellow flowers
+     Judges instead of money
+   evidence: The shield tax required lords to send money instead of soldiers.
+   explanation shown to the child: The shield tax required money instead of soldiers. (p. 107)
+[mc-castles] What did Henry begin rebuilding?
+     Wooden marketplaces
+     Hunting boats
+   * Stone castles
+     Every estate’s farm
+   evidence: Henry also started a program of rebuilding stone castles.
+   explanation shown to the child: Henry began a program of rebuilding stone castles. (p. 107)
+[mc-unit-q18] How did introducing the shield tax make English kings more powerful?
+     It gave them all the money in the kingdom.
+   * They no longer had to rely on nobles for soldiers as they could now raise and pay for their own armies.
+     They could now print their own money.
+     It ended the need to fight wars in Europe.
+   evidence: (official item)
+   explanation shown to the child: The king could use the money to hire his own soldiers, who would be ready and loyal to him. (p. 107)
+[mc-dynasty] What is a dynasty?
+     A group of trained birds
+     A system of fighting trials
+     A court that collects only coins
+   * A series of rulers from the same family
+   evidence: dynasty, n. a series of rulers who are all from the same family
+   explanation shown to the child: A dynasty is a series of rulers from one family. (p. 107)
+[mc-plantagenet-first] Who was the first Plantagenet king of England?
+   * Henry II
+     William the Conqueror
+     Henry’s father
+     A court administrator
+   evidence: Henry II was the first Plantagenet king of England.
+   explanation shown to the child: Henry II was the first Plantagenet king. (p. 107)
+[mc-plantagenet-name] What does the Reader say probably gave Plantagenet its name?
+     A leather hunting glove
+   * A yellow flower called Planta genista
+     A stone castle near London
+     A new trial by jury
+   evidence: The name Plantagenet probably came from a yellow flower called Planta genista that Henry’s father liked to wear as a sort of badge or emblem.
+   explanation shown to the child: The name probably came from the yellow Planta genista flower. (p. 107)
+
+== FACT OR FIB ==
+[tf-taxes-war] Lords increased taxes because they needed money for wars.  -> True   evidence: Lords needed money to fight their wars, so they increased taxes on their estates.
+[tf-safe-trade] Trade was safe during the fighting between lords.  -> False   evidence: Trade could not be conducted safely, so businesses suffered.
+[tf-grandson] Henry II was William the Conqueror’s great-grandson.  -> True   evidence: Henry II was the great-grandson of William the Conqueror.
+[tf-always-gentle] Henry was always gentle and never had a temper.  -> False   evidence: Usually he was good-natured and gentle, but he was known to have a terrible temper.
+[tf-hawking-fish] Hawking was a sport that used trained fish to capture birds.  -> False   evidence: Hawking was a sport that used trained falcons and birds of prey to capture other birds.
+[tf-bird-glove] Henry traveled with a favorite bird perched on his leather glove.  -> True   evidence: Henry loved to travel around with a favorite bird perched on his leather glove.
+[tf-judges-travel] Royally appointed judges traveled to hear cases.  -> True   evidence: Royally appointed judges traveled to hear cases.
+[tf-jury-tax] A jury’s main job was to collect the shield tax.  -> False   evidence: The job of people on a jury is to first hear evidence and then decide whether they think the accused person is guilty or innocent.
+[tf-tax-birds] The shield tax required lords to send birds instead of soldiers.  -> False   evidence: The shield tax required lords to send money instead of soldiers.
+[tf-loyal-soldiers] Henry’s own soldiers would be ready to fight and loyal to him.  -> True   evidence: His own soldiers would be ready to fight and would be loyal to him.
+[tf-first-plantagenet] Henry II was the first Plantagenet king of England.  -> True   evidence: Henry II was the first Plantagenet king of England.
+[tf-name-castle] The Reader says Plantagenet probably came from a stone castle’s name.  -> False   evidence: The name Plantagenet probably came from a yellow flower called Planta genista that Henry’s father liked to wear as a sort of badge or emblem.
+
+== CAUSE -> EFFECT ==
+  Lords needed money to fight their wars.  =>  They increased taxes on their estates.
+     evidence: Lords needed money to fight their wars, so they increased taxes on their estates.
+  Trade could not be conducted safely.  =>  Businesses suffered.
+     evidence: Trade could not be conducted safely, so businesses suffered.
+  The shield tax required lords to send money instead of soldiers.  =>  Henry could use the money to hire his own soldiers.
+     evidence: The shield tax required lords to send money instead of soldiers. Henry could then use the money to hire his own soldiers.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['Plantagenet', 'cases', 'castles', 'glove', 'government', 'great-grandson', 'legal', 'money', 'power', 'taxes']
+[fill-power] (book, p. 104) Over time, various nobles, seeing that William’s successors were weak, tried to seize ____.
+   -> ['power']
+[fill-taxes] (book, p. 104) Lords needed money to fight their wars, so they increased ____ on their estates.
+   -> ['taxes']
+[fill-great-grandson] (book, p. 104) Henry II was the ____ of William the Conqueror.
+   -> ['great-grandson']
+[fill-glove] (book, p. 105) Henry loved to travel around with a favorite bird perched on his leather ____.
+   -> ['glove']
+[fill-government] (book, p. 105) He needed laws and ____ to make sure the kingdom ran in an orderly manner.
+   -> ['government']
+[fill-administrators] (book, p. 106) Henry II set up a group of administrators who could run the ____ system.
+   -> ['legal']
+[fill-cases] (book, p. 106) Royally appointed judges traveled to hear ____.
+   -> ['cases']
+[fill-money] (book, p. 107) The shield tax required lords to send ____ instead of soldiers.
+   -> ['money']
+[fill-castles] (book, p. 107) Henry also started a program of rebuilding stone ____.
+   -> ['castles']
+[fill-plantagenet] (book, p. 107) Henry II was the first ____ king of England.
+   -> ['Plantagenet']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-england] CORE (sample) What was England like when Henry came to power?
+   model: William’s successors were weak, and nobles tried to seize power. There was constant warfare and a breakdown of law and order. Armies robbed people, and lords increased taxes for their wars. Trade could not be conducted safely, so businesses suffered.
+   mention: Describe the fighting and breakdown of law and order. (p. 104)
+   mention: Explain how ordinary people and businesses suffered. (p. 104)
+[qa-pleasure] CORE (sample) Why was Henry considered “a man of pleasure”?
+   model: Henry loved hunting and hawking. He traveled with a favorite bird on his leather glove. He and his nobles often brought their trained birds to the banquet hall and fed them treats.
+   mention: Name Henry’s favorite sports. (p. 105)
+   mention: Describe how he cared for and traveled with his birds. (p. 105)
+[qa-courts] CORE (sample) How did Henry change the court system in his kingdom? What additional information did you learn from the illustration and caption on page 106?
+   model: Henry set up administrators to run the legal system and held conferences with nobles and Church leaders. He began a jury system in which people heard evidence and decided whether the accused person was guilty or innocent. The illustration’s caption says that royally appointed judges traveled to hear cases.
+   mention: Explain the work of administrators. (p. 106)
+   mention: Describe what a jury does. (p. 107)
+   mention: Mention the judges who traveled to hear cases. (p. 106)
+[qa-shield-tax] CORE (sample) What was the shield tax?
+   model: The shield tax required lords to send money instead of soldiers. Henry could use the money to hire his own soldiers. His own soldiers would be ready to fight and loyal to him.
+   mention: Say what lords had to send instead of soldiers. (p. 107)
+   mention: Explain how the money helped Henry get loyal soldiers. (p. 107)
+
+== DEEP QUESTIONS ==
+[why] Why did the shield tax make the king more powerful?
+   premise: Lords sometimes sent fewer soldiers than Henry needed or ignored his request for military aid. (p. 107)
+   premise: The shield tax required money instead of soldiers, so Henry could hire his own soldiers. (p. 107)
+   starter: Before the shield tax… After it…
+   checklist: Explain the problem with depending on the lords for soldiers. (p. 107)
+   checklist: Explain why Henry’s own soldiers helped him. (p. 107)
+   talk: Why would loyalty matter as much as the number of soldiers?
+[compare] How was trial by jury different from the earlier trials described in the Reader?
+   premise: Some earlier trials used combat or red-hot iron. (p. 106)
+   premise: A jury first hears evidence and then decides whether the accused person is guilty or innocent. (p. 107)
+   starter: In the earlier trials… With a jury…
+   checklist: Name one earlier way people were judged. (p. 106)
+   checklist: Explain the role of evidence in a jury trial. (p. 107)
+   talk: Why might listening to evidence help make the system fairer?
+[whatif] Imagine Henry still had to depend on lords for all his soldiers. What might happen if they ignored him?
+   premise: Lords sometimes completely ignored the king’s request for military aid. (p. 107)
+   premise: Henry wanted the king to be stronger than the lords. (p. 105)
+   starter: If the lords ignored him, Henry might…
+   checklist: Maybe Henry would have too few soldiers when he needed them. (p. 107)
+   checklist: Explain why that might make it harder to be stronger than the lords. (p. 105)
+   talk: How did the shield tax address that problem?
+[judge] Which change do you think helped Henry lead more: his own soldiers or his changes to the courts?
+   premise: Henry’s own soldiers would be ready to fight and loyal to him. (p. 107)
+   premise: Henry set up administrators for the legal system and began a jury system. (p. 106-107)
+   starter: I think… helped more because…
+   checklist: Use a fact about soldiers or courts to support your choice. (p. 106-107)
+   checklist: Explain your reason. Either choice can be supported. (p. 106-107)
+   talk: Why might someone choose the other change?
+
+== PANELS ==
+--- panel 1 (Reader p. 102)
+  caption: William died in 1087. The kings who followed ruled England and parts of France, but were weaker than William.
+  alt text: William died in 1087. The kings who followed ruled England and parts of France, but were weaker than William.
+  Guide: Weak kings struggled to keep order.
+--- panel 2 (Reader p. 104)
+  caption: Nobles saw that William’s successors were weak and tried to seize power. Warfare broke down law and order.
+  alt text: Nobles saw that William’s successors were weak and tried to seize power. Warfare broke down law and order.
+  Guide: Power-hungry lords fought for control.
+--- panel 3 (Reader p. 104)
+  caption: Ordinary people faced hard times. Armies robbed people and killed those who resisted.
+  alt text: Ordinary people faced hard times. Armies robbed people and killed those who resisted.
+  Guide: The fighting hurt ordinary people.
+--- panel 4 (Reader p. 104)
+  caption: Lords raised taxes on their estates because they needed money to fight wars.
+  alt text: Lords raised taxes on their estates because they needed money to fight wars.
+  Guide: Wars meant higher taxes for people on the estates.
+--- panel 5 (Reader p. 104)
+  caption: Trade could not be carried out safely, so businesses suffered.
+  alt text: Trade could not be carried out safely, so businesses suffered.
+  Guide: Unsafe trade made businesses suffer.
+--- panel 6 (Reader p. 104)
+  caption: Henry II was William the Conqueror’s great-grandson.
+  alt text: Henry II was William the Conqueror’s great-grandson.
+  Guide: Henry belonged to William’s family.
+--- panel 7 (Reader p. 104)
+  caption: Henry was only two when his grandfather, Henry I, died. A cousin took the throne because Henry was so young.
+  alt text: Henry was only two when his grandfather, Henry I, died. A cousin took the throne because Henry was so young.
+  Guide: Henry did not become king when he was two.
+--- panel 8 (Reader p. 104)
+  caption: At twenty-one, Henry won the support of a number of nobles.
+  alt text: At twenty-one, Henry won the support of a number of nobles.
+  Guide: Support from nobles helped Henry become king.
+--- panel 9 (Reader p. 104)
+  caption: Henry was crowned in Westminster Abbey in December 1154.
+  alt text: Henry was crowned in Westminster Abbey in December 1154.
+  Guide: Henry II became England’s king.
+--- panel 10 (Reader p. 105)
+  caption: Henry was bright and educated. He spoke French and Latin, but little English. Usually gentle, he also had a terrible temper.
+  alt text: Henry was bright and educated. He spoke French and Latin, but little English. Usually gentle, he also had a terrible temper.
+  Guide: Henry had both a gentle side and a fierce temper.
+--- panel 11 (Reader p. 105)
+  caption: Henry loved hunting and hawking. Hawking used trained falcons and other birds of prey to capture birds.
+  alt text: Henry loved hunting and hawking. Hawking used trained falcons and other birds of prey to capture birds.
+  Guide: Hawking used trained hunting birds.
+--- panel 12 (Reader p. 105)
+  caption: Henry liked traveling with a favorite bird perched on his leather glove. Hunting birds were treated with care.
+  alt text: Henry liked traveling with a favorite bird perched on his leather glove. Hunting birds were treated with care.
+  Guide: A leather glove held his favorite bird.
+--- panel 13 (Reader p. 105)
+  caption: Henry and his nobles often brought trained birds into the banquet hall and fed them treats.
+  alt text: Henry and his nobles often brought trained birds into the banquet hall and fed them treats.
+  Guide: The hunting birds received careful treatment.
+--- panel 14 (Reader p. 105)
+  caption: Henry wanted to end England’s wars and make the king stronger than the lords.
+  alt text: Henry wanted to end England’s wars and make the king stronger than the lords.
+  Guide: Henry wanted the king to be number one.
+--- panel 15 (Reader p. 105)
+  caption: One of Henry’s first acts was to go into battle against lords who had become too powerful.
+  alt text: One of Henry’s first acts was to go into battle against lords who had become too powerful.
+  Guide: He challenged lords who threatened his power.
+--- panel 16 (Reader p. 105)
+  caption: Henry realized that a strong army was not enough. He also needed laws and government.
+  alt text: Henry realized that a strong army was not enough. He also needed laws and government.
+  Guide: Laws and government mattered, too.
+--- panel 17 (Reader p. 106)
+  caption: The court system was confusing. Lords, the king, and the Church controlled different courts.
+  alt text: The court system was confusing. Lords, the king, and the Church controlled different courts.
+  Guide: Different authorities ran different courts.
+--- panel 18 (Reader p. 106)
+  caption: Some accused people had to try to prove their innocence through combat.
+  alt text: Some accused people had to try to prove their innocence through combat.
+  Guide: Some trials depended on fighting.
+--- panel 19 (Reader p. 106)
+  caption: Other trials forced a person to handle red-hot iron. If the hand did not heal quickly, the person was considered guilty.
+  alt text: Other trials forced a person to handle red-hot iron. If the hand did not heal quickly, the person was considered guilty.
+  Guide: This test judged how quickly a hand healed.
+--- panel 20 (Reader p. 106)
+  caption: Henry set up a group of administrators to run the legal system.
+  alt text: Henry set up a group of administrators to run the legal system.
+  Guide: Administrators helped run the system.
+--- panel 21 (Reader p. 106-107)
+  caption: Henry met with nobles and Church leaders. He ordered a fairer legal system and the right to trial by jury.
+  alt text: Henry met with nobles and Church leaders. He ordered a fairer legal system and the right to trial by jury.
+  Guide: Henry called for a fairer system.
+--- panel 22 (Reader p. 106)
+  caption: Judges appointed by the king traveled to hear cases.
+  alt text: Judges appointed by the king traveled to hear cases.
+  Guide: Judges took the king’s courts on the road.
+--- panel 23 (Reader p. 107)
+  caption: The people on a jury first hear evidence.
+  alt text: The people on a jury first hear evidence.
+  Guide: First, a jury listens to the evidence.
+--- panel 24 (Reader p. 107)
+  caption: After hearing evidence, a jury decides whether it thinks the accused person is guilty or innocent. Jury trials are still used today.
+  alt text: After hearing evidence, a jury decides whether it thinks the accused person is guilty or innocent. Jury trials are still used today.
+  Guide: Then the jury reaches a decision.
+--- panel 25 (Reader p. 107)
+  caption: Lords who did not fully support the king sometimes sent fewer soldiers than he needed.
+  alt text: Lords who did not fully support the king sometimes sent fewer soldiers than he needed.
+  Guide: Henry could not always count on enough soldiers.
+--- panel 26 (Reader p. 107)
+  caption: Sometimes lords completely ignored the king’s request for military help.
+  alt text: Sometimes lords completely ignored the king’s request for military help.
+  Guide: Sometimes the king received no help at all.
+--- panel 27 (Reader p. 107)
+  caption: Henry introduced the shield tax. Lords had to send money instead of soldiers.
+  alt text: Henry introduced the shield tax. Lords had to send money instead of soldiers.
+  Guide: The shield tax replaced soldiers with money.
+--- panel 28 (Reader p. 107)
+  caption: Henry could use the money to hire his own soldiers. They would be ready to fight and loyal to him.
+  alt text: Henry could use the money to hire his own soldiers. They would be ready to fight and loyal to him.
+  Guide: Henry’s soldiers would be loyal and ready.
+--- panel 29 (Reader p. 107)
+  caption: Henry also began a program of rebuilding stone castles.
+  alt text: Henry also began a program of rebuilding stone castles.
+  Guide: Stone castles were rebuilt, too.
+--- panel 30 (Reader p. 107)
+  caption: A dynasty is a series of rulers from the same family. Henry and the kings who followed him formed the Plantagenet dynasty.
+  alt text: A dynasty is a series of rulers from the same family. Henry and the kings who followed him formed the Plantagenet dynasty.
+  Guide: A dynasty connects rulers from one family.
+--- panel 31 (Reader p. 107)
+  caption: Plantagenet probably came from the yellow Planta genista flower. Henry’s father liked wearing it as a badge.
+  alt text: Plantagenet probably came from the yellow Planta genista flower. Henry’s father liked wearing it as a badge.
+  Guide: The Reader says the flower probably gave the family its name.
+--- panel 32 (Reader p. 107)
+  caption: Henry II was England’s first Plantagenet king.
+  alt text: Henry II was England’s first Plantagenet king.
+  Guide: Henry began a long line of kings.
+--- vocabulary successor: a person who becomes king, queen, or leader after the recent leader’s death
+--- vocabulary government: a small group of people who have the authority to make rules for a much larger group, such as people living in a particular city, region, or country
+--- vocabulary court: a place where legal matters are presented and decisions made about disputes or people who have broken the law
+--- vocabulary trial: a legal process used to decide if a person is guilty or innocent
+--- vocabulary administrator: a person responsible for carrying out the day-to-day workings of an organization
+--- vocabulary jury: a group of people who listen to information presented during a trial in a court and make decisions about whether someone is guilty or innocent
+--- vocabulary dynasty: a series of rulers who are all from the same family
+--- true/false 1: Lords increased taxes because they needed money for wars. True. They increased taxes on their estates. (p. 104)
+--- true/false 2: Trade was safe during the fighting between lords. Fib. Trade could not be conducted safely, so businesses suffered. (p. 104)
+--- true/false 3: Henry II was William the Conqueror’s great-grandson. True. Henry belonged to William’s family. (p. 104)
+--- true/false 4: Henry was always gentle and never had a temper. Fib. He was usually gentle, but he had a terrible temper. (p. 105)
+--- true/false 5: Hawking was a sport that used trained fish to capture birds. Fib. Hawking used trained falcons and birds of prey. (p. 105)
+--- true/false 6: Henry traveled with a favorite bird perched on his leather glove. True. The hunting birds were treated with care. (p. 105)
+--- true/false 7: Royally appointed judges traveled to hear cases. True. The judges traveled to hear cases. (p. 106)
+--- true/false 8: A jury’s main job was to collect the shield tax. Fib. A jury hears evidence and decides whether the accused person is guilty or innocent. (p. 107)
+--- true/false 9: The shield tax required lords to send birds instead of soldiers. Fib. It required lords to send money instead of soldiers. (p. 107)
+--- true/false 10: Henry’s own soldiers would be ready to fight and loyal to him. True. Henry could hire his own soldiers with the money. (p. 107)
+--- true/false 11: Henry II was the first Plantagenet king of England. True. He was the first king of this dynasty in England. (p. 107)
+--- true/false 12: The Reader says Plantagenet probably came from a stone castle’s name. Fib. It probably came from a yellow flower called Planta genista. (p. 107)
+--- big question: The shield tax let the king collect money instead of relying on lords to send soldiers. He could hire his own soldiers, who would be ready to fight and loyal to him.
+--- big question reason: A problem with support Lords did not always send enough soldiers.
+--- big question reason: Money instead of soldiers The shield tax required lords to send money.
+--- big question reason: The king’s own soldiers The king could use the money to hire soldiers himself.
+--- big question reason: Ready and loyal Those soldiers would be ready to fight and loyal to the king.
+--- timeline: 1154 Henry II became the king of England. During his reign, he challenged opposing lords and introduced the shield tax.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book inthesemeetingshenryorde-c6014053: Exact sentence visually checked on printed pp. 106–107 (PDF 112–113). Raw extraction places the p. 106 vocabulary sidebar and p. 107 number between its two halves. No wording is changed.

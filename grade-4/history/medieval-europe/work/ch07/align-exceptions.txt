@@ -1,0 +1,4 @@
+# Cross-page source interruptions visually verified in Reader PDFs57,58,60,61.
+book|thelordofthemanorallowed-45f716ca|Exact Reader sentence crosses printed pp50-51; vocabulary sidebar and printed page number interrupt raw extraction. PDF56-57 visually checked.
+book|andiftheyusedthelordsmil-0ab62184|Exact Reader sentence crosses printed pp51-52; the mill illustration caption and printed page number interrupt raw extraction. PDF57-58 visually checked.
+book|theyhadtoagreeonwhentopl-599ab0d3|Exact Reader sentence crosses printed pp54-55; nutrient vocabulary sidebar and printed page number interrupt raw extraction. PDF60-61 visually checked.

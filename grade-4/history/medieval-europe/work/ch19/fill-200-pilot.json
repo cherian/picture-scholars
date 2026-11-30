@@ -1,0 +1,58 @@
+{
+  "bank": [
+    {
+      "word": "Trade",
+      "scroll": 71,
+      "client": 71
+    },
+    {
+      "word": "yarn",
+      "scroll": 62,
+      "client": 62
+    },
+    {
+      "word": "years",
+      "scroll": 69,
+      "client": 69
+    },
+    {
+      "word": "won",
+      "scroll": 59,
+      "client": 59
+    },
+    {
+      "word": "wool",
+      "scroll": 64,
+      "client": 64
+    }
+  ],
+  "blanks": [
+    {
+      "word": "Trade",
+      "scroll": 68,
+      "client": 68
+    },
+    {
+      "word": "Trade",
+      "scroll": 68,
+      "client": 68
+    },
+    {
+      "word": "Trade",
+      "scroll": 68,
+      "client": 68
+    },
+    {
+      "word": "Trade",
+      "scroll": 68,
+      "client": 68
+    },
+    {
+      "word": "Trade",
+      "scroll": 68,
+      "client": 68
+    }
+  ],
+  "width": 390,
+  "scroll": 390
+}

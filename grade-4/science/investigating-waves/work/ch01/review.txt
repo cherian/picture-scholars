@@ -1,0 +1,656 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What happens when the moving boots touch the water in the puddle?
+   * Energy is transferred from the boots to the water
+     The water turns as hard as glass
+     The puddle makes the boots move
+     The boots stay completely dry
+   evidence: The boots contact the water, and energy is transferred from the boots to the water and causes a change.
+   explanation shown to the child: Energy is transferred from the boots to the water, and that causes a change.
+[mc-2] What is a disturbance?
+   * An interruption of stillness
+     A very loud noise
+     A kind of puddle
+     A way to measure water
+   evidence: A disturbance is an interruption of stillness.
+   explanation shown to the child: A disturbance is an interruption of stillness. We can see the disturbance in the water.
+[mc-3] In which directions does the wave in the puddle move?
+   * Out through the water in all directions
+     Only straight down
+     Only toward the boots
+     It does not move at all
+   evidence: A wave forms that moves out through the water in all directions.
+   explanation shown to the child: The wave moves out through the water in all directions.
+[mc-4] What do water waves move from one place to another?
+   * Energy
+     Puddles
+     Boots
+     Sand
+   evidence: Water waves move away from the place they start and transfer energy from one place to another in predictable patterns.
+   explanation shown to the child: Water waves transfer energy from one place to another.
+[mc-5] What causes most of the waves you can see on the ocean?
+   * Wind
+     Fish
+     Boats
+     The moon
+   evidence: The waves you can see on the ocean’s surface are caused mostly by wind.
+   explanation shown to the child: The waves you can see on the ocean are caused mostly by wind.
+[mc-6] What is wind?
+   * Moving air
+     Moving water
+     A tall wave
+     A kind of boat
+   evidence: Wind is moving air—it has energy of motion.
+   explanation shown to the child: Wind is moving air, and it has energy of motion.
+[mc-7] When the air moves across the water, what does the wind do to the ocean?
+   * It pushes on the ocean
+     It pulls the ocean up into the sky
+     It freezes the ocean
+     It dries up the ocean
+   evidence: When the air moves across the surface of the water, the wind pushes on the ocean, and energy transfers to the water.
+   explanation shown to the child: The wind pushes on the ocean, and energy transfers to the water.
+[mc-8] The air keeps moving across the water. What happens to the energy transferred to the water?
+   * More and more energy is transferred
+     The energy is taken back out
+     Less and less energy is transferred
+     The energy turns into wind
+   evidence: As the air continues to move, more and more energy is transferred to the water, sometimes creating giant waves!
+   explanation shown to the child: More and more energy is transferred, sometimes creating giant waves.
+[mc-9] As waves move through water, what do objects floating on the surface do?
+   * Bob up and down
+     Sink to the bottom
+     Float straight to the shore at once
+     Stay perfectly still
+   evidence: As waves move through water, objects floating on the water’s surface bob up and down.
+   explanation shown to the child: Floating objects bob up and down as waves move through the water.
+[mc-10] Which TWO things happen to a surfer as a wave moves through the water?
+   * The surfer rises when the wave pushes the board up
+   * The surfer moves forward when the wave pushes the board toward the shore
+     The surfer sinks below the water
+     The surfer turns into a wave
+   evidence: A surfer rises as the wave pushes the board up. The surfer moves forward as the wave pushes the board toward the shore.
+   explanation shown to the child: The wave pushes the board up, so the surfer rises. The wave also pushes the board toward the shore, so the surfer moves forward.
+[mc-11] Which picture shows energy being transferred from boots to water?
+     (picture: panel 7)
+   * (picture: panel 2)
+     (picture: panel 12)
+     (picture: panel 10)
+   evidence: The boots contact the water, and energy is transferred from the boots to the water and causes a change.
+   explanation shown to the child: In this picture, energy is transferred from the boots to the water.
+[mc-12] What is the highest part of a wave called?
+   * The crest
+     The trough
+     The wavelength
+     The wave height
+   evidence: The highest part of a wave is called the crest.
+   explanation shown to the child: The highest part of a wave is called the crest.
+[mc-13] What is the lowest part of a wave called?
+   * The trough
+     The crest
+     The wavelength
+     The wave height
+   evidence: The lowest part of a wave is called the trough.
+   explanation shown to the child: The lowest part of a wave is called the trough.
+[mc-14] What do we call the length of a wave, from one crest to the next crest?
+   * The wavelength
+     The wave height
+     The trough
+     The speed
+   evidence: The length of a wave, from one crest to the next crest, is called a wavelength.
+   explanation shown to the child: The length of a wave, from one crest to the next crest, is called a wavelength.
+[mc-15] What do we call the distance from the top of the crest to the bottom of the trough?
+   * The wave height
+     The wavelength
+     The speed
+     The shore
+   evidence: The distance from the top of the crest to the bottom of the trough is called the wave height.
+   explanation shown to the child: The distance from the top of the crest to the bottom of the trough is called the wave height.
+[mc-16] How was the wave in the side-view picture started?
+   * Wind pushed on the surface of the ocean
+     A boat sailed through it
+     A rock fell in the water
+     Boots stepped in a puddle
+   evidence: Like most ocean waves, this wave was started when wind pushed on the surface of the ocean.
+   explanation shown to the child: Like most ocean waves, this wave was started when wind pushed on the surface of the ocean.
+[mc-17] What can troughs be?
+   * Deep or shallow
+     Red or blue
+     Loud or quiet
+     Wet or dry
+   evidence: Troughs can be deep or shallow.
+   explanation shown to the child: Troughs can be deep or shallow.
+[mc-18] What does it mean when a wave has a short wavelength?
+   * The crests are more closely together
+     The crests are far apart
+     The wave has no crests
+     The wave is always very tall
+   evidence: Or wavelengths can be short, with crests occurring more closely together.
+   explanation shown to the child: A short wavelength means the crests occur more closely together.
+[mc-19] What kind of waves cause greater changes?
+   * Big water waves
+     Tiny ripples
+     Waves that stand still
+     Smooth glass
+   evidence: Big water waves cause greater changes than smaller waves.
+   explanation shown to the child: Big water waves cause greater changes than smaller waves.
+[mc-20] Which wave can toss a boat about for an unpleasant ride?
+   * A wave with a high crest, a deep trough, and short wavelength
+     A wave with a low crest, a shallow trough, and long wavelength
+     A wave with only a small bump
+     A wave that is perfectly flat
+   evidence: A wave with a high crest, a deep trough, and short wavelength can toss a boat about for an unpleasant ride!
+   explanation shown to the child: A wave with a high crest, a deep trough, and short wavelength can toss a boat about.
+[mc-21] Several crests pass a spot in a short time. What does that tell us about the wave?
+   * It is moving quickly
+     It is moving slowly
+     It is a very tall wave
+     It has stopped
+   evidence: Several crests may pass by a given location in a short time, meaning the wave is moving quickly.
+   explanation shown to the child: Several crests passing in a short time means the wave is moving quickly.
+[mc-22] Before the boots step in, what does the surface of the puddle look like?
+   * As smooth as glass
+     Full of bubbles
+     Covered in sand
+     Rough and choppy
+   evidence: In the picture on the left, it is as smooth as glass.
+   explanation shown to the child: In the picture on the left, the puddle is as smooth as glass. There is no motion in the water.
+[mc-23] How do water waves move energy from one place to another?
+   * In predictable patterns
+     In a different random way each time
+     Only upward into the air
+     Only when a boat is near
+   evidence: Water waves move away from the place they start and transfer energy from one place to another in predictable patterns.
+   explanation shown to the child: Water waves transfer energy from one place to another in predictable patterns.
+[mc-24] What is the surface of the ocean always like?
+   * Rippled with waves
+     Frozen solid
+     Flat like a mirror
+     Covered by ships
+   evidence: The surface of the water is always rippled with waves.
+   explanation shown to the child: Water in the ocean is never still. The surface of the water is always rippled with waves.
+[mc-25] After the wind transfers energy to the water, how does that motion energy move?
+   * Through the water as waves
+     Back up into the clouds
+     Down to the sea floor and stops
+     Into the fish
+   evidence: This motion energy then moves through the water as waves.
+   explanation shown to the child: This motion energy then moves through the water as waves.
+[mc-26] What causes the position of the floating surfer to change?
+   * The movement of the water
+     The color of the sky
+     A rope tied to the board
+     Sand on the beach
+   evidence: The movement of the water causes the position of the surfer to change.
+   explanation shown to the child: The movement of the water causes the position of the surfer to change.
+[mc-27] Why do you identify the different parts of a wave?
+   * To describe a wave by its properties
+     To make the wave stop
+     To change the color of the water
+     To make the wave louder
+   evidence: You can identify different wave parts to describe a wave by its properties.
+   explanation shown to the child: You can identify different wave parts to describe a wave by its properties.
+[mc-28] When is identifying and measuring the characteristics of a wave especially helpful?
+   * When scientists compare different waves
+     When you want to stay dry
+     When the ocean is frozen
+     When a puddle dries up
+   evidence: Identifying and measuring different characteristics of a wave is especially helpful when scientists compare different waves.
+   explanation shown to the child: Measuring the parts of a wave is especially helpful when scientists compare different waves.
+[mc-29] Why do scientists and engineers use models of waves?
+   * To help them discuss different kinds of waves and the changes they can cause
+     To stop waves from forming
+     To make the ocean warmer
+     To count the fish in the sea
+   evidence: Scientists and engineers use models of waves to help them discuss different kinds of waves and the different kinds of change that they can cause.
+   explanation shown to the child: Models help scientists and engineers discuss different kinds of waves and the different kinds of change they can cause.
+[mc-30] The book shows a wave moving past a boat. Which way is energy moving through the water?
+   * From left to right
+     Up toward the sky
+     Down into the sand
+     Around in a circle
+   evidence: In this wave, energy is moving through the water from left to right, from in front of the boat to behind it.
+   explanation shown to the child: In this wave, energy is moving through the water from left to right, from in front of the boat to behind it.
+
+== TRAPS ("Wait, is that true?"; confirm every marked answer) ==
+[trap-1] myth: Waves are random. They have no pattern.
+   Sam says, “Waves are random. They have no pattern.” What does the book say?
+   * Waves display regular patterns
+     Waves are random, with no repeating structure
+   evidence: Waves display regular patterns. (p. 3, panel 17)
+   explanation shown to the child: Waves display regular patterns. A set of waves has a repeating structure.
+[trap-2] myth: The ocean is still most of the time.
+   Ana says, “The ocean is still most of the time.” What does the book say?
+     The ocean is still unless a storm comes
+   * Water in the ocean is never still
+   evidence: Water in the ocean is never still. (p. 2, panel 7)
+   explanation shown to the child: Water in the ocean is never still. Its surface is always rippled with waves.
+[trap-3] myth: Only the ocean has waves. A puddle is too small.
+   Max says, “Only the ocean has waves. A puddle is too small.” What does the book say?
+     A puddle is too small for a wave
+   * A wave forms and moves out through the puddle water
+   evidence: A wave forms that moves out through the water in all directions. (p. 1, panel 4)
+   explanation shown to the child: Boots can transfer energy to a puddle, and a wave forms that moves out through the water.
+[trap-4] myth: A tiny wave and a giant wave cause the same change.
+   Zoe says, “A tiny wave and a giant wave cause the same change.” What does the book say?
+   * Big water waves cause greater changes than smaller waves
+     All waves cause exactly the same change
+   evidence: Big water waves cause greater changes than smaller waves. (p. 4, panel 29)
+   explanation shown to the child: Big water waves cause greater changes than smaller waves.
+[trap-5] myth: If lots of crests pass a spot in a short time, the wave is slow.
+   Leo says, “If lots of crests pass a spot in a short time, the wave is slow.” What does the book say?
+   * Several crests passing in a short time means the wave is moving quickly
+     Several crests passing in a short time means the wave is moving slowly
+   evidence: Several crests may pass by a given location in a short time, meaning the wave is moving quickly. (p. 4, panel 32)
+   explanation shown to the child: Several crests passing in a short time means the wave is moving quickly.
+[trap-6] myth: A wave with a long wavelength must be a tall wave.
+   Kim says, “A wave with a long wavelength must be a tall wave.” What does the book say?
+   * Waves can have the same height but different wavelengths
+     A longer wavelength always makes a taller wave
+   evidence: These two waves have the same height but different wavelengths. (p. 4, panel 35)
+   explanation shown to the child: Wavelength and height are different. Two waves can have the same height but different wavelengths.
+[trap-7] myth: Wave height is the distance from one crest to the next crest.
+   Raj says, “Wave height is the distance from one crest to the next crest.” What does the book say?
+   * Wave height is the distance from the top of the crest to the bottom of the trough
+     Wave height is the distance from one crest to the next crest
+   evidence: The distance from the top of the crest to the bottom of the trough is called the wave height. (p. 3, panel 24)
+   explanation shown to the child: Wave height is measured from the top of the crest to the bottom of the trough. The distance from one crest to the next crest is the wavelength.
+
+== TRY IT YOURSELF (safe to do alone? does the result match the Reader sentence?) ==
+[try-1] Make a wave in a bowl
+   1. Put a big bowl on a towel and fill it with water. Wait until the water is still.
+   2. Look at the surface. Is it smooth? Is anything moving?
+   3. Gently touch the water in the middle with one fingertip, or let one drop fall into it.
+   4. Watch the surface. Which way does the wave go?
+   notice: The still water is smooth. When you touch it, energy is transferred to the water and a wave moves out.
+   evidence: A wave forms that moves out through the water in all directions. (p. 1)
+[try-2] Make a floating thing bob
+   1. Fill a sink, or a big bowl on a towel, with water. Float a small, light object on it, like a plastic bottle cap or a toy duck.
+   2. Wait until everything is still.
+   3. Make a wave with your hand, a little way from the object.
+   4. Watch the floating object. What does it do as the wave moves through the water?
+   notice: The object bobs up and down as the wave moves through the water.
+   evidence: As waves move through water, objects floating on the water’s surface bob up and down. (p. 2)
+[try-3] Draw and label a wave
+   1. Draw a wave from the side, like the picture on page 3 of your book.
+   2. Label the crest, the trough, the wavelength and the wave height.
+   3. Check your drawing against the picture on page 3.
+   notice: The crest is the highest part. The trough is the lowest part. The wavelength is measured from one crest to the next crest. The wave height is measured from the top of the crest to the bottom of the trough.
+   evidence: The length of a wave, from one crest to the next crest, is called a wavelength. The distance from the top of the crest to the bottom of the trough is called the wave height. (p. 3)
+[try-4] Make small waves and big waves
+   1. Float a bottle cap in a sink, or in a big bowl on a towel. Wait until the water is still.
+   2. Make a small wave with one fingertip. Watch how much the bottle cap changes.
+   3. Wait until the water is still again. Now make a bigger wave with your whole hand. Watch again.
+   4. Which wave caused the greater change?
+   notice: The bigger wave should cause the greater change.
+   evidence: Big water waves cause greater changes than smaller waves. (p. 4)
+
+== LAB READOUTS (shown when a slider reaches the condition) ==
+  [height-high] Other waves become very tall and steep. (p. 2)
+     evidence: Some of the waves are low and gentle. Other waves become very tall and steep.
+  [height-low] Some of the waves are low and gentle. (p. 2)
+     evidence: Some of the waves are low and gentle. Other waves become very tall and steep.
+  [wl-long] Wavelengths can be long, with a large distance from one crest to the next. (p. 4)
+     evidence: Wavelengths can be long, with a large distance from one crest to the next. Or wavelengths can be short, with crests occurring more closely together.
+  [wl-short] Wavelengths can be short, with crests occurring more closely together. (p. 4)
+     evidence: Or wavelengths can be short, with crests occurring more closely together.
+  [tall-short] A wave with a high crest, a deep trough, and short wavelength can toss a boat about for an unpleasant ride! (p. 4)
+     evidence: A wave with a high crest, a deep trough, and short wavelength can toss a boat about for an unpleasant ride!
+  [speed-fast] Several crests may pass by a given location in a short time, meaning the wave is moving quickly. (p. 4)
+     evidence: Several crests may pass by a given location in a short time, meaning the wave is moving quickly.
+  [speed-slow] Fewer crests may pass by a given location in the same amount of time, meaning the wave is moving slowly. (p. 4)
+     evidence: Or fewer crests may pass by a given location in the same amount of time, meaning the wave is moving slowly.
+
+== PROBES (grown-up page) ==
+[probe-1] ask: A puddle is still. Someone stomps in it. Tell me what happens to the energy, step by step.
+   listen for: Energy goes from the boots into the water. That makes a disturbance. A wave moves out in all directions.
+   common wrong: The boot just pushes the water out of the way, with no mention of energy moving.
+   fix: Show the boots-in-the-puddle panels. Ask: where did the energy start, and where did it go?
+   evidence: The boots contact the water, and energy is transferred from the boots to the water and causes a change. (p. 1, panel 2)
+[probe-2] ask: What makes most of the waves you can see on the ocean?
+   listen for: Mostly wind. The wind pushes on the ocean and energy transfers to the water.
+   common wrong: The moon, the tide, fish or boats.
+   fix: Show the wind panels. The book says the waves you can see are caused mostly by wind.
+   evidence: The waves you can see on the ocean’s surface are caused mostly by wind. (p. 2, panel 10)
+[probe-3] ask: A surfer is on the water and a wave moves through. What happens to the surfer?
+   listen for: The surfer rises as the wave pushes the board up. The surfer moves forward as the wave pushes the board toward the shore.
+   common wrong: Only one of the two, or that the surfer stays in one place.
+   fix: Show the two surfer panels. Let her point to each move.
+   evidence: A surfer rises as the wave pushes the board up. The surfer moves forward as the wave pushes the board toward the shore. (p. 2, panel 15)
+[probe-4] ask: Draw a wave. Label the crest, the trough, the wavelength and the wave height.
+   listen for: Crest is the highest part. Trough is the lowest part. Wavelength goes crest to crest. Wave height goes from the top of the crest to the bottom of the trough.
+   common wrong: Wavelength drawn as a height, or wave height drawn as a width.
+   fix: Show the crest, trough, wavelength and wave height panels in order, then let her fix her drawing.
+   evidence: The length of a wave, from one crest to the next crest, is called a wavelength. The distance from the top of the crest to the bottom of the trough is called the wave height. (p. 3, panel 20)
+[probe-5] ask: A friend says a long wavelength means a tall wave. What do you say?
+   listen for: Wavelength and wave height are different things. Two waves can have the same height but different wavelengths.
+   common wrong: Agreeing: that long means tall.
+   fix: Show the two graph panels together (same wavelength, then same height), then the matching trap card in her Wait, is that true? box.
+   evidence: These two waves have the same height but different wavelengths. (p. 4, panel 35)
+[probe-6] ask: Several crests pass a post in a short time. Is the wave moving quickly or slowly? How do you know?
+   listen for: Quickly. Several crests passing in a short time means the wave is moving quickly.
+   common wrong: Slowly, because the crests look crowded together.
+   fix: Show the two post panels. Count crests together for the same amount of time.
+   evidence: Several crests may pass by a given location in a short time, meaning the wave is moving quickly. (p. 4, panel 32)
+[probe-7] ask: Which causes greater changes, a big water wave or a smaller one? What is one example?
+   listen for: Big water waves cause greater changes than smaller waves.
+   common wrong: They cause the same change.
+   fix: Show the sand castle panel, then the lab with a small wave and a big wave.
+   evidence: Big water waves cause greater changes than smaller waves. (p. 4, panel 29)
+[probe-8] ask: Look at the bottom wave in each pair on page 4. In which are the crests more frequent? Explain.
+   listen for: The wave with the shorter wavelength has crests more closely together, so its crests occur more frequently. (The Reader does not print this answer; it follows from its sentence about short wavelengths.)
+   common wrong: Picking the taller wave, or the wave in the left pair.
+   fix: Show the four-graph panel. Ask: which wave has crests closer together?
+   evidence: Or wavelengths can be short, with crests occurring more closely together. (p. 4, panel 36)
+
+== FACT OR FIB ==
+[tf-1] A still puddle has no visible changes on its surface.  -> True   evidence: No visible changes are happening on its surface.
+[tf-2] A wave in a puddle moves out in only one direction.  -> False   evidence: A wave forms that moves out through the water in all directions.
+[tf-3] Water waves move away from the place they start and transfer energy.  -> True   evidence: Water waves move away from the place they start and transfer energy from one place to another in predictable patterns.
+[tf-4] The surface of the ocean is often perfectly still.  -> False   evidence: Water in the ocean is never still.
+[tf-5] Most ocean waves you can see are caused by wind.  -> True   evidence: The waves you can see on the ocean’s surface are caused mostly by wind.
+[tf-6] As waves pass, objects floating on the water bob up and down.  -> True   evidence: As waves move through water, objects floating on the water’s surface bob up and down.
+[tf-7] The highest part of a wave is called the trough.  -> False   evidence: The highest part of a wave is called the crest.
+[tf-8] A wavelength is the length of a wave from one crest to the next crest.  -> True   evidence: The length of a wave, from one crest to the next crest, is called a wavelength.
+[tf-9] Big water waves cause greater changes than smaller waves.  -> True   evidence: Big water waves cause greater changes than smaller waves.
+[tf-10] Wavelengths can only be long.  -> False   evidence: Wavelengths can be long, with a large distance from one crest to the next. Or wavelengths can be short, with crests occurring more closely together.
+[tf-11] If fewer crests pass a spot in the same amount of time, the wave is moving slowly.  -> True   evidence: Or fewer crests may pass by a given location in the same amount of time, meaning the wave is moving slowly.
+[tf-12] Two waves with the same wavelength must have the same height.  -> False   evidence: These two waves have the same wavelength but different heights.
+[tf-13] Wave height is the distance from the top of the crest to the bottom of the trough.  -> True   evidence: The distance from the top of the crest to the bottom of the trough is called the wave height.
+[tf-14] Moving feet bring energy of motion into the puddle.  -> True   evidence: In the picture on the right, moving feet introduce energy of motion.
+[tf-15] Energy transfers through the water as the surfer floats on the surface.  -> True   evidence: Energy transfers through the water as the surfer floats on the surface.
+[tf-16] All ocean waves are low and gentle.  -> False   evidence: Some of the waves are low and gentle. Other waves become very tall and steep.
+[tf-17] Crests can be high or low.  -> True   evidence: Crests can be high or low.
+[tf-18] Different size waves have different properties.  -> True   evidence: Different size waves have different properties.
+[tf-19] The speed of energy transfer through water is always the same.  -> False   evidence: The speed of energy transfer through water varies as well.
+[tf-20] Scientists and engineers use models of waves.  -> True   evidence: Scientists and engineers use models of waves to help them discuss different kinds of waves and the different kinds of change that they can cause.
+
+== ORDER ==
+  Air moves across the surface of the water.
+     evidence: When the air moves across the surface of the water, the wind pushes on the ocean, and energy transfers to the water.
+  The wind pushes on the ocean.
+     evidence: When the air moves across the surface of the water, the wind pushes on the ocean, and energy transfers to the water.
+  Energy transfers to the water.
+     evidence: When the air moves across the surface of the water, the wind pushes on the ocean, and energy transfers to the water.
+  More and more energy is transferred as the air continues to move.
+     evidence: As the air continues to move, more and more energy is transferred to the water, sometimes creating giant waves!
+  The motion energy moves through the water as waves.
+     evidence: This motion energy then moves through the water as waves.
+  Floating objects bob up and down.
+     evidence: As waves move through water, objects floating on the water’s surface bob up and down.
+
+== CAUSE -> EFFECT ==
+  Air moves across the surface of the water and the wind pushes on the ocean  =>  Energy transfers to the water
+     evidence: When the air moves across the surface of the water, the wind pushes on the ocean, and energy transfers to the water.
+  The air continues to move  =>  More and more energy is transferred, sometimes creating giant waves
+     evidence: As the air continues to move, more and more energy is transferred to the water, sometimes creating giant waves!
+  Waves move through water  =>  Floating objects bob up and down
+     evidence: As waves move through water, objects floating on the water’s surface bob up and down.
+  The wave pushes the board up  =>  The surfer rises
+     evidence: A surfer rises as the wave pushes the board up.
+  The wave pushes the board toward the shore  =>  The surfer moves forward
+     evidence: The surfer moves forward as the wave pushes the board toward the shore.
+  A water wave is big  =>  It causes greater changes than smaller waves
+     evidence: Big water waves cause greater changes than smaller waves.
+
+== DEEP QUESTIONS ==
+[why] Why does a still puddle make a wave when boots stomp into it?
+   premise: The puddle was as smooth as glass. There was no motion in the water. (p. 1)
+   premise: The boots contact the water, and energy is transferred from the boots to the water and causes a change. (p. 1)
+   starter: The still puddle made a wave because...
+   checklist: Energy is transferred from the boots to the water. (p. 1)
+   checklist: The change is a disturbance in the water that we can see. (p. 1)
+   checklist: A wave forms that moves out through the water in all directions. (p. 1)
+   talk: Tell a grown-up what happens to the energy of the moving boots, step by step.
+[compare] How are wave height and wavelength different?
+   premise: The length of a wave, from one crest to the next crest, is called a wavelength. (p. 3)
+   premise: The distance from the top of the crest to the bottom of the trough is called the wave height. (p. 3)
+   starter: Wave height and wavelength are different because...
+   checklist: Wavelength is measured from one crest to the next crest. (p. 3)
+   checklist: Wave height is measured from the top of the crest to the bottom of the trough. (p. 3)
+   checklist: Two waves can have the same height but different wavelengths. (p. 4)
+   talk: Draw a wave. Point to its wave height with one finger and its wavelength with the other.
+[whatif] What if the wind kept blowing across the ocean and never stopped? What might happen to the waves?
+   premise: As the air continues to move, more and more energy is transferred to the water, sometimes creating giant waves! (p. 2)
+   starter: If the wind kept blowing, the waves might...
+   checklist: More and more energy might be transferred to the water. (p. 2)
+   checklist: The waves might become giant. The book says this happens sometimes. (p. 2)
+   checklist: Big water waves cause greater changes than smaller waves. (p. 4)
+   talk: What changes might giant waves cause? Use the book to back up your idea.
+[judge] You are in a boat on the ocean. Would you rather ride waves with a high crest, a deep trough, and short wavelength, or low and gentle waves? Use facts from the book.
+   premise: A wave with a high crest, a deep trough, and short wavelength can toss a boat about for an unpleasant ride! (p. 4)
+   premise: Some of the waves are low and gentle. (p. 2)
+   starter: I would rather ride the... waves because...
+   checklist: A wave with a high crest, a deep trough, and short wavelength can toss a boat about for an unpleasant ride. (p. 4)
+   checklist: Some of the waves are low and gentle. (p. 2)
+   checklist: Big water waves cause greater changes than smaller waves. (p. 4)
+   talk: Which would you choose, and which fact from the book is your best reason?
+
+== PANELS ==
+--- panel 1 (Reader p. 1)
+  caption: Look at this puddle. The water is as smooth as glass. Nothing moves, so there are  no visible changes  on its surface.
+  alt text: A pair of red rain boots stands in a perfectly smooth puddle. The water is flat like glass and shows a clear reflection.
+  Mia: The puddle looks like a mirror. Nothing is moving.
+  Ms. Reyes: Remember this still water. We are about to change it.
+--- panel 2 (Reader p. 1)
+  caption: Now the boots move. Moving feet add  energy of motion . The boots hit the water, and energy is  transferred  from the boots to the water. That causes a change.
+  alt text: The red boots stomp into the puddle. A crown of droplets flies up and ripple rings spread across the water.
+  Mia: Splash! My boots just gave the puddle some energy.
+  Ms. Reyes: Energy moved from the boots into the water. That caused a change.
+  test note: Energy is transferred from the boots to the water, and that causes a change.
+--- panel 3 (Reader p. 1)
+  caption: The change is a  disturbance . A disturbance is an interruption of stillness. The calm water was interrupted, and we can see it.
+  alt text: Close view of a puddle after a drop falls in. The smooth water is broken by ripple rings spreading from one spot.
+  Mia: The still water got interrupted. I can see the ripples!
+  Ms. Reyes: That is a disturbance: an interruption of stillness.
+--- panel 4 (Reader p. 1)
+  caption: A  wave  forms. Watch the rings spread out from where the boot landed. The wave moves out through the water in  all directions .
+  alt text: A top view of a puddle. Rings spread out from a red dot labeled start. Arrows point away from the dot in all directions.
+  Mia: The rings go out every way at once.
+  Ms. Reyes: A wave is a disturbance that transfers energy.
+  test note: A wave moves out through the water in all directions.
+--- panel 5 (Reader p. 1)
+  caption: Water waves travel away from the place they start. As they move, they  transfer energy  from one place to another.
+  alt text: A red boot touches the water at the left. A long arrow points to the right with the words energy moves away.
+  Ms. Reyes: The energy starts here and travels out through the water.
+  Mia: So a wave carries energy from one place to another?
+--- panel 6 (Reader p. 1)
+  caption: The wave does not move any which way. It moves in a  predictable pattern . Watch the same shape come again and again.
+  alt text: A wave moves to the right. Red arrows between the crests show the same spacing again and again.
+  Mia: Same bumps, same spacing, over and over.
+  Ms. Reyes: That is a predictable pattern. We know what comes next.
+--- panel 7 (Reader p. 2)
+  caption: Imagine you are in the middle of the ocean. What would you expect to see?  Water that is never still. 
+  alt text: Open ocean in every direction to the horizon, with no land in sight. The water is gently moving.
+  Mia: Water everywhere, and it keeps moving.
+  Ms. Reyes: Water in the ocean is never still.
+--- panel 8 (Reader p. 2)
+  caption: Look closely at the surface. It is always rippled with waves.
+  alt text: A close view of the ocean surface covered with small ripples and little waves, with sunlight sparkling on them.
+  Mia: The ripples go on and on.
+  Ms. Reyes: The surface of the water is always rippled with waves.
+--- panel 9 (Reader p. 2)
+  caption: Waves come in different sizes. Some are low and gentle. Others become very tall and steep.
+  alt text: A split picture. On the left, low gentle waves under a calm sky. On the right, very tall steep waves with white foam.
+  Mia: This one is low and gentle.
+  Ms. Reyes: This one is very tall and steep!
+--- panel 10 (Reader p. 2)
+  caption: What causes ocean waves? The waves you can see are caused  mostly by wind . Wind is moving air, and moving air has energy of motion.
+  alt text: A windy day at the sea. Grass bends, a kite flies, a sailboat leans, and spray blows off small waves, all in the same direction.
+  Mia: The wind is moving across the water.
+  Ms. Reyes: Wind is moving air. It has energy of motion.
+--- panel 11 (Reader p. 2)
+  caption: Here is how it works. The air moves across the water. The wind  pushes  on the ocean, and  energy transfers  to the water.
+  alt text: Gray wind arrows blow across the water from the left. Red arrows point down into the water and say energy transfers to the water.
+  Ms. Reyes: Moving air pushes on the ocean.
+  Mia: And the push moves energy into the water.
+  test note: The wind pushes on the ocean, and energy transfers to the water.
+--- panel 12 (Reader p. 2)
+  caption: The air keeps moving.  More and more energy  is transferred to the water. Sometimes the result is giant waves!
+  alt text: A giant ocean wave with a curling white crest rolls across the sea, with more big waves behind it.
+  Mia: Wow! That wave is giant!
+  Ms. Reyes: The wind kept adding more and more energy.
+--- panel 13 (Reader p. 2)
+  caption: That motion energy does not stay in one place. It  moves through the water as waves . With more and more energy, the waves can get bigger.
+  alt text: Three boxes with waves that get taller from left to right. Lightning bolts above them increase from one to five. An arrow says more and more energy.
+  Mia: More energy, bigger waves?
+  Ms. Reyes: Sometimes. The book says the energy can create giant waves.
+--- panel 14 (Reader p. 2)
+  caption: Watch the duck. As waves move through the water, objects floating on the surface  bob up and down .
+  alt text: A rubber duck floats on a moving wave and goes up and down. A red arrow shows the up-and-down motion.
+  Mia: The duck goes up, then down, then up again.
+  Ms. Reyes: That is what floating objects do as waves move through water.
+  test note: As waves move through water, floating objects bob up and down.
+--- panel 15 (Reader p. 2)
+  caption: A surfer floats on the water. A wave comes and pushes the board  up . The surfer rises.
+  alt text: A surfer on a white board floats on a smooth swell. The water forms a rounded hump that lifts the board.
+  Surfer: The wave is pushing my board up!
+  Mia: Up she goes!
+--- panel 16 (Reader p. 2)
+  caption: The same wave pushes the board  toward the shore , so the surfer moves forward. The movement of the water changes where the surfer is.
+  alt text: The same surfer rides forward on a wave toward a sandy beach with palm trees.
+  Surfer: Now the wave carries me toward the shore!
+  Ms. Reyes: The movement of the water causes the position of the surfer to change.
+  test note: A wave can change where a surfer is: up and down, and forward toward the shore.
+--- panel 17 (Reader p. 3)
+  caption: A wave is  not random . Waves display  regular patterns .
+  alt text: A wave line with five identical bumps. Shaded bands mark each repeat. The words say regular patterns, not random.
+  Mia: Why do all the bumps look the same?
+  Ms. Reyes: Waves display regular patterns.
+--- panel 18 (Reader p. 3)
+  caption: Look carefully at a set of waves. They have a  repeating structure . Each wave has parts, and we use the parts to describe it.
+  alt text: A wave line with a gold box that jumps from one wave to the next. Each box holds the same shape. The words say repeating structure.
+  Ms. Reyes: The same shape comes again and again.
+  Mia: So I can describe a wave by its parts.
+--- panel 19 (Reader p. 3)
+  caption: Scientists identify and measure the parts of a wave. That is especially helpful when they  compare  different waves.
+  alt text: Two people on a wooden pier, one with a clipboard and one with a pole, measure waves of different sizes in the water below.
+  Mia: They are measuring waves.
+  Ms. Reyes: Measuring helps scientists compare different waves.
+--- panel 20 (Reader p. 3)
+  caption: Let’s look at a typical water wave from the side. Wind pushed on the ocean to start it. Here are its parts:  crest, trough, wavelength  and  wave height .
+  alt text: A side view of a water wave. Labels show two crests, the wavelength between them, three troughs and the wave height.
+  Ms. Reyes: Every wave has these four parts.
+  Mia: I will learn them one at a time.
+--- panel 21 (Reader p. 3)
+  caption: The highest part of a wave is called the  crest .
+  alt text: A wave with its highest point marked by a red dot. The word crest is written above it.
+  Mia: The crest is the top of the bump.
+  Ms. Reyes: The highest part of a wave. Remember crest.
+  test note: The crest is the highest part of a wave.
+--- panel 22 (Reader p. 3)
+  caption: The lowest part of a wave is called the  trough . Say it “trof.”
+  alt text: A wave with its lowest point marked by a red dot. The word trough is written above it.
+  Mia: And the trough is the very bottom.
+  Ms. Reyes: The lowest part of a wave.
+  test note: The trough is the lowest part of a wave.
+--- panel 23 (Reader p. 3)
+  caption: The length of a wave, from one crest to the next crest, is called the  wavelength .
+  alt text: A wave with a red double arrow from one crest to the next crest. The word wavelength is written above the arrow.
+  Mia: Crest to crest. That is the wavelength.
+  Ms. Reyes: You measure along the wave, from one crest to the next.
+  test note: Wavelength is the distance from one crest to the next crest.
+--- panel 24 (Reader p. 3)
+  caption: The distance from the top of the crest to the bottom of the trough is called the  wave height .
+  alt text: A wave with dashed lines at the top of a crest and the bottom of a trough. A red double arrow between them is labeled wave height.
+  Ms. Reyes: Wave height goes from the top of a crest to the bottom of a trough.
+  Mia: So wave height is not the same as wavelength.
+  test note: Wave height is the distance from the top of the crest to the bottom of the trough.
+--- panel 25 (Reader p. 3)
+  caption: Energy moves through the water from left to right, from in front of the boat to behind it.
+  alt text: A wave moves to the right and a small boat bobs on it. A red arrow above says energy moves left to right.
+  Mia: The wave moves along, and the boat bobs.
+  Ms. Reyes: Energy is moving through the water from left to right.
+--- panel 26 (Reader p. 4)
+  caption: Different size waves have different properties. Crests can be  high or low . Troughs can be  deep or shallow .
+  alt text: Two waves side by side. The left has high crests and deep troughs. The right has low crests and shallow troughs.
+  Mia: This wave is tall. This one is small.
+  Ms. Reyes: High crests and deep troughs, or low crests and shallow troughs.
+--- panel 27 (Reader p. 4)
+  caption: Wavelengths can be  long , with a large distance from one crest to the next. Or they can be  short , with crests more closely together.
+  alt text: Two waves. The top wave has crests far apart and is labeled long wavelength. The bottom wave has crests close together and is labeled short wavelength.
+  Mia: Far apart is long. Close together is short.
+  Ms. Reyes: Both are wavelengths. They are just different sizes.
+--- panel 28 (Reader p. 4)
+  caption: Scientists and engineers use  models  of waves. A model helps them discuss different kinds of waves and the changes the waves can cause.
+  alt text: Two scientists in a lab watch a wave travel along a clear tank of water pushed by a small paddle.
+  Mia: They made a small wave on purpose.
+  Ms. Reyes: A model helps scientists talk about waves.
+--- panel 29 (Reader p. 4)
+  caption:  Big water waves cause greater changes  than smaller waves.
+  alt text: A split beach scene. On the left, small waves lap at a sand castle that is still standing. On the right, a big wave has knocked the castle down.
+  Mia: The little waves barely touch it.
+  Ms. Reyes: Big water waves cause greater changes than smaller waves.
+  test note: Big water waves cause greater changes than smaller waves.
+--- panel 30 (Reader p. 4)
+  caption: A wave with a high crest, a deep trough, and short wavelength can toss a boat about for an unpleasant ride!
+  alt text: A small fishing boat tilts on steep waves with crests close together. A sailor in a yellow raincoat holds the rail.
+  Mia: Poor boat! Those waves are steep.
+  Ms. Reyes: High crest, deep trough, short wavelength: a bumpy ride.
+--- panel 31 (Reader p. 4)
+  caption: The speed of energy transfer through water  varies  too. Some waves are moving quickly. Others are moving slowly.
+  alt text: Two wave lines. The top one moves quickly and has a long arrow. The bottom one moves slowly and has a short arrow.
+  Mia: Varies means different, right?
+  Ms. Reyes: Yes. It can be different from one wave to another.
+--- panel 32 (Reader p. 4)
+  caption: Stand at one spot and count.  Several crests  pass by in a short time. That means the wave is  moving quickly .
+  alt text: A wave moves past a post while a stopwatch runs. Many crests pass the post in the same time. The words say moving quickly.
+  Mia: So many crests are zooming past the post!
+  Ms. Reyes: Several crests in a short time means the wave is moving quickly.
+  test note: Several crests passing a spot in a short time means the wave is moving quickly.
+--- panel 33 (Reader p. 4)
+  caption: Use the same amount of time. Now  fewer crests  pass by. That means the wave is  moving slowly .
+  alt text: A wave moves past a post while a stopwatch runs. Only a few crests pass the post in the same time. The words say moving slowly.
+  Mia: Only a couple of crests this time.
+  Ms. Reyes: Fewer crests in the same amount of time means the wave is moving slowly.
+--- panel 34 (Reader p. 4)
+  caption: These two waves have the  same wavelength  but  different heights .
+  alt text: Two wave line graphs, one above the other. Dashed lines show that their crests line up. One wave is tall and the other is short.
+  Mia: The crests line up, but one wave is taller.
+  Ms. Reyes: Same wavelength. Different heights.
+--- panel 35 (Reader p. 4)
+  caption: These two waves have the  same height  but  different wavelengths .
+  alt text: Two wave line graphs, one above the other. Dashed lines show that both waves are the same height. The top has fewer crests and the bottom has more.
+  Mia: Both are the same height, but the bottom one has more crests.
+  Ms. Reyes: Same height. Different wavelengths.
+--- panel 36 (Reader p. 4)
+  caption: Now it is your turn. Look at the bottom wave in each pair. In which of these waves do the crests occur  more frequently ? How do you know?
+  alt text: Four wave line graphs in two pairs. The two bottom graphs are marked A and B.
+  Mia: I will check how close the crests are.
+  Ms. Reyes: Look at the wavelength, then explain your thinking.
+--- vocabulary wave: A disturbance that transfers energy through matter or through space.
+--- vocabulary disturbance: A disturbance is an interruption of stillness.
+--- vocabulary crest: The highest part of a wave.
+--- vocabulary trough: The lowest part of a wave.
+--- vocabulary wavelength: The distance from one crest to the next crest of a wave.
+--- vocabulary waveheight: The vertical distance from the top of the crest to the bottom of the trough of a wave.
+--- true/false 1: A still puddle has no visible changes on its surface. Yes. No visible changes are happening on its surface (p. 1).
+--- true/false 2: A wave in a puddle moves out in only one direction. A fib. The wave moves out through the water in all directions (p. 1).
+--- true/false 3: Water waves move away from the place they start and transfer energy. Yes. Waves transfer energy from one place to another (p. 1).
+--- true/false 4: The surface of the ocean is often perfectly still. A fib. Water in the ocean is never still (p. 2).
+--- true/false 5: Most ocean waves you can see are caused by wind. Yes. The waves you can see are caused mostly by wind (p. 2).
+--- true/false 6: As waves pass, objects floating on the water bob up and down. Yes. Floating objects bob up and down (p. 2).
+--- true/false 7: The highest part of a wave is called the trough. A fib. The highest part is the crest. The trough is the lowest part (p. 3).
+--- true/false 8: A wavelength is the length of a wave from one crest to the next crest. Yes. That distance is called a wavelength (p. 3).
+--- true/false 9: Big water waves cause greater changes than smaller waves. Yes. Big water waves cause greater changes (p. 4).
+--- true/false 10: Wavelengths can only be long. A fib. Wavelengths can be long or short (p. 4).
+--- true/false 11: If fewer crests pass a spot in the same amount of time, the wave is moving slowly. Yes. Fewer crests in the same amount of time means the wave is moving slowly (p. 4).
+--- true/false 12: Two waves with the same wavelength must have the same height. A fib. Two waves can have the same wavelength but different heights (p. 4).
+--- true/false 13: Wave height is the distance from the top of the crest to the bottom of the trough. Yes. That distance is called the wave height (p. 3).
+--- true/false 14: Moving feet bring energy of motion into the puddle. Yes. Moving feet introduce energy of motion (p. 1).
+--- true/false 15: Energy transfers through the water as the surfer floats on the surface. Yes. Energy transfers through the water as the surfer floats (p. 2).
+--- true/false 16: All ocean waves are low and gentle. A fib. Some waves are low and gentle, but other waves become very tall and steep (p. 2).
+--- true/false 17: Crests can be high or low. Yes. Crests can be high or low (p. 4).
+--- true/false 18: Different size waves have different properties. Yes. Different size waves have different properties (p. 4).
+--- true/false 19: The speed of energy transfer through water is always the same. A fib. The speed of energy transfer through water varies (p. 4).
+--- true/false 20: Scientists and engineers use models of waves. Yes. Models help them discuss different kinds of waves (p. 4).
+--- big question: Energy goes into the water, and a wave carries it from place to place. Floating objects bob up and down, and a surfer rises and moves forward. Big water waves cause greater changes than smaller waves.
+--- big question reason: Energy goes into the water The boots, or the wind, transfer energy to the water.
+--- big question reason: A wave carries it away A wave forms and moves out through the water in all directions.
+--- big question reason: Things bob and move Floating objects bob up and down, and a surfer rises and moves forward.
+--- big question reason: Big waves change more Big water waves cause greater changes than smaller waves.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

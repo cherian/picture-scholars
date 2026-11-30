@@ -1,0 +1,24 @@
+{
+  "source": "Bundled CKHG Medieval Europe Teacher Guide: Unit Assessment Q20, printed p. 194/PDF 200; official answer b at printed p. 214/PDF 220. Both pages visually verified and appended to tg.txt. Chapter 16 timeline supplies 1154. No activity page exists for this chapter. Core vocabulary follows the seven Reader entries; duke, duchy, and annulment are TG variations, not extra Reader cards.",
+  "answers": {
+    "mc-unit-q20": 1
+  },
+  "vocab": [
+    "duchess",
+    "annul",
+    "proposal",
+    "hold-court",
+    "crusade",
+    "ransom",
+    "reform"
+  ],
+  "bqPoints": 4,
+  "officialTimelineCards": [
+    {
+      "year": "1154",
+      "text": "In 1154, Eleanor of Aquitaine became the queen of England. She ruled with her husband, Henry II. Eleanor was thought to be the most influential woman in Europe.",
+      "displayed": false,
+      "reason": "date absent from this Reader chapter"
+    }
+  ]
+}

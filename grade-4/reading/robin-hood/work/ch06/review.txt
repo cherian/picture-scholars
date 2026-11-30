@@ -1,0 +1,524 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Why did Robin and Little John go to the brook?
+   * To quench their thirst
+     To catch fish for supper
+     To wash their clothes
+     To meet the Sheriff
+   evidence: One fine morning soon after the proud Sheriff had been humbled, Robin Hood and Little John passed not far from the footbridge where they had fought their memorable battle and directed their steps to the brook to quench their thirst.
+   explanation shown to the child: They directed their steps to the brook to quench their thirst (p. 67).
+[mc-2] What grew in the broad fields on each side of the highway?
+   * Tender young wheat
+     Tall green corn
+     Rows of apple trees
+     Red roses
+   evidence: On each side of the dusty highway stretched out broad fields of tender young wheat.
+   explanation shown to the child: Broad fields of tender young wheat stretched out on each side (p. 67).
+[mc-3] What color was the stranger's whole costume?
+   * Scarlet
+     Lincoln green
+     Black
+     Sky blue
+   evidence: His whole costume was scarlet, from the feather to the silk hose on his legs.
+   explanation shown to the child: His whole costume was scarlet, from the feather to the silk hose on his legs (p. 68).
+[mc-4] What pictures were embossed on the stranger's scabbard?
+   * Tilting knights and weeping ladies
+     Deer and hunting dogs
+     Kings and queens on thrones
+     Ships on the sea
+   evidence: A good sword hung at his side, its scabbard all embossed with tilting knights and weeping ladies.
+   explanation shown to the child: The scabbard was all embossed with tilting knights and weeping ladies (p. 68).
+[mc-5] What did Robin bet against a shilling?
+   * His longbow
+     His golden arrow
+     His hunting horn
+     His sword
+   evidence: I’ll bet my longbow against a shilling that he would run at the sight of a quarterstaff.
+   explanation shown to the child: Robin said, "I'll bet my longbow against a shilling" (p. 69).
+[mc-6] Where did Robin tell Little John to stay?
+   * Behind a bush
+     Up in a tree
+     On the footbridge
+     Back at the camp
+   evidence: Stay behind this bush, and I will get some sport out of him.
+   explanation shown to the child: Robin said, "Stay behind this bush" (p. 69).
+[mc-7] What did Robin tell the stranger he was?
+   * A public tax gatherer
+     The Sheriff's man
+     A poor beggar
+     A forester of the King
+   evidence: “My name does not matter,” said Robin, “but I am a public tax gatherer.
+   explanation shown to the child: Robin said, "I am a public tax gatherer" (p. 69).
+[mc-8] Why did the stranger say he could not show Robin his purse?
+   * He needed every penny it contains
+     It was empty
+     He had lost it on the road
+     It belonged to the Queen
+   evidence: I need every penny it contains.
+   explanation shown to the child: He said, "I need every penny it contains" (p. 71).
+[mc-9] How did the stranger get a stick to fight with?
+   * He pulled up a little tree, root and all
+     He cut one with his sword
+     He borrowed one from Little John
+     He picked one up from the road
+   evidence: Up it came, root and all, as though it were a stalk of corn, and the stranger walked back, trimming it quietly, as if pulling up trees were the easiest thing in the world.
+   explanation shown to the child: Up it came, root and all, as though it were a stalk of corn (p. 72).
+[mc-10] How many times did Robin strike the scarlet man?
+   * Three times
+     Once
+     Twice
+     Ten times
+   evidence: Three times Robin struck the scarlet man with blows that would have bowled over an ordinary man.
+   explanation shown to the child: Three times Robin struck the scarlet man (p. 73).
+[mc-11] Where did the stranger's second blow strike Robin?
+   * Under the arm
+     On the head
+     On the knee
+     On the back
+   evidence: And while he was dancing about in pain, the other’s staff came swinging through the dust cloud—zip!—and struck him under the arm.
+   explanation shown to the child: The other's staff came swinging through the dust cloud and struck him under the arm (p. 73).
+[mc-12] Who stopped the fight?
+   * Little John, bursting out of the bushes
+     Will Stutely, with his bow
+     The Sheriff's men
+     Maid Marian
+   evidence: “Hold!” said he, bursting out of the bushes and seizing the stranger’s weapons.
+   explanation shown to the child: "Hold!" said Little John, bursting out of the bushes and seizing the stranger's weapons (p. 73).
+[mc-13] What did Robin do at the brook after the fight?
+   * He drank deep and washed his face and hands
+     He caught a fish
+     He mended his split sleeve
+     He fell asleep in the clover
+   evidence: And he went to the brook, drank deep, and washed his face and hands.
+   explanation shown to the child: He went to the brook, drank deep, and washed his face and hands (p. 74).
+[mc-14] Who did the stranger turn out to be?
+   * Robin's cousin, Will Gamewell
+     The Sheriff's son
+     A knight from the King's court
+     Much, the miller's son
+   evidence: “Will Gamewell! My dear cousin Will Gamewell!” shouted Robin, throwing his arms about Will with affection.
+   explanation shown to the child: Robin shouted, "Will Gamewell! My dear cousin Will Gamewell!" (p. 75).
+[mc-15] What did Robin win for Maid Marian at the great shooting match?
+   * The golden arrow
+     A silver cup
+     A fine white horse
+     A purse of gold
+   evidence: I saw Maid Marian not long after the great shooting match at Nottingham, when you won her the golden arrow.
+   explanation shown to the child: Will saw Marian after the great shooting match at Nottingham, when Robin won her the golden arrow (p. 75).
+[mc-16] Where did Maid Marian say she must return?
+   * To Queen Eleanor's court
+     To Sherwood Forest
+     To Gamewell Lodge
+     To the Sheriff's house
+   evidence: Maid Marian asked me to tell you, if I ever saw you, that she must return to Queen Eleanor’s court, but she can never forget the happy days in Sherwood.
+   explanation shown to the child: Marian said she must return to Queen Eleanor's court (pp. 75-76).
+[mc-17] What did the steward call Will's father?
+   * A meddling old fool
+     A brave old knight
+     A greedy old miser
+     A lazy old dog
+   evidence: That wicked servant called my father ‘a meddling old fool.’
+   explanation shown to the child: That wicked servant called Will's father "a meddling old fool" (p. 76).
+[mc-18] Why did Will leave home and seek Robin in Sherwood?
+   * The Sheriff would use what happened to hound his father
+     His father sent him away in anger
+     He wanted to win the golden arrow
+     The Queen sent him with a message
+   evidence: I knew that the Sheriff would use this as a reason to hound my father if I stayed, so I told him I would seek you in Sherwood.”
+   explanation shown to the child: Will knew the Sheriff would use this as a reason to hound his father if he stayed (p. 77).
+[mc-19] Why did Robin call his cousin Will Scarlet?
+   * In scarlet he came to them
+     Scarlet was his mother's name
+     He had a scarlet face from the fight
+     He liked scarlet roses
+   evidence: In scarlet he came to us, and that shall be his name.
+   explanation shown to the child: Robin said, "In scarlet he came to us, and that shall be his name" (p. 77).
+[mc-20] What did Will ask Little John to promise?
+   * To cross a staff with him in a friendly bout some day
+     To teach him to shoot a longbow
+     To keep his secret from Robin
+     To carry a message to Marian
+   evidence: Shake hands with me, if you will, and promise me to cross a staff with me in friendly bout some day!”
+   explanation shown to the child: Will said, "promise me to cross a staff with me in friendly bout some day!" (p. 77).
+
+== FACT OR FIB ==
+[tf-1] Robin and Little John lay on their backs amid some clover blossoms.  -> True   evidence: Once they reached the bank of the brook, the two friends lay flat on their backs amid some clover blossoms and gazed up at the clouds in silence.
+[tf-2] Little John said the stranger's legs were weak and thin.  -> False   evidence: Look, those legs are strong and straight.
+[tf-3] The stranger had long yellow hair.  -> True   evidence: His hair was long and yellow and hung in clusters about his shoulders.
+[tf-4] The stranger said he was in a great hurry that morning.  -> False   evidence: Pray continue, if you are not done, for I am in no hurry this morning.”
+[tf-5] The scarlet stranger smiled sweetly at Robin's speech.  -> True   evidence: The scarlet stranger smiled sweetly, as though a lady were paying him a compliment.
+[tf-6] The scarlet man hit Robin only twice.  -> True   evidence: Only twice did the scarlet man hit Robin, but the second blow was enough to finish him.
+[tf-7] The book compares the uprooted tree to a stalk of wheat.  -> False   evidence: Up it came, root and all, as though it were a stalk of corn, and the stranger walked back, trimming it quietly, as if pulling up trees were the easiest thing in the world.
+[tf-8] After the fight, the sleeve of Robin's jerkin was split.  -> True   evidence: His clothes were coated with dirt, one of his hose had slipped half way down from his knee, the sleeve of his jerkin was split, and his face was streaked with sweat and dirt.
+[tf-9] Robin said his fame had tumbled sadly about in the dust today.  -> True   evidence: “But my fame has tumbled sadly about in the dust today.”
+[tf-10] Will said the old Squire was weak and sickly.  -> False   evidence: As for the old Squire, he is still strong and hearty.
+[tf-11] The steward won favor in the house while Will was away at school.  -> True   evidence: He had a steward, a surly fellow, who, while I was away at school, bootlicked his way into favor until he lorded it over the whole house.
+[tf-12] Robin, Little John and Will all swore to be true each to the other.  -> True   evidence: “Aye, welcome, Will Scarlet!” said Little John, and they all clasped hands again and swore to be true each to the other.
+
+== ORDER ==
+  Robin and Little John lie in the clover by the brook.
+     evidence: Once they reached the bank of the brook, the two friends lay flat on their backs amid some clover blossoms and gazed up at the clouds in silence.
+  Robin plants himself in the scarlet stranger's way.
+     evidence: So saying, Robin Hood stepped out and planted himself in the way of the scarlet stranger.
+  The stranger pulls up a little tree, root and all.
+     evidence: Up it came, root and all, as though it were a stalk of corn, and the stranger walked back, trimming it quietly, as if pulling up trees were the easiest thing in the world.
+  Down goes Robin into the dust of the road.
+     evidence: Down went Robin as though he were a bowling pin—flat down into the dust of the road.
+  Robin hugs his cousin, Will Gamewell.
+     evidence: “Will Gamewell! My dear cousin Will Gamewell!” shouted Robin, throwing his arms about Will with affection.
+  Robin gives Will his new name, Will Scarlet.
+     evidence: In scarlet he came to us, and that shall be his name.
+
+== CAUSE -> EFFECT ==
+  Little John must be chuckling from behind the bushes.  =>  Robin said "Hold, I say!" hotly.
+     evidence: “Hold, I say!” said Robin hotly, for he knew Little John must be chuckling at this from behind the bushes.
+  The first blow almost broke Robin's fingers.  =>  Robin could not easily raise his staff again.
+     evidence: The first had been delivered over the knuckles, and though it was a glancing stroke, it almost broke Robin’s fingers, so that he could not easily raise his staff again.
+  The Sheriff would use this as a reason to hound Will's father.  =>  Will said he would seek Robin in Sherwood.
+     evidence: I knew that the Sheriff would use this as a reason to hound my father if I stayed, so I told him I would seek you in Sherwood.”
+  Robin wanted to confuse the men looking for Will.  =>  Will's last name was to be changed.
+     evidence: “‘Tis to be changed,” interjected Robin, “to confuse the men looking for him.
+
+== BOOK QUOTES ("real words") ==
+[quote-bird] "Here comes a cheery bird!" said by Robin (p. 68)
+   attribution sentence: “Here comes a cheery bird!” said Robin, rising up on his elbow.
+[quote-build] "Not so bad a build for all his prettiness" said by Little John (p. 68)
+   attribution sentence: Little John clucked at this sight but then added: “Not so bad a build for all his prettiness,” he said.
+[quote-down] "I would not strike him while he was down" said by the stranger (p. 73)
+   attribution sentence: “I would not strike him while he was down,” answered the stranger quietly.
+[quote-deer] "Not for all the deer in Sherwood!" said by Robin (p. 73)
+   attribution sentence: “Not for all the deer in Sherwood!” cried Robin.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['clouds', 'corn', 'dust', 'feather', 'indispensable', 'irked', 'penny', 'quarterstaff', 'scarlet', 'shilling', 'wheat']
+[fill-wheat] (book, p. 67) On each side of the dusty highway stretched out broad fields of tender young ___.
+   -> ['wheat']
+[fill-clouds] (book, p. 68) Once they reached the bank of the brook, the two friends lay flat on their backs amid some clover blossoms and gazed up at the ___ in silence.
+   -> ['clouds']
+[fill-feather] (book, p. 68) His whole costume was scarlet, from the ___ to the silk hose on his legs.
+   -> ['feather']
+[fill-shilling] (book, p. 69) I’ll bet my longbow against a ___ that he would run at the sight of a quarterstaff.
+   -> ['shilling']
+[fill-penny] (book, p. 71) I need every ___ it contains.
+   -> ['penny']
+[fill-corn] (book, p. 72) Up it came, root and all, as though it were a stalk of ___, and the stranger walked back, trimming it quietly, as if pulling up trees were the easiest thing in the world.
+   -> ['corn']
+[fill-dust] (book, p. 73) Back and forth they pranced, kicking up a cloud of ___, and gasping for fresh air.
+   -> ['dust']
+[fill-indispensable] (book, p. 76) He thought the fellow ___ in managing the estate.
+   -> ['indispensable']
+[fill-irked] (book, p. 76) When I came back it ___ me to see the fellow strut about as though he owned the place.
+   -> ['irked']
+[fill-scarlet] (book, p. 77) In ___ he came to us, and that shall be his name.
+   -> ['scarlet']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (sample) What is the setting of the story? List three details the author includes that help you picture the setting.
+   model: The story happens one fine morning by the brook, not far from the footbridge. On each side of the dusty highway were broad fields of tender young wheat, and on the far side of the fields rose the oaks and beeches and ashes of the forest. Violets peeped out at their feet, and the two friends lay amid clover blossoms by the brook.
+   mention: A fine morning by the brook, not far from the footbridge (p. 67)
+   mention: Fields of tender young wheat by the dusty highway (p. 67)
+   mention: Oaks, beeches and ashes of the forest (p. 67)
+   mention: Violets and clover blossoms (p. 67-68)
+   TEACHER GUIDE ORIGINAL: 1. What is the setting of the story? List three details the author includes that help you picture the setting.
+[qa-2] (sample) Describe the man Robin Hood and Little John see coming up the road.
+   model: He was dressed all in scarlet and silk, from the curling feather in his jaunty hat to the silk hose on his legs. A good sword hung at his side, its scabbard embossed with tilting knights and weeping ladies. His hair was long and yellow, and Little John saw that his legs were strong and straight.
+   mention: All in scarlet, from the feather to the silk hose (p. 68)
+   mention: A sword with an embossed scabbard (p. 68)
+   mention: Long yellow hair (p. 68)
+   mention: Strong, straight legs and full shoulders (p. 68)
+   TEACHER GUIDE ORIGINAL: 2. Describe the man Robin Hood and Little John see coming up the road.
+[qa-3] CORE (sample) What assumption does Robin make about the stranger? Is he correct in this assumption?
+   model: Robin said he was nothing but a ladies’ man from court who would run at the sight of a quarterstaff. Robin was wrong. The stranger pulled up a tree to make a staff, and he knocked Robin down into the dust of the road.
+   mention: Robin thought he was a ladies’ man who would run (p. 69)
+   mention: Robin was wrong (p. 72)
+   mention: The stranger knocked Robin down (p. 73)
+   TEACHER GUIDE ORIGINAL: 3. What assumption does Robin make about the stranger? Is he correct in this assumption?
+[qa-4] (sample) Why does the stranger not use his sword to fight Robin? How does he get another weapon? What does this suggest about him?
+   model: Robin told him to put away his weapon, because it was too pretty a piece of steel to get cracked with an oak cudgel, and to get a stick so they could fight fairly, man to man. The stranger pulled up a stout little tree, root and all, as though it were a stalk of corn. This suggests he is very strong, and willing to fight fairly.
+   mention: Robin asked him to put away his sword and fight fairly (p. 72)
+   mention: He pulled up a little tree, root and all (p. 72)
+   mention: He is very strong and fair (p. 72)
+   TEACHER GUIDE ORIGINAL: 4. Why does the stranger not use his sword to fight Robin? How does he get another weapon? What does this suggest about him?
+[qa-5] (sample) Describe the fight.
+   model: They fought back and forth with their cudgels pounding, kicking up a cloud of dust. Three times Robin struck the scarlet man, but only twice did the scarlet man hit Robin. The first blow almost broke Robin’s fingers, and the second struck him under the arm, and down went Robin into the dust. Then Little John burst out of the bushes and stopped the fight.
+   mention: Back and forth in a cloud of dust (p. 73)
+   mention: Robin struck three times; the stranger only twice (p. 73)
+   mention: Robin went down into the dust (p. 73)
+   mention: Little John stopped the fight (p. 73)
+   TEACHER GUIDE ORIGINAL: 5. Describe the fight.
+[qa-6] CORE (sample) Who does the stranger turn out to be? What is his message from Maid Marian? What news does he relay about Robin Hood’s uncle?
+   model: The stranger is Robin’s cousin, Will Gamewell. Maid Marian asked him to tell Robin that she must return to Queen Eleanor’s court, but she can never forget the happy days in Sherwood. The old Squire is still strong and hearty, and he is secretly proud of Robin’s skill with the bow.
+   mention: Will Gamewell, Robin’s cousin (p. 75)
+   mention: Marian must return to Queen Eleanor’s court but cannot forget Sherwood (p. 75-76)
+   mention: The Squire is strong and hearty and secretly proud (p. 76)
+   TEACHER GUIDE ORIGINAL: 6. Who does the stranger turn out to be? What is his message from Maid Marian? What news does he relay about Robin Hood’s uncle?
+[qa-7] CORE (sample) Why has Will come to lead the life of an outlaw? What crime did he commit?
+   model: His father’s steward lorded it over the house and called the Squire “a meddling old fool.” Springing through the window, Will struck him a heavier blow than he intended, and the fellow rolled over and never breathed again. Will knew the Sheriff would use this to hound his father, so he went to seek Robin in Sherwood.
+   mention: The steward called the Squire a meddling old fool (p. 76)
+   mention: Will struck him, and he never breathed again (p. 76)
+   mention: The Sheriff would hound Will’s father (p. 77)
+   TEACHER GUIDE ORIGINAL: 7. Why has Will come to lead the life of an outlaw? What crime did he commit?
+[qa-8] CORE (sample) Why is Will’s last name changed to Scarlet?
+   model: Robin said his name was to be changed to confuse the men looking for him. He came to them in scarlet, so Robin said, “that shall be his name.”
+   mention: To confuse the men looking for him (p. 77)
+   mention: He came dressed in scarlet (p. 77)
+   TEACHER GUIDE ORIGINAL: 8. Why is Will’s last name changed to Scarlet? QUESTIONS FOR FURTHER DISCUSSION 1. The fight between Robin Hood and Will Scarlet is governed by certain unspoken rules of fairness that both men follow. What are they? 2. Robin makes the mistake of assuming Will won’t fight him because of his fine clothes and dainty appearance. Have you ever judged someone based on appearance and been wrong? Explain.
+
+== DEEP QUESTIONS ==
+[why] Why did Will Gamewell come to Sherwood to find Robin?
+   premise: Will struck his father's steward, and the fellow rolled over and never breathed again. (p. 76)
+   premise: Will knew the Sheriff would use this as a reason to hound his father if he stayed. (p. 77)
+   starter: Will came to Sherwood because...
+   checklist: You said what Will did to the steward. (p. 76)
+   checklist: You explained that the Sheriff would hound Will's father if Will stayed. (p. 77)
+   checklist: You said Will left to protect his father. (p. 77)
+   talk: Will struck the steward harder than he intended, and the steward never breathed again. Do you think Will acted wrongly? Explain your opinion using the book.
+[compare] Compare what Robin thought of the stranger with what Little John thought.
+   premise: Robin said he was nothing but a ladies' man from court who would run at the sight of a quarterstaff. (p. 69)
+   premise: Little John said his legs were strong and straight, and he could use his sword right well. (p. 68)
+   starter: Robin thought... but Little John thought...
+   checklist: Robin judged him by his fancy clothes. (p. 69)
+   checklist: Little John looked at his strong build. (p. 68)
+   checklist: You said who was right, and how the fight showed it. (p. 73)
+   talk: Have you ever judged someone by how they looked and been wrong?
+[whatif] What if Little John had not burst out of the bushes?
+   premise: Despite the pain, Robin was getting up again to fight on. (p. 73)
+   premise: The stranger said he would not strike Robin while he was down. (p. 73)
+   starter: If Little John had stayed hidden, maybe...
+   checklist: You remembered Robin was getting up to fight on. (p. 73)
+   checklist: You thought about how hurt Robin might have been after the blows to his knuckles and under his arm. (p. 73)
+   checklist: You thought about whether the stranger might have waited until Robin stood up. (p. 73)
+   talk: When is it smart to stop a fight, even if you want to keep going?
+[judge] Robin tried to take the stranger's purse, saying many worthy people had less than the just amount. Was that fair? Use two facts from the book.
+   premise: Robin said, "If your purse has more than a just number of shillings, I must lighten it some, for there are many worthy people around here who have less than the just amount." (p. 69)
+   premise: The stranger said, "I need every penny it contains." (p. 71)
+   starter: I think Robin was / was not fair, because...
+   checklist: You said what you think. (p. 69)
+   checklist: You used one fact, such as Robin's reason about worthy people who have less. (p. 69)
+   checklist: You used a second fact, such as the stranger needing every penny. (p. 71)
+   checklist: You explained how your facts support what you think. Either side can be a good answer. (p. 69-71)
+   talk: Is it ever fair to take from someone who has more, to help someone who has less?
+
+== PANELS ==
+--- panel 1 (Reader p. 67)
+  caption: One fine morning, soon after the proud Sheriff had been  humbled , Robin Hood and Little John walked to the brook. They passed near the footbridge where they had fought their famous battle. They wanted to  quench their thirst .
+  alt text: Robin Hood and Little John walk toward the brook near the log footbridge.
+  Robin Hood: A drink from the brook, John!
+--- panel 2 (Reader p. 67)
+  caption: On each side of the dusty  highway  lay broad fields of tender young  wheat . Past the fields rose the sturdy  oaks, beeches and ashes  of the forest.
+  alt text: A dusty road runs between green wheat fields toward the forest.
+  Little John: What a fine morning!
+--- panel 3 (Reader p. 67-68)
+  caption: Violets peeped out shyly at their feet and smelled sweet. At the brook, the two friends lay flat on their backs in the  clover  and gazed up at the clouds.
+  alt text: Robin and Little John lie on their backs in the clover by the brook.
+  Little John: Clouds... and quiet.
+--- panel 4 (Reader p. 68)
+  caption: Soon they heard someone coming up the road,  whistling  gaily, as if he owned the whole world! Robin rose up on his elbow. He hoped this fellow's  purse  was not as light as his heart.
+  alt text: Robin rises on his elbow, listening to someone whistling up the road.
+  Robin Hood: Here comes a cheery bird!
+--- panel 5 (Reader p. 68)
+  caption: Up came a stranger in  scarlet  and silk. He wore a jaunty hat with a curling feather. Everything he wore was scarlet, from the feather to the silk  hose  on his legs!
+  alt text: A stranger dressed all in scarlet strolls up the dusty road.
+  Little John: All in scarlet!
+--- panel 6 (Reader p. 68)
+  caption: A good sword hung at his side. Its  scabbard  was covered with raised pictures of  tilting knights  and weeping ladies. His long yellow hair hung in clusters about his shoulders.
+  alt text: A close view of a sword scabbard decorated with knights and ladies.
+  Robin Hood: A fine sword...
+--- panel 7 (Reader p. 68)
+  caption: Little John clucked at the fancy clothes. But then he looked again. The stranger's legs were  strong and straight , and his shoulders were full. Little John thought he could use his sword right well!
+  alt text: Little John points out the stranger's strong build to Robin.
+  Little John: Not so bad a build for all his prettiness!
+--- panel 8 (Reader p. 69)
+  caption: Robin did not agree. He said the stranger was just a  ladies' man from court . He bet his  longbow  against a  shilling  that the fellow would run at the sight of a quarterstaff!
+  alt text: Robin laughs and waves his hand, making a bet.
+  Robin Hood: He would run at the sight of a quarterstaff!
+--- panel 9 (Reader p. 69)
+  caption: Robin told Little John to stay  behind a bush . He would get some sport out of this fellow. Maybe his silk purse held more pennies than the law allowed one man in Sherwood!
+  alt text: Little John crouches behind a bush while Robin goes to meet the stranger.
+  Robin Hood: Stay behind this bush!
+--- panel 10 (Reader p. 69)
+  caption: Robin stepped out and  planted himself  in the stranger's way. The stranger did not slow down or speed up. He  sauntered  straight ahead, looking right and left, but never once at Robin!
+  alt text: Robin stands in the middle of the road, blocking the stranger's way.
+  Robin Hood: Stop!
+--- panel 11 (Reader p. 69)
+  caption: “Who may you be?” asked the stranger coolly. Robin said his name did not matter. He was a  public tax gatherer ! Many worthy people around here had less than enough, so the stranger must hand over his purse.
+  alt text: Robin holds out his hand for the stranger's purse.
+  Robin Hood: Hand over your purse, that I may judge its weight!
+--- panel 12 (Reader p. 71)
+  caption: The stranger smiled sweetly, as if a lady were paying him a  compliment . Robin's speech amused him greatly. He was in  no hurry  this morning, so Robin could go on!
+  alt text: The scarlet stranger smiles sweetly at Robin.
+  The stranger: Your speech amuses me greatly.
+--- panel 13 (Reader p. 71)
+  caption: Robin said, “Stand and deliver!” But the stranger only shrugged. He could not show his purse to every  rogue  who asked. He needed every penny in it. “Pray, stand aside.”
+  alt text: The stranger shrugs and asks Robin to stand aside.
+  The stranger: I need every penny it contains.
+--- panel 14 (Reader p. 71)
+  caption: Robin grew hot. He knew Little John must be  chuckling  behind the bushes! “Hold, I say!” he shouted, and he swung his quarterstaff. “Alas!” moaned the stranger.
+  alt text: Robin swings his quarterstaff threateningly while Little John chuckles behind a bush.
+  Robin Hood: Hold, I say!
+--- panel 15 (Reader p. 72)
+  caption: The stranger sighed deeply. Now he would have to fight with his  sword , and he had hoped to be a  peaceable  man from now on! He drew his shining blade.
+  alt text: The stranger sighs and draws his shining sword.
+  The stranger: And I had hoped to be a peaceable man!
+--- panel 16 (Reader p. 72)
+  caption: Robin said to put the sword away. It was too pretty to get cracked by a common oak  cudgel ! The stranger should get a stick like Robin's, and they would fight  fairly, man to man .
+  alt text: Robin points to the bushes and tells the stranger to get a stick.
+  Robin Hood: We will fight fairly, man to man.
+--- panel 17 (Reader p. 72)
+  caption: The stranger thought a moment. Then he  unbuckled  his scabbard and laid it and his sword aside. He walked over to the oak  thicket .
+  alt text: The stranger lays his sword and scabbard on the grass.
+  The stranger: A stick, then.
+--- panel 18 (Reader p. 72)
+  caption: He picked a stout little  sapling . He did not even cut it. He just gave a tug, and up it came,  root and all , like a stalk of corn! Then he trimmed it quietly, as if pulling up trees were easy.
+  alt text: The stranger pulls a young tree out of the ground, roots and all.
+  The stranger: Easy!
+--- panel 19 (Reader p. 72)
+  caption: From his hiding place, Little John saw it. He was glad not to be in Master Robin's boots! But Robin did not say a word or  budge  an inch.
+  alt text: Little John stares wide-eyed from behind his bush.
+  Little John: I'm glad not to be in Master Robin's boots!
+--- panel 20 (Reader p. 72-73)
+  caption: Back and forth they fought! Their  cudgels  pounded, knocking off splinters and bark. They kicked up a  cloud of dust  and gasped for fresh air.
+  alt text: Robin and the stranger fight with staffs in a cloud of dust.
+  The staffs: Crack! Crack!
+--- panel 21 (Reader p. 73)
+  caption: Three times Robin hit the scarlet man with blows that would have knocked over an  ordinary  man. But the stranger stayed on his feet!
+  alt text: Robin lands a hard blow on the stranger, who stays on his feet.
+  Robin Hood: Still standing?!
+--- panel 22 (Reader p. 73)
+  caption: The scarlet man hit Robin only twice. The first blow landed on Robin's  knuckles . It almost broke his fingers, so he could not easily raise his staff again!
+  alt text: Robin hops in pain, shaking his hurt hand.
+  Robin Hood: Ow, my fingers!
+--- panel 23 (Reader p. 73)
+  caption: While Robin danced about in pain, the second blow came swinging through the dust— zip! —and struck him under the arm. Down went Robin like a  bowling pin , flat into the dust!
+  alt text: Robin falls flat in the dusty road.
+  The staff: Zip!
+--- panel 24 (Reader p. 73)
+  caption: Robin was getting up to fight on when Little John burst out of the bushes. “Hold!” he said, and grabbed the stranger's  weapons .
+  alt text: Little John bursts out of the bushes and grabs the stranger's weapons.
+  Little John: Hold, I say!
+--- panel 25 (Reader p. 73)
+  caption: The stranger said he would never hit a man who was  down . But if there were more of them hiding, he would fight them all! “Not for all the deer in Sherwood!” cried Robin.
+  alt text: The stranger calmly says he would not strike a man who is down.
+  The stranger: I would not strike him while he was down.
+--- panel 26 (Reader p. 74)
+  caption: Robin did not look good! His clothes were coated with dirt. One of his  hose  had slipped down from his knee, and the sleeve of his  jerkin  was split. Little John offered to dust his coat.
+  alt text: Robin stands covered in dirt, with a split sleeve and a fallen stocking.
+  Little John: Let me dust your coat for you!
+--- panel 27 (Reader p. 74)
+  caption: It had been dusted enough already, said Robin! Now he believed the  Scripture  saying that all men are made of dust. He went to the brook, drank deep, and washed his face and hands.
+  alt text: Robin kneels at the brook to drink and wash his face.
+  Robin Hood: It has been dusted enough already!
+--- panel 28 (Reader p. 74)
+  caption: All this time the stranger watched Robin and listened to his voice, as if trying to remember it. At last he said: you are the famous outlaw  Robin Hood ! “You are right,” said Robin, “but my fame has tumbled in the dust today.”
+  alt text: The stranger studies Robin's face and points at him.
+  The stranger: You are the famous outlaw Robin Hood!
+--- panel 29 (Reader p. 75)
+  caption: The stranger asked, “Do you not know me, Rob? Have you ever been to  Gamewell Lodge ?” It was Robin's cousin,  Will Gamewell ! Robin threw his arms around him.
+  alt text: Robin throws his arms around his cousin.
+  Robin Hood: My dear cousin Will Gamewell!
+--- panel 30 (Reader p. 75)
+  caption: Robin had not known him because it had been years, and Will's  schooling  had polished him up. Will had not known Robin either! Robin had changed and grown strong since they ran races as boys in Sherwood.
+  alt text: Robin and Will laugh together, remembering old times.
+  Will: We are equal on not knowing our relatives!
+--- panel 31 (Reader p. 75)
+  caption: Robin asked about  Maid Marian . Will had seen her after the great shooting match at Nottingham, when Robin won her the  golden arrow . She treasured it! But it made her an enemy of the Sheriff's proud daughter.
+  alt text: Maid Marian holds the golden arrow close.
+  Maid Marian: Robin won it for me.
+--- panel 32 (Reader p. 75-76)
+  caption: Marian sent a message: she must go back to  Queen Eleanor's court . But she could never forget the happy days in Sherwood.
+  alt text: Maid Marian remembers her happy days in Sherwood.
+  Maid Marian: The happy days in Sherwood...
+--- panel 33 (Reader p. 76)
+  caption: As for Robin's uncle, the old  Squire  was still strong and hearty. He called Robin a sad young dog. But secretly he was  proud  of Robin's skill with the bow, and of the way he pestered the Sheriff!
+  alt text: The old Squire laughs proudly at his table.
+  The Squire: That boy! Pestering the Sheriff!
+--- panel 34 (Reader p. 76)
+  caption: Will was an outlaw now too, for his father's sake. While Will was away at  school , his father's  steward , a surly fellow, won favor until he lorded it over the whole house.
+  alt text: A sly steward struts about the hall while the Squire looks the other way.
+  The steward: I run this house now.
+--- panel 35 (Reader p. 76)
+  caption: The steward grew saucy and  defiant , but the Squire ignored it. He thought the fellow was  indispensable  in running the estate.
+  alt text: The Squire waves away a worry, reading estate papers.
+  The Squire: I could not manage without him.
+--- panel 36 (Reader p. 76)
+  caption: When Will came home, it  irked  him to see the steward strut about as though he owned the place. The steward was sly. He bullied the Squire only when Will was out of  earshot .
+  alt text: Will frowns as the steward struts about.
+  Will: He struts as if he owned the place!
+--- panel 37 (Reader p. 76)
+  caption: One day Will heard  loud voices  through an open window. He stopped to listen. The wicked servant called Will's father “a meddling old fool”!
+  alt text: Will listens outside an open window.
+  Will: A meddling old fool?!
+--- panel 38 (Reader p. 76)
+  caption: Will sprang through the window. “Take that for your  impudence !” he shouted. He hit the steward harder than he meant to. The fellow rolled over and  never breathed again .
+  alt text: Will springs through the window toward the startled steward.
+  Will: Take that for your impudence!
+--- panel 39 (Reader p. 77)
+  caption: Will knew the  Sheriff  would use this as a reason to  hound  his father if he stayed. So he told his father he would go find Robin in Sherwood.
+  alt text: Will says goodbye to his father at the door of the lodge.
+  Will: I will seek Rob in Sherwood.
+--- panel 40 (Reader p. 77)
+  caption: Robin laughed. Will took it all as  coolly  as could be! Coming along in his fine clothes, like a bird in bright feathers, he looked as if he had not a care in the world.
+  alt text: Robin teases Will about his fine scarlet clothes.
+  Robin Hood: Decked out in all your plumage!
+--- panel 41 (Reader p. 77)
+  caption: Will shook hands with Little John. He asked John to promise to  cross a staff  with him in a friendly bout some day. “That will I!” said Little John heartily.
+  alt text: Will and Little John shake hands.
+  Little John: That will I! Here's my hand on it.
+--- panel 42 (Reader p. 77)
+  caption: Will's last name had to be  changed , said Robin, to confuse the men looking for him. “In scarlet he came to us, and that shall be his name. Welcome to Sherwood,  Will Scarlet !”
+  alt text: Robin raises his hand and gives Will a new name.
+  Robin Hood: Welcome to Sherwood, Will Scarlet!
+--- panel 43 (Reader p. 77)
+  caption: “Aye, welcome, Will Scarlet!” said Little John. They all clasped hands again and  swore  to be true to each other.
+  alt text: Robin, Little John and Will Scarlet clasp hands together.
+  Little John: Aye, welcome, Will Scarlet!
+--- vocabulary roundelay: A simple song with a line that repeats often.
+--- vocabulary hose: Close-fitting leggings, like stockings, that attached at the waist to a jacket.
+--- vocabulary jerkin: A leather vest that covered the hips.
+--- vocabulary indispensable: So needed that you cannot do without it.
+--- vocabulary irk: To annoy or bother someone.
+--- vocabulary impudent: Rude and disrespectful. Impudence is rude, cheeky talk or behavior.
+--- vocabulary quench: To stop your thirst by drinking.
+--- vocabulary scabbard: A case that holds a sword.
+--- vocabulary shilling: An old English coin.
+--- vocabulary saunter: To walk in a slow, relaxed way.
+--- vocabulary rogue: A dishonest person; a rascal.
+--- vocabulary cudgel: A short, thick stick used as a weapon.
+--- vocabulary sapling: A very young, thin tree.
+--- vocabulary steward: A servant who runs a big house for its owner.
+--- vocabulary plumage: A bird's feathers.
+--- true/false 1: Robin and Little John lay on their backs amid some clover blossoms. True. They lay flat on their backs amid some clover blossoms and gazed up at the clouds (p. 68).
+--- true/false 2: Little John said the stranger's legs were weak and thin. Fib. Little John said, "those legs are strong and straight" (p. 68).
+--- true/false 3: The stranger had long yellow hair. True. His hair was long and yellow and hung in clusters about his shoulders (p. 68).
+--- true/false 4: The stranger said he was in a great hurry that morning. Fib. He said, "I am in no hurry this morning" (p. 71).
+--- true/false 5: The scarlet stranger smiled sweetly at Robin's speech. True. The scarlet stranger smiled sweetly, as though a lady were paying him a compliment (p. 71).
+--- true/false 6: The scarlet man hit Robin only twice. True. Only twice did the scarlet man hit Robin, but the second blow was enough (p. 73).
+--- true/false 7: The book compares the uprooted tree to a stalk of wheat. Fib. Up it came, root and all, as though it were a stalk of corn (p. 72).
+--- true/false 8: After the fight, the sleeve of Robin's jerkin was split. True. The sleeve of his jerkin was split (p. 74).
+--- true/false 9: Robin said his fame had tumbled sadly about in the dust today. True. Robin said, "my fame has tumbled sadly about in the dust today" (p. 74).
+--- true/false 10: Will said the old Squire was weak and sickly. Fib. Will said, "he is still strong and hearty" (p. 76).
+--- true/false 11: The steward won favor in the house while Will was away at school. True. While Will was away at school, the steward bootlicked his way into favor (p. 76).
+--- true/false 12: Robin, Little John and Will all swore to be true each to the other. True. They all clasped hands again and swore to be true each to the other (p. 77).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab indispensable: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 76 "He thought the fellow indispensable in managing the estate".
+  vocab irk: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 76 "it irked me to see the fellow strut about".
+  vocab impudent: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 76 "Take that for your impudence!".
+  vocab impudent: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 76 "Take that for your impudence!".
+  vocab quench: kid-level meaning; book p. 67 ("to quench their thirst") uses it without a definition.
+  vocab scabbard: kid-level meaning; book p. 68 ("its scabbard all embossed") uses it without a definition.
+  vocab shilling: kid-level meaning; book p. 69 ("my longbow against a shilling") uses it without a definition.
+  vocab saunter: kid-level meaning; book p. 69 ("sauntered straight ahead") uses it without a definition.
+  vocab rogue: kid-level meaning; book p. 71 ("every rogue who asks to see it") uses it without a definition.
+  vocab cudgel: kid-level meaning; book p. 72-73 ("a common oak cudgel", "cudgels pounding") uses it without a definition.
+  vocab sapling: kid-level meaning; book p. 72 ("Choosing from among the saplings") uses it without a definition.
+  vocab steward: kid-level meaning; book p. 76 ("He had a steward, a surly fellow") uses it without a definition.
+  vocab plumage: kid-level meaning; book p. 77 ("decked out in all your plumage") uses it without a definition; the caption explains Robin's joke.
+  neg mc-1: the evidence's "not far from the footbridge" is where they passed; "to quench their thirst" is stated positively.
+  neg mc-7: the evidence's "My name does not matter" is a different clause; "I am a public tax gatherer" is stated positively.
+  neg mc-15: the evidence's "not long after the great shooting match" is when Will saw Marian; "you won her the golden arrow" is stated positively.
+  neg mc-16: the evidence's "she can never forget the happy days" is a second clause; "she must return to Queen Eleanor's court" is stated positively.

@@ -1,0 +1,634 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] In the King's forests, what was the penalty for shooting a deer?
+   * Death
+     A fine of twenty pennies
+     A year in jail
+     Losing his bow
+   evidence: Any man who shot a deer in them faced the penalty of death.
+   explanation shown to the child: Any man who shot a deer in them faced the penalty of death (p. 1).
+[mc-2] In what year was Rob born, the book says?
+   * 1160
+     1066
+     1190
+     1215
+   evidence: The boy had been born in Lockesley town in the year 1160, records say, and was often called Lockesley, or Rob of Lockesley.
+   explanation shown to the child: He had been born in Lockesley town in the year 1160, records say (p. 2).
+[mc-3] What did Rob's mother teach him?
+   * To read and write, and to answer truthfully
+     To ride a horse and use a sword
+     To sing and to play the harp
+     To hunt deer in the King's forest
+   evidence: She taught him to read and to write, to lift his cap gracefully, and to answer directly and truthfully both lord and peasant.
+   explanation shown to the child: She taught him to read and to write, to lift his cap gracefully, and to answer truthfully (p. 3).
+[mc-4] How did Rob tell Marian that he was waiting for her?
+   * With a white signal from a tall tree
+     With a note left at the castle gate
+     By blowing a horn three times
+     By sending his cousin Will to her
+   evidence: On more than one bright day Rob’s white signal from this tree told Marian that he awaited her there.
+   explanation shown to the child: Rob's white signal from the tree told Marian that he awaited her there (p. 3).
+[mc-5] Which three enemies whispered in the King's ear against Rob's father?
+   * Fitzwalter, the Sheriff and the Bishop
+     The Queen, the Earl and a knight
+     Three Foresters from Sherwood
+     The widow's three sons
+   evidence: Rob’s father had two other enemies besides Fitzwalter: the lean Sheriff of Nottingham and the fat Bishop of Hereford.
+   explanation shown to the child: His enemies were Fitzwalter, the lean Sheriff of Nottingham and the fat Bishop of Hereford (p. 4).
+[mc-6] What crime did the Sheriff arrest Rob's father for?
+   * Treason
+     Stealing gold
+     Shooting the King's deer
+     Breaking into the castle
+   evidence: The Sheriff arrested the Forester for treason, of which, poor man, he was as guiltless as you or I, and carried him to Nottingham jail.
+   explanation shown to the child: The Sheriff arrested the Forester for treason, though he was guiltless (p. 4).
+[mc-7] Where did Rob and his mother find shelter?
+   * With Squire George of Gamewell
+     With the widow at her cottage
+     At the Earl of Huntingdon's castle
+     In the Bishop's abbey
+   evidence: They turned for shelter to their only kinsman, Squire George of Gamewell, who kindly took them in.
+   explanation shown to the child: They turned for shelter to their only kinsman, Squire George of Gamewell (p. 5).
+[mc-8] What prize would the best archer at the Nottingham Fair win?
+   * A golden arrow
+     A silver horn
+     A bag of gold pieces
+     A fine new longbow
+   evidence: The best fellows are to have places with the King’s Foresters, and the one who shoots straightest of all will win a golden arrow, a useless bauble, but just the thing for your lady love, eh, Rob, my boy?
+   explanation shown to the child: The one who shoots straightest of all will win a golden arrow (p. 6).
+[mc-9] Who was the leader of the Foresters under the oak tree?
+   * The man who had taken his father's place
+     The Sheriff of Nottingham himself
+     Rob's cousin, Will Gamewell
+     One of the widow's three sons
+   evidence: It was the man who had taken his father’s place as Head Forester and roughly turned his mother out in the snow.
+   explanation shown to the child: It was the man who had taken his father's place as Head Forester (p. 7).
+[mc-10] How far away was the herd of deer that the Head Forester pointed to?
+   * A full hundred yards
+     About thirty yards
+     Only ten yards
+     A mile away
+   evidence: Now at a little rise in the wood, a herd of deer came by grazing, a full hundred yards away.
+   explanation shown to the child: A herd of deer came by grazing, a full hundred yards away (p. 8).
+[mc-11] Why did the Head Forester's arrow miss Rob?
+   * His foot turned on a twig
+     Rob ducked behind a tree
+     The wind blew the arrow aside
+     His bowstring broke
+   evidence: Luckily for Rob, the Forester’s foot turned on a twig at the critical instant.
+   explanation shown to the child: Luckily for Rob, the Forester's foot turned on a twig at the critical instant (p. 10).
+[mc-12] Why had the widow's three sons been outlawed?
+   * For shooting the King's deer to keep the family from starving
+     For robbing the Bishop on the road
+     For fighting the Sheriff's men at the Fair
+     For refusing to pay their rent
+   evidence: My three sons have been outlawed for shooting the King’s deer to keep us from starving, and they now hide in the woods.
+   explanation shown to the child: Her sons were outlawed for shooting the King's deer to keep the family from starving (p. 11).
+[mc-13] What did the band say a person must do to become their chief?
+   * Go to Nottingham as an outlaw and win the prize at archery
+     Kill the Head Forester of Sherwood
+     Bring them the Sheriff's gold
+     Beat every man in the band with a staff
+   evidence: “But the band lacks a leader, one who can use his head as well as his hands, so we have agreed that he who has skill enough to go to Nottingham as an outlaw and win the prize at archery shall be our chief.”
+   explanation shown to the child: He who could go to Nottingham as an outlaw and win the prize at archery would be their chief (p. 11).
+[mc-14] How much reward did the Sheriff post for Robert Fitzooth?
+   * Two hundred pounds
+     Twenty silver pennies
+     One golden arrow
+     Fifty pounds
+   evidence: As Rob foresaw, in the marketplace the Sheriff of Nottingham posted a reward of two hundred pounds for the capture, dead or alive, of one Robert Fitzooth, outlaw.
+   explanation shown to the child: The Sheriff posted a reward of two hundred pounds for the capture of Robert Fitzooth (p. 12).
+[mc-15] How was Rob dressed for the archery contest?
+   * As a beggar
+     As a monk
+     As a Forester
+     As a knight
+   evidence: Beside Rob, for it was he who dressed as a beggar, stood a muscular fellow with one eye hidden by a green bandage.
+   explanation shown to the child: It was he who dressed as a beggar (p. 13).
+[mc-16] How far away was the first target?
+   * Thirty yards
+     Sixty yards
+     A hundred yards
+     Twenty yards
+   evidence: The first target was to be placed thirty yards away, and all those who hit its center were allowed to shoot at the second target, placed ten yards farther off.
+   explanation shown to the child: The first target was to be placed thirty yards away (p. 14).
+[mc-17] Why did "Blinder" lose the last round?
+   * He had not allowed for the wind
+     His bow string snapped
+     The sun was in his eyes
+     He let Rob win on purpose
+   evidence: He had not allowed for the wind, which carried the arrow to one side.
+   explanation shown to the child: He had not allowed for the wind, which carried the arrow to one side (p. 17).
+[mc-18] What name did Rob give the Sheriff?
+   * Rob the Stroller
+     Rob of Lockesley
+     Robert Fitzooth
+     Robin Hood
+   evidence: “I am called Rob the Stroller, my Lord Sheriff,” said the archer.
+   explanation shown to the child: He said, "I am called Rob the Stroller, my Lord Sheriff" (p. 18).
+[mc-19] To whom did Rob give the golden arrow?
+   * Maid Marian
+     The Sheriff's daughter
+     The widow
+     Will Stutely
+   evidence: But Rob took the arrow to the next box, where Maid Marian sat.
+   explanation shown to the child: Rob took the arrow to the next box, where Maid Marian sat (p. 18).
+[mc-20] Who told Rob, "I will serve no other chief but you"?
+   * Will Stutely
+     Will Gamewell
+     Stout Will, the widow's son
+     The Head Forester
+   evidence: But here I, Will Stutely, declare that I will serve no other chief but you.”
+   explanation shown to the child: He said, "But here I, Will Stutely, declare that I will serve no other chief but you" (p. 20).
+[mc-21] Why did Rob accept the name Robin Hood?
+   * Because Maid Marian had said it
+     Because his father had chosen it
+     Because he always wore a hood
+     Because the Sheriff called him that
+   evidence: And he accepted that name because Maid Marian had said it.
+   explanation shown to the child: He accepted that name because Maid Marian had said it (p. 21).
+[mc-22] What did the band give Robin Hood to summon them?
+   * A horn to blow
+     A golden arrow
+     A green flag
+     A silver bell
+   evidence: They gave Robin Hood a horn to blow to summon them.
+   explanation shown to the child: They gave Robin Hood a horn to blow to summon them (p. 21).
+
+== FACT OR FIB ==
+[tf-1] Sherwood Forest was near the town of Nottingham.  -> True   evidence: One of the greatest of the royal hunting preserves was Sherwood Forest, near the town of Nottingham.
+[tf-2] Rob often went to visit Marian at her castle.  -> False   evidence: Rob did not visit her at the castle.
+[tf-3] Rob was nineteen when his family was evicted.  -> True   evidence: He and his wife and Rob, then a youth of nineteen, were evicted on a cold winter’s evening, empty-handed, without warning.
+[tf-4] Rob's father died in prison before his trial.  -> True   evidence: That brave man died in prison before his accusers could agree upon the charges on which he was to be brought to trial.
+[tf-5] The Head Forester bet Rob a golden arrow that he could not hit the mark.  -> False   evidence: Show us your skill, and if you can hit the mark here’s twenty silver pennies for you, but if you miss you are in for a sound beating for your sassiness.”
+[tf-6] The widow said forty good men were hiding with her sons.  -> True   evidence: They tell me that forty good men are in hiding with them.”
+[tf-7] Twenty archers stepped forward to shoot for the golden arrow.  -> True   evidence: It was the archers’ contest for the golden arrow, and twenty men stepped forward to shoot.
+[tf-8] The third target was set up eighty yards away.  -> False   evidence: They dropped moodily back while the trumpet sounded for the third round, and the target was set up fifty yards distant.
+[tf-9] Rob agreed to enter the Sheriff's service.  -> False   evidence: “Rob the Stroller has always been a free man, my Lord, and desires no service.”
+[tf-10] The outlaws swore that they would harm no woman.  -> True   evidence: They swore, also, that while they might take money and goods from the unjust rich, they would aid the poor and the helpless, and that they would harm no woman.
+
+== ORDER ==
+  Rob is born in Lockesley town.
+     evidence: The boy had been born in Lockesley town in the year 1160, records say, and was often called Lockesley, or Rob of Lockesley.
+  Rob's family is turned out of their home on a winter evening.
+     evidence: He and his wife and Rob, then a youth of nineteen, were evicted on a cold winter’s evening, empty-handed, without warning.
+  Rob's mother dies, and then his father dies in prison.
+     evidence: But scarcely had the first spring flowers begun to blossom upon her grave when he had another crushing blow—the loss of his father.
+  Two lonely years pass at his uncle's house.
+     evidence: Two years passed by.
+  Rob wins the golden arrow and gives it to Maid Marian.
+     evidence: But Rob took the arrow to the next box, where Maid Marian sat.
+  The outlaws hail him as their leader, Robin Hood.
+     evidence: They toasted him with ale and hailed him as their leader by the name of Robin Hood.
+
+== CAUSE -> EFFECT ==
+  Three enemies whispered in the King's ear.  =>  The King removed Hugh Fitzooth from his post.
+     evidence: These three enemies one day got to the King’s ear, and whispered in it to such evil purpose that the King removed Hugh Fitzooth from his post of King’s Forester.
+  Marian's father learned of her friendship with Rob.  =>  He sent her to the court of Queen Eleanor.
+     evidence: And Marian’s father, who had learned of her friendship with Rob, had sent his daughter to the court of Queen Eleanor.
+  He knew a price would be set on his head.  =>  Rob planned how to disguise himself.
+     evidence: So Rob began planning how he could disguise himself to go to Nottingham, for he knew that a price would be set on his head.
+  He had not allowed for the wind.  =>  The stranger's arrow hit just outside the center.
+     evidence: A loud uproar broke forth when it hit just outside the center, grazing the shaft sent by Rob. The stranger made a gesture of surprise when his own eyes showed the result to him, but saw his error. He had not allowed for the wind, which carried the arrow to one side.
+
+== BOOK QUOTES ("real words") ==
+[quote-target] "I’ll lay my head against that purse that I can hit it." said by Rob (p. 8)
+   attribution sentence: “Pick your own target,” said Rob in a rage.
+[quote-curious] "You are a curious fellow" said by the Sheriff (p. 17)
+   attribution sentence: “You are a curious fellow,” said the Sheriff, biting his lip coldly, “yet you shoot well.
+[quote-chief] "But here I, Will Stutely, declare that I will serve no other chief but you." said by Will Stutely (p. 20)
+   attribution sentence: But here I, Will Stutely, declare that I will serve no other chief but you.”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['beggar', 'disguise', 'herald', 'horn', 'kinsman', 'longbow', 'monk', 'ruddy', 'shooting', 'tournament', 'treason', 'venison', 'wager']
+bank tg: words = ['kinsmen', 'torrent']
+[fill-longbow] (book, p. 2) As soon as his right arm grew strong enough, he learned to draw the ___ and shoot a true arrow.
+   -> ['longbow']
+[fill-treason] (book, p. 4) The Sheriff arrested the Forester for ___, of which, poor man, he was as guiltless as you or I, and carried him to Nottingham jail.
+   -> ['treason']
+[fill-tournament] (book, p. 6) The Fair is on at Nottingham, and the Sheriff proclaims an archers’ ___.
+   -> ['tournament']
+[fill-shooting] (book, p. 8) Rob flushed, for he was very proud of his ___.
+   -> ['shooting']
+[fill-disguise] (book, p. 12) So Rob began planning how he could ___ himself to go to Nottingham, for he knew that a price would be set on his head.
+   -> ['disguise']
+[fill-monk] (book, p. 13) Over a shock of light brown hair he had a hood drawn, like that of a ___.
+   -> ['monk']
+[fill-beggar] (book, p. 13) Beside Rob, for it was he who dressed as a ___, stood a muscular fellow with one eye hidden by a green bandage.
+   -> ['beggar']
+[fill-herald] (book, p. 14) Then the trumpet sounded, and the crowd became silent while the ___ announced the rules of the contest.
+   -> ['herald']
+[fill-venison] (book, p. 19) That evening in a forest glade, a group of men clad in Lincoln green sat round a fire roasting ___.
+   -> ['venison']
+[fill-horn] (book, p. 21) They gave Robin Hood a ___ to blow to summon them.
+   -> ['horn']
+[fill-kinsman] (book, p. 5) They turned for shelter to their only ___, Squire George of Gamewell, who kindly took them in.
+   -> ['kinsman']
+[fill-ruddy] (book, p. 21) They swore all this with solemn oaths, while they feasted about the ___ blaze, under the greenwood tree.
+   -> ['ruddy']
+[fill-l1p1-2] (tg, TG List 1, Part I, item 2, p. 5) Robin’s cousin Will is one of his ___.
+   -> ['kinsmen']
+
+== ASIDES (our framing, not the book: is it fair, short, attributed to Crusoe, and recorded in tg-edits.md?) ==
+[hard-part] after panel 25: A hard part of the story:  In this old story, the Head Forester shoots at Rob first, and Rob shoots back. The Forester dies, and Rob is now an outlaw. The storyteller says this paid back the death of Rob’s father. Was there a better choice Rob could have made? As you read on, watch what Robin and his men promise to do for the poor (p. 21). 
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (sample) What is the penalty for shooting a deer in the king’s forests? Why do you think it is so severe?
+   model: The penalty was death. The forests were set aside for the King’s hunting, and the King’s Foresters guarded them. Perhaps the penalty was so severe because the King wanted to keep the deer for himself and scare everyone else away.
+   mention: The penalty was death (p. 1)
+   mention: The forests were set aside for the King’s hunting (p. 1)
+   mention: You gave your own reason why it was so severe (p. 1)
+   TEACHER GUIDE ORIGINAL: 1. What is the penalty for shooting a deer in the king’s forests? Why do you think it is so severe?
+[qa-2] (sample) Why is Robert Fitzooth called Lockesley?
+   model: He was born in Lockesley town in the year 1160, so people often called him Lockesley, or Rob of Lockesley.
+   mention: He was born in Lockesley town (p. 2)
+   mention: So he was called Lockesley, or Rob of Lockesley (p. 2)
+   TEACHER GUIDE ORIGINAL: 2. Why is Robert Fitzooth called Lockesley?
+[qa-3] (sample) Why does Rob’s mother sigh when she sees that her son is attracted to the life of a forester?
+   model: She was of gentle birth, and she had hoped to see her son famous at the king’s court or in the bishop’s abbey. Rob loved the forest tales instead.
+   mention: She was of gentle birth (p. 3)
+   mention: She hoped he would be famous at the king’s court or in the bishop’s abbey (p. 3)
+   TEACHER GUIDE ORIGINAL: 3. Why does Rob’s mother sigh when she sees that her son is attracted to the life of a forester?
+[qa-4] (sample) Why can’t Rob visit his friend Marian at her castle?
+   model: His father and her father were enemies. Some people whispered that Marian’s father, Fitzwalter, had cheated Rob’s father out of his lands.
+   mention: Their fathers were enemies (p. 3)
+   mention: People whispered that Fitzwalter had cheated Rob’s father out of his lands (p. 3-4)
+   TEACHER GUIDE ORIGINAL: 4. Why can’t Rob visit his friend Marian at her castle?
+[qa-5] CORE (sample) List Rob’s father’s three enemies. What happens to his father because of these men? To his mother?
+   model: The three enemies were Fitzwalter, the lean Sheriff of Nottingham and the fat Bishop of Hereford. They whispered to the King, who removed Rob’s father from his post of King’s Forester. They were evicted, and the Sheriff arrested his father for treason. His father died in prison before his trial. The shock and the winter night’s journey were too much for Rob’s mother, and in less than two months she died.
+   mention: Fitzwalter, the Sheriff of Nottingham and the Bishop of Hereford (p. 4)
+   mention: His father lost his post, was arrested for treason and died in prison (p. 4-5)
+   mention: His mother died less than two months later (p. 5)
+   TEACHER GUIDE ORIGINAL: 5. List Rob’s father’s three enemies. What happens to his father because of these men? To his mother?
+[qa-6] (sample) What are the prizes for doing well in the archer’s tournament?
+   model: The best archers would get places with the King’s Foresters. The one who shot straightest of all would win a golden arrow. The winner would also crown the queen of the day.
+   mention: Places with the King’s Foresters for the best archers (p. 6)
+   mention: A golden arrow for the best archer of all (p. 6)
+   mention: The winner would crown the queen of the day (p. 14)
+   TEACHER GUIDE ORIGINAL: 6. What are the prizes for doing well in the archer’s tournament?
+[qa-7] (sample) Who is the man who challenges Rob by making fun of his bow and arrow?
+   model: He was the leader of the Foresters: the man who had taken Rob’s father’s place as Head Forester and roughly turned Rob’s mother out in the snow. He called Rob’s bow a "toy bow."
+   mention: He was the man who took his father’s place as Head Forester (p. 7)
+   mention: He had turned Rob’s mother out in the snow (p. 7)
+   TEACHER GUIDE ORIGINAL: 7. Who is the man who challenges Rob by making fun of his bow and arrow?
+[qa-8] CORE (sample) Why does Rob shoot the king’s deer?
+   model: The Head Forester made a wager: twenty silver pennies if Rob could hit the mark, and a beating if he missed. Rob was proud of his shooting and angry, so he bet his head. The Head Forester pointed to a herd of the King’s deer a full hundred yards away, and Rob shot the leader of the herd to win the bet.
+   mention: The Head Forester made fun of him and made a wager (p. 8)
+   mention: The Forester pointed to the deer as the target (p. 8)
+   mention: Rob was proud of his shooting and in a rage (p. 8)
+   TEACHER GUIDE ORIGINAL: 8. Why does Rob shoot the king’s deer?
+[qa-9] (sample) Why were the widow’s three sons outlawed? Why do you think there are “forty good men” hiding with them in the woods?
+   model: They were outlawed for shooting the King’s deer to keep them from starving. The widow said, "The poor are plundered, and the rich ride over their bodies." Perhaps the other men were poor people who had also broken hard laws just to live.
+   mention: They shot the King’s deer to keep them from starving (p. 11)
+   mention: The widow said the poor are plundered (p. 11)
+   mention: You gave your own idea about the forty men (p. 11)
+   TEACHER GUIDE ORIGINAL: 9. Why were the widow’s three sons outlawed? Why do you think there are “forty good men” hiding with them in the woods?
+[qa-10] (sample) How will these men choose their chief?
+   model: The band lacked a leader. The one with skill enough to go to Nottingham as an outlaw and win the prize at archery would be their chief.
+   mention: Go to Nottingham as an outlaw (p. 11)
+   mention: Win the prize at archery (p. 11)
+   TEACHER GUIDE ORIGINAL: 10. How will these men choose their chief?
+[qa-11] CORE (sample) How does Rob disguise himself to attend the Fair? Describe him.
+   model: He dressed as a beggar, a sorry looking fellow. He had leggings of different colors, his face and hands were brown and scratched, and he had a hood drawn over his light brown hair like a monk’s. He limped slowly to his place in the line.
+   mention: He dressed as a beggar (p. 13)
+   mention: Leggings of different colors, a brown, scratched face and hands (p. 12-13)
+   mention: A hood like a monk’s, and he limped (p. 13)
+   TEACHER GUIDE ORIGINAL: 11. How does Rob disguise himself to attend the Fair? Describe him.
+[qa-12] (sample) Describe Rob’s reaction when he sees Maid Marian at the Fair.
+   model: Her dark hair, dark eyes and fair features caused Rob’s heart to leap. The sight of her sweet face multiplied his determination a hundred times. Yet his heart throbbed and made him quake in a most strange way.
+   mention: His heart leaped (p. 13)
+   mention: It made him a hundred times more determined (p. 13)
+   mention: His heart throbbed and he quaked (p. 13-14)
+   TEACHER GUIDE ORIGINAL: 12. Describe Rob’s reaction when he sees Maid Marian at the Fair.
+[qa-13] (sample) Describe the man who shoots standing next to Rob. What does he offer to do? What mistake does he make when he shoots the last arrow? How does he react?
+   model: He was a muscular fellow with one eye hidden by a green bandage, so the crowd called him "Blinder." He offered to shoot first himself. On his last shot he had not allowed for the wind, which carried his arrow just outside the center. He was surprised, but he was the first to congratulate Rob.
+   mention: A muscular man with one eye hidden by a green bandage (p. 13)
+   mention: He offered to shoot first (p. 15)
+   mention: He did not allow for the wind (p. 17)
+   mention: He was the first to congratulate Rob (p. 17)
+   TEACHER GUIDE ORIGINAL: 13. Describe the man who shoots standing next to Rob. What does he offer to do? What mistake does he make when he shoots the last arrow? How does he react?
+[qa-14] (sample) Why does the Sheriff come to hate Rob?
+   model: The ragged archer refused the Sheriff’s offer of a job, took his prize without a word of thanks, and snubbed his daughter by giving the golden arrow to Maid Marian.
+   mention: Rob refused his offer of a job (p. 19)
+   mention: He took the prize without thanks (p. 19)
+   mention: He snubbed the Sheriff’s daughter (p. 19)
+   TEACHER GUIDE ORIGINAL: 14. Why does the Sheriff come to hate Rob?
+[qa-15] (sample) How do the men come to believe Rob won the arrow despite the fact that he has no prize to show them?
+   model: The tall swarthy man stepped forward, and Rob recognized him as the man with the green patch. He was Will Stutely. He said, "I can vouch for your tale," because he had been there and seen Rob win.
+   mention: The man with the green patch was Will Stutely (p. 20)
+   mention: Will Stutely vouched for Rob’s tale (p. 20)
+   TEACHER GUIDE ORIGINAL: 15. How do the men come to believe Rob won the arrow despite the fact that he has no prize to show them?
+[qa-16] CORE (sample) Explain how Rob’s name becomes Robin Hood.
+   model: When Rob gave Maid Marian the golden arrow, she said, "My thanks to you, Rob in the Hood." Later the outlaws hailed him as their leader by the name of Robin Hood, and he accepted that name because Maid Marian had said it.
+   mention: Marian called him "Rob in the Hood" (p. 18-19)
+   mention: The outlaws hailed him as Robin Hood (p. 21)
+   mention: He took the name because Maid Marian had said it (p. 21)
+   TEACHER GUIDE ORIGINAL: 16. Explain how Rob’s name becomes Robin Hood.
+[qa-17] (sample) What oaths do Robin Hood’s men take?
+   model: They swore that while they might take money and goods from the unjust rich, they would aid the poor and the helpless, and they would harm no woman.
+   mention: They might take from the unjust rich (p. 21)
+   mention: They would aid the poor and the helpless (p. 21)
+   mention: They would harm no woman (p. 21)
+   TEACHER GUIDE ORIGINAL: 17. What oaths do Robin Hood’s men take? QUESTIONS FOR FURTHER DISCUSSION 1. The introductory poem describes Robin as a “courteous” outlaw. Does this seem to be a contradiction? What image of Robin Hood does the term create for you? 2. Why do you think the story of Will o’ the Green appeals to Rob and his father so much? 3. Whom do you blame for the argument that ends in the Forester’s death? How do you feel about Rob in this scene? 4. Compare Marian and the Sheriff’s daughter in this chapter. Can you make any predictions about their future actions based on what you see here? 5. The climax of a story is the turning point in the action and also the point of greatest interest or excitement. At what point do you think the climax of this chapter comes? Why? 6. Imagine that you are Robin Hood and compose a letter to Marian explaining how you became an outlaw. Or imagine that you are Marian and write a diary entry describing the events of the Fair from her point of view.
+
+== DEEP QUESTIONS ==
+[why] Why did the band say their new chief must win the prize at archery in Nottingham?
+   premise: The band lacked a leader, one who could use his head as well as his hands. (p. 11)
+   premise: He must have skill enough to go to Nottingham as an outlaw and win the prize at archery. (p. 11)
+   starter: The band wanted a chief who could win at Nottingham because...
+   checklist: They wanted a leader who could use his head as well as his hands. (p. 11)
+   checklist: You explained why you think going to Nottingham as an outlaw and winning the archery prize would show a good chief. (p. 11)
+   checklist: Winning would bring the Sheriff to shame. (p. 20)
+   talk: What do you think makes a good leader? Is being brave enough?
+[compare] Compare how the Head Forester and "Blinder" treated Rob.
+   premise: The Head Forester laughed at Rob's "toy bow" and shot at him without warning. (p. 8-10)
+   premise: "Blinder" offered to shoot first himself, and he was the first to congratulate Rob. (p. 15-17)
+   starter: The Head Forester... but Blinder...
+   checklist: The Head Forester mocked Rob and shot an arrow at him. (p. 8-10)
+   checklist: Blinder was kind: he offered to shoot first and congratulated Rob. (p. 15-17)
+   checklist: Later Blinder, Will Stutely, said he would serve no other chief but Rob. (p. 20)
+   talk: Blinder lost the contest but was kind to the winner. Why might that be hard to do?
+[whatif] What if Rob had given the golden arrow to the Sheriff's daughter instead of Maid Marian?
+   premise: The Sheriff's daughter was hoping to receive the golden arrow and be crowned queen of the day. (p. 13)
+   premise: Rob took the arrow to Maid Marian, and the Sheriff looked furiously at him. (p. 18-19)
+   starter: If Rob had given the arrow to the Sheriff's daughter, maybe...
+   checklist: You said how the Sheriff might have felt. (p. 19)
+   checklist: You thought about Maid Marian, who might not have called him "Rob in the Hood." (p. 18-19)
+   checklist: You thought about his name: he took the name Robin Hood because Maid Marian said it. (p. 21)
+   talk: Have you ever given something special to a person who mattered to you?
+[judge] Was Rob a good choice to be chief of the outlaws? Use two facts from the book.
+   premise: Rob won the golden arrow and brought the Sheriff to shame. (p. 20)
+   premise: Rob offered to join the band as a common archer, because others were older and perhaps more skilled. (p. 20)
+   starter: I think Rob was / was not a good choice, because...
+   checklist: You said what you think. (p. 20)
+   checklist: You used one fact, such as Rob winning the golden arrow. (p. 20)
+   checklist: You used a second fact, such as Rob offering to join as a common archer. (p. 20)
+   checklist: You explained how your facts support what you think. Either side can be a good answer. (p. 1-21)
+   talk: Rob said others were older and perhaps more skilled. Is it good for a leader to say that?
+
+== PANELS ==
+--- panel 1 (Reader p. 1)
+  caption: Long ago, in the days of  King Harry the Second  of England, some forests were kept just for the King's hunting. Anyone who shot a  deer  there could be put to  death !
+  alt text: A deep green forest with deer, guarded by a King's Forester with a longbow.
+  Forester: These deer belong to the King.
+--- panel 2 (Reader p. 2)
+  caption: One of the greatest royal forests was  Sherwood Forest , near the town of  Nottingham . Hugh Fitzooth was its Head Forester. His son  Robert  was born in Lockesley in  1160 , so people called him  Rob of Lockesley . Rob loved going into the forest with his father.
+  alt text: A little boy walks into the forest holding his father's hand.
+  Hugh Fitzooth: Come, Rob. The forest is waiting.
+--- panel 3 (Reader p. 2)
+  caption: As soon as his arm was strong enough, Rob learned to draw the  longbow  and shoot a true arrow.
+  alt text: The boy draws a longbow and aims an arrow at a target on a tree.
+  Rob: Straight and true!
+--- panel 4 (Reader p. 2)
+  caption: On winter evenings, Rob's father told him about  Will o' the Green , a bold  outlaw  who defied the King's Foresters for many summers and feasted on the King's deer.
+  alt text: By the fire on a winter evening, the father tells the boy a story.
+  Hugh Fitzooth: ...and Will o' the Green feasted on the King's own deer!
+--- panel 5 (Reader p. 2-3)
+  caption: On stormy days Rob learned to whittle a straight  shaft  (the stick of an arrow) and fit it with grey goose feathers.
+  alt text: The boy carves a straight arrow shaft and fits grey goose feathers to it.
+  Rob: I'll fit this shaft with grey goose feathers.
+--- panel 6 (Reader p. 3)
+  caption: His loving mother was of  gentle birth . She hoped he would be famous at the king's court. She taught him to read and write, to lift his cap politely, and to answer  truthfully  to both lords and peasants.
+  alt text: Rob's mother teaches him to read from a book.
+  Rob's mother: Always answer truthfully, Rob.
+--- panel 7 (Reader p. 3)
+  caption: Rob had two playmates: his cousin  Will Gamewell  and  Marian , the daughter of the Earl of Huntingdon. From the top of a tall tree, Rob waved a  white signal  to tell Marian he was waiting for her.
+  alt text: From the top of a tall tree, the boy waves a white cloth toward a far castle.
+  Rob: Marian will see my signal!
+--- panel 8 (Reader p. 3-4)
+  caption: Rob never visited Marian at her castle. Their  fathers were enemies . Some people whispered that Fitzwalter, Marian's father, had cheated Rob's father out of his lands.
+  alt text: Two children play together in the forest, far from the castle.
+  Marian: Why are our fathers enemies?
+--- panel 9 (Reader p. 4)
+  caption: But Rob and Marian cared little about this hatred. The great  greenwood  was open to them, full of flowers and birdsong.
+  alt text: The two children run through a forest full of flowers and birds.
+  Marian: The greenwood is open to us!
+--- panel 10 (Reader p. 4)
+  caption: Rob's father had three enemies:  Fitzwalter , the lean  Sheriff of Nottingham , and the fat  Bishop of Hereford . They whispered to the King, and the King took away Hugh's job as Head Forester.
+  alt text: A lean sheriff, a fat bishop and a nobleman whisper to the seated King.
+  The Sheriff: Hugh Fitzooth must go, Your Majesty.
+--- panel 11 (Reader p. 4)
+  caption: On a cold winter's evening, with no warning, Rob's family was  evicted  (forced out of their home) with nothing in their hands. Rob was nineteen.
+  alt text: A man, a woman and a young man walk away from their home through the snow.
+  Rob: Our home... gone.
+--- panel 12 (Reader p. 4)
+  caption: The Sheriff arrested Rob's father for  treason  and took him to Nottingham jail. The book says he was not guilty at all.
+  alt text: Guards lead Rob's father away toward a walled town.
+  The Sheriff: You are under arrest, Fitzooth!
+--- panel 13 (Reader p. 5)
+  caption: Rob and his mother found shelter with their only  kinsman  (relative),  Squire George of Gamewell , who kindly took them in.
+  alt text: A kindly old squire welcomes Rob and his mother at his door.
+  Squire Gamewell: Come in, come in out of the cold!
+--- panel 14 (Reader p. 5)
+  caption: The shock was too much for Rob's mother. In less than two months she died. Then, as the first spring flowers bloomed on her grave, his father died in prison too.
+  alt text: In spring, Rob stands sadly by a grave with flowers.
+  Rob: Mother... and now Father too.
+--- panel 15 (Reader p. 5)
+  caption: For two lonely years Rob lived with his uncle. Will was away at school, and Marian had been sent to  Queen Eleanor's court . Every twang of his bowstring reminded Rob of happy days he could not bring back.
+  alt text: Rob shoots an arrow alone at the edge of the forest, looking sad.
+  Rob: Those happy days will never come back.
+--- panel 16 (Reader p. 6)
+  caption: One morning his uncle had news. There was a  Fair  in Nottingham, and the Sheriff was holding an archers'  tournament ! The best shooters would become King's Foresters, and the winner would get a  golden arrow .
+  alt text: At breakfast, the old Squire bangs his tankard while Rob listens eagerly.
+  Squire Gamewell: A golden arrow, Rob, my lad!
+  Rob: A place among the Foresters!
+--- panel 17 (Reader p. 6-7)
+  caption: A few days later Rob walked through Sherwood toward Nottingham, whistling. He had no enemy in the world. Then he came upon a group of  Foresters  eating a meat pie under an oak tree.
+  alt text: A group of Foresters eat a meat pie under a big oak tree.
+  Rob: Foresters, eating under the oak.
+--- panel 18 (Reader p. 7)
+  caption: Rob knew the leader at once. It was the man who had taken his father's place as  Head Forester  and turned his mother out into the snow. Rob said nothing and kept walking.
+  alt text: Rob stiffens as he sees the leader of the Foresters.
+  Rob: The man who turned my mother out in the snow.
+--- panel 19 (Reader p. 8)
+  caption: But the Head Forester mocked him: was Rob going to the Fair with that  toy bow ? Rob was proud of his shooting. He said his bow was as good as theirs.
+  alt text: The Head Forester laughs and points at Rob's bow.
+  Head Forester: Ho! Ho! A toy bow!
+  Rob: My bow is as good as yours!
+--- panel 20 (Reader p. 8)
+  caption: The Head Forester made a  wager  (a bet): twenty silver pennies if Rob hit the mark, a beating if he missed. Rob, in a rage, bet his own head!
+  alt text: Rob and the Head Forester face each other, making a bet.
+  Rob: I'll lay my head against that purse!
+--- panel 21 (Reader p. 8)
+  caption: A herd of the  King's deer  grazed a full  hundred yards  away. The Head Forester pointed at them. He did not think Rob could shoot even half that far.
+  alt text: Far away on a rise in the wood, a herd of deer grazes.
+  Head Forester: Half that far, and I'll shoot with you.
+--- panel 22 (Reader p. 9)
+  caption: Rob placed an arrow on his string and drew it to his ear. The arrow whistled across the glade, and the leader of the herd fell.
+  alt text: Rob draws his longbow back to his ear.
+  Rob: There!
+--- panel 23 (Reader p. 9)
+  caption: The Foresters were amazed, then angry. The Head Forester said Rob had killed the  King's deer , and by the King's law he should pay with his head. He told Rob to go away.
+  alt text: The angry Foresters glare at Rob.
+  Head Forester: You have killed the King's deer!
+  Rob: You who wear my father's shoes!
+--- panel 24 (Reader p. 9-10)
+  caption: As Rob walked away, the Head Forester shot an arrow at him  without warning ! Luckily, the Forester's foot turned on a twig. The arrow flew so close it took a strand of Rob's hair.
+  alt text: As Rob walks away, an arrow whizzes past his ear.
+  Rob: That was close!
+--- panel 25 (Reader p. 10)
+  caption: Rob turned and shot back. The Head Forester fell and lay still: he was  dead . The book says this paid back his father's death, but now Rob was an  outlaw .
+  alt text: Far off among the trees, Rob lowers his bow, his face grim.
+  Rob: Now I am an outlaw.
+--- panel 26 (Reader p. 10)
+  caption: Rob ran into the forest before the Foresters could gather their wits. The swaying trees of the  greenwood  seemed to open their arms to welcome him home.
+  alt text: Rob runs into the deep forest, the trees bending around him.
+  Rob: The greenwood is my home now.
+--- panel 27 (Reader p. 10)
+  caption: Hungry and tired, Rob stopped at the cottage of a poor  widow  who had been kind to him as a boy. She baked him cakes and listened to his story.
+  alt text: An old woman gives Rob cakes by the fire in her cottage.
+  The widow: Eat, Rob, and tell me everything.
+--- panel 28 (Reader p. 10-11)
+  caption: “An evil wind blows through Sherwood,” she said. Her three sons had been  outlawed  for shooting the King's deer so the family would not  starve . Now they hid in the woods with forty good men.
+  alt text: The old widow shakes her head sadly.
+  The widow: My three sons are outlaws now.
+--- panel 29 (Reader p. 11)
+  caption: That night the widow's three sons came. Rob was a man after their own heart. They made him swear an  oath of loyalty  and told him where the band's hideaway was.
+  alt text: At night in the cottage, Rob raises his hand to swear an oath with three young men.
+  Rob: I swear to be loyal to the band.
+--- panel 30 (Reader p. 11)
+  caption: The band had no leader. They wanted one who could use his  head  as well as his  hands . So whoever was skilled enough to go to Nottingham as an outlaw and  win the archery prize  would be their chief.
+  alt text: One of the brothers explains the challenge, pointing toward the town.
+  A widow's son: Win the prize, and you shall be our chief!
+--- panel 31 (Reader p. 12)
+  caption: Just as Rob expected, the Sheriff offered a  reward  of two hundred pounds for capturing Robert Fitzooth, outlaw, dead or alive. But the Fair was busy, and only the Foresters and the Sheriff's men watched the gates.
+  alt text: A busy marketplace on Fair day, with guards watching the town gate.
+  A guard: Watch every gate!
+--- panel 32 (Reader p. 12-13)
+  caption: Twenty archers came to shoot. One was a sorry-looking  beggar  with leggings of different colors and a brown, scratched face. He wore a hood like a monk's and limped to his place. The crowd jeered. It was Rob in  disguise !
+  alt text: A limping beggar with a hood like a monk's steps into the archers' line.
+  Rob: No one will know me like this.
+--- panel 33 (Reader p. 13)
+  caption: Next to Rob stood a muscular fellow with one eye hidden by a  green bandage . The crowd jeered him too, but he did not care.
+  alt text: A muscular archer with a green bandage over one eye stands beside the beggar.
+  The archer with the green bandage: Let them laugh.
+--- panel 34 (Reader p. 13)
+  caption: Everyone was there. In the central box sat the lean  Sheriff , his jeweled wife, and their daughter, who hoped to win the golden arrow and be crowned  queen of the day . Next to them sat the fat Bishop.
+  alt text: The Sheriff, his wife and daughter sit in a decorated box, next to a fat bishop.
+  The Sheriff's daughter: The golden arrow will be mine.
+--- panel 35 (Reader p. 13)
+  caption: In another box sat a girl with dark hair, dark eyes and a fair face.  Maid Marian ! She was visiting from the Queen's court in London. Seeing her made Rob a hundred times more determined to win.
+  alt text: A dark-haired young woman sits in a box beside her father, the Earl.
+  Rob: Maid Marian!
+--- panel 36 (Reader p. 14)
+  caption: The trumpet sounded and the  herald  read the rules. The first target was  thirty yards  away. Archers who hit its center would shoot at the next target,  ten yards farther , and so on, until the winner was proved.
+  alt text: A herald with a trumpet announces the rules to the crowd.
+  The herald: Thirty yards for the first target!
+--- panel 37 (Reader p. 14)
+  caption: Twelve of the twenty archers hit the inner circle. Rob shot sixth and hit the center squarely. The man with the green bandage shot next, carelessly, but true to the  bull's-eye .
+  alt text: Arrows stick in the center of the first target.
+  Rob: Right in the center!
+--- panel 38 (Reader p. 14-15)
+  caption: Now the target was set at  forty yards . Rob's arrow went nearer the center than all the others, except the green-bandaged man's, which landed just inside the mark. The crowd went wild.
+  alt text: A crowd cheers as arrows hit a target forty yards away.
+  The crowd: Another bull's-eye for the beggar!
+--- panel 39 (Reader p. 15-16)
+  caption: Rob looked toward Marian. She had been watching him, and their eyes met. The green-bandaged man smiled: she was more worthy of the golden arrow than the Sheriff's proud daughter, he said.
+  alt text: In her box, Maid Marian looks across the field toward the beggar archer.
+  The archer with the green bandage: A fair maid, that.
+--- panel 40 (Reader p. 15-16)
+  caption: The third target was  fifty yards  away. Clouds made the light uncertain, and wind gusted. Marian smiled at him, and he felt she knew him. Rob waited for a  lull  in the breeze, then shot straight to the center!
+  alt text: Under a cloudy sky, Rob draws his bow at a far target.
+  Rob: Wait for the wind to drop... now!
+--- panel 41 (Reader p. 17)
+  caption: The green-bandaged archer shot last. His arrow hit  just outside  the center, grazing Rob's! He had not allowed for the  wind , which carried it to one side.
+  alt text: The green-bandaged archer looks surprised at where his arrow landed.
+  The archer with the green bandage: The wind! I forgot the wind.
+--- panel 42 (Reader p. 17)
+  caption: Still, he was the  first  to congratulate Rob. He said he did not care for the golden prize; he had only wanted to spite the Sheriff. Then he was lost in the crowd.
+  alt text: The green-bandaged archer shakes Rob's hand.
+  The archer with the green bandage: Now crown the lady of your choice.
+--- panel 43 (Reader p. 17-18)
+  caption: The Sheriff asked his name. “I am called  Rob the Stroller ,” he said. The Sheriff offered him a job, but Rob said he had always been a free man.
+  alt text: The lean Sheriff leans down from his box to talk to the beggar.
+  The Sheriff: What name do you go by?
+  Rob: Rob the Stroller!
+--- panel 44 (Reader p. 18)
+  caption: The herald nudged Rob toward the Sheriff's daughter. But Rob took the  golden arrow  to the next box and gave it to  Maid Marian !
+  alt text: Rob kneels and holds out the golden arrow to Maid Marian.
+  Rob: Lady, pray accept this little gift.
+--- panel 45 (Reader p. 18-19)
+  caption: “My thanks to you,  Rob in the Hood ,” Marian said, with a twinkle in her eye. She put the golden arrow in her hair, and the people shouted, “The Queen!”
+  alt text: Maid Marian wears the golden arrow in her hair as the crowd cheers.
+  Maid Marian: My thanks to you, Rob in the Hood!
+--- panel 46 (Reader p. 19)
+  caption: The Sheriff was furious and told his guards to watch the beggar. But Rob had already slipped into the crowd and was heading straight for the  town gate .
+  alt text: Rob slips through the crowd toward the town gate.
+  Rob: Out of town, fast!
+--- panel 47 (Reader p. 19)
+  caption: That evening, in a forest glade, men dressed in  Lincoln green  sat around a fire roasting  venison  (deer meat). A twig crackled, and they jumped up and grabbed their weapons. “I look for the widow's sons,” said a clear voice.
+  alt text: Men in green sit around a fire in a forest glade at evening.
+  Rob: I look for the widow's sons, and I come alone.
+--- panel 48 (Reader p. 19-20)
+  caption: The widow's sons welcomed him. Rob said he had won the golden arrow but given it to a maid. The men doubted it, so Rob said he would gladly join as a  common archer .
+  alt text: Rob talks with the outlaws by the campfire.
+  Rob: I'll gladly join your band as a common archer.
+--- panel 49 (Reader p. 20)
+  caption: Then a tall, swarthy man stepped forward. It was the man with the green patch, without it now! His name was  Will Stutely . He said he would serve no other chief but Rob.
+  alt text: A tall dark man steps forward; Rob recognizes him.
+  Will Stutely: I, Will Stutely, will serve no other chief but you.
+--- panel 50 (Reader p. 21)
+  caption: Every outlaw gave Rob his hand. They toasted him and hailed him as their leader by the name of  Robin Hood . He took that name because Maid Marian had said it.
+  alt text: The outlaws raise their cups to Rob around the fire.
+  The outlaws: Robin Hood! Robin Hood!
+--- panel 51 (Reader p. 21)
+  caption: By the campfire they shared signs and  passwords . They gave Robin Hood a  horn  to blow to call them.
+  alt text: Robin Hood holds up a horn the band has given him.
+  Robin Hood: I can blow this horn to call my men.
+--- panel 52 (Reader p. 21)
+  caption: They swore a solemn oath: they might take money and goods from the  unjust rich , but they would help the  poor  and the helpless, and they would harm no woman. They swore it around the  ruddy  (glowing red) blaze of the campfire.
+  alt text: The outlaws swear an oath together, hands raised, under a great tree.
+  The outlaws: We will aid the poor and the helpless!
+--- vocabulary kinsman: A relative: someone in your family.
+--- vocabulary ruddy: Glowing red.
+--- vocabulary longbow: A wooden bow about six feet long.
+--- vocabulary gentle: Someone born into the gentry; landholders lower than the highest class, the nobility.
+--- vocabulary treason: The crime of betraying your country, or trying to overthrow its government.
+--- vocabulary lincoln: A color of wool cloth once made in Lincoln, England.
+--- vocabulary outlaw: Someone who has broken the law and must hide from the law.
+--- vocabulary tournament: A contest where many people try to win a prize.
+--- vocabulary bauble: A pretty thing that is not really useful.
+--- vocabulary forester: A man whose job was to guard the King's forest and the King's deer.
+--- vocabulary wager: A bet: a promise to pay if you lose.
+--- vocabulary oath: A very serious promise.
+--- vocabulary disguise: To change the way you look so people do not know you.
+--- vocabulary beggar: A very poor person who asks others for money or food.
+--- vocabulary herald: A man who announced the news and the rules at a great event.
+--- vocabulary bullseye: The center of a target.
+--- vocabulary lull: A short, quiet time when something stops for a moment, like the wind.
+--- vocabulary venison: Deer meat.
+--- true/false 1: Sherwood Forest was near the town of Nottingham. True. Sherwood Forest was near the town of Nottingham (p. 2).
+--- true/false 2: Rob often went to visit Marian at her castle. Fib. Rob did not visit her at the castle, because their fathers were enemies (p. 3).
+--- true/false 3: Rob was nineteen when his family was evicted. True. Rob was then a youth of nineteen (p. 4).
+--- true/false 4: Rob's father died in prison before his trial. True. He died in prison before his accusers could agree upon the charges (p. 5).
+--- true/false 5: The Head Forester bet Rob a golden arrow that he could not hit the mark. Fib. He offered twenty silver pennies (p. 8).
+--- true/false 6: The widow said forty good men were hiding with her sons. True. Her sons told her that forty good men were in hiding with them (p. 11).
+--- true/false 7: Twenty archers stepped forward to shoot for the golden arrow. True. Twenty men stepped forward to shoot (p. 12).
+--- true/false 8: The third target was set up eighty yards away. Fib. The target was set up fifty yards distant (p. 15).
+--- true/false 9: Rob agreed to enter the Sheriff's service. Fib. He said Rob the Stroller "desires no service" (p. 18).
+--- true/false 10: The outlaws swore that they would harm no woman. True. They swore that they would harm no woman (p. 21).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  Majesty
+
+Exceptions applied / notes:
+  vocab kinsman: Teacher's Guide List 1 word (the guide gives no definitions: "Look up each word in a dictionary"); kid-level meaning; book p. 5 "their only kinsman, Squire George of Gamewell".
+  vocab ruddy: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 21 "the ruddy blaze" of the campfire.
+  vocab outlaw: kid-level meaning (not a Teacher's Guide word; the book uses "outlaw" from p. 2 on without a definition).
+  vocab tournament: kid-level meaning; book p. 6 ("an archers' tournament") uses it without a definition.
+  vocab bauble: kid-level meaning; book p. 6 ("a useless bauble") uses it without a definition.
+  vocab forester: kid-level meaning drawn from the book: the King's Foresters guarded the forests set aside for the King's hunting (pp. 1-2).
+  vocab wager: kid-level meaning; book p. 9 ("He who made the wager") uses it without a definition.
+  vocab oath: kid-level meaning; book pp. 11 and 21 ("an oath of loyalty", "solemn oaths") use it without a definition.
+  vocab disguise: kid-level meaning; book pp. 12 and 16 ("disguise himself", "despite his disguise") use it without a definition.
+  vocab beggar: kid-level meaning; book p. 12 ("a beggar, a sorry looking fellow") uses it without a definition.
+  vocab herald: kid-level meaning drawn from the book: the herald announced the rules of the contest (p. 14) and summoned Rob (p. 17).
+  vocab bullseye: kid-level meaning; book p. 14 ("true to the bull's-eye") uses it without a definition.
+  vocab lull: kid-level meaning; book p. 16 ("a lull in the breeze") uses it without a definition.
+  vocab venison: kid-level meaning; book p. 19 ("roasting venison") uses it without a definition.
+  neg mc-20: the evidence's "no" is in "serve no other chief but you"; it names the speaker, Will Stutely, plainly.
+  neg tf-3: the evidence's "without warning" describes the eviction; Rob's age (nineteen) is stated positively.
+  num 1066: deliberate quiz distractor (mc-2): a wrong year for Rob's birth (the book says 1160, p. 2).
+  num 1190: deliberate quiz distractor (mc-2): a wrong year for Rob's birth (the book says 1160, p. 2).
+  num 1215: deliberate quiz distractor (mc-2): a wrong year for Rob's birth (the book says 1160, p. 2).

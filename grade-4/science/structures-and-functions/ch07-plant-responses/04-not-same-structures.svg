@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.lab{font:700 44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:10px;stroke-linejoin:round}.labs{font-size:36px;font-weight:600}.labr{fill:#d1432f}.labg{fill:#2e7d3a}.labb{fill:#2f6f9a}.ln{stroke:#1f2f3d;stroke-width:4;fill:none;stroke-linecap:round}.arw{stroke:#d1432f;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}.arwb{stroke:#2f84b8;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-60}}@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.2s ease-in-out infinite}.flow{stroke-dasharray:24 36;animation:flow 1.2s linear infinite}.blink{animation:blink 1.6s ease-in-out infinite}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<rect x="0" y="780" width="1600" height="120" fill="#9ccc65"/>
+<ellipse cx="420" cy="640" rx="190" ry="95" fill="#d9a35a" stroke="#1f2f3d" stroke-width="6"/>
+<rect x="282" y="680" width="36" height="110" rx="16" fill="#d9a35a" stroke="#1f2f3d" stroke-width="5"/>
+<rect x="342" y="680" width="36" height="110" rx="16" fill="#d9a35a" stroke="#1f2f3d" stroke-width="5"/>
+<rect x="462" y="680" width="36" height="110" rx="16" fill="#d9a35a" stroke="#1f2f3d" stroke-width="5"/>
+<rect x="522" y="680" width="36" height="110" rx="16" fill="#d9a35a" stroke="#1f2f3d" stroke-width="5"/>
+<path d="M600,610 q60,-40 40,-110" stroke="#d9a35a" stroke-width="22" fill="none" stroke-linecap="round"/>
+<circle cx="250" cy="520" r="90" fill="#d9a35a" stroke="#1f2f3d" stroke-width="6"/>
+<ellipse cx="190" cy="530" rx="34" ry="70" fill="#a8743a" stroke="#1f2f3d" stroke-width="5" transform="rotate(20 190 530)"/>
+<circle cx="270" cy="500" r="14" fill="#1f2f3d"/><ellipse cx="335" cy="545" rx="20" ry="15" fill="#1f2f3d"/>
+<text x="140" y="380" class="lab labr mid" style="font-size:44px">ears</text>
+<path class="arw" d="M150,400L185,470"/><path class="arw" d="M166,455.3L185,470L184.7,446"/>
+<text x="390" y="400" class="lab labr mid" style="font-size:44px">eyes</text>
+<path class="arw" d="M370,420L285,488"/><path class="arw" d="M295.4,466.3L285,488L308.4,482.7"/>
+<text x="420" y="860" class="lab mid" style="font-size:52px">animals</text>
+<path d="M1060,640L1260,640L1230,780L1090,780Z" fill="#c8693a" stroke="#1f2f3d" stroke-width="5" stroke-linejoin="round"/><rect x="1046" y="630" width="228" height="34" rx="8" fill="#d97a48" stroke="#1f2f3d" stroke-width="5"/>
+<path d="M1160,640Q1160,464 1160,320" stroke="#4f9a3f" stroke-width="16" fill="none" stroke-linecap="round"/><g transform="translate(1085,478.1) rotate(20)"><path d="M-80,0Q0,-64 80,0Q0,64 -80,0Z" fill="#5bb35b" stroke="#3f8f45" stroke-width="5"/><path d="M-80,0L70,0" stroke="#3f8f45" stroke-width="5" fill="none"/></g><g transform="translate(1235,414.7) rotate(-20)"><path d="M-80,0Q0,-64 80,0Q0,64 -80,0Z" fill="#5bb35b" stroke="#3f8f45" stroke-width="5"/><path d="M-80,0L70,0" stroke="#3f8f45" stroke-width="5" fill="none"/></g><g transform="translate(1085,353.9) rotate(20)"><path d="M-80,0Q0,-64 80,0Q0,64 -80,0Z" fill="#5bb35b" stroke="#3f8f45" stroke-width="5"/><path d="M-80,0L70,0" stroke="#3f8f45" stroke-width="5" fill="none"/></g><g transform="translate(1235,310) rotate(-20)"><path d="M-80,0Q0,-64 80,0Q0,64 -80,0Z" fill="#5bb35b" stroke="#3f8f45" stroke-width="5"/><path d="M-80,0L70,0" stroke="#3f8f45" stroke-width="5" fill="none"/></g>
+<text x="1160" y="860" class="lab mid" style="font-size:52px">plants</text>
+<text x="790" y="470" class="lab mid" style="font-size:48px">not the same</text>
+<text x="790" y="525" class="lab mid" style="font-size:48px">structures</text>
+</svg>

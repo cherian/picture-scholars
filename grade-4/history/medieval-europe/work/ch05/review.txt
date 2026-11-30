@@ -1,0 +1,227 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[None] Which action by Charlemagne showed his concern for the Catholic Church?
+     The army conquered land from Islamic Spain.
+     He built a beautiful capital city in Germany.
+   * He sent his army to Rome to protect the pope.
+     He started a school for the sons of the poor and the nobles.
+   evidence: (official item)
+   explanation shown to the child: He sent his army to Rome to protect the pope (p. 38). This is question 6 on the Unit Assessment.
+[None] Where did the Franks live?
+   * Along the Rhine River, in present-day Germany
+     Along the Nile River, in Egypt
+     In the mountains of Spain
+     On the island of Britain
+   evidence: The Franks were a group of people who lived along the Rhine River in present-day Germany.
+   explanation shown to the child: The Franks lived along the Rhine River in present-day Germany (p. 34).
+[None] What was Charlemagne's greatest talent?
+     Painting pictures
+   * Organizing and managing people
+     Building ships
+     Writing poems
+   evidence: Charles's greatest talent was organizing and managing people.
+   explanation shown to the child: His greatest talent was organizing and managing people (p. 36).
+[None] In what year did Pope Leo III crown Charlemagne emperor of the Romans?
+     476
+   * 800
+     814
+     1200
+   evidence: It was the year 800, the beginning of a new century, and Charlemagne wanted to celebrate this special year with the pope in Saint Peter's Church.
+   explanation shown to the child: It happened on Christmas in the year 800 (pp. 38–39). 476 was the last time Romans had had an emperor. 814 is the year Charlemagne died.
+[None] How did Charlemagne's treatment of conquered peoples change?
+     He forced more people to convert as he got older.
+     He stopped caring about them.
+   * By the 790s he let them make their own choices about Christianity.
+     He gave all his land to the pope.
+   evidence: By the 790s, he allowed his conquered subjects to make their own choices about Christianity.
+   explanation shown to the child: At first his rule was very harsh. By the 790s he allowed his conquered subjects to make their own choices (p. 40).
+[None] What was the German-speaking empire called after the Hapsburg family took control in the 1200s?
+     The Frankish Empire
+     The Roman Republic
+   * The Holy Roman Empire
+     The Western Empire
+   evidence: It was at this point that it became known as the Holy Roman Empire, having been blessed by the pope.
+   explanation shown to the child: It became known as the Holy Roman Empire (p. 41).
+
+== FACT OR FIB ==
+[None] Charlemagne was tall, hardworking, and intelligent.  -> True   evidence: (official item)
+[None] Charlemagne got his name because he had a thick head of hair.  -> False   evidence: (official item)
+[None] Charlemagne wanted to spread Christianity and learning and culture throughout his empire.  -> True   evidence: (official item)
+[None] Charlemagne's soldiers were an impressive sight, with their leather vests, light armor, and glittering swords.  -> True   evidence: (official item)
+[None] Charlemagne united most of the region that is now Italy, Spain, and Greece in his empire.  -> False   evidence: (official item)
+[None] After Charlemagne helped the pope, he was crowned the “great and peaceful” emperor of the Romans.  -> True   evidence: (official item)
+[None] Charlemagne's capital city included a library, a palace, and a chapel.  -> True   evidence: (official item)
+[None] Charlemagne was a great ruler because he was a problem solver and a good manager, and he built roads and bridges.  -> True   evidence: (official item)
+[None] The German-speaking empire that grew out of Charlemagne's empire was called the Holy Roman Empire.  -> True   evidence: (official item)
+
+== DEEP QUESTIONS ==
+
+== PANELS ==
+--- panel 1 (Reader p. 34)
+  caption: It is the  late 700s , along the  Rhine River . Monks have spread Christianity far and wide. Now a different kind of leader is coming:  Charles, king of the Franks .
+  alt text: The Rhine River valley in the late 700s: monks in brown robes walk near a small stone monastery on the left, a Frankish village of thatched huts is on the right, and a tall man on horseback in a blue tunic and red cloak rides along the road.
+  Monk: Monks and monasteries have spread Christianity through much of what was Europe.
+  Second monk: Soon a man who is not a monk will do even more!
+--- panel 2 (Reader p. 34)
+  caption: Charles was  six feet, three and a half inches  tall. We know because his bones have been measured. In the 700s people were shorter, so he was  really  tall.
+  alt text: Charles stands in a Frankish village square among four men and a boy. He is a full head taller than all of them, and they look up at him.
+  Boy: Look how tall our king is!
+  Villager: He might be the tallest man in the whole kingdom!
+  test note: Activity Page 5.1, statement 1: “Charlemagne was tall, hardworking, and intelligent.” is  TRUE .
+--- panel 3 (Reader p. 36)
+  caption: Charles took care of himself. He ate  healthy foods ,  exercised every day  (he loved to swim), and got  plenty of rest  (he liked to nap).
+  alt text: Three scenes side by side: Charles swimming in a clear river, Charles eating a healthy meal of bread, fruit, vegetables and fish, and Charles napping on a bench in a sunny courtyard.
+  Charles: I love to swim every day!
+  Advisor: The king follows health advice we still hear today!
+--- panel 4 (Reader p. 36)
+  caption: Charles was a  hard worker . He started having meetings the minute he got out of bed,  before he had finished dressing .
+  alt text: In a plain bedroom in early morning light, Charles pulls on his tunic beside his bed while two advisors with wax tablets and scrolls ask him questions.
+  Charles: Come in! I am still getting dressed, but we can talk.
+  Advisor: Thank you, Sire. I have some questions.
+  test note: This is the “hardworking” in Activity Page 5.1, statement 1.
+--- panel 5 (Reader p. 36)
+  caption: Charles's  greatest talent  was organizing and  managing  people. He knew how to inspire armies to fight and how to  move them quickly  from place to place, even with  no reliable maps . He never gave up.
+  alt text: Charles on a brown horse on a hill points forward while several columns of Frankish soldiers march along different roads and come together on the plain below. An advisor beside him holds up empty hands because there is no map.
+  Charles: Move the army quickly! When I start something, I finish it!
+  Advisor: But Sire, we have no reliable maps!
+  test note: Big Question: his talent as an organizer.
+--- panel 6 (Reader p. 36&ndash;37)
+  caption: Charles enjoyed being king, but he had  bigger goals . He wanted to  spread Christianity  and he  encouraged learning . “The Great” became part of his name:  Charlemagne  (SHAR-luh-mayn) means  Charles the Great .
+  alt text: A crowd of Franks gathers around Charles, who stands with folded arms, thick brown hair and a proud, kind face. A small child points at his head while a parent shakes a head and smiles.
+  Child: Is he called “the Great” because of his hair?
+  Monk: No! He is called great because of what he did.
+  test note: Activity Page 5.1: statement 2 (“got his name because he had a thick head of hair”) is  FALSE . Statement 3 (“wanted to spread Christianity and learning and culture”) is  TRUE .
+--- panel 7 (Reader p. 37)
+  caption: The Frankish army was an  impressive sight : strong and disciplined, in  leather vests and light armor . Their most important weapons were their  swords .
+  alt text: A disciplined line of Frankish soldiers in leather vests and light armor stands in a field. In front, one soldier proudly shows his sword in a scabbard decorated with silver, gold and jewels while another admires it.
+  Soldier: I take good care of my sword.
+  Another soldier: Your scabbard sparkles with silver and jewels!
+  test note: Activity Page 5.1, statement 4 (“an impressive sight, with their leather vests, light armor, and glittering swords”) is  TRUE .
+--- panel 8 (Reader p. 37 and 41 (map))
+  caption: The Frankish army  conquered much of the land  that had once been part of the Western Roman Empire. The  Moors , Muslim North Africans, controlled most of Spain and Portugal. Charlemagne  united  his conquests into a  Frankish empire .
+  alt text: A map of western Europe. A shaded area shows Charlemagne's empire in 814: most of France, western Germany, the Low Countries, Switzerland, northern Italy, and a small corner of northeastern Spain. A small portrait of Charlemagne sits over the Atlantic Ocean. Numbered markers match the map key.
+  Charlemagne: I took parts of northern Spain and most of what is now France and Germany.
+  Charlemagne: I united it all into one Frankish empire!
+  test note: Activity Page 5.1, statement 5 (“united most of the region that is now Italy, Spain, and Greece”) is  FALSE . The book names only  parts  of northern Spain and  northern  Italy, and never Greece.
+--- panel 9 (Reader p. 37&ndash;38)
+  caption: Pope Leo III had  enemies close to home . Powerful princes from the lands around Rome were  jealous of the Church's wealth and power . They attacked him as he walked through the streets of Rome.
+  alt text: On a narrow street in old Rome at dusk, Pope Leo III in white and gold robes has been pushed to the ground and catches himself with his hands. Two angry men in fine clothes stand over him while frightened townspeople watch from doorways.
+  Pope Leo III: Stop! Why are you doing this?
+  Jealous prince: The Church has too much wealth and power!
+--- panel 10 (Reader p. 38)
+  caption: The pope  fled Rome  and asked Charlemagne for help. Charlemagne did not let him down. He  sent an army to escort the pope back to Rome , where his soldiers punished the pope's enemies.
+  alt text: Left: in a timber-and-stone hall, Pope Leo III kneels with his hands together while Charlemagne stands tall and reaches out to lift him. Right: Frankish soldiers on horseback and on foot march along a road toward a distant ancient city with the pope riding in the middle.
+  Pope Leo III: Charlemagne, please help me!
+  Charlemagne: I will not let you down. My army will take you home.
+  test note:  Unit test, question 6:  Which action by Charlemagne showed his concern for the Catholic Church? The answer is  “He sent his army to Rome to protect the pope.” 
+--- panel 11 (Reader p. 38)
+  caption: The next year was  800 , the beginning of a new century. Charlemagne went to Rome for  two purposes : to make sure the pope was  safe , and to  celebrate Christmas  with him.
+  alt text: Charlemagne on horseback leads advisors and a few of his children on ponies along a snowy winter road toward Rome, where a large early church with a plain gabled roof stands inside old Roman walls.
+  Advisor: Why do we ride to Rome, Sire?
+  Charlemagne: To keep the pope safe, and to celebrate Christmas with him in Saint Peter's!
+--- panel 12 (Reader p. 38)
+  caption: At the  Christmas Mass , the  cathedral  was packed with people from all over his empire. His  children  were there, too. When Charlemagne reached the front, he  knelt in prayer .
+  alt text: Inside a huge old church in Rome on Christmas, with columns, candles and gold mosaics, a packed crowd of Romans and Franks stands quietly while Charlemagne kneels in prayer near the front. His children stand beside him.
+  Frank: People came from all over the empire for this Christmas Mass!
+  Child: Father is kneeling to pray.
+--- panel 13 (Reader p. 38&ndash;39)
+  caption: After a long time, Charlemagne stood up, and the  pope placed a crown on his head . The people cheered: “ Long life and victory to Charles Augustus, crowned by God, great and peaceful emperor of the Romans! ” The story says Charlemagne was surprised. Today that is hard to believe.
+  alt text: On Christmas Day 800, Charlemagne stands tall with his head bowed, in a purple and blue tunic and red cloak, while the shorter Pope Leo III in white and gold robes reaches up to place a gold crown on his head. A crowd of Romans and Franks cheers behind them under golden mosaics and candlelight.
+  Charlemagne: I did not expect this… or did I?
+  The crowd: Long life and victory to Charles Augustus!
+  test note:  Timeline card:  In  800 CE , Pope Leo III crowned Charlemagne emperor of the Romans. Activity Page 5.1, statement 6 is  TRUE .
+--- panel 14 (Reader p. 39)
+  caption:  The crowning did three things:   It gave the Romans an emperor for the  first time since 476 .  It gave Charlemagne the  blessing  of the pope.  It showed that Charlemagne  agreed the pope had the power to crown an emperor .  
+  alt text: Charlemagne, crowned and seated on a simple throne in a large church, with Pope Leo III in white and gold standing beside him with a hand raised in blessing. Roman citizens look up and smile, and an old empty throne stands behind them.
+  Roman citizen: We have an emperor again, for the first time since 476!
+  Pope Leo III: You have my blessing, Charles.
+  test note: Big Question: being crowned emperor of the Romans.
+--- panel 15 (Reader p. 39)
+  caption: What made Charlemagne great was not only  battle , but how he  governed . He built a beautiful capital city,  Aachen  (AH-ken), in what is now  northwestern Germany , with a  palace , a  chapel , and a  great library .
+  alt text: A bird's-eye view of Aachen around 800: a long stone palace hall with round windows, a large octagonal chapel with a dome, and a library wing where a scholar carries books, with workers building and green hills around.
+  Charlemagne: This is Aachen, my capital city.
+  Builder: We are building a palace, a chapel, and a great library!
+  test note: Activity Page 5.1, statement 7 (“capital city included a library, a palace, and a chapel”) is  TRUE . Big Question: a capital city and a grand palace.
+--- panel 16 (Reader p. 39&ndash;40)
+  caption: Charlemagne started a  school in his palace . He let the  sons of poor people  attend as well as the children of nobles. He believed  women should be educated  as well as men, which was unusual then. He even tried to give his subjects a  free education .
+  alt text: In a bright palace schoolroom, a teacher stands before students on benches: well-dressed sons of nobles, plainly dressed sons of poor families, and a few girls and a young woman, all holding wax tablets. Charlemagne watches from the doorway with a pleased smile.
+  Charlemagne: I believe women should be educated as well as men.
+  Poor boy: Even sons of poor families may go to school here!
+  test note: Big Question: free education.
+--- panel 17 (Reader p. 40)
+  caption: Charlemagne was a good  manager  in peace as well as in war. He sent  teams of ambassadors , chosen for their  good character , to enforce laws and solve conflicts. Like the Romans, he built  roads and bridges  to make trade and travel easier.
+  alt text: Left: two ambassadors on horseback ride into a village where two villagers argue and a calm elder listens. Right: workers build a Roman-style stone road and a round-arched stone bridge while carts of goods cross.
+  Ambassador: The emperor chose us for our good character.
+  Elder: Thank you for settling our argument!
+  test note: Activity Page 5.1, statement 8 (“a problem solver and a good manager, and he built roads and bridges”) is  TRUE .
+--- panel 18 (Reader p. 40)
+  caption: At first Charlemagne's rule over the  Saxons  was  very harsh . He tried to  force them to become Christians , and people who refused were killed. Later he realized  force was not the best way . By the  790s  he let the people he conquered  make their own choices  about Christianity.
+  alt text: Left, in a dark forest clearing, Frankish soldiers stand watch over worried Saxon villagers in a solemn scene. Right, in brighter light, Charlemagne talks gently with a Saxon man outside a small wooden church while the man thinks and his family stands beside him.
+  Frankish soldier: You must become Christians!
+  Charlemagne, later: Force is not the best way to win people over.
+  test note: Big Question: converting new peoples to Christianity. Think about how his actions  changed  over time.
+--- panel 19 (Reader p. 40)
+  caption:  Charlemagne died in 814.  None of the rulers who followed had his gift for leadership. But he had set a  new standard for learning and management .
+  alt text: An old Charlemagne with white-grey hair and beard sits quietly in a chair at Aachen at sunset, looking out a round-arched window at the school, chapel and library. A scholar with a scroll and a mourning citizen stand nearby with bowed heads.
+  Scholar: He set a new standard for learning and management.
+  Citizen: He helped shape what would later become some of the modern countries of Europe.
+--- panel 20 (Reader p. 40)
+  caption: The Franks  originally spoke an early form of German . By the time Charlemagne died, many were speaking a new language  influenced by Latin . English speakers call it  French . Over the next  200 to 300 years , the French-speaking part of his empire broke away to form the  kingdom of France .
+  alt text: Left: a market in a Frankish village with thatched huts where villagers talk. Right: a market in a larger, more settled town about 200 years later with a round-arched stone church, where villagers also talk.
+  Frank, early days: We Franks speak an early form of German.
+  Villager, later: Now many of us speak a new language, influenced by Latin.
+--- panel 21 (Reader p. 41)
+  caption: Part of Charlemagne's empire  expanded toward the east . It still included  Rome , and a strong  alliance  remained between the pope and the rulers of this  German-speaking empire . In the  1200s , the  Hapsburg family  took control, and it became known as the  Holy Roman Empire .
+  alt text: A map of central Europe. A shaded area shows the Holy Roman Empire in the 1200s, from the North Sea and Baltic Sea in the north to the Mediterranean in the south, and from the Rhone River in the west to beyond the Oder River in the east. A small portrait shows a pope and a ruler clasping hands.
+  Pope: Our alliance will last for hundreds of years.
+  German-speaking ruler: The pope and I will work together.
+  test note: Activity Page 5.1, statement 9 (“the German-speaking empire ... was called the Holy Roman Empire”) is  TRUE .
+--- vocabulary manage: to lead and direct; to run something, such as a project or business. A manager is a person who does this.
+--- vocabulary Mass: the name for the religious ceremony in which Catholics celebrate their relationship with God.
+--- vocabulary cathedral: the bishop's church; any large and important church.
+--- vocabulary crown: to put a crown on someone's head in a ceremony, making him or her king, queen, or emperor of a certain area.
+--- vocabulary blessing: a prayer of support, protection, and approval for someone.
+--- vocabulary manager: a person who leads and directs something, such as a project or business.
+--- vocabulary alliance: a partnership of different countries, organizations, or people who agree to work together.
+--- map conquests title: Map key: Charlemagne's empire, 814 (the shaded area; the outline is approximate)
+--- map conquests pin 1: Aachen, the capital of the empire
+--- map conquests pin 2: Rome, where the pope crowned him emperor in 800 (the empire did not reach this far south)
+--- map conquests pin 3: Switzerland
+--- map conquests pin 4: The Netherlands, Belgium, and Luxembourg
+--- map conquests pin 5: Northern Spain. Only parts of northern Spain were in the empire.
+--- map conquests pin 6: Northern Italy
+--- map conquests pin 7: The Moors controlled most of Spain and Portugal. This land was not in the empire.
+--- map hre title: Map key: the Holy Roman Empire, 1200s (the shaded area; the outline is approximate)
+--- map hre pin 1: Rome. The empire still included Rome.
+--- true/false 1: Charlemagne was tall, hardworking, and intelligent. True. He was six feet, three and a half inches tall (p. 34), a hard worker (p. 36), and a gifted organizer and manager.
+--- true/false 2: Charlemagne got his name because he had a thick head of hair. False. “The Great” became part of his name because he was one of the greatest rulers Europe had ever known (pp. 36–37).
+--- true/false 3: Charlemagne wanted to spread Christianity and learning and culture throughout his empire. True. He wanted to spread Christianity and he encouraged learning (p. 36). His palace school and great library (pp. 39–40) show it.
+--- true/false 4: Charlemagne's soldiers were an impressive sight, with their leather vests, light armor, and glittering swords. True (p. 37).
+--- true/false 5: Charlemagne united most of the region that is now Italy, Spain, and Greece in his empire. False. He took only parts of northern Spain and had successes in northern Italy (p. 37). The Reader never puts Greece in his empire.
+--- true/false 6: After Charlemagne helped the pope, he was crowned the “great and peaceful” emperor of the Romans. True (pp. 38–39).
+--- true/false 7: Charlemagne's capital city included a library, a palace, and a chapel. True. The capital was Aachen (p. 39).
+--- true/false 8: Charlemagne was a great ruler because he was a problem solver and a good manager, and he built roads and bridges. True (p. 40).
+--- true/false 9: The German-speaking empire that grew out of Charlemagne's empire was called the Holy Roman Empire. True (p. 41).
+--- big question:  Why did King Charles earn the title Charles the Great?  He was a talented  organizer and conqueror . He  rescued the pope  and was  crowned emperor of the Romans . He built  roads and bridges , tried to give people  free education , built a  capital city  with a grand  palace , and worked to  spread Christianity . Tap a picture to jump back to its panel.
+--- big question reason: Organizer and conqueror Talent for organizing and managing people, and conquering much of Western Europe.
+--- big question reason: Rescued the pope He sent an army to protect Pope Leo III and bring him back to Rome.
+--- big question reason: Crowned emperor In 800 the pope crowned him emperor of the Romans.
+--- big question reason: Roads and bridges Like the Romans, he built roads and bridges for trade and travel.
+--- big question reason: Free education His palace school took poor boys, he believed in educating women, and he tried to give free education.
+--- big question reason: A capital city He built the beautiful capital city of Aachen.
+--- big question reason: A grand palace In Aachen he built a palace, a chapel, and a great library.
+--- big question reason: Spread Christianity He wanted to spread Christianity, and he encouraged learning.
+--- think: The people in the church cheered (p. 39). The crowning gave the Romans an emperor for the first time since 476 (p. 39). The pope had enemies close to home: powerful princes from the lands around Rome who were jealous of the Church (p. 37). People like these might have felt differently from the cheering crowd. Charlemagne had protected the pope and sent his army to Rome (p. 38). Some people find it hard to believe Charlemagne was really surprised. Why? (Hint: he had just rescued the pope and come to Rome to celebrate Christmas with him.)
+--- timeline: 800 CE In 800 CE, Pope Leo III crowned Charlemagne emperor of the Romans.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  Sire
+
+Exceptions applied / notes:
+  book thesegoalsandcharlessabi-624fadd5: a figure caption ("This illustration shows Charlemagne...") is printed in the middle of the sentence
+  book thepopesenemiesactuallya-bba25bbd: printed page number 38 falls in the middle of the sentence
+  book longlifeandvictorytochar-0cfa459d: a Vocabulary sidebar (Mass/cathedral) is printed in the middle of the quotation
+  book charlemagnebuiltabeautif-51d49d22: the pronunciation key (/ah*ken/) is printed after "Aachen"
+  book hestartedaschoolinhispal-989c43ca: a caption and a Vocabulary sidebar interrupt the sentence
+  vocab manage: connecting sentence paraphrases the Reader's own entry for "manager"

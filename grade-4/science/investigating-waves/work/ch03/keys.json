@@ -1,0 +1,16 @@
+{
+ "source": "CKSci G4 'Investigating Waves' Teacher Guide (TG_WEB.pdf). Unit Assessment Q8 (TG p. 152; key p. 160: 'yes, yes, no, no, no, no' for the sun, a cell phone, a mirror, a window, a lampshade, the moon). Only two parts are supported by the Reader: the sun is a light source (p. 14: 'Stars, such as the sun ... emit their own light') and the moon is not (p. 16: 'the moon does not emit its own light'). These two are scored as Fact or Fib items tf-ua-q8a (true) and tf-ua-q8f (false). The other four parts are on the grown-up page (rubrics.json). The Teacher Guide's Chapter 3 activity pages (AP 8.1, 9.1, 10.1, 10.2) are open-ended (accept all plausible answers), so no other letter keys. Vocabulary = the Reader's Vocabulary sidebar entries for pp. 13-18.",
+ "answers": {
+  "tf-ua-q8a": true,
+  "tf-ua-q8f": false
+ },
+ "vocab": [
+  "light",
+  "lightsource",
+  "lightwave",
+  "reflect",
+  "transparency",
+  "absorb",
+  "color"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "approval": "Parent round5 full review zero findings / REVIEW OK. Only review and picfix metadata refreshed; semantic/source baseline unchanged.",
+  "previous_baseline": "pre-layout-baseline-before-posture-fix.json",
+  "previous_review_fingerprint": "3b40f6aece425abf469e8a61982eb17a334c7383d606bfbd1ee5b0f469a3531c",
+  "review_fingerprint": "e51463f16d7d17da33fa9c1f7bbc3ca0ce63f510ec36b494b9a15930141e1e50",
+  "picfix_sha256": "c3175ad475f17d753bc5b463e0290e4a492aaaa402fc85a0a85f3ca513fe01e3",
+  "source_and_pre_layout_data_hashes_unchanged": true
+}

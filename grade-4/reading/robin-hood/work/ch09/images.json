@@ -1,0 +1,221 @@
+{
+ "01-king-orders": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:36:02"
+ },
+ "02-forest-search": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:36:02"
+ },
+ "03-greater-reward": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:36:02"
+ },
+ "04-hired-knight": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:37:32"
+ },
+ "05-alone": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:37:32"
+ },
+ "06-silver-signal": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:38:08"
+ },
+ "07-almost-quarrel": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:39:23"
+ },
+ "08-horsehide": {
+  "note": "This is Robin noticing a strange disguise before greeting a traveler, NOT a fight or archery contest. Robin on the left has his bow LOWERED at his side, his free hand relaxed. The horsehide-costumed man at right also holds his bow LOWERED at his side. NO drawn bows, NO arrows held or nocked, NO aiming at anyone, NO combat poses. Both stand upright calmly. The dry horse-head skin is a HOOD covering a human head, with an opening that hints at the man\u2019s face underneath; two human legs and a tail hanging behind. Show the whole costume. Exactly these two men; forest only.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:32:27"
+ },
+ "09-lost-way": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:39:23"
+ },
+ "10-ranger-claim": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:39:23"
+ },
+ "11-offer-archery": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:42:38"
+ },
+ "12-willow-targets": {
+  "note": "Show the TARGET SETUP before shooting. Robin and the horsehide-costumed Guy stand SIDE BY SIDE in the near foreground, seen from behind at the SAME end of one long empty forest shooting lane. Both bows are lowered at their sides; NO arrows held, nocked or flying. They look toward exactly TWO slender cut willow sticks planted upright in the FAR distance at the other end of the lane. Neither man aims at the other. No additional people, no full willow trees used as targets, no circular target boards or writing.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:56:25"
+ },
+ "13-robin-first-shot": {
+  "note": "The arrow MISSES the slender upright cut willow stick narrowly. Make the miss visually unambiguous: one thin vertical willow stick on the left side of this close view, one arrow passing beside it in a three-quarter view along the shooting direction, with a tiny but CLEAR AIR GAP between arrow and stick. The arrow must NOT cross the stick silhouette, touch it, lodge in it or split it. No people, no measurements, no lettering, no tree trunk as target.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:58:41"
+ },
+ "14-guy-first-shot": {
+  "note": "The distant target is a single SLENDER CUT WILLOW STICK planted upright, not a rooted tree, bush or full weeping willow. Guy in the horsehide costume is alone in foreground, just after releasing the arrow. Show the arrow clearly passing to one side of the thin stick with a visible wide gap, missing it. The gap is wider than a narrow near miss. No arrow touching target, no other people, no text or markings.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:58:41"
+ },
+ "15-garland-hit": {
+  "note": "ZERO PEOPLE in this picture. No Robin, outlaws, archers, faces, hands or silhouettes anywhere, including the background. Close-up of only ONE slender upright willow stick with a small leafy garland around its top and a single arrow lodged inside that garland. The branch remains whole and unsplit. Background only softly painted empty forest. No circular wooden archery board or lettering.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:58:41"
+ },
+ "16-split-branch": {
+  "note": "ZERO PEOPLE anywhere: no Robin, Guy, outlaws, archers, faces, hands or distant silhouettes. CLOSE-UP of ONE slender cut willow STICK planted upright as an archery target; it is about finger-thick, not a large tree trunk or connected bough. A single arrow has struck its center and split the upright stick straight down its middle, thin splinters opening around the shaft. The stick is visibly split rather than missed. Empty softly painted forest background; no tree trunk used as target, no lettering, no extra objects.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:58:41"
+ },
+ "17-guy-names-himself": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:43:36"
+ },
+ "18-highway-robber": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:45:45"
+ },
+ "19-robin-defense": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:45:45"
+ },
+ "20-reward-offer": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:45:45"
+ },
+ "21-true-name": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:45:45"
+ },
+ "22-unfair-start": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:45:45"
+ },
+ "23-long-duel": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:46:13"
+ },
+ "24-tree-root": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:47:13"
+ },
+ "25-prayer": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:47:13"
+ },
+ "26-regret": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:49:25"
+ },
+ "27-changed-disguise": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:49:25"
+ },
+ "28-long-blast": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:49:25"
+ },
+ "29-sheriff-greeting": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:49:26"
+ },
+ "30-careful-truth": {
+  "note": "Robin must remain UNRECOGNIZABLE inside the horsehide because the Sheriff thinks he is Guy. Pull the dry horse-head helmet LOW over his human face: his eyes, nose, cheeks and identifying hair are hidden in deep shadow beneath hanging hide. Do not show Robin\u2019s recognizable uncovered face or a horse hat perched above his forehead. Use a rear three-quarter angle on Robin if needed so no recognizable human facial features show. This is still a man wearing a dry costume, not a living horse-headed creature. Keep the original scene\u2019s action, people and horse count exactly as requested; no additional figures.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:58:41"
+ },
+ "31-delighted-sheriff": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:52:08"
+ },
+ "32-ride-back": {
+  "note": "Robin must remain UNRECOGNIZABLE inside the horsehide because the Sheriff thinks he is Guy. Pull the dry horse-head helmet LOW over his human face: his eyes, nose, cheeks and identifying hair are hidden in deep shadow beneath hanging hide. Do not show Robin\u2019s recognizable uncovered face or a horse hat perched above his forehead. Use a rear three-quarter angle on Robin if needed so no recognizable human facial features show. This is still a man wearing a dry costume, not a living horse-headed creature. Keep the original scene\u2019s action, people and horse count exactly as requested; no additional figures.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:58:41"
+ },
+ "33-town-gates": {
+  "note": "Robin must remain UNRECOGNIZABLE inside the horsehide because the Sheriff thinks he is Guy. Pull the dry horse-head helmet LOW over his human face: his eyes, nose, cheeks and identifying hair are hidden in deep shadow beneath hanging hide. Do not show Robin\u2019s recognizable uncovered face or a horse hat perched above his forehead. Use a rear three-quarter angle on Robin if needed so no recognizable human facial features show. This is still a man wearing a dry costume, not a living horse-headed creature. Keep the original scene\u2019s action, people and horse count exactly as requested; no additional figures.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T13:59:07"
+ },
+ "34-own-horn": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:53:14"
+ },
+ "35-friends-arrive": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T13:53:14"
+ }
+}

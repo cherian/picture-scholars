@@ -1,0 +1,28 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "660cbe22e00302a90679a2bf7fb14824bf92f7f815b2b57c60ae952c5d3fc902",
+ "reviewed_at": "2026-10-31T18:00:58",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "timeline:1154",
+   "problem": "Likelihood 5/5; impact 3/5. Saying Henry “raised taxes” adds a claim that he increased taxes. The book says he introduced the shield tax, requiring money instead of soldiers.",
+   "quote": "He introduced the shield tax. The shield tax required lords to send money instead of soldiers.",
+   "page": "p. 107",
+   "fix": "Replace the timeline text with: “Henry II became the king of England. During his reign, he challenged opposing lords and introduced the shield tax.”",
+   "id": "F1",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "panel 5",
+   "problem": "Likelihood 4/5; impact 2/5. The bubble adds that roads were unsafe. The book states that trade was unsafe without specifying roads.",
+   "quote": "Trade could not be conducted safely, so businesses suffered.",
+   "page": "p. 104",
+   "fix": "Replace the bubble text “Unsafe roads made trade difficult.” with “Unsafe trade made businesses suffer.”",
+   "id": "F2",
+   "status": "open"
+  }
+ ]
+}

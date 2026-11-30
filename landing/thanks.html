@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you · Picture Scholars</title>
+<meta name="description" content="Thank you for supporting Picture Scholars. Return to your chapter and keep reading.">
+<meta name="robots" content="noindex,follow">
+<link rel="stylesheet" href="landing.css">
+<link rel="stylesheet" href="library.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the thank-you note</a>
+<header class="top wrap">
+  <a class="tname" href="index.html">Picture Scholars</a><span class="tgrade">Grade 4</span>
+  <nav aria-label="Main"><a href="index.html#inside">What’s inside</a><a href="index.html#grownups">For grown-ups</a><a href="library.html">All chapters</a></nav>
+</header>
+<main id="main" class="wrap page-copy">
+  <h1>Thank you for the coffee.</h1>
+  <p class="lede">Your support helps with the pictures and hosting. I’m glad these lessons have found another family.</p>
+  <p id="support-status" role="status">Every chapter is free to read. You can carry on whenever you’re ready.</p>
+  <p>This thank-you link remembers your support only in the browser where you open it. If you use another browser or device, or clear this site’s saved data, open the link there again.</p>
+  <noscript><p>To hide the coffee note for a year, enable JavaScript in this browser and reload this page.</p></noscript>
+  <p class="acctline"><a id="return-to-chapter" class="btn" href="library.html">Browse all chapters</a></p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p><b>Picture Scholars.</b> Grade 4 history, reading and science.</p>
+    <p class="foot-links"><a href="library.html">All chapters</a><a href="make-your-own/index.html">Make your own</a><a href="privacy.html">Privacy</a><a href="takedown/index.html">Report a concern</a><a href="https://github.com/cherian/picture-scholars">GitHub</a></p>
+    <!-- UNIT_CREDITS -->
+  </div>
+</footer>
+<script data-supporter>
+(function(){
+  var status=document.getElementById('support-status');
+  try{
+    localStorage.setItem('ps-supporter',JSON.stringify({until:Date.now()+365*24*60*60*1000}));
+    status.textContent='The coffee note is now hidden for one year in this browser. Thank you for helping keep these lessons available.';
+  }catch(error){
+    status.textContent='This browser couldn’t save your supporter setting, so the coffee note may still appear. You can close it and keep reading. Thank you for your support.';
+  }
+  try{
+    var lastChapter=localStorage.getItem('ps-last-chapter');
+    // Only a chapter path on this site may become the return link.
+    if(lastChapter && /^\/grade-4\/[a-z0-9-]+\/[a-z0-9-]+\/ch\d+-[a-z0-9-]+\/(?:index\.html)?$/.test(lastChapter)){
+      var link=document.getElementById('return-to-chapter');
+      link.href=lastChapter;
+      link.textContent='Back to your chapter';
+    }
+  }catch(error){}
+})();
+</script>
+</body>
+</html>

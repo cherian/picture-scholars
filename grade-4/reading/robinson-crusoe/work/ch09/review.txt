@@ -1,0 +1,511 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did Crusoe make that gave him more joy than anything else?
+   * A tobacco pipe
+     A clay cooking pot
+     A wooden table
+     A new canoe
+   evidence: I was never more joyful for anything than for being able to make a tobacco pipe.
+   explanation shown to the child: He was never more joyful for anything than for being able to make a tobacco pipe (p. 101).
+[mc-2] In his quiet year, Crusoe was happy in all things except one. What did he want?
+   * Company
+     More food
+     A bigger cave
+     New clothes
+   evidence: For nearly a year, I lived a quiet, retired life, happy in all things, except that I wanted company.
+   explanation shown to the child: He was happy in all things, except that he wanted company (p. 101).
+[mc-3] Why did Crusoe begin to think seriously about what he would do?
+   * His powder had been considerably reduced
+     His grain had been eaten by goats
+     His dog had grown too old to hunt
+     His raisins had been spoiled by rain
+   evidence: My supply of powder had been considerably reduced.
+   explanation shown to the child: His supply of powder had been considerably reduced (p. 102).
+[mc-4] What happened to the tame she-goat Crusoe had kept since his third year?
+   * She died of old age
+     She ran off into the woods
+     She fell into a pit
+     A wild animal took her
+   evidence: I could never find it in my heart to kill her and at last she died of old age.
+   explanation shown to the child: He could never find it in his heart to kill her, and at last she died of old age (p. 102).
+[mc-5] How did Crusoe always find his snares?
+   * Broken, with the bait eaten
+     Holding a young kid
+     Washed away by the rain
+     Untouched, with the bait still there
+   evidence: I made snares, but I always found them broken and my bait eaten.
+   explanation shown to the child: He always found them broken and his bait eaten (p. 102).
+[mc-6] What did Crusoe find in one of his pits one morning?
+   * A large old he-goat and three kids
+     Two old he-goats and one kid
+     One she-goat and two kids
+     Three he-goats and no kids
+   evidence: However, one morning I found in one of them a large old he-goat and three kids, two females and one male.
+   explanation shown to the child: One morning he found a large old he-goat and three kids, two females and one male (p. 102).
+[mc-7] What did Crusoe do with the old he-goat?
+   * He let him out, and he ran away
+     He kept him tied up at home
+     He left him in the pit for days
+     He led him home with the kids
+   evidence: I knew not what to do with the old one, so I let him out and he ran away as if frightened out of his wits.
+   explanation shown to the child: He let him out, and he ran away as if frightened out of his wits (p. 102).
+[mc-8] What does Crusoe say will tame a lion?
+   * Hunger
+     Music
+     Fire
+     A cage
+   evidence: I forgot that hunger will tame a lion.
+   explanation shown to the child: He says he forgot that hunger will tame a lion (p. 102).
+[mc-9] Why did Crusoe decide he must enclose some piece of ground?
+   * To keep the goats from running wild
+     To keep the goats safe from the dog
+     To grow more barley and rice
+     To keep the cats out of his cave
+   evidence: Then it occurred to me that to keep them from running wild when they grew up, I must enclose some piece of ground.
+   explanation shown to the child: To keep them from running wild when they grew up, he had to enclose some ground (p. 104).
+[mc-10] How big was the first piece of ground Crusoe decided to enclose?
+   * About 150 yards long and 100 yards wide
+     About 100 yards long and 50 yards wide
+     About 50 yards long and 40 yards wide
+     About 20 yards long and 10 yards wide
+   evidence: For the beginning, I decided to enclose a piece about 150 yards long and 100 yards wide.
+   explanation shown to the child: He decided to enclose a piece about 150 yards long and 100 yards wide (p. 104).
+[mc-11] How long did it take Crusoe to hedge the first piece of ground?
+   * About three months
+     About three days
+     About a year
+     About two weeks
+   evidence: I was about three months hedging the first piece, and until I had it done I tethered the three kids.
+   explanation shown to the child: He was about three months hedging the first piece (p. 104).
+[mc-12] How many goats did Crusoe have in two years?
+   * 43
+     12
+     150
+     20
+   evidence: In about a year-and-a-half, I had a flock of twelve goats, and in two years I had 43, besides several I killed for food.
+   explanation shown to the child: In two years he had 43, besides several he killed for food (p. 104).
+[mc-13] What did Crusoe make after many attempts?
+   * Butter and cheese
+     Bread and cakes
+     Soap and candles
+     Ink and paper
+   evidence: After many attempts, at last I made butter and cheese and never lacked for them again.
+   explanation shown to the child: After many attempts, at last he made butter and cheese (p. 104).
+[mc-14] What did Crusoe call himself at dinner?
+   * The prince and lord of the whole island
+     A poor prisoner of the whole island
+     The servant of all his animals
+     A sailor lost far from home
+   evidence: I was the prince and lord of the whole island.
+   explanation shown to the child: He says he was the prince and lord of the whole island (p. 105).
+[mc-15] What did the two cats at Crusoe's table expect?
+   * Tidbits from his hand
+     A bowl of goat milk
+     A place on his lap
+     Scraps from the dog
+   evidence: My dog, now grown old and crazy, sat always at my right hand, and two cats sat one on each side of the table, expecting tidbits from my hand.
+   explanation shown to the child: Two cats sat one on each side of the table, expecting tidbits from his hand (p. 105).
+[mc-16] Where did Crusoe's old dog always sit at dinner?
+   * At his right hand
+     Under the table
+     By the door of the cave
+     At his left hand
+   evidence: My dog, now grown old and crazy, sat always at my right hand, and two cats sat one on each side of the table, expecting tidbits from my hand.
+   explanation shown to the child: His dog, now grown old, sat always at his right hand (p. 105).
+[mc-17] What surprised Crusoe when he looked out at the point of rocks?
+   * The sea was smooth: no rippling, no currents
+     Huge waves were breaking on the rocks
+     A ship lay at anchor by the point
+     The current was faster than before
+   evidence: I was surprised to see the sea smooth, no rippling, no currents.
+   explanation shown to the child: He was surprised to see the sea smooth, with no rippling and no currents (p. 105).
+[mc-18] What did Crusoe watch to see if it was the cause of the change in the sea?
+   * The changing of the tide
+     The changing of the wind
+     The phases of the moon
+     The storms out at sea
+   evidence: I was at a loss to understand this and decided to spend time watching it to see if the changing of the tide was the cause.
+   explanation shown to the child: He watched to see if the changing of the tide was the cause, and by evening he was convinced it was (pp. 105-106).
+[mc-19] Why did Crusoe decide to make another canoe instead of bringing his boat around?
+   * His terror at remembering the danger
+     His boat had sunk in the cove
+     He wanted a bigger boat for goats
+     He had lost the sail of his boat
+   evidence: But when I thought about actually doing it, I had such a terror at remembering the danger I had been in that I decided instead to make another canoe.
+   explanation shown to the child: He had such a terror at remembering the danger that he decided to make another canoe (p. 106).
+[mc-20] What did Crusoe call the two places where he lived and worked?
+   * Plantations
+     Castles
+     Villages
+     Harbors
+   evidence: You must understand I now had two plantations, as I called them, on my island.
+   explanation shown to the child: He says he had two plantations, as he called them (p. 106).
+[mc-21] What did Crusoe have inside the hedge at his bower?
+   * His tent made from a sail
+     His cave of several rooms
+     His canoe and its sail
+     His two pieces of cropland
+   evidence: Inside their hedge, which now formed a strong wall, I had my tent made from a sail.
+   explanation shown to the child: Inside the hedge he had his tent made from a sail (p. 106).
+[mc-22] Why could no one have seen Crusoe's home by the cave?
+   * His wall had grown into big trees
+     It was dug under the ground
+     It stood on top of a tall hill
+     It was covered with goat skins
+   evidence: My wall had grown into trees spread so big that no one could have seen my home behind them.
+   explanation shown to the child: His wall had grown into trees so big that no one could have seen his home behind them (p. 106).
+
+== FACT OR FIB ==
+[tf-1] Crusoe's tobacco pipe was beautiful.  -> False   evidence: It was an ugly, clumsy thing, yet I was exceedingly comforted with it.
+[tf-2] Crusoe's snares caught goats for him every time.  -> False   evidence: I made snares, but I always found them broken and my bait eaten.
+[tf-3] Crusoe tied the kids together with strings to get them home.  -> True   evidence: I tied the kids together with strings and with some difficulty got them all home.
+[tf-4] Crusoe fed the young goats rice and barley out of his hands.  -> True   evidence: I fed them rice and barley out of my hands, so that after they were loose they would follow me bleating for a handful of grain.
+[tf-5] Crusoe enclosed five pieces of ground for his goats.  -> True   evidence: I enclosed five pieces of ground for them, with little pens and gates out of one to another.
+[tf-6] From the very beginning, Crusoe planned to get milk from his goats.  -> False   evidence: Now I had not only meat, but milk too, which in the beginning I did not think of.
+[tf-7] At dinner, two cats sat one on each side of the table.  -> True   evidence: My dog, now grown old and crazy, sat always at my right hand, and two cats sat one on each side of the table, expecting tidbits from my hand.
+[tf-8] Crusoe's cave had only one small room.  -> False   evidence: One was my little fort with the cave behind it, which I had enlarged to several rooms.
+[tf-9] Crusoe traveled for five or six days along the sea to reach the place where he first brought out his boat.  -> True   evidence: For five or six days I traveled along the sea to the place where I first brought out my boat.
+
+== ORDER ==
+  He digs pits and covers them with twigs.
+     evidence: I decided to try a pitfall and so dug several large pits where I saw the goats feed and covered them with twigs.
+  One morning he finds an old he-goat and three kids in a pit.
+     evidence: However, one morning I found in one of them a large old he-goat and three kids, two females and one male.
+  He ties the kids together and gets them home.
+     evidence: I tied the kids together with strings and with some difficulty got them all home.
+  He decides he must enclose a piece of ground.
+     evidence: Then it occurred to me that to keep them from running wild when they grew up, I must enclose some piece of ground.
+  In about a year and a half, he has twelve goats.
+     evidence: In about a year-and-a-half, I had a flock of twelve goats, and in two years I had 43, besides several I killed for food.
+
+== CAUSE -> EFFECT ==
+  His supply of powder had been considerably reduced.  =>  He began to think seriously about what to do.
+     evidence: My supply of powder had been considerably reduced. I began to think seriously of what I would do when I ran out.
+  He wanted to keep the kids from running wild when they grew up.  =>  He must enclose some piece of ground.
+     evidence: Then it occurred to me that to keep them from running wild when they grew up, I must enclose some piece of ground.
+  He fed them rice and barley out of his hands.  =>  When they were loose, they followed him bleating for grain.
+     evidence: I fed them rice and barley out of my hands, so that after they were loose they would follow me bleating for a handful of grain.
+  He had a terror at remembering the danger he had been in.  =>  He decided to make another canoe.
+     evidence: But when I thought about actually doing it, I had such a terror at remembering the danger I had been in that I decided instead to make another canoe.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['dairy', 'discouraging', 'idle', 'liberty', 'perfection', 'pitfall', 'plantations', 'snares', 'terror', 'tethered', 'uneasiness']
+bank today: words = ['idle', 'liberty', 'snares', 'terror']
+[fill-b-perfection] (book, p. 101) Besides this, I arrived at unexpected ___ in my pottery.
+   -> ['perfection']
+[fill-b-snares] (book, p. 102) I made ___, but I always found them broken and my bait eaten.
+   -> ['snares']
+[fill-b-pitfall] (book, p. 102) I decided to try a ___ and so dug several large pits where I saw the goats feed and covered them with twigs.
+   -> ['pitfall']
+[fill-b-discouraging] (book, p. 102) Many times I found my traps still standing, yet the bait was eaten. This was very ___.
+   -> ['discouraging']
+[fill-b-tethered] (book, p. 104) I was about three months hedging the first piece, and until I had it done I ___ the three kids.
+   -> ['tethered']
+[fill-b-dairy] (book, p. 104) I set up a ___ and sometimes had a gallon or two of milk in a day.
+   -> ['dairy']
+[fill-b-liberty] (book, p. 105) I could give ___ or take it away, and I had no rebels among my subjects.
+   -> ['liberty']
+[fill-b-uneasiness] (book, p. 105) I had a strange ___ in my mind about the point of the island that I once went up the hill to see.
+   -> ['uneasiness']
+[fill-l3e3-4] (book, TG List 3, Exercise 3, item 4, p. 106) But when I thought about actually doing it, I had such a ___ at remembering the danger I had been in that I decided instead to make another canoe.
+   -> ['terror']
+[fill-b-idle] (book, p. 106) This shows I was not ___.
+   -> ['idle']
+[fill-l3e2-15] (tg, TG List 3, Exercise 2, item 15, p. 106) At night unusual sounds can make us feel much more ___ than if we heard them in broad daylight.
+   -> ['terror']
+[fill-l2e2-15] (tg, TG List 2, Exercise 2, item 15, p. 106) Cindy's mother accused her of being ___ because she liked to smell the flowers lazily instead of working in the garden.
+   -> ['idle']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-3] CORE (tg) How is Crusoe finally able to capture four goats?
+   model: His snares did not work, so he dug several large pits where the goats fed and covered them with twigs. Many times the bait was eaten and the traps were empty. At last, one morning, he found a large old he-goat and three kids in one of the pits. He let the old one go and took the three kids home.
+   mention: He dug pits where the goats fed (p. 102)
+   mention: He covered the pits with twigs (p. 102)
+   mention: One morning an old he-goat and three kids were in a pit (p. 102)
+   TEACHER GUIDE ORIGINAL: 3. How is Crusoe finally able to capture four goats? He digs a pit and covers it with branches and twigs. After several failures, he finally catches four goats who have fallen into the pit.
+[qa-5] CORE (tg) Why does Crusoe refer to himself as “prince and lord”?
+   model: He thought of himself as the king of the island. He said he had the lives of all his subjects at his command, that he could give liberty or take it away, and that he had no rebels. His "subjects" were the animals he cared for: like a king, he dined all alone, with Poll, his old dog and two cats around him.
+   mention: He said all his subjects were at his command, with no rebels (p. 105)
+   mention: His "subjects" were Poll, his dog and his cats (p. 105)
+   TEACHER GUIDE ORIGINAL: 5. Why does Crusoe refer to himself as "prince and lord"? He realizes he is in complete control of the island and all its living things. (You might ask students to look at the passage where Crusoe describes his dinner arrangements and discuss whether he sounds conceited or is making fun of himself.)
+[qa-6] CORE (tg) Why is Crusoe afraid to try to bring his boat back to his side of the island?
+   model: He figured out that the tide was the cause of the current, so by studying the tide he could bring his boat around. But when he thought about actually doing it, he had such a terror at remembering the danger he had been in that he decided to make another canoe for this side of the island instead.
+   mention: He had a terror at remembering the danger he had been in (p. 106)
+   mention: So he decided to make another canoe instead (p. 106)
+   TEACHER GUIDE ORIGINAL: 6. Why is Crusoe afraid to try to bring his boat back to his side of the island? Even though he has figured out that he could watch the tides to ensure his success, the memory of the terror he felt out at sea causes him to decide to build a canoe for this side of the island instead. 51
+[qa-8] CORE (sample) Compare and contrast Crusoe’s two “plantations.” Use a T-chart or complete sentences to show how they are alike or different.
+   model: Alike: both were places Crusoe could live, and both had a strong wall of trees or hedge around them. Different: his little fort had the cave behind it, enlarged to several rooms, with his two pieces of cropland near it, and its wall of trees hid it so no one could see it. His country home, the bower, had his tent made from a sail inside its hedge, with the pastures for his goats nearby.
+   mention: One way they are alike, from the book (p. 106)
+   mention: Something only the fort had (the cave of several rooms, the cropland) (p. 106)
+   mention: Something only the bower had (the tent made from a sail, the goat pastures) (p. 106)
+   TEACHER GUIDE ORIGINAL: 8. ingratitude (noun) 71
+[qa-1] (tg) Why is Crusoe so proud of his “ugly” pipe?
+   model: It was an ugly, clumsy thing, but it gave him great comfort: he said he was "exceedingly comforted with it." It also showed how good he had become at pottery.
+   mention: It was ugly and clumsy, but it comforted him (p. 101)
+   mention: He had become very good at pottery (p. 101)
+   TEACHER GUIDE ORIGINAL: 1. Why is Crusoe so proud of his "ugly" pipe? It gives him a lot of comfort to be able to smoke it. It is also proof that he is becoming pretty good at pottery.
+[qa-2] (tg) Why is it important for Crusoe to figure out a way to raise goats?
+   model: His supply of powder was running low. When it ran out, how would he kill a goat? If he could trap goats and keep them tame inside a hedge, he could get meat without shooting wild goats.
+   mention: His powder was running low (p. 102)
+   mention: Without powder, how would he kill a goat for meat? (p. 102)
+   TEACHER GUIDE ORIGINAL: 2. Why is it important for Crusoe to figure out a way to raise goats? He realizes that he is running out of ammunition. When it is gone he will have to find another way to kill goats for meat, and chasing after them wouldn't be practical without a gun. He'll need them in a pen, where he can easily catch them.
+[qa-4] (tg) What foods besides meat does Crusoe get from the goats?
+   model: He got milk, sometimes a gallon or two in a day, and after many attempts he made butter and cheese.
+   mention: Milk from his dairy (p. 104)
+   mention: Butter and cheese (p. 104)
+   TEACHER GUIDE ORIGINAL: 4. What foods besides meat does Crusoe get from these goats? He milks them, and from that he makes butter and cheese.
+[qa-7] (tg) How can you tell from his comments in this chapter that Crusoe is proud of his accomplishments? Quote him.
+   model: Crusoe said, "I arrived at unexpected perfection in my pottery" (p. 101). Calling his pottery "perfection" showed how pleased he was with his skill. He also said, "This shows I was not idle" (p. 106): he was proud of all his hard work. Other quotes work too, such as "I believed I made a very good carpenter" (p. 101).
+   mention: A quote from Crusoe about his work, with its page (p. 101-106)
+   mention: You said why the quote shows he is proud (p. 101-106)
+   TEACHER GUIDE ORIGINAL: 7. How can you tell from his comments in this chapter that Crusoe is proud of his accomplishments. Quote him. The references to "prince and lord" would work, but so would his final statement, "This shows I was not idle," because it affirms the Puritan idea that hard work is one road to salvation, especially if God gives it success. At the beginning of the chapter Crusoe also affirms, "I improved myself," as if to show that his greater skills are evidence of his accomplishments. 9. Compare and contrast Crusoe’s two “plantations.” Use a T-chart or complete sentences to show how they are alike or different. Answers will vary. 52
+
+== DEEP QUESTIONS ==
+[why] Why did Crusoe want to catch goats alive and keep them, instead of only hunting them?
+   premise: His supply of powder had been considerably reduced. (p. 102)
+   premise: He thought, "How would I kill a goat?". (p. 102)
+   starter: Crusoe wanted to keep goats because...
+   checklist: His powder was running low, and he needed it to hunt. (p. 102)
+   checklist: Without powder, he did not know how he would kill a goat. (p. 102)
+   checklist: Goats kept inside a hedge could give him meat without shooting wild goats. (p. 104)
+   talk: What is something you take care of now so you will have it later?
+[compare] Compare how Crusoe got his food from goats at the start of this chapter with how he got it at the end.
+   premise: At first he needed powder for his gun to kill a goat. (p. 102)
+   premise: Later he had a flock of 43 goats, with milk, butter and cheese. (p. 104)
+   starter: At the start Crusoe had to... but at the end he...
+   checklist: At the start: hunting with a gun, and his powder was running out. (p. 102)
+   checklist: At the end: a tame flock inside hedges, with pens and gates. (p. 104)
+   checklist: New foods at the end: milk, butter and cheese. (p. 104)
+   talk: Which way of getting food do you think was better for Crusoe? Why?
+[whatif] What if Crusoe had kept the old he-goat in the pit for four days, the way he later wished he had?
+   premise: He says hunger will tame a lion. (p. 102)
+   premise: He thinks the old goat would have become as tame as one of the kids. (p. 102)
+   starter: If Crusoe had kept the old he-goat, then...
+   checklist: You said what might have happened (for example, the old goat might have become tame). (p. 102)
+   checklist: You used a book detail, such as "hunger will tame a lion" or that he "could not get a hegoat" before. (p. 102)
+   checklist: You explained how that detail connects to what might have happened (for example, a grown he-goat for his flock). (p. 104)
+   talk: Crusoe says goats "are wise creatures when they are well-treated." What do you think he means?
+[judge] Crusoe calls himself "the prince and lord of the whole island." Is he serious, or is he making fun of himself? Use two facts from the book.
+   premise: He says he had the lives of all his subjects at his command, and no rebels. (p. 105)
+   premise: His "subjects" at dinner were his parrot, his old dog and two cats. (p. 105)
+   starter: I think Crusoe is serious / is making fun of himself, because...
+   checklist: You said what you think: serious, or making fun of himself? (p. 105)
+   checklist: You used one fact, such as "I had the lives of all my subjects at my command." (p. 105)
+   checklist: You used a second fact, such as who sat at his table, or "It would make a stoic smile." (p. 104-105)
+   checklist: You explained how your two facts support what you think. Either side can be a good answer. (p. 101-106)
+   talk: If you were "king" of an island, who would your subjects be?
+
+== PANELS ==
+--- panel 1 (Reader p. 101)
+  caption: For nearly a year Crusoe lives a  quiet  life. He is happy in all things, except one: he wants  company .
+  alt text: Crusoe sits alone on the beach at sunset, calm but a little lonely.
+  Crusoe: I am happy... but I wish I had someone to talk to.
+--- panel 2 (Reader p. 101)
+  caption: He gets better at useful crafts. He thinks he has become a very good  carpenter , especially with so few tools.
+  alt text: Crusoe smooths a board with a hatchet.
+  Crusoe: Not bad, with so few tools!
+--- panel 3 (Reader p. 101)
+  caption: His  pottery  gets much better too, better than he ever expected.
+  alt text: A row of clay pots of many sizes, much better made than before.
+  Crusoe: My pots are getting really good.
+--- panel 4 (Reader p. 101)
+  caption: Nothing ever makes him happier than making a tobacco  pipe . It is ugly and clumsy, but it comforts him very much.
+  alt text: Crusoe holds up an ugly, clumsy clay tobacco pipe, delighted.
+  Crusoe: Ugly... but it is MY pipe!
+--- panel 5 (Reader p. 102)
+  caption: His supply of gun  powder  is getting small. What will he do when it runs out? How will he kill a goat for meat?
+  alt text: Crusoe checks his powder with a worried face.
+  Crusoe: How would I kill a goat without powder?
+--- panel 6 (Reader p. 102)
+  caption: Since his third year he has kept a tame she-goat. He could never bear to kill her, and at last she died of  old age .
+  alt text: Crusoe gently strokes an old, grey-faced tame goat.
+  Crusoe: My old friend.
+--- panel 7 (Reader p. 102)
+  caption: So he studies how to  trap  goats alive. He makes  snares , but he always finds them broken and the bait eaten.
+  alt text: A broken snare on the ground; the bait is gone.
+  Crusoe: Broken again! And the bait is gone.
+--- panel 8 (Reader p. 102)
+  caption: He tries a  pitfall  instead. He digs several large pits where the goats feed and covers them with twigs.
+  alt text: Crusoe covers a deep pit with twigs where goats feed.
+  Crusoe: They will walk right onto it.
+--- panel 9 (Reader p. 102)
+  caption: Many times his traps are still standing, but the bait is eaten. This is very  discouraging .
+  alt text: A pit still covered with twigs, but the bait on top is gone.
+  Crusoe: Still standing, and still empty.
+--- panel 10 (Reader p. 102)
+  caption: Then one morning he finds a large old  he-goat  and three  kids  (young goats) in one of the pits: two females and one male!
+  alt text: An old he-goat and three young kids at the bottom of a pit.
+  Crusoe: Four goats at once!
+--- panel 11 (Reader p. 102)
+  caption: He does not know what to do with the old one, so he lets him out. The he-goat runs off as if frightened out of his wits!
+  alt text: The old he-goat runs away into the trees.
+  Crusoe: There he goes!
+--- panel 12 (Reader p. 102)
+  caption: Looking back, Crusoe thinks he could have tamed the old goat by leaving him four days without food, then bringing him water. He says  hunger  will tame a lion. He did not try it.
+  alt text: Crusoe sits by the pit thinking about his mistake.
+  Crusoe: I forgot: hunger will tame a lion.
+--- panel 13 (Reader p. 102)
+  caption: He ties the three kids together with  strings  and, with some trouble, gets them all home.
+  alt text: Crusoe leads three young goats tied together with strings.
+  Crusoe: Come along, little ones!
+--- panel 14 (Reader p. 104)
+  caption: To keep the goats from running wild when they grow up, he must  enclose  (fence in) some ground. It is a big job for one pair of hands, but it is needed.
+  alt text: Crusoe looks over a wide piece of land, planning a fence.
+  Crusoe: A big job for one pair of hands.
+--- panel 15 (Reader p. 104)
+  caption: To begin, he plans a piece about  150 yards  long and  100 yards  wide. When his flock grows, he will add more ground.
+  alt text: A long stretch of meadow marked out with stakes.
+  Crusoe: 150 yards long, 100 yards wide.
+--- panel 16 (Reader p. 104)
+  caption: It takes him about  three months  to hedge the first piece. Until it is done, he keeps the three kids  tethered  (tied up).
+  alt text: Three kids tied with ropes graze while Crusoe builds a hedge.
+  Crusoe: Three months of hedging!
+--- panel 17 (Reader p. 104)
+  caption: He feeds them rice and barley out of his hands. So when they are let loose, they follow him around,  bleating  for a handful of grain!
+  alt text: Young goats crowd around Crusoe, eating grain from his hands.
+  The goats: Baa! Baa!
+  Crusoe: Yes, yes, here is your grain.
+--- panel 18 (Reader p. 104)
+  caption: In about a year and a half he has a flock of twelve goats. In two years he has  43 , besides some he has killed for food.
+  alt text: A big flock of goats grazes in a fenced meadow.
+  Crusoe: 43 goats!
+--- panel 19 (Reader p. 104)
+  caption: He fences in  five  pieces of ground for them, with little pens and gates from one to another.
+  alt text: Five fenced fields joined by small pens and gates.
+  Crusoe: Through the gate, into the next field.
+--- panel 20 (Reader p. 104)
+  caption: Now he has not only meat but  milk  too, which he never thought of at first. He sets up a  dairy  and sometimes gets a gallon or two of milk a day.
+  alt text: Crusoe milks a goat into a clay pot.
+  Crusoe: Milk! I never thought of that.
+--- panel 21 (Reader p. 104)
+  caption: After many tries he makes  butter  and  cheese , and he never runs out of them again.
+  alt text: Crusoe holds up a round of cheese beside a pot of butter.
+  Crusoe: Butter and cheese, made by me!
+--- panel 22 (Reader p. 104-105)
+  caption: He says even a  stoic  (someone who tries not to show feelings) would smile to see him and his little family sit down to dinner.
+  alt text: Crusoe sits at his table with his parrot, dog and cats around him.
+  Crusoe: My little family, at dinner.
+--- panel 23 (Reader p. 105)
+  caption: He says he is the  prince and lord  of the whole island. All his "subjects" are at his command, he can give  liberty  or take it away, and none of them rebels.
+  alt text: Crusoe sits up tall in his chair, like a king at a feast.
+  Crusoe: Prince and lord of the whole island!
+--- panel 24 (Reader p. 105)
+  caption: Like a king, he dines all alone.  Poll  is the only one allowed to talk to him.
+  alt text: Poll talks to Crusoe at the dinner table.
+  Poll: Poor Robin Crusoe!
+--- panel 25 (Reader p. 105)
+  caption: His dog, now old, always sits at his  right hand . Two cats sit one on each side of the table, hoping for  tidbits  from his hand.
+  alt text: An old dog sits at Crusoe's right hand, a cat on each side of the table.
+  Crusoe: A tidbit for you, and one for you.
+--- panel 26 (Reader p. 105)
+  caption: He wants his  boat  back badly, but he is afraid to take any more risks. Some days he thinks of ways to get it; other days he is happy without it.
+  alt text: Crusoe looks toward the sea, wishing for his boat.
+  Crusoe: I want my boat... but the sea nearly took me.
+--- panel 27 (Reader p. 105)
+  caption: He has a strange  uneasiness  about the point of the island he once climbed the hill to see. At last he follows the shore for five or six days, to the place where he first set out in his boat.
+  alt text: Crusoe walks along the shore for days.
+  Crusoe: I must see that point again.
+--- panel 28 (Reader p. 105)
+  caption: From there he goes over land to the same hill and looks at the point of rocks. He is surprised: the sea is  smooth , with no ripples and no currents!
+  alt text: From a hilltop, the sea around the point of rocks is calm and smooth.
+  Crusoe: No rippling, no currents!
+--- panel 29 (Reader p. 105-106)
+  caption: He watches to see if the  tide  is the cause. By evening he is sure it is. If he studies the tide, he could bring his boat around the island.
+  alt text: Crusoe watches the sea until evening.
+  Crusoe: It is the tide! It changes the current.
+--- panel 30 (Reader p. 106)
+  caption: But when he thinks of really doing it, he feels  terror  at remembering the danger. So he decides to make  another canoe  instead, one for each side of the island.
+  alt text: Crusoe shudders, remembering being swept out to sea.
+  Crusoe: No! I will make another canoe instead.
+--- panel 31 (Reader p. 106)
+  caption: Crusoe now has two  plantations , as he calls them. One is his little  fort  with the cave behind it. He has made the cave bigger, with several  rooms .
+  alt text: Crusoe's home: a cave in a rocky hill with a wall of trees in front.
+  Crusoe: My fort, with a cave of several rooms.
+--- panel 32 (Reader p. 106)
+  caption: His wall has grown into trees so big that no one could see his home behind them. Near it are his two pieces of  cropland .
+  alt text: A thick wall of trees hides Crusoe's home, with two grain fields nearby.
+  Crusoe: These trees hide my home!
+--- panel 33 (Reader p. 106)
+  caption: The other is his  country home , his bower (his shady country shelter). Its trees have grown into a strong wall, with his tent made from a sail inside. His goat pastures are nearby.
+  alt text: Crusoe's bower: a tent made from a sail inside a thick wall of trees, goats nearby.
+  Crusoe: My country home.
+--- panel 34 (Reader p. 106)
+  caption: All this work shows one thing, Crusoe says: he was not  idle !
+  alt text: Crusoe walks proudly among his goats, with Poll on his shoulder.
+  Crusoe: This shows I was not idle!
+--- vocabulary terror: extreme fear
+--- vocabulary idle: Not doing anything; not busy. The Teacher's Guide says: lazy.
+--- vocabulary stoic: A person who stays calm and does not show strong feelings. The book says: Someone who does not show passion and tries to appear untouched by pleasure or pain is a stoic. The term comes from a philosophy about virtue and wisdom begun by Zeno, a Greek, that later became popular with the Romans.
+--- vocabulary carpenter: A person who makes things out of wood.
+--- vocabulary perfection: Being as good as it can be.
+--- vocabulary considerably: By a lot.
+--- vocabulary snares: Traps made with a loop of rope or string that catches an animal.
+--- vocabulary pitfall: A trap made by digging a hole and hiding it, so an animal falls in.
+--- vocabulary discouraging: Making you feel like giving up.
+--- vocabulary enclose: To put a fence or wall all the way around something.
+--- vocabulary tethered: Tied with a rope so it cannot wander away.
+--- vocabulary bleating: Making the crying sound a goat or sheep makes.
+--- vocabulary flock: A group of animals, like goats, sheep or birds, that live together.
+--- vocabulary dairy: A place where milk is kept and made into butter and cheese.
+--- vocabulary liberty: Freedom.
+--- vocabulary subjects: The people (here, the animals) ruled by a king or queen.
+--- vocabulary tidbits: Small, tasty bits of food.
+--- vocabulary uneasiness: A worried feeling that something is not right.
+--- vocabulary tide: The rising and falling of the sea that happens every day.
+--- vocabulary plantations: Farms. Crusoe uses the word for his two homes with their fields.
+--- vocabulary fort: A strong place built to keep the people inside safe.
+--- vocabulary cropland: Land where crops like grain are grown.
+--- vocabulary pastures: Grassy fields where animals eat.
+--- true/false 1: Crusoe's tobacco pipe was beautiful. Fib. It was an ugly, clumsy thing, but it comforted him (p. 101).
+--- true/false 2: Crusoe's snares caught goats for him every time. Fib. He always found them broken and his bait eaten (p. 102).
+--- true/false 3: Crusoe tied the kids together with strings to get them home. Fact. He tied them together with strings and got them all home (p. 102).
+--- true/false 4: Crusoe fed the young goats rice and barley out of his hands. Fact. He fed them out of his hands, so they followed him (p. 104).
+--- true/false 5: Crusoe enclosed five pieces of ground for his goats. Fact. He enclosed five pieces of ground, with little pens and gates (p. 104).
+--- true/false 6: From the very beginning, Crusoe planned to get milk from his goats. Fib. Milk was something he did not think of in the beginning (p. 104).
+--- true/false 7: At dinner, two cats sat one on each side of the table. Fact. Two cats sat one on each side of the table, expecting tidbits (p. 105).
+--- true/false 8: Crusoe's cave had only one small room. Fib. He had enlarged it to several rooms (p. 106).
+--- true/false 9: Crusoe traveled for five or six days along the sea to reach the place where he first brought out his boat. Fact. For five or six days he traveled along the sea (p. 105).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  Robin
+
+Exceptions applied / notes:
+  book aftermanyattemptsatlasti-293d1792: p. 104: "After many / attempts, at last I made butter and / cheese and never lacked for them / again." is interleaved line by line with the book's own STOIC glossary sidebar.
+  book itwouldmakeastoicsmileto-7579e62e: p. 104-105: "It would make a stoic / smile to see me and my little family / sit down to dinner." is interleaved with the STOIC sidebar on p. 104 and runs over the page break to p. 105.
+  vocab idle: first sentence is a kid-level restatement of the book's sense ("This shows I was not idle", p. 106 = he was busy); the second quotes the TG List 2 definition (I).
+  vocab idle: first sentence is a kid-level restatement of the book's sense ("This shows I was not idle", p. 106 = he was busy); the second quotes the TG List 2 definition (I).
+  vocab stoic: the book's own glossary sidebar (p. 104), word for word; it is interleaved line by line with the story text in sr.txt.
+  vocab stoic: the book's own glossary sidebar (p. 104), word for word; it is interleaved line by line with the story text in sr.txt.
+  vocab stoic: the book's own glossary sidebar (p. 104), word for word; it is interleaved line by line with the story text in sr.txt.
+  vocab carpenter: kid-level meaning; book p. 101 uses it without a definition.
+  vocab perfection: kid-level meaning; book p. 101 uses it without a definition.
+  vocab considerably: kid-level meaning; book p. 102 uses it without a definition.
+  vocab snares: kid-level meaning; book p. 102 uses it without a definition.
+  vocab pitfall: kid-level meaning; the book p. 102 shows what it is ("dug several large pits ... and covered them with twigs").
+  vocab discouraging: kid-level meaning; book p. 102 uses it without a definition.
+  vocab enclose: kid-level meaning; book p. 104 uses it without a definition.
+  vocab tethered: kid-level meaning; book p. 104 uses it without a definition.
+  vocab bleating: kid-level meaning; book p. 104 uses it without a definition.
+  vocab flock: kid-level meaning; book p. 104 uses it without a definition.
+  vocab dairy: kid-level meaning; book p. 104 uses it without a definition.
+  vocab liberty: kid-level meaning; book p. 105 uses it without a definition.
+  vocab subjects: kid-level meaning; book p. 105 uses it without a definition (his "subjects" are his animals).
+  vocab tidbits: kid-level meaning; book p. 105 uses it without a definition.
+  vocab uneasiness: kid-level meaning; book p. 105 uses it without a definition.
+  vocab tide: kid-level meaning; book p. 105 uses it without a definition.
+  vocab plantations: kid-level meaning; the second sentence restates how the book uses it ("two plantations, as I called them", p. 106).
+  vocab plantations: kid-level meaning; the second sentence restates how the book uses it ("two plantations, as I called them", p. 106).
+  vocab fort: kid-level meaning; book p. 106 uses it without a definition.
+  vocab cropland: kid-level meaning; book p. 106 uses it without a definition.
+  vocab pastures: kid-level meaning; book p. 106 uses it without a definition.
+  neg mc-1: the evidence's "never" is in "never more joyful for anything than": a superlative, not a negation of the pipe.
+  neg mc-4: the evidence's "never" is in "I could never find it in my heart to kill her"; the answer is the second clause, "at last she died of old age".
+  neg mc-7: the evidence's "not" is in "I knew not what to do with the old one"; what he did ("I let him out and he ran away") is stated positively.
+  evidence aftermanyattemptsatlasti-293d1792: same sentence as above (mc-13 evidence), interleaved with the p. 104 STOIC sidebar.
+  neg mc-13: the evidence's "never" is in "never lacked for them again"; that he made butter and cheese is stated positively.
+  neg mc-22: the evidence's "no one" is the effect ("no one could have seen my home"); the answer is the cause, stated positively ("My wall had grown into trees spread so big").
+  num 20: deliberate quiz distractor (mc-10 "About 20 yards long and 10 yards wide"; mc-12 "20" goats); the book's numbers are 150, 100 and 43 (p. 104).
+  num 40: deliberate quiz distractor (mc-10 "About 50 yards long and 40 yards wide"); the book says 150 by 100 yards (p. 104).
+  num 50: deliberate quiz distractor (mc-10, two wrong sizes); the book says 150 by 100 yards (p. 104).
+  num 20: deliberate quiz distractor (mc-10 "About 20 yards long and 10 yards wide"; mc-12 "20" goats); the book's numbers are 150, 100 and 43 (p. 104).

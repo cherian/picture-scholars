@@ -1,0 +1,409 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-unit-q10] What was the primary purpose of a castle?
+     farming
+   * defense
+     religion
+     trade
+   evidence: (official item)
+   explanation shown to the child: Kings and some nobles built castles to defend themselves and their estates. (p. 58)
+[mc-wooden-weakness] What does the Reader describe as easy to build but providing little protection against flaming arrows?
+     Deep water-filled moats
+     Tall stone walls
+   * Wooden castles
+     Underground tunnels
+   evidence: Wooden castles were easy to build, but they provided little protection against flaming arrows.
+   explanation shown to the child: Wooden castles provided little protection against flaming arrows. (p. 58)
+[mc-moat] What was the big ditch surrounding an early fort’s fence called?
+     A keep
+     A workshop
+     A Great Hall
+   * A moat
+   evidence: Surrounding the fence was a big ditch, called a moat, that was often filled with water.
+   explanation shown to the child: A moat was the surrounding ditch, often filled with water. (p. 58)
+[mc-watchtowers] What helped soldiers spot approaching enemies?
+   * High watchtowers
+     Kitchen ovens
+     Private bedrooms
+     Food storerooms
+   evidence: Castles had high watchtowers for spotting approaching enemies.
+   explanation shown to the child: High watchtowers helped soldiers see enemies coming. (p. 59)
+[mc-drawbridge] What could be raised or lowered to create or remove a roadway over the moat?
+     A tapestry
+   * Drawbridges
+     A kitchen oven
+     A well
+   evidence: Drawbridges could be lowered or raised to create or remove a roadway over the moat.
+   explanation shown to the child: The drawbridge controlled the roadway over the moat. (p. 59)
+[mc-keep] What was the central tower inside the castle walls called?
+     The Great Hall
+     The moat
+   * The keep
+     The stable
+   evidence: Within the castle walls was a central tower called a keep.
+   explanation shown to the child: The keep was the castle’s central tower. (p. 59)
+[mc-well] What supplied water inside the castle?
+     A tapestry
+     A battering ram
+     A grain sack
+   * A well
+   evidence: There was a well for water and stalls for farm animals.
+   explanation shown to the child: A well supplied water. (p. 60)
+[mc-storerooms] Where were grains and other foods kept?
+   * In storerooms
+     On watchtowers
+     Under the moat
+     On drawbridges
+   evidence: There were also storerooms where grains and other foods were kept.
+   explanation shown to the child: Storerooms held grain and other food. (p. 60)
+[mc-battering-ram] What did attackers bang against the ironclad castle doors?
+     A wooden bench
+   * A huge log
+     A tapestry
+     A food basket
+   evidence: Many soldiers were required to hold up a huge log that was banged against the heavy, ironclad castle doors until the doors broke open.
+   explanation shown to the child: The huge log was a battering ram. (p. 60)
+[mc-doors] What made battering down a castle door difficult?
+     The doors were made of cloth.
+     The doors were left open.
+   * The doors were strong.
+     The doors were under water.
+   evidence: Battering down the door was difficult. Castle doors were strong.
+   explanation shown to the child: Castle doors were strong, and defenders attacked the men holding up the ram. (p. 60)
+[mc-wood-inside] What inside stone castle walls could catch fire?
+     The well water
+     The moat water
+     The stones themselves
+   * Wooden buildings and hay
+   evidence: The walls may have been stone, but castles still had buildings within made out of wood. They also had hay in the stables, and other items that could catch fire.
+   explanation shown to the child: Wooden buildings and hay could burn even inside stone walls. (p. 60)
+[mc-siege] What did an attacking army do during a siege?
+   * Surrounded the castle so supplies could not reach the people inside
+     Brought fresh food into the castle
+     Built bedrooms for the defenders
+     Invited the defenders to a feast
+   evidence: In a siege, an attacking army would surround the castle so that food, weapons, and other supplies could not reach the people inside.
+   explanation shown to the child: A siege, or blockade, stopped supplies from reaching the people inside. (p. 61)
+[mc-tunnels] How did attackers sometimes weaken stone walls?
+     By hanging tapestries
+   * By digging tunnels under them
+     By bringing grain to the keep
+     By lowering the drawbridge
+   evidence: Sometimes attackers would dig tunnels under the stone walls and weaken them to the point of collapse.
+   explanation shown to the child: Digging beneath the walls could weaken them until they collapsed. (p. 61)
+[mc-outside-help] Whom did a king or noble under siege try to call for help?
+     Fairy godmothers
+     Musical performers
+   * Other vassals
+     Storytellers
+   evidence: A king or noble under siege would try to get word to other vassals to come to his aid.
+   explanation shown to the child: Other vassals could come to his aid. (p. 61)
+[mc-great-hall] Where did most people in the castle live and eat?
+     In the watchtower
+     On the drawbridge
+     In private apartments
+   * In the Great Hall
+   evidence: Most people lived and ate in the Great Hall, the largest room in the castle.
+   explanation shown to the child: The Great Hall was the largest room and a shared living and eating space. (p. 62)
+[mc-sleeping] Where did people other than the ruler’s family sleep in the early castles described?
+   * On the floor
+     In heated private bedrooms
+     In hanging beds
+     In the kitchen oven
+   evidence: Everyone else slept on the floor, often piling any clothes they happened to have under and over themselves for warmth.
+   explanation shown to the child: They slept on the floor and used clothes for warmth. (p. 62)
+[mc-early-hearth] Where was an open fire built in some early halls?
+     On a wooden table
+   * In a stone hearth in the center of the room
+     Inside a food basket
+     On a bed
+   evidence: An open fire was built in a stone hearth in the center of the room.
+   explanation shown to the child: Some early halls used an open fire in a central stone hearth. (p. 62)
+[mc-drafts] What helped cut down drafts from cold stone walls?
+     Empty food sacks
+     Raised drawbridges
+   * Tapestries or wood paneling
+     Siege towers
+   evidence: Cold stone walls were hung with tapestries or even paneled with wood to cut down on drafts.
+   explanation shown to the child: Tapestries and wood paneling helped cut down on drafts. (p. 63)
+[mc-entertainment] Who entertained people in the Great Hall?
+     Only castle guards
+     Attacking armies
+     Only builders
+   * Musical performers, storytellers, and jugglers
+   evidence: Musical performers, storytellers, and jugglers entertained people while they ate dinner, and long into the evening, too.
+   explanation shown to the child: Performers entertained people during dinner and into the evening. (p. 63)
+[mc-earlier-weapons] What main weapons did foot soldiers use during the early Middle Ages?
+   * Bows and arrows
+     Cannons
+     Battering rams
+     Kitchen tools
+   evidence: During the early Middle Ages, foot soldiers used bows and arrows as their main weapons.
+   explanation shown to the child: The Reader names bows and arrows as their main weapons in the early Middle Ages. (p. 63)
+
+== FACT OR FIB ==
+[tf-stone-castles] By the year 1000, many stone castles were being built in different parts of Europe.  -> True   evidence: But, by the year 1000, many stone castles were being built in different parts of Europe.
+[tf-keep] The keep was a central tower inside the castle walls.  -> True   evidence: Within the castle walls was a central tower called a keep.
+[tf-unlimited-supplies] A castle’s food and supplies lasted forever, even without being replaced.  -> False   evidence: Unless food and supplies were replaced, they would eventually be used up.
+[tf-siege-towers] Siege towers were tall wooden towers that rolled on wheels.  -> True   evidence: Attackers used siege towers, tall wooden towers that rolled on wheels and could hold soldiers.
+[tf-chairs] Everyone in an early castle probably sat on a chair at meals.  -> False   evidence: Again, only very important people would probably have had chairs to sit in, and everyone else would have sat on long benches alongside tables.
+[tf-late-cannons] Toward the end of the Middle Ages, cannons made castle walls easier to break down.  -> True   evidence: But, toward the end of the Middle Ages, the use of cannons in battle made it easier to break down a castle’s walls.
+[tf-hilltops] Hilltops made castles easier to defend.  -> True   evidence: A hilltop was easier to defend. Soldiers could see their enemies coming.
+[tf-defense] Direct attacks usually worked easily against strong castles.  -> False   evidence: Nevertheless, since castles were so strong, direct attack rarely worked.
+[tf-private-rooms] Most people in early castles had their own rooms or apartments.  -> False   evidence: Many people lived in a castle, but few of them had their own rooms or apartments.
+[tf-comfort] Over time, castles became more comfortable, especially for kings and nobles.  -> True   evidence: Over time, castles did become more comfortable, especially for the kings and nobles who lived in them.
+
+== CAUSE -> EFFECT ==
+  Castles were so strong.  =>  Direct attack rarely worked.
+     evidence: Nevertheless, since castles were so strong, direct attack rarely worked.
+  An attacking army surrounded the castle.  =>  Food, weapons, and other supplies could not reach the people inside.
+     evidence: In a siege, an attacking army would surround the castle so that food, weapons, and other supplies could not reach the people inside.
+  Stone walls were hung with tapestries or paneled with wood.  =>  Drafts were cut down.
+     evidence: Cold stone walls were hung with tapestries or even paneled with wood to cut down on drafts.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['Wooden', 'arrows', 'floor', 'fortresses', 'keep', 'siege', 'storerooms', 'tapestries', 'watchtowers', 'well']
+[fill-fortresses] (book, p. 58) Castles were designed to be ____.
+   -> ['fortresses']
+[fill-wooden] (book, p. 58) ____ castles were easy to build, but they provided little protection against flaming arrows.
+   -> ['Wooden']
+[fill-watchtowers] (book, p. 59) Castles had high ____ for spotting approaching enemies.
+   -> ['watchtowers']
+[fill-keep] (book, p. 59) Within the castle walls was a central tower called a ____.
+   -> ['keep']
+[fill-well] (book, p. 60) There was a ____ for water and stalls for farm animals.
+   -> ['well']
+[fill-storerooms] (book, p. 60) There were also ____ where grains and other foods were kept.
+   -> ['storerooms']
+[fill-siege] (book, p. 61) Most attackers relied on ____, or blockade, to win.
+   -> ['siege']
+[fill-floor] (book, p. 62) Everyone else slept on the ____, often piling any clothes they happened to have under and over themselves for warmth.
+   -> ['floor']
+[fill-tapestries] (book, p. 63) Cold stone walls were hung with ____ or even paneled with wood to cut down on drafts.
+   -> ['tapestries']
+[fill-arrows] (book, p. 63) During the early Middle Ages, foot soldiers used bows and ____ as their main weapons.
+   -> ['arrows']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-purpose] CORE (sample) Why were castles built?
+   model: Kings and some nobles built castles to defend themselves and their estates against attacks. Castles were fortresses: strong places built to provide protection.
+   mention: Explain the need for defense. (p. 58)
+   mention: Name the people and property being protected. (p. 58)
+[qa-keep] CORE (sample) What was the keep?
+   model: The keep was the central tower inside the castle walls. It helped people hold out for a long time when an enemy surrounded the castle.
+   mention: Identify the central tower. (p. 59)
+   mention: Explain why it helped people under attack. (p. 60)
+[qa-siege] CORE (tg) Why was a siege the preferred method of trying to gain control of a castle, rather than attacking it directly from the start?
+   model: Castles were very strong, so direct attack rarely worked. A long siege would exhaust the supplies of the people inside, leaving them weaker when the attack came.
+   mention: Explain why a direct attack was hard. (p. 61)
+   mention: Explain why supplies could not reach the castle. (p. 61)
+[qa-life] CORE (sample) Would you like or dislike castle life? Give details from the text to support your answer.
+   model: I would dislike the cold, drafty early castles and sleeping on the floor. I might like the storytellers and jugglers in the Great Hall. Another answer can choose differently with details from the Reader.
+   mention: Choose like, dislike, or a mix, and use a fact about comfort. (p. 62)
+   mention: Add a fact about later castle life or entertainment. (p. 63)
+
+== DEEP QUESTIONS ==
+[why] Why did attackers often choose a siege instead of a direct attack?
+   premise: Strong castles made direct attack difficult. (p. 61)
+   premise: A siege stopped food, weapons, and other supplies from reaching people inside. (p. 61)
+   starter: A direct attack was hard because… A siege worked differently because…
+   checklist: Connect strong walls with the difficulty of direct attack. (p. 61)
+   checklist: Explain what happens when supplies run out. (p. 61)
+   talk: How did the castle’s strength make patience useful to attackers?
+[compare] How did comfort change from early castles to later castles?
+   premise: Most people slept on the floor of the early Great Hall. (p. 62)
+   premise: Later, more people had beds and bedrooms, and fireplaces were added. (p. 63)
+   starter: In early castles… Over time…
+   checklist: Use a detail about early sleeping or warmth. (p. 62)
+   checklist: Compare it with a later improvement; note who benefited especially. (p. 63)
+   talk: Which improvement do you think made the biggest difference?
+[whatif] Imagine the castle’s drawbridge could no longer be raised. How might that affect its defense?
+   premise: A drawbridge could be raised or lowered to remove or create a roadway over the moat. (p. 59)
+   premise: Most castles had tall walls and a water-filled moat. (p. 59)
+   starter: The castle might be harder to defend because…
+   checklist: The roadway might stay open across the moat. (p. 59)
+   checklist: Attackers might approach more easily, though the castle would still have walls. (p. 59)
+   talk: What part of your answer is in the book, and what part is your own reasoning?
+[judge] Which mattered more during a siege: strong walls or stored food? Defend your choice with facts.
+   premise: Since castles were so strong, direct attack rarely worked. (p. 61)
+   premise: Food and supplies would eventually be used up unless replaced. (p. 60)
+   starter: I think… mattered more because… Another important need was…
+   checklist: Use a fact about protection from attack. (p. 61)
+   checklist: Use a fact about limited supplies. Either choice can be supported. (p. 60)
+   talk: How could someone defend the other choice?
+
+== PANELS ==
+--- panel 1 (Reader p. 58)
+  caption: Castles are real, even though fairy tales add imaginary characters. Medieval castles still stand in Europe.
+  alt text: Castles are real, even though fairy tales add imaginary characters. Medieval castles still stand in Europe.
+  Guide: Let’s explore real castle life.
+--- panel 2 (Reader p. 58)
+  caption: Kings and some nobles built castles to defend themselves and their estates against attacks.
+  alt text: Kings and some nobles built castles to defend themselves and their estates against attacks.
+  Guide: Defense was a castle’s main purpose.
+--- panel 3 (Reader p. 58)
+  caption: Forts usually stood on high ground, where defenders could look down on an attacking enemy.
+  alt text: Forts usually stood on high ground, where defenders could look down on an attacking enemy.
+  Guide: High ground gave defenders a view from above.
+--- panel 4 (Reader p. 58)
+  caption: Early medieval forts had wooden fences. A surrounding ditch, called a moat, was often filled with water.
+  alt text: Early medieval forts had wooden fences. A surrounding ditch, called a moat, was often filled with water.
+  Guide: A moat was a ditch around the fort.
+--- panel 5 (Reader p. 58)
+  caption: Wooden castles were easy to build, but flaming arrows could set them on fire.
+  alt text: Wooden castles were easy to build, but flaming arrows could set them on fire.
+  Guide: Wood offered little protection from flaming arrows.
+--- panel 6 (Reader p. 58)
+  caption: Stone offered better protection. By the year 1000, many stone castles were being built in different parts of Europe.
+  alt text: Stone offered better protection. By the year 1000, many stone castles were being built in different parts of Europe.
+  Guide: Stone meant more work, but stronger protection.
+--- panel 7 (Reader p. 59)
+  caption: Builders chose a place they could defend. Hilltops and high watchtowers helped soldiers spot approaching enemies.
+  alt text: Builders chose a place they could defend. Hilltops and high watchtowers helped soldiers spot approaching enemies.
+  Guide: Location was part of the defense.
+--- panel 8 (Reader p. 59)
+  caption: Most castles had tall stone walls and a water-filled moat around them.
+  alt text: Most castles had tall stone walls and a water-filled moat around them.
+  Guide: Water and stone guarded the way in.
+--- panel 9 (Reader p. 59)
+  caption: A drawbridge could lower to make a roadway over the moat, or rise to remove it.
+  alt text: A drawbridge could lower to make a roadway over the moat, or rise to remove it.
+  Guide: The roadway could be raised away.
+--- panel 10 (Reader p. 59)
+  caption: Some castles had more than one wall and moat, creating extra lines of defense.
+  alt text: Some castles had more than one wall and moat, creating extra lines of defense.
+  Guide: Some castles had a second line of defense.
+--- panel 11 (Reader p. 59)
+  caption: Some castles had underground tunnels so soldiers could move between different parts of the castle.
+  alt text: Some castles had underground tunnels so soldiers could move between different parts of the castle.
+  Guide: Some soldiers could move beneath the castle.
+--- panel 12 (Reader p. 59)
+  caption: Walkways on the walls let defenders shoot arrows or drop heavy objects and hot oil toward attackers below.
+  alt text: Walkways on the walls let defenders shoot arrows or drop heavy objects and hot oil toward attackers below.
+  Guide: Defenders could use weapons from above.
+--- panel 13 (Reader p. 59)
+  caption: The keep was a central tower inside the castle walls.
+  alt text: The keep was a central tower inside the castle walls.
+  Guide: The central tower was called the keep.
+--- panel 14 (Reader p. 60)
+  caption: The keep helped people hold out when an enemy surrounded the castle.
+  alt text: The keep helped people hold out when an enemy surrounded the castle.
+  Guide: A keep offered shelter during a long attack.
+--- panel 15 (Reader p. 60)
+  caption: In or near the keep were stables, workshops, a large oven, and a kitchen.
+  alt text: In or near the keep were stables, workshops, a large oven, and a kitchen.
+  Guide: The castle had places to work and prepare food.
+--- panel 16 (Reader p. 60)
+  caption: A well supplied water, and farm animals had stalls inside the castle.
+  alt text: A well supplied water, and farm animals had stalls inside the castle.
+  Guide: The well brought water from the ground.
+--- panel 17 (Reader p. 60)
+  caption: Storerooms held grain and other foods for the many people living inside the castle.
+  alt text: Storerooms held grain and other foods for the many people living inside the castle.
+  Guide: Stored food supported many people.
+--- panel 18 (Reader p. 60)
+  caption: People could survive inside for many months, but food and supplies would eventually run out unless replaced.
+  alt text: People could survive inside for many months, but food and supplies would eventually run out unless replaced.
+  Guide: Strong walls could not make supplies last forever.
+--- panel 19 (Reader p. 60)
+  caption: A castle was a strong fort, but patient, well-armed attackers could capture it.
+  alt text: A castle was a strong fort, but patient, well-armed attackers could capture it.
+  Guide: Strong defenses did not make a castle unbeatable.
+--- panel 20 (Reader p. 60)
+  caption: Many soldiers used a huge log as a battering ram against strong, ironclad castle doors.
+  alt text: Many soldiers used a huge log as a battering ram against strong, ironclad castle doors.
+  Guide: The heavy log struck the doors again and again.
+--- panel 21 (Reader p. 60)
+  caption: Stone walls did not protect everything from fire. Inside were wooden buildings, hay, and other things that could burn.
+  alt text: Stone walls did not protect everything from fire. Inside were wooden buildings, hay, and other things that could burn.
+  Guide: Wood and hay could still catch fire.
+--- panel 22 (Reader p. 61)
+  caption: Attackers sometimes dug beneath castle walls to weaken them until they collapsed.
+  alt text: Attackers sometimes dug beneath castle walls to weaken them until they collapsed.
+  Guide: Some attackers tried to weaken the walls from below.
+--- panel 23 (Reader p. 61)
+  caption: Direct attacks rarely worked. In a siege, attackers surrounded the castle and blocked food, weapons, and other supplies.
+  alt text: Direct attacks rarely worked. In a siege, attackers surrounded the castle and blocked food, weapons, and other supplies.
+  Guide: A siege cut off the castle’s supplies.
+--- panel 24 (Reader p. 61)
+  caption: Castles prepared for sieges, but their supplies could run out. Then attackers would try to take over.
+  alt text: Castles prepared for sieges, but their supplies could run out. Then attackers would try to take over.
+  Guide: Waiting could weaken a castle’s defense.
+--- panel 25 (Reader p. 61)
+  caption: Attackers rolled tall wooden siege towers up to the walls, then climbed over from the towers.
+  alt text: Attackers rolled tall wooden siege towers up to the walls, then climbed over from the towers.
+  Guide: The tower gave attackers a way over the wall.
+--- panel 26 (Reader p. 61)
+  caption: A small army inside a castle could hold out for quite a while against a much larger force.
+  alt text: A small army inside a castle could hold out for quite a while against a much larger force.
+  Guide: The walls helped a smaller force resist.
+--- panel 27 (Reader p. 61)
+  caption: A king or noble under siege tried to call other vassals for help. Attackers might have to face another army too.
+  alt text: A king or noble under siege tried to call other vassals for help. Attackers might have to face another army too.
+  Guide: Help might come from outside the castle.
+--- panel 28 (Reader p. 62)
+  caption: Early castles were costly to build, yet cold, drafty, and even smelly to live in.
+  alt text: Early castles were costly to build, yet cold, drafty, and even smelly to live in.
+  Guide: A strong castle was not always a comfortable home.
+--- panel 29 (Reader p. 62)
+  caption: Most people lived and ate in the Great Hall. Many slept on its floor, using clothes for warmth.
+  alt text: Most people lived and ate in the Great Hall. Many slept on its floor, using clothes for warmth.
+  Guide: The largest room was also a shared sleeping space.
+--- panel 30 (Reader p. 62)
+  caption: Important people probably had chairs; others sat on benches. After meals, tables were moved aside for sleeping.
+  alt text: Important people probably had chairs; others sat on benches. After meals, tables were moved aside for sleeping.
+  Guide: One hall had to serve several purposes.
+--- panel 31 (Reader p. 62)
+  caption: Some early halls had no fireplace. An open fire burned in a stone hearth in the middle of the room.
+  alt text: Some early halls had no fireplace. An open fire burned in a stone hearth in the middle of the room.
+  Guide: An open hearth supplied heat in some early halls.
+--- panel 32 (Reader p. 62-63)
+  caption: Dogs roamed the Great Hall. Waste from wall closets fell outside, and servants had few chances to wash.
+  alt text: Dogs roamed the Great Hall. Waste from wall closets fell outside, and servants had few chances to wash.
+  Guide: Daily life included problems of cleanliness.
+--- panel 33 (Reader p. 63)
+  caption: Over time, castles became more comfortable, especially for kings and nobles. Fireplaces, beds, and private bedrooms were added.
+  alt text: Over time, castles became more comfortable, especially for kings and nobles. Fireplaces, beds, and private bedrooms were added.
+  Guide: Comfort improved, especially for rulers.
+--- panel 34 (Reader p. 63)
+  caption: Tapestries and wood paneling on cold stone walls helped cut down drafts.
+  alt text: Tapestries and wood paneling on cold stone walls helped cut down drafts.
+  Guide: Wall hangings helped reduce drafts.
+--- panel 35 (Reader p. 63)
+  caption: Musicians, storytellers, and jugglers entertained people in the Great Hall, especially during dark winter evenings.
+  alt text: Musicians, storytellers, and jugglers entertained people in the Great Hall, especially during dark winter evenings.
+  Guide: The Great Hall remained a busy gathering place.
+--- panel 36 (Reader p. 63)
+  caption: Many castles were so well built that they still stand nearly a thousand years later.
+  alt text: Many castles were so well built that they still stand nearly a thousand years later.
+  Guide: Many castle walls have lasted for centuries.
+--- panel 37 (Reader p. 63)
+  caption: Thick walls defended against bows and arrows. Toward the end of the Middle Ages, cannons made castle walls easier to break down.
+  alt text: Thick walls defended against bows and arrows. Toward the end of the Middle Ages, cannons made castle walls easier to break down.
+  Guide: New weapons changed how well castle walls protected people.
+--- vocabulary fortress: a fort; a place that has been built to be strong enough to provide protection
+--- vocabulary well: a hole dug deep into the ground to get water
+--- vocabulary siege: a battle strategy in which enemy soldiers surround a building or place so that those under attack cannot receive supplies; blockade
+--- vocabulary tapestry: a handwoven wall hanging that may depict people and/or a scene
+--- vocabulary warfare: the activity of fighting a war
+--- true/false 1: By the year 1000, many stone castles were being built in different parts of Europe. True. The Reader says many stone castles were being built by this time. (p. 58)
+--- true/false 2: The keep was a central tower inside the castle walls. True. The keep was within the walls. (p. 59)
+--- true/false 3: A castle’s food and supplies lasted forever, even without being replaced. Fib. Food and supplies would eventually be used up. (p. 60)
+--- true/false 4: Siege towers were tall wooden towers that rolled on wheels. True. Attackers rolled the towers up to the castle walls. (p. 61)
+--- true/false 5: Everyone in an early castle probably sat on a chair at meals. Fib. Only very important people probably had chairs; everyone else sat on long benches. (p. 62)
+--- true/false 6: Toward the end of the Middle Ages, cannons made castle walls easier to break down. True. The change in weapons made thick castle walls easier to break down. (p. 63)
+--- true/false 7: Hilltops made castles easier to defend. True. Soldiers could see enemies coming, and enemies had to march up the hill. (p. 59)
+--- true/false 8: Direct attacks usually worked easily against strong castles. Fib. Strong castles made direct attack difficult; it rarely worked. (p. 61)
+--- true/false 9: Most people in early castles had their own rooms or apartments. Fib. Few people had their own rooms or apartments. (p. 62)
+--- true/false 10: Over time, castles became more comfortable, especially for kings and nobles. True. Fireplaces, beds, and bedrooms were added. (p. 63)
+--- big question: Castles were fortresses that protected people and estates. Strong defenses and supplies inside helped people resist attack, although a castle could still be captured.
+--- big question reason: Defense Kings and some nobles built castles to defend themselves and their estates.
+--- big question reason: Strong features High ground, walls, moats, and drawbridges helped defend the castle.
+--- big question reason: Supplies inside The keep and nearby work areas, water, and food helped people hold out.
+--- big question reason: Resisting an army A small army behind castle walls could resist a much larger force for quite a while.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:

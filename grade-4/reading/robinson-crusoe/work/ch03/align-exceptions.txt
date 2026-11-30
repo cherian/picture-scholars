@@ -1,0 +1,22 @@
+# Read by eye against sr.txt: extraction-only interruptions from sidebar and map.
+book|hadicontinuedasiwasihadr-ff9885e8|p.22 BOND SERVANT sidebar interrupts this sentence and splits earnestly as ear/nestly; continuous main text copied.
+book|theshipbeingveryleakywes-170b96c4|p.25 Orinoco map labels interrupt between find and relief; continuous main text copied.
+evidence|theshipbeingveryleakywes-170b96c4|Same p.25 map interruption; verified the main text.
+book|butshortlyasecondstormca-75585e83|p.25 Orinoco map labels interrupt the main-text sentence; labels and map dot omitted.
+evidence|butshortlyasecondstormca-75585e83|Same p.25 map interruption, main text verified.
+book|wehadnosoonerlookedoutin-476bedf2|p.25 ORINOCO RIVER sidebar interrupts We had no / sooner; main text verified.
+evidence|wehadnosoonerlookedoutin-476bedf2|Same p.25 sidebar interruption, main text verified.
+evidence|buticouldnotbecontentwit-954f075b|p.22 BOND SERVANT sidebar interrupts content and rash desires; continuous main text verified.
+vocab|plantation|Grade-4 dictionary meaning for a book word, not a quotation.
+vocab|planter|Grade-4 dictionary meaning for a book word, not a quotation.
+vocab|cured|Grade-4 dictionary meaning for a book word, not a quotation.
+vocab|proposal|Grade-4 dictionary meaning for a book word, not a quotation.
+vocab|reason|Grade-4 dictionary meaning for a book word, not a quotation.
+vocab|hurricane|Grade-4 dictionary meaning for a book word, not a quotation.
+vocab|equator|Grade-4 dictionary meaning for a book word, not a quotation.
+vocab|surf|Grade-4 dictionary meaning for a book word, not a quotation.
+vocab|league|Grade-4 dictionary meaning for a book word; conventional old distance gloss, about three miles.
+vocab|clambered|Grade-4 dictionary meaning for a book word, not a quotation.
+neg|mc-12|The evidence says We had no sooner ... than the ship struck sand; no sooner expresses immediate sequence, not negation of striking sand.
+book|thenifetchedanotherrunan-285c1bdc|pp.27-28: Then I fetched / another run is interrupted by the full-page illustration caption I HELD TO THE ROCK UNTIL THE WAVE WASHED BACK; continuous main-text sentence verified.
+evidence|thenifetchedanotherrunan-285c1bdc|Same pp.27-28 illustration-caption interruption; complete main-text sentence verified.

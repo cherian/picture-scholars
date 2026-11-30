@@ -1,0 +1,204 @@
+{
+  "01-king-keeps-word": {
+    "0": {
+      "x": 3
+    }
+  },
+  "02-new-orders": {
+    "0": {
+      "x": 18,
+      "y": 0,
+      "sx": 54
+    }
+  },
+  "03-fruitless-search": {
+    "0": {
+      "x": 32,
+      "y": 0
+    }
+  },
+  "05-tricks-for-tricks": {
+    "0": {
+      "sx": 68
+    }
+  },
+  "06-bragging-tinker": {
+    "0": {
+      "y": 0,
+      "sx": 42
+    }
+  },
+  "07-warrant-for-middle": {
+    "0": {
+      "sx": 20
+    },
+    "1": {
+      "sx": 66
+    }
+  },
+  "08-proud-departure": {
+    "0": {
+      "y": 0
+    }
+  },
+  "11-bold-farewell": {
+    "0": {
+      "y": 0,
+      "sx": 34
+    }
+  },
+  "12-merry-stranger": {
+    "0": {
+      "sx": 35
+    },
+    "1": {
+      "y": 0,
+      "sx": 65
+    }
+  },
+  "13-special-commission": {
+    "0": {
+      "y": 0,
+      "sx": 64
+    }
+  },
+  "14-warrant-kept-hidden": {
+    "0": {
+      "y": 0,
+      "sx": 35
+    },
+    "1": {
+      "y": 0,
+      "sx": 65
+    }
+  },
+  "15-invitation-back": {
+    "0": {
+      "x": 24,
+      "y": 0,
+      "sx": 49
+    }
+  },
+  "17-talk-and-cups": {
+    "0": {
+      "sx": 36
+    }
+  },
+  "20-bill-for-middle": {
+    "0": {
+      "x": 20,
+      "sx": 42
+    }
+  },
+  "22-empty-place": {
+    "0": {
+      "sx": 37
+    }
+  },
+  "23-opened-pouch": {
+    "0": {
+      "sx": 36
+    }
+  },
+  "24-list-of-losses": {
+    "0": {
+      "sx": 37
+    }
+  },
+  "25-name-revealed": {
+    "0": {
+      "y": 0,
+      "sx": 77
+    },
+    "1": {
+      "y": 10,
+      "sx": 29
+    }
+  },
+  "26-ten-shillings": {
+    "0": {
+      "y": 0,
+      "sx": 71
+    },
+    "1": {
+      "y": 10,
+      "sx": 35
+    }
+  },
+  "27-coat-and-tools": {
+    "0": {
+      "x": 53,
+      "y": 0
+    }
+  },
+  "28-caught-up": {
+    "0": {
+      "y": 0,
+      "sx": 67
+    }
+  },
+  "31-hardened-staff": {
+    "0": {
+      "y": 0
+    }
+  },
+  "33-three-horn-blasts": {
+    "0": {
+      "y": 0,
+      "sx": 29
+    }
+  },
+  "34-help-arrives": {
+    "0": {
+      "x": 3,
+      "y": 0,
+      "w": 30,
+      "sx": 38
+    }
+  },
+  "35-another-challenge": {
+    "0": {
+      "x": 3,
+      "y": 85,
+      "w": 43,
+      "notail": true
+    },
+    "1": {
+      "x": 53,
+      "y": 85,
+      "w": 30,
+      "notail": true
+    }
+  },
+  "36-good-quarrel": {
+    "0": {
+      "sx": 21
+    }
+  },
+  "37-returned-belongings": {
+    "0": {
+      "y": 0,
+      "sx": 31
+    }
+  },
+  "38-offered-hand": {
+    "0": {
+      "y": 0,
+      "sx": 65
+    }
+  },
+  "39-useful-tinker": {
+    "0": {
+      "x": 36,
+      "y": 0,
+      "sx": 57
+    }
+  },
+  "40-oath-and-welcome": {
+    "0": {
+      "x": 22,
+      "y": 0,
+      "sx": 36
+    }
+  }
+}

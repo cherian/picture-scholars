@@ -1,0 +1,18 @@
+{
+ "source": "CKSci G4 'Investigating Waves' Teacher Guide (TG_WEB.pdf), Activity Pages Answer Key p. 148 (printed): AP 6.2 Lesson 6 Check: 'The line from the whisper should go to the graph with the smaller amplitude. The line from the train should go to the graph with the larger amplitude. The line from the mouse squeaking should go to the graph with the shorter wavelength. The line from the tuba should go to the graph with the longer wavelength.' On her page the graphs are the Reader's own wave lines (p. 8): panel 23 (lower crest) / 22 (greater height) / 25 (greater frequency, shorter wavelength) / 26 (less frequency, longer wavelength); option 0 is the keyed graph. Unit Assessment Q6 (official a, d, f) is NOT scored: the Reader supports only (a); see rubrics.json. Vocabulary = the Reader's Vocabulary sidebar entries for pp. 5-7.",
+ "answers": {
+  "mc-ap6.2-whisper": 0,
+  "mc-ap6.2-train": 0,
+  "mc-ap6.2-mouse": 0,
+  "mc-ap6.2-tuba": 0
+ },
+ "vocab": [
+  "vibrate",
+  "vibration",
+  "soundwave",
+  "volume",
+  "intensity",
+  "pitch",
+  "frequency"
+ ]
+}

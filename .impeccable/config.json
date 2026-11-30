@@ -1,0 +1,25 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [
+      "publish/web/**",
+      "publish/out/**"
+    ],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "**/*.html"
+        ],
+        "createdAt": "2026-11-21T23:09:42.840Z",
+        "reason": "user confirmed: parchment ground is the documented DESIGN.md world (The Illuminated Storybook, warm/calm/bookish), chosen 2026-11-21"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "newsreader",
+        "createdAt": "2026-11-24T08:15:30.766Z"
+      }
+    ]
+  }
+}

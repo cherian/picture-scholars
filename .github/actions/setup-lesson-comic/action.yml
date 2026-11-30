@@ -1,0 +1,33 @@
+name: Install the pinned lesson-comic tools
+description: Install the public skill at an exact revision and the dependencies used by content and website checks.
+inputs:
+  revision:
+    description: Full commit SHA from .lesson-comic-rev
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: actions/checkout@v4
+      with:
+        repository: cherian/lesson-comic
+        ref: ${{ inputs.revision }}
+        path: .ci-lesson-comic
+        persist-credentials: false
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+    - name: Install Python and image/text tools
+      shell: bash
+      run: |
+        python3 -m pip install Pillow
+        brew install webp poppler coreutils
+    - name: Install the skill's Node dependencies and pinned Playwright
+      shell: bash
+      working-directory: .ci-lesson-comic/tools
+      run: |
+        npm ci
+        npm install --no-save --package-lock=false playwright@1.58.2
+        npx --no-install playwright install chromium

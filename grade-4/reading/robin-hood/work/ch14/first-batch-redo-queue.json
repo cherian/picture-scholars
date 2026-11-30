@@ -1,0 +1,45 @@
+{
+  "accepted": 37,
+  "reviewed_total": 40,
+  "redo_queue": [
+    {
+      "slug": "02-seasons-pass",
+      "findings": [
+        {
+          "finding": "An ink-marked parchment map is a prominent prop although neither the Reader nor approved scene contains a map.",
+          "likelihood": 5,
+          "impact": 3,
+          "action": "redo",
+          "fix": "Remove the parchment/map completely. Robin and only a few outlaws simply gather in the summer forest. Show no paper, maps, scrolls, diagrams, writing, inscriptions, insignia or planning props. Keep the approved character identities and full-bleed illustration."
+        }
+      ],
+      "raw_sha256": "5e11b9f9f9c1c3f1e82bd37a27fb3b97ecf8e02847632bc68cf7556649ed3544"
+    },
+    {
+      "slug": "29-counting-silver",
+      "findings": [
+        {
+          "finding": "John's cloak displays nine silver pennies rather than the ten stated in the Reader and panel.",
+          "likelihood": 5,
+          "impact": 3,
+          "action": "redo"
+        }
+      ],
+      "raw_sha256": "77dd3e71406a4f6dc9db4f2d047acf51808d1a271e6d24a43854bb4699efdb1d"
+    },
+    {
+      "slug": "40-steadfast-friend",
+      "findings": [
+        {
+          "finding": "A constructed wooden lean-to/shelter is invented behind the farewell handshake at the woodland hideaway.",
+          "likelihood": 5,
+          "impact": 2,
+          "action": "redo"
+        }
+      ],
+      "raw_sha256": "40343d8d3ea66ba036abe40000237ccfb1ecbf6db15b3e9d1b9f66071246c140"
+    }
+  ],
+  "source_hashes": "PASS",
+  "accepted_hashes": "PASS"
+}

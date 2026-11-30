@@ -1,0 +1,502 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Whom does the peaceful morning bring to Robin’s mind?
+   * Marian, who once roamed these glades with him
+     The Bishop at a wedding
+     The Sheriff at his house
+     A beggar at a tavern
+   evidence: As he walked, the peacefulness of the morning brought back to his memory the early days, so long ago, when he had roamed these same glades with Marian.
+   explanation shown to the child: The peaceful morning brought back the days when he roamed these glades with Marian (pp. 127–128).
+[mc-2] How does the page answer Robin’s complaint about shooting the King’s beasts?
+     By offering to pay the Sheriff
+   * By claiming as much right to shoot them as the King himself
+     By begging to join the band
+     By promising to return to the palace
+   evidence: “I have as much right to shoot them as the King himself,” answered the page. “How dare you question me?”
+   explanation shown to the child: The page claims as much right to shoot them as the King himself (p. 129).
+[mc-3] What does Robin hear that stirs his memories?
+     A horn from the cave
+     A song at the palace
+   * The page’s voice
+     The King’s laughter
+   evidence: The voice stirred Robin strongly. It seemed to chime into his memories of the old days.
+   explanation shown to the child: The voice stirred Robin strongly and brought memories of the old days (p. 129).
+[mc-4] Why does Robin allow his wrist to be pricked?
+     To win a wager
+     To prove his skill at the longbow
+     To take the Queen’s ring
+   * To end the fight after seeing the page’s distress
+   evidence: The outlaw saw his distress, and to end the fight allowed himself to be pricked slightly on the wrist.
+   explanation shown to the child: The book says he saw the page’s distress and allowed the prick to end the fight (p. 130).
+[mc-5] What name does the page give Robin?
+   * Richard Partington
+     Allan-a-Dale
+     Will Stutely
+     King Henry
+   evidence: “I am Richard Partington, page to Her Majesty Queen Eleanor,” answered the lad with dignity, and again the sound of his voice troubled Robin sorely.
+   explanation shown to the child: The page says, “I am Richard Partington,” page to Queen Eleanor (p. 130).
+[mc-6] What does the page use to wipe the sword?
+     A green tunic
+   * A small lace handkerchief
+     A scarlet hat
+     A leather strap
+   evidence: The lad considered his answer while wiping his sword with a small lace handkerchief.
+   explanation shown to the child: The lad was wiping his sword with a small lace handkerchief (p. 130).
+[mc-7] What finally makes Robin recognize Maid Marian?
+     The Queen’s gold ring
+     Her blue gown
+   * The golden arrow won at the Sheriff’s tourney
+     Her place beside the Queen
+   evidence: “Ah! Now I know you! By the sight of that golden arrow won at the Sheriff’s tourney, you are none other than Maid Marian!”
+   explanation shown to the child: Robin recognizes the golden arrow from the Sheriff’s tourney (p. 131).
+[mc-8] What does Queen Eleanor promise if Robin and four archers come to the tournament?
+     A cottage at Plympton
+     The Sheriff’s land
+     A new harp
+   * Amnesty
+   evidence: She promised him amnesty if he and four of his archers would come to London for the tournament the week following and shoot against King Henry’s picked men, of whom the King was very vain.
+   explanation shown to the child: She promises amnesty if they come to London and shoot against King Henry’s picked men (p. 132).
+[mc-9] What does the Queen send as a sign of her faith?
+   * A gold ring from her finger
+     A silver horn
+     A red cloak
+     A golden arrow
+   evidence: The Queen was right glad, and she sent this gold ring to you from off her finger as a sign of her faith.
+   explanation shown to the child: She sends a gold ring from her finger as a sign of her faith (p. 133).
+[mc-10] How does Robin first respond to the Queen’s ring?
+     He gives it to Much
+   * He bows his head and kisses it loyally
+     He hides it in a tree
+     He asks the Sheriff to inspect it
+   evidence: Then Robin took the ring, bowed his head, and kissed it loyally.
+   explanation shown to the child: Robin takes the ring, bows his head, and kisses it loyally (p. 133).
+[mc-11] Which four men does Robin choose for the journey?
+     Much, Stout Will, Lester, and John
+     The Sheriff, the Bishop, the King, and a page
+   * Little John, Will Stutely, Will Scarlet, and Allan-a-Dale
+     Friar Tuck, the beggar, Guy, and Much
+   evidence: Therefore, I choose Little John and Will Stutely, my two lieutenants; Will Scarlet, my cousin, and Allan-a-Dale, my minstrel.
+   explanation shown to the child: Robin chooses Little John, Will Stutely, Will Scarlet, and Allan-a-Dale (p. 134).
+[mc-12] How are Robin and his men dressed when they set out?
+     Robin in blue silk and his men in yellow robes
+     All in ragged brown cloaks
+     All in armor
+   * Robin in scarlet red and his men in Lincoln green
+   evidence: The next morning, as fine a summer’s day as ever you want to see, Robin Hood had clothed his men in Lincoln green and himself in scarlet red, with black hats and white feathers for each head.
+   explanation shown to the child: Robin dresses in scarlet red and his men in Lincoln green, with black hats and white feathers (p. 134).
+[mc-13] Where has King Henry gone to see his picked men?
+   * Finsbury Field
+     Plympton Church
+     Sherwood Forest
+     Nottingham market
+   evidence: Now, the King had gone that day to Finsbury Field, where the tourney was to be held, in order to see some of his picked men, whom he expected to win against all comers.
+   explanation shown to the child: The King has gone to Finsbury Field, where the tourney will be held (p. 135).
+[mc-14] Why had the Queen expected the men to look uncouth?
+     They had sent her a rude message
+   * Because of their wild life in the forest
+     They had refused her invitation
+     They had lost all their clothing
+   evidence: The Queen had expected the men to be uncouth in appearance because of their wild life in the forest, but she was delightfully disappointed.
+   explanation shown to the child: She expected them to look uncouth because of their wild life in the forest (p. 136).
+[mc-15] From whom had Robin learned gentle manners?
+     The Sheriff
+     The Bishop
+   * His mother
+     The beggar
+   evidence: Robin did not forget the gentle manners his mother taught him, and he wore his fine red velvet tunic and breeches with the grace of a courtier.
+   explanation shown to the child: Robin did not forget the gentle manners his mother taught him (p. 136).
+[mc-16] What does the Queen want the archers to wear and do?
+     Wear the Sheriff’s hats and guard his house
+     Wear armor and fight the Bishop
+     Wear page clothes and carry messages
+   * Wear her colors and shoot for her
+   evidence: And as they ate and drank, the Queen told them about the tournament to be held at Finsbury Field, and of how she desired them to wear her colors and shoot for her.
+   explanation shown to the child: She wants them to wear her colors and shoot for her at Finsbury Field (p. 137).
+[mc-17] What should the men do before the tournament?
+   * Stay quiet and out of sight
+     Announce themselves to the Sheriff
+     Challenge the King in the street
+     Return to Sherwood that evening
+   evidence: Meantime, she said, they were to stay quiet and out of sight.
+   explanation shown to the child: The Queen said they were to stay quiet and out of sight (p. 137).
+[mc-18] What does Allan do at the end of the chapter?
+     He leads the band back to the cave
+   * He plays a harp and sings songs of the North Country
+     He wins the tournament
+     He gives the Queen a golden arrow
+   evidence: Allan bowed low, took a harp that was brought to him, and strummed the strings and sang sweetly the songs of the North Country.
+   explanation shown to the child: Allan plays a harp and sings sweet songs of the North Country (p. 139).
+
+== FACT OR FIB ==
+[tf-1] Robin stains his face and puts on a sorry-looking cloak before hunting.  -> True   evidence: he stained his face and put on a sorry-looking cloak before he set out.
+[tf-2] Robin recognizes Marian as soon as he sees the page.  -> False   evidence: “Ah! Now I know you! By the sight of that golden arrow won at the Sheriff’s tourney, you are none other than Maid Marian!”
+[tf-3] The page says the name is Richard Partington.  -> True   evidence: “I am Richard Partington, page to Her Majesty Queen Eleanor,” answered the lad with dignity, and again the sound of his voice troubled Robin sorely.
+[tf-4] Marian binds Robin’s wrist with a little handkerchief.  -> True   evidence: She bound it with a little handkerchief and said: “Now it will get well!” and Robin never felt better in all his life.
+[tf-5] The gold ring comes from the Sheriff.  -> False   evidence: The Queen was right glad, and she sent this gold ring to you from off her finger as a sign of her faith.
+[tf-6] Mistress Dale joins the journey with her husband.  -> True   evidence: Mistress Dale, also, can go with her husband and be company for the Queen’s page.
+[tf-7] Robin wears Lincoln green and his men wear scarlet red on the journey.  -> False   evidence: The next morning, as fine a summer’s day as ever you want to see, Robin Hood had clothed his men in Lincoln green and himself in scarlet red, with black hats and white feathers for each head.
+[tf-8] Marian is dressed as a lady-in-waiting when she reports to the Queen.  -> True   evidence: Today the Queen sat in her private room, chatting pleasantly with her ladies, when in came Mistress Marian Fitzwalter, dressed again as a lady-in-waiting.
+[tf-9] The Queen is disappointed because Robin’s party has poor manners.  -> False   evidence: The Queen had expected the men to be uncouth in appearance because of their wild life in the forest, but she was delightfully disappointed.
+[tf-10] The Queen and her ladies listen in silence until Allan’s songs end.  -> True   evidence: And the Queen and all her ladies listened in silence till all the songs were ended.
+
+== ORDER ==
+  Robin sets out in a stained face and a sorry-looking cloak.
+     evidence: he stained his face and put on a sorry-looking cloak before he set out.
+  The page gives the name Richard Partington.
+     evidence: “I am Richard Partington, page to Her Majesty Queen Eleanor,” answered the lad with dignity, and again the sound of his voice troubled Robin sorely.
+  The golden arrow reveals Maid Marian to Robin.
+     evidence: “Ah! Now I know you! By the sight of that golden arrow won at the Sheriff’s tourney, you are none other than Maid Marian!”
+  Robin kisses the Queen’s ring.
+     evidence: Then Robin took the ring, bowed his head, and kissed it loyally.
+  The party of seven sets forth.
+     evidence: Thus the party of seven set forth, accompanied to the edge of the wood by the whole band, who gave them a merry parting.
+  Robin kneels before the Queen.
+     evidence: Robin advanced, knelt down before her, and said:
+  Allan plays a harp and sings.
+     evidence: Allan bowed low, took a harp that was brought to him, and strummed the strings and sang sweetly the songs of the North Country.
+
+== CAUSE -> EFFECT ==
+  The morning was peaceful.  =>  Robin remembered roaming the glades with Marian.
+     evidence: As he walked, the peacefulness of the morning brought back to his memory the early days, so long ago, when he had roamed these same glades with Marian.
+  Robin saw the page’s distress.  =>  He allowed a slight prick on his wrist to end the fight.
+     evidence: The outlaw saw his distress, and to end the fight allowed himself to be pricked slightly on the wrist.
+  The King boasted so much of his men.  =>  The Queen secretly resolved to win a wager from him.
+     evidence: So much had he boasted of these men that the Queen secretly resolved to win a wager from him.
+
+== BOOK QUOTES ("real words") ==
+[quote-marian] "I clean forgot that I really did bring you a message from Queen Eleanor!" said by Maid Marian (p. 132)
+   attribution sentence: “And I am a sorry page,” replied Marian. “I clean forgot that I really did bring you a message from Queen Eleanor!”
+[quote-robin] "By this token I will go to London" said by Robin Hood (p. 133)
+   attribution sentence: Then Robin took the ring, bowed his head, and kissed it loyally. “By this token I will go to London,” said he,
+[quote-queen] "Thou art welcome, Lockesley" said by Queen Eleanor (p. 137)
+   attribution sentence: “Thou art welcome, Lockesley,” said the Queen, smiling graciously.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank meeting: words = ['attire', 'bow', 'crown', 'handkerchief', 'ring', 'wrist']
+bank palace: words = ['gallant', 'road', 'silence', 'silver', 'uncouth', 'wager']
+[fill-bow] (book, p. 128) Presently a stag entered the glade in full view, grazing peacefully, and instantly Robin’s ___ was drawn.
+   -> ['bow']
+[fill-wrist] (book, p. 130) The outlaw saw his distress, and to end the fight allowed himself to be pricked slightly on the ___.
+   -> ['wrist']
+[fill-handkerchief] (book, p. 130) The lad considered his answer while wiping his sword with a small lace ___.
+   -> ['handkerchief']
+[fill-attire] (book, p. 131) Robin, with a man’s slow understanding, at last saw that it was because of her boy’s ___.
+   -> ['attire']
+[fill-ring] (book, p. 133) Then Robin took the ___, bowed his head, and kissed it loyally.
+   -> ['ring']
+[fill-road] (book, p. 134) They proceeded boldly along the King’s high ___ and met no trouble.
+   -> ['road']
+[fill-wager] (book, p. 135) So much had he boasted of these men that the Queen secretly resolved to win a ___ from him.
+   -> ['wager']
+[fill-uncouth] (book, p. 136) The Queen had expected the men to be ___ in appearance because of their wild life in the forest, but she was delightfully disappointed.
+   -> ['uncouth']
+[fill-gallant] (book, p. 136) To tell the truth, the yeomen made a brave sight, and in all the court no more ___ men could be found.
+   -> ['gallant']
+[fill-silence] (book, p. 139) And the Queen and all her ladies listened in ___ till all the songs were ended.
+   -> ['silence']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (sample) What is Robin Hood thinking about as he walks along in the woods?
+   model: The peaceful morning brought back Robin’s memory of the early days when he roamed the glades with Marian. He thought of her often, wishing he could hear her laugh and see her eyes light up. Would he ever see her again?
+   mention: He thought of roaming these glades with Marian (p. 127-128)
+   mention: He thought about whether he would ever see her again (p. 128)
+   TEACHER GUIDE ORIGINAL: 1. What is Robin Hood thinking about as he walks along in the woods?
+[qa-2] (sample) How does the page react when Robin scolds him for shooting the stag?
+   model: The page answered boldly that he had as much right to shoot the King’s beasts as the King himself. He answered, “How dare you question me?” and returned Robin’s glance, straight and unafraid.
+   mention: The page said he had as much right to shoot them as the King (p. 129)
+   mention: The page questioned Robin boldly and looked straight and unafraid (p. 129)
+   TEACHER GUIDE ORIGINAL: 2. How does the page react when Robin scolds him for shooting the stag?
+[qa-3] CORE (sample) Describe the fight between Robin and the page. Why does Robin allow himself to be wounded?
+   model: The page fought fiercely and knew many tricks at fencing. Robin contented himself with parrying and would not use his superior strength. After a quarter of an hour, the page was exhausted. Robin saw the distress and allowed a slight prick on his wrist to end the fight.
+   mention: The page fought fiercely; Robin parried and would not use his superior strength (p. 129)
+   mention: The page was exhausted after a quarter of an hour (p. 129-130)
+   mention: The stated reason for the slight prick is to end the fight (p. 130)
+   TEACHER GUIDE ORIGINAL: 3. Describe the fight between Robin and the page. Why does Robin allow himself to be wounded?
+[qa-4] CORE (sample) What hints were there that the page was really Maid Marian in disguise?
+   model: The page’s voice stirred Robin’s memories of the old days. Wiping the sword with a small lace handkerchief brought another dim memory. Finally, Robin saw the golden arrow won at the Sheriff’s tourney and recognized Maid Marian.
+   mention: The voice stirred memories (p. 129-130)
+   mention: The lace handkerchief brought a dim memory (p. 130)
+   mention: Robin saw the golden arrow and recognized Marian (p. 131)
+   TEACHER GUIDE ORIGINAL: 4. What hints were there that the page was really Maid Marian in disguise?
+[qa-5] CORE (sample) What message for Robin does she bring?
+   model: Queen Eleanor wants to see Robin’s skill at the longbow. She promises him amnesty if he and four of his archers come to London for the following week’s tournament and shoot against King Henry’s picked men. She sends a gold ring from her own finger as a sign of faith.
+   mention: The Queen wants to see Robin’s archery (p. 132)
+   mention: She promised amnesty for Robin and four archers to come to the tournament (p. 132)
+   mention: Her gold ring is a sign of her faith (p. 133)
+   TEACHER GUIDE ORIGINAL: 5. What message for Robin does she bring?
+[qa-6] (sample) How does Robin react when Marian shows him the Queen’s ring?
+   model: Robin took the ring, bowed his head, and kissed it loyally. He promised to go to London and said his hand could be cut off before he would part with the Queen’s ring.
+   mention: He bows his head and kisses the ring loyally (p. 133)
+   mention: He promises to go to London and protect the ring (p. 133)
+   TEACHER GUIDE ORIGINAL: 6. How does Robin react when Marian shows him the Queen’s ring?
+[qa-7] (sample) Whom does Robin Hood pick to go with him to the Queen’s tournament?
+   model: He chooses Little John and Will Stutely, his two lieutenants; Will Scarlet, his cousin; and Allan-a-Dale, his minstrel. Mistress Dale could also go with her husband to keep Marian company. With Robin and Marian, that makes the party of seven.
+   mention: The four chosen archers are Little John, Will Stutely, Will Scarlet, and Allan-a-Dale (p. 134)
+   mention: Mistress Dale also joins her husband and Marian (p. 134)
+   TEACHER GUIDE ORIGINAL: 7. Whom does Robin Hood pick to go with him to the Queen’s tournament?
+[qa-8] (sample) When Robin and his men are brought before the Queen, what surprises her?
+   model: She expected them to look uncouth because of their wild life in the forest. Instead, they made a brave, gallant sight. Robin wore fine red velvet and did not forget the gentle manners his mother taught him, and his companions also looked fine.
+   mention: She expected rough-looking men because of their forest life (p. 136)
+   mention: She saw a fine group with gallant appearance and gentle manners (p. 136)
+   TEACHER GUIDE ORIGINAL: 8. When Robin and his men are brought before the Queen, what surprises her?
+[qa-9] CORE (sample) What does the Queen ask the men to do?
+   model: She desired them to wear her colors and shoot for her at the tournament at Finsbury Field. Until then, they were to stay quiet and out of sight. Robin and his men pledged themselves to all of this.
+   mention: They should wear her colors and shoot for her (p. 137)
+   mention: Until then they should stay quiet and out of sight (p. 137)
+   TEACHER GUIDE ORIGINAL: 9. What does the Queen ask the men to do? QUESTIONS FOR FURTHER DISCUSSION 1. Robin mocks, tricks, and steals from the Sheriff, but he kisses the Queen’s ring and swears loyalty to her. Why do you think this is? 2. The Queen expects to see a group of rough, crude men when Robin and his companions are brought before her. Why is this? What assumptions is she making, and why do you think she makes them? 3. If Robin Hood and his men beat the King’s men in the tournament, what do you think might happen?
+
+== DEEP QUESTIONS ==
+[why] Why does Robin allow the page to prick his wrist instead of using his greater strength?
+   premise: Robin contented himself with parrying and would not use his superior strength upon the lad. (p. 129)
+   premise: The outlaw saw his distress, and to end the fight allowed himself to be pricked slightly on the wrist. (p. 130)
+   starter: The book says Robin allows the prick because...
+   checklist: You used the page’s exhaustion and distress as evidence. (p. 129-130)
+   checklist: You named the reason the book gives: to end the fight. (p. 130)
+   talk: What might holding back his strength show about Robin? Keep your idea separate from the reason the book states.
+[compare] The Queen expects to see a group of rough, crude men when Robin and his companions are brought before her. Why is this? What assumptions is she making, and why do you think she makes them?
+   premise: The Queen expected the men to be uncouth in appearance because of their wild life in the forest. (p. 136)
+   premise: Robin did not forget the gentle manners his mother taught him and wore his red velvet clothes with the grace of a courtier. (p. 136)
+   starter: The Queen expects... But when the men arrive, she sees...
+   checklist: You compared the Queen’s expectation with the party’s appearance and manners. (p. 136)
+   checklist: You explained her assumption about people who live in the forest, using the book. (p. 136)
+   talk: Why might where a person lives tell us little about that person’s manners?
+[whatif] If Robin Hood and his men beat the King’s men in the tournament, what do you think might happen?
+   premise: The King expected his picked men to win against all comers. (p. 135)
+   premise: The Queen secretly resolved to win a wager from him. (p. 135)
+   premise: The Queen wanted Robin and his men to wear her colors and shoot for her. (p. 137)
+   starter: If Robin’s men win, the King might... and the Queen might...
+   checklist: You used the King’s confidence to explain how he might react. (p. 135)
+   checklist: You used the Queen’s wager to explain how she might react. This is a prediction. (p. 135-137)
+   talk: What could happen that would surprise both the King and the Queen?
+[judge] Was the Queen fair to expect the men to look uncouth because they lived in the forest? Use two facts from the chapter.
+   premise: The Queen expected the men to look uncouth because of their wild life in the forest. (p. 136)
+   premise: Robin had learned gentle manners from his mother and knelt before the Queen. (p. 136)
+   starter: I think the Queen’s expectation was fair / unfair because...
+   checklist: You gave an opinion and supported it with two facts. (p. 136)
+   checklist: You considered both her expectation and how the visitors actually behaved. Either view can be supported. (p. 136-137)
+   talk: How does the Queen respond when the visitors surprise her?
+[judge] Robin mocks, tricks, and steals from the Sheriff, but he kisses the Queen’s ring and swears loyalty to her. Why do you think this is?
+   premise: The Queen promised Robin amnesty if he and four archers came to London. (p. 132)
+   premise: She sent her ring as a sign of her faith, and Robin kissed it loyally. (p. 133)
+   premise: Robin knelt before the Queen and promised to protect her honor. (p. 136-137)
+   starter: I think Robin treats the Queen this way because...
+   checklist: You used her promise of amnesty and her ring as evidence for your view. (p. 132-133)
+   checklist: You explained an idea about Robin’s loyalty. The book shows his actions but does not directly explain this contrast. (p. 133-137)
+   talk: Can a person respect one ruler’s actions while opposing another official’s actions?
+
+== PANELS ==
+--- panel 1 (Reader p. 127)
+  caption: Robin set out to hunt. He did not know whom he might meet, so he stained his face and wore a sorry-looking cloak.
+  alt text: Robin sets out with a stained face and a tattered cloak.
+  Robin Hood: Who might I meet today?
+--- panel 2 (Reader p. 127-128)
+  caption: The peaceful morning reminded Robin of the days when he and Marian roamed these glades. Would he ever see her again?
+  alt text: Robin walks with his head drooping, remembering Marian.
+  Robin Hood: Will I hear Marian laugh again?
+--- panel 3 (Reader p. 128)
+  caption: Then a stag stepped into the glade and grazed peacefully. Robin drew his bow.
+  alt text: A living stag grazes in the glade while Robin draws his bow.
+  Robin Hood: A stag in the glade!
+--- panel 4 (Reader p. 128)
+  caption: Before Robin could shoot, an arrow from the far side struck the stag, which fell. A little page sprang from cover, waving a bow.
+  alt text: A page steps out of the trees, holding a bow high.
+  Robin Hood: Someone else shot first!
+--- panel 5 (Reader p. 129)
+  caption: Robin scolded the stranger for shooting the King’s beasts. The page boldly claimed as much right to shoot them as the King!
+  alt text: Robin questions the page, who answers without fear.
+  Robin Hood: How dare you shoot the King’s beasts?
+  The page: How dare you question me?
+--- panel 6 (Reader p. 129)
+  caption: That voice stirred Robin’s memories. He looked sharply at the page. The stranger met his gaze, straight and unafraid.
+  alt text: Robin looks closely at the page as the voice stirs a memory.
+  Robin Hood: Why does that voice seem familiar?
+--- panel 7 (Reader p. 129)
+  caption: The page refused to give a name. When Robin threatened to teach the stranger manners, the page drew a sword. “Defend yourself!”
+  alt text: The page draws a sword and challenges Robin.
+  The page: Defend yourself!
+--- panel 8 (Reader p. 129)
+  caption: The page knew many fencing tricks. Robin kept  parrying —blocking the attacks with his sword. He would not use his greater strength against the stranger.
+  alt text: Robin blocks the page’s sword while holding back his greater strength.
+  Robin Hood: I will block these blows.
+--- panel 9 (Reader p. 129-130)
+  caption: The fight lasted a quarter of an hour. At last the page was exhausted, with flushed cheeks. Robin noticed the distress.
+  alt text: The page pauses, exhausted after the long fencing match.
+  Robin Hood: The page is exhausted.
+--- panel 10 (Reader p. 130)
+  caption: To end the fight, Robin let the page prick his wrist slightly. That is the reason the book gives. Now they could stop fencing and speak.
+  alt text: The two fighters stop and lower their swords.
+  The page: Are you satisfied?
+  Robin Hood: Aye, honestly.
+--- panel 11 (Reader p. 130)
+  caption: The stranger gave a name: Richard Partington, page to Queen Eleanor. Again, that familiar voice troubled Robin.
+  alt text: The page gives the name Richard Partington.
+  The page: I am Richard Partington, page to Queen Eleanor.
+--- panel 12 (Reader p. 130)
+  caption: The page wiped the sword with a small lace handkerchief. The action stirred another dim memory in Robin. The stranger said the Queen had sent amnesty for Robin Hood.
+  alt text: The page holds a small lace handkerchief beside the sword.
+  The page: I seek Robin Hood.
+--- panel 13 (Reader p. 130-131)
+  caption: As the handkerchief went away, Robin glimpsed a golden trophy. He knew that arrow from the Sheriff’s tournament. The page was Maid Marian!
+  alt text: A glimpse of the golden arrow makes Robin recognize Marian.
+  Robin Hood: Now I know you—Maid Marian!
+--- panel 14 (Reader p. 131)
+  caption: Marian had not recognized Robin either! His face was stained and his clothes were ragged. Now the old friends embraced happily.
+  alt text: Robin and Marian embrace after recognizing each other.
+  Robin Hood: Robin himself!
+  Maid Marian: I did not recognize you!
+--- panel 15 (Reader p. 131)
+  caption: Marian worried about Robin’s wrist. She tied her little handkerchief around it. Robin had never felt better in his life.
+  alt text: Marian carefully ties a clean handkerchief around Robin’s wrist.
+  Maid Marian: Now it will get well!
+--- panel 16 (Reader p. 131)
+  caption: Marian felt uneasy in her boy’s  attire , or clothing. Robin offered his long, tattered cloak. She put it on and felt more at ease.
+  alt text: Robin hands his tattered cloak to Marian to cover her page clothes.
+  Robin Hood: Here is my cloak.
+--- panel 17 (Reader p. 132)
+  caption: They had so much to tell each other! Hours passed, and the sun sank into the afternoon. Then Robin remembered that he had not invited Marian home.
+  alt text: Robin and Marian talk in the glade as afternoon light lengthens.
+  Robin Hood: I have not invited you to my wild roof!
+--- panel 18 (Reader p. 132)
+  caption: Marian remembered her errand too. She really did bring a message from Queen Eleanor! Robin asked her to tell it as they walked home.
+  alt text: Marian remembers the message while she and Robin walk home.
+  Maid Marian: I forgot the Queen’s message!
+--- panel 19 (Reader p. 132)
+  caption: The Queen wanted to see Robin’s archery. She promised  amnesty  if Robin and four archers came to London’s tournament. They would shoot against King Henry’s chosen men.
+  alt text: Marian explains the Queen’s invitation as Robin listens.
+  Maid Marian: The Queen wishes to see your skill at the longbow.
+--- panel 20 (Reader p. 132-133)
+  caption: Marian had asked to find Robin. The Queen was pleased and sent a gold ring from her own finger as a sign of faith.
+  alt text: Marian shows Robin the gold ring sent by the Queen.
+  Maid Marian: The Queen sent this ring to you.
+--- panel 21 (Reader p. 133)
+  caption: Robin bowed his head and kissed the ring loyally. He promised to go to London and guard the Queen’s token.
+  alt text: Robin bows his head and kisses the Queen’s ring.
+  Robin Hood: By this token I will go to London.
+--- panel 22 (Reader p. 133)
+  caption: At the grove before the cave, the band welcomed Marian with respect. Will Scarlet greeted his old friend. Allan and his wife made her welcome in their tiny thatched cottage.
+  alt text: Will Scarlet welcomes Marian while Allan and his wife prepare their cottage.
+  Will Scarlet: Welcome, old friend!
+--- panel 23 (Reader p. 133)
+  caption: After a feast on the stag, Allan sang for their guest. Marian sat beside Robin, the golden arrow gleaming in her dark hair. The others joined the chorus.
+  alt text: Marian sits beside Robin with the golden arrow in her dark hair as Allan sings.
+  Robin Hood: At last, Marian is here.
+--- panel 24 (Reader p. 133)
+  caption: Robin asked Marian to repeat the message. The yeomen rose, gave three cheers for the Queen and three for her page, and drank toasts to both.
+  alt text: The band rises to cheer after Marian repeats the Queen’s message.
+  Robin Hood: Three cheers for the Queen!
+--- panel 25 (Reader p. 133-134)
+  caption: Robin chose  Little John, Will Stutely, Will Scarlet, and Allan-a-Dale . Mistress Dale would join her husband and keep Marian company.
+  alt text: Robin names Little John, Will Stutely, Will Scarlet, and Allan-a-Dale.
+  Robin Hood: Little John, Will Stutely, Will Scarlet, and Allan!
+--- panel 26 (Reader p. 134)
+  caption: Robin asked for fresh tunics, bright swords, and bows and arrows fit for use. Much, Stout Will, Lester, and John would command the band while they were away.
+  alt text: Robin’s chosen men inspect their bows, arrows, and swords for the journey.
+  Robin Hood: Let us be a credit to the Queen and the greenwood.
+--- panel 27 (Reader p. 134)
+  caption: Next morning, the party of seven set out. Robin wore scarlet red. His men wore Lincoln green, with black hats and white feathers. The band gave them a merry farewell.
+  alt text: The party of seven sets out, Robin in scarlet and his four men in green.
+  Robin Hood: On to London!
+--- panel 28 (Reader p. 134)
+  caption: The journey brought no trouble. The travelers went boldly along the King’s high road toward London.
+  alt text: The seven travelers proceed boldly along the King’s high road.
+  Robin Hood: The Queen’s promise goes with us.
+--- panel 29 (Reader p. 134-135)
+  caption: The Queen’s  warrant  and ring answered for them at London’s gates. Soon they reached the palace to await an  audience  with her.
+  alt text: Robin holds the Queen’s token as the party reaches the gates of London.
+  Robin Hood: We have come to see the Queen.
+--- panel 30 (Reader p. 135)
+  caption: King Henry had gone to Finsbury Field, where the tournament would be held. He expected his chosen archers to beat everyone.
+  alt text: King Henry watches his picked archers at Finsbury Field.
+  King Henry: My picked men will win!
+--- panel 31 (Reader p. 135)
+  caption: The King had boasted so much that the Queen secretly planned to win a  wager  from him. She had heard of Robin’s fame and hoped his archers would help.
+  alt text: Queen Eleanor considers her plan in her private room.
+  Queen Eleanor: Let us see what Robin’s yeomen can do.
+--- panel 32 (Reader p. 135)
+  caption: Marian changed back into a lady-in-waiting’s dress. She curtsied to the Queen, who playfully asked whether this was Marian or Richard Partington.
+  alt text: Marian, dressed as a lady-in-waiting again, curtsies to the Queen.
+  Queen Eleanor: My lady Marian—or the page Richard Partington?
+--- panel 33 (Reader p. 135)
+  caption: Marian answered that Richard had found Robin and Marian had brought him! Robin, four men, and Mistress Dale were waiting to enter.
+  alt text: Marian tells the Queen that Robin and his companions are waiting.
+  Maid Marian: Richard found him, and Marian brought him.
+--- panel 34 (Reader p. 136)
+  caption: The Queen had expected  uncouth , or rough-looking, men because they lived in the wild forest. Instead, she saw a splendid,  gallant  group. Marian glowed with pride.
+  alt text: The Queen smiles in surprise as Robin’s well-dressed party enters.
+  Queen Eleanor: What a fine company!
+--- panel 35 (Reader p. 136)
+  caption: Robin remembered the gentle manners his mother had taught him. In red velvet, he carried himself with the grace of a  courtier . His companions looked fine too.
+  alt text: Robin stands gracefully in his fine red velvet clothes.
+  Robin Hood: I remember my mother’s lessons.
+--- panel 36 (Reader p. 136-137)
+  caption: Robin knelt before Queen Eleanor. He had come with his chosen men, bearing her ring of amnesty, and promised to protect her honor.
+  alt text: Robin kneels before the seated Queen and presents himself.
+  Robin Hood: Here I am, Robin Hood, and my chosen men!
+--- panel 37 (Reader p. 137)
+  caption: “Thou art welcome, Lockesley,” said the Queen. Robin had arrived in good time.
+  alt text: Queen Eleanor welcomes Robin with a gracious smile.
+  Queen Eleanor: Thou art welcome, Lockesley.
+--- panel 38 (Reader p. 137)
+  caption: Robin introduced his men one by one. Each knelt and received kind words. The Queen also welcomed Mistress Dale and invited her to stay with the palace ladies.
+  alt text: The Queen greets Robin’s companions kindly.
+  Queen Eleanor: Welcome to the palace.
+--- panel 39 (Reader p. 137)
+  caption: Wine, cake, and rich food were brought. The Queen explained the tournament at Finsbury Field: the men were to wear her colors and shoot for her.
+  alt text: The Queen explains that the archers should wear her colors and shoot for her.
+  Queen Eleanor: Wear my colors and shoot for me.
+--- panel 40 (Reader p. 137)
+  caption: Until the tournament, the Queen wanted them to stay quiet and out of sight. Robin and his men agreed to all her requests.
+  alt text: Robin and his men promise to stay quiet and out of sight.
+  Robin Hood: We pledge ourselves to this.
+--- panel 41 (Reader p. 137-139)
+  caption: The visitors told their adventures. Marian told the story of the wedding at Plympton Church so humorously that the Queen laughed until tears came. The Queen wanted to tease the Bishop about it.
+  alt text: Marian tells the wedding story and makes the Queen laugh.
+  Queen Eleanor: That was a comical business for the Bishop!
+--- panel 42 (Reader p. 139)
+  caption: The Queen asked Allan to play. He bowed, took a harp, and sang sweet songs of the North Country. The Queen and her ladies listened silently until he finished.
+  alt text: Allan plays a harp while the Queen and her ladies listen.
+  Queen Eleanor: What lovely songs.
+--- vocabulary page: A youth who is being trained for knighthood by serving a knight.
+--- vocabulary parrying: Blocking an opponent’s attack with a weapon.
+--- vocabulary amnesty: A pardon or forgiveness.
+--- vocabulary attire: Clothing.
+--- vocabulary tournament: A contest in skills such as archery. The book also calls it a tourney.
+--- vocabulary lieutenants: Leaders who help the person in command.
+--- vocabulary minstrel: A singer and musician who entertains people.
+--- vocabulary warrant: An official document giving permission or authority.
+--- vocabulary audience: A formal meeting with a ruler or other important person.
+--- vocabulary wager: A bet about what will happen.
+--- vocabulary uncouth: Rough or awkward in appearance or manners.
+--- vocabulary gallant: Fine and noble in appearance and manner.
+--- vocabulary courtier: A person who attends a royal court.
+--- true/false 1: Robin stains his face and puts on a sorry-looking cloak before hunting. True. He stains his face and puts on a sorry-looking cloak (p. 127).
+--- true/false 2: Robin recognizes Marian as soon as he sees the page. Fib. He recognizes Marian when he sees the golden arrow from the Sheriff’s tourney (p. 131).
+--- true/false 3: The page says the name is Richard Partington. True. The page gives the name Richard Partington and says he serves Queen Eleanor (p. 130).
+--- true/false 4: Marian binds Robin’s wrist with a little handkerchief. True. She binds it with a little handkerchief (p. 131).
+--- true/false 5: The gold ring comes from the Sheriff. Fib. The Queen sends the gold ring from her own finger (p. 133).
+--- true/false 6: Mistress Dale joins the journey with her husband. True. She may go with her husband and keep the Queen’s page company (p. 134).
+--- true/false 7: Robin wears Lincoln green and his men wear scarlet red on the journey. Fib. Robin wears scarlet red and his men wear Lincoln green (p. 134).
+--- true/false 8: Marian is dressed as a lady-in-waiting when she reports to the Queen. True. She is dressed again as a lady-in-waiting (p. 135).
+--- true/false 9: The Queen is disappointed because Robin’s party has poor manners. Fib. She is delighted by their appearance, and Robin did not forget his gentle manners (p. 136).
+--- true/false 10: The Queen and her ladies listen in silence until Allan’s songs end. True. They listen in silence until all the songs have ended (p. 139).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab parrying: Child-level definition written for this comic; Reader p. 129 says Robin parries rather than using his greater strength.
+  vocab tournament: Child-level definition; Reader p. 132 describes archers shooting against King Henry’s picked men and p. 135 calls it a tourney.
+  vocab tournament: Child-level definition; Reader p. 132 describes archers shooting against King Henry’s picked men and p. 135 calls it a tourney.
+  vocab lieutenants: Child-level definition; Reader p. 134 names Little John and Will Stutely as Robin’s two lieutenants.
+  vocab minstrel: Child-level definition; Reader p. 134 calls Allan Robin’s minstrel and p. 139 shows him playing and singing.
+  vocab warrant: Child-level definition; Reader p. 134 says the Queen’s warrant and ring answer for the travelers at London’s gates.
+  vocab audience: Child-level definition of the formal meeting sense; Reader pp. 134–135 says they await an audience with the Queen.
+  vocab wager: Child-level definition; Reader p. 135 says the Queen resolves to win a wager from the King.
+  vocab uncouth: TG List 2 word; Reader p. 136 contrasts the Queen’s expectation from forest life with the visitors’ fine appearance and manners. Definition authored for this comic.
+  vocab gallant: TG List 2 word; Reader p. 136 describes the visitors as gallant and immediately describes Robin’s gentle manners. Definition authored for this comic.
+  vocab courtier: Child-level definition; Reader p. 136 describes Robin’s grace in the Queen’s court.
+  neg mc-7: The evidence’s “none other than Maid Marian” confirms her identity; it does not negate the golden arrow that proves it.
+  neg mc-15: The evidence says Robin did not forget his mother’s manners; the positive answer names the teacher of those manners.
+  neg tf-4: The evidence’s “never felt better” describes Robin’s happiness; it does not negate Marian’s bandage.
+  comicSays speakers (confirm each is one person): Maid Marian, Queen Eleanor, Robin Hood

@@ -1,0 +1,37 @@
+{
+  "image_session": null,
+  "active_generation": null,
+  "ready_commits": {
+    "11": "3737fdc",
+    "12": "c3436b8",
+    "13": "ace8317",
+    "14": "e3f6ec1",
+    "15": "260f3e4"
+  },
+  "image_status": {
+    "11": {
+      "accepted": 42
+    },
+    "12": {
+      "accepted": 57
+    },
+    "13": {
+      "accepted": 40
+    },
+    "15": {
+      "accepted": 32
+    },
+    "14": {
+      "accepted": 40
+    }
+  },
+  "review_session": null,
+  "active_review": null,
+  "ch13_layout": "complete",
+  "ch14_layout": "complete",
+  "ready_session": null,
+  "active_ready": null,
+  "status": "done",
+  "final_unit_review": "PASS: zero findings; REVIEW OK",
+  "final_preservation_audit": "PASS:13 checks;zero findings"
+}

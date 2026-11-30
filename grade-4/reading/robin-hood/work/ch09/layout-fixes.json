@@ -1,0 +1,130 @@
+{
+  "02-forest-search": {
+    "0": {
+      "x": 53,
+      "w": 44
+    }
+  },
+  "05-alone": {
+    "0": {
+      "sx": 25,
+      "y": 0
+    },
+    "1": {
+      "sx": 72,
+      "y": 0
+    }
+  },
+  "06-silver-signal": {
+    "0": {
+      "y": 0,
+      "sx": 65
+    }
+  },
+  "07-almost-quarrel": {
+    "0": {
+      "sx": 38
+    }
+  },
+  "09-lost-way": {
+    "0": {
+      "sx": 34
+    },
+    "1": {
+      "sx": 65
+    }
+  },
+  "10-ranger-claim": {
+    "0": {
+      "sx": 37
+    }
+  },
+  "11-offer-archery": {
+    "0": {
+      "sx": 34
+    }
+  },
+  "17-guy-names-himself": {
+    "0": {
+      "sx": 65,
+      "y": 0
+    }
+  },
+  "18-highway-robber": {
+    "0": {
+      "sx": 38
+    },
+    "1": {
+      "sx": 68,
+      "y": 0
+    }
+  },
+  "19-robin-defense": {
+    "0": {
+      "sx": 35
+    }
+  },
+  "20-reward-offer": {
+    "0": {
+      "sx": 63,
+      "y": 0
+    }
+  },
+  "21-true-name": {
+    "0": {
+      "sx": 32
+    }
+  },
+  "22-unfair-start": {
+    "0": {
+      "sx": 25
+    }
+  },
+  "25-prayer": {
+    "0": {
+      "y": 0,
+      "sx": 45
+    }
+  },
+  "29-sheriff-greeting": {
+    "0": {
+      "sx": 69
+    }
+  },
+  "31-delighted-sheriff": {
+    "0": {
+      "x": 3,
+      "w": 44,
+      "sx": 40
+    }
+  },
+  "12-willow-targets": {
+    "0": {
+      "x": 53,
+      "w": 44,
+      "notail": true
+    }
+  },
+  "30-careful-truth": {
+    "0": {
+      "sx": 44,
+      "y": 0
+    }
+  },
+  "33-town-gates": {
+    "0": {
+      "sx": 73
+    }
+  },
+  "16-split-branch": {
+    "0": {
+      "notail": true
+    }
+  },
+  "26-regret": {
+    "0": {
+      "y": 0,
+      "sx": 44
+    }
+  }
+}

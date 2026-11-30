@@ -1,0 +1,16 @@
+# kind|key|reason   (every line read by eye in sr.txt / read.txt, 2026-10-12)
+book|despisingthebusinessthey-a7c3a575|p. 149-150: "Despising the business they came on, I was / filled with such anger..." is split by the p. 150 illustration caption (I PUT DOWN ONE MUSKET AND TOOK AIM WITH THE OTHER.).
+book|hewentintheboatandheldhi-070ec2b0|p. 154-156: "He / went in the boat and held his father's head..." is split by the p. 155 full-page illustration caption (FRIDAY LOOKED INTO THE PRISONER'S FACE ... HIS FATHER.).
+vocab|provisions|kid-level meaning; book p. 148 uses the word without defining it.
+vocab|fowling piece|kid-level meaning; book p. 149 uses "fowling pieces" without defining it.
+vocab|spyglass|kid-level meaning; book p. 149 uses the word without defining it.
+vocab|thicket|kid-level meaning; book p. 151 uses the word without defining it.
+vocab|earthen|kid-level meaning; book p. 156 ("an earthen jug") uses the word without defining it.
+vocab|interpreter|kid-level meaning; book p. 157 uses the word without defining it.
+vocab|subjects|kid-level meaning; book p. 157 ("my new subjects") uses the word without defining it.
+vocab|enchanted|kid-level meaning; book p. 158 uses the word without defining it.
+vocab|necessities|kid-level meaning; book p. 158 uses the word without defining it.
+vocab|despair|kid-level meaning; book p. 158 uses the word without defining it.
+vocab|commander|kid-level meaning; book p. 159 uses the word without defining it.
+vocab|bushels|kid-level meaning; book p. 159 uses the word without defining it.
+vocab|hides|kid-level meaning; book p. 158 ("chiefly hides and silver") uses the word without defining it.

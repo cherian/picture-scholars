@@ -1,0 +1,497 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] How long are Robin and his men left unharmed after leaving London?
+   * Forty days
+     Until the next sunrise
+     All winter
+     For the rest of their lives
+   evidence: Robin Hood and his men were allowed to depart from London—the parting bringing keen sorrow to Marian—and for forty days no hand was raised against them.
+   explanation shown to the child: For forty days, no hand was raised against them (p. 161).
+[mc-2] What earlier action made the Sheriff’s daughter hate Robin?
+     He broke her window
+   * He refused to bestow the golden arrow upon her
+     He took her new gown
+     He hid her horse
+   evidence: Now the Sheriff’s daughter had hated Robin Hood bitterly ever since the day he refused to bestow the golden arrow upon her and so shamed her before all the people.
+   explanation shown to the child: He refused to give her the golden arrow and shamed her before the people (p. 162).
+[mc-3] What trade does Middle follow?
+     He is a cattle driver
+     He is a minstrel
+   * He is a tinker
+     He is a bishop
+   evidence: I am a tinker by trade, Middle by name, and come from over near Banbury.
+   explanation shown to the child: Middle says he is a tinker by trade and comes from near Banbury (p. 165).
+[mc-4] What does Middle boast that his warrant carries?
+     The Queen’s ring
+     A drawing of the forest
+     A list of his tools
+   * The King’s own seal
+   evidence: I have a warrant from the Sheriff, sealed with the King’s own seal, to take him where I can, and if you can tell me where he is, I will make a man of you.
+   explanation shown to the child: He says the Sheriff’s warrant is sealed with the King’s own seal (p. 166).
+[mc-5] What does Middle say when the stranger wants to see the warrant?
+   * I trust none with it.
+     Please keep it for me.
+     I left it in London.
+     The Sheriff lost it.
+   evidence: I trust none with it.
+   explanation shown to the child: Middle says he trusts none with it and refuses to show it (p. 166).
+[mc-6] Where does Middle say he comes from?
+     Near London
+   * Over near Banbury
+     Finsbury Field
+     Plympton Church
+   evidence: I am a tinker by trade, Middle by name, and come from over near Banbury.
+   explanation shown to the child: Middle says he comes from over near Banbury (p. 165).
+[mc-7] Why does Middle choose wine?
+     It is the cheapest drink
+     The innkeeper orders him to
+   * It is expensive and the other man invited him
+     He needs it for mending pots
+   evidence: Nonetheless, the tinker asked for it, since it was expensive and the other man had invited him to drink.
+   explanation shown to the child: The book says he chooses it because it is expensive and the other man invited him (p. 168).
+[mc-8] What happens to Middle while he tries to lift his tankard?
+     He draws a sword
+     He finds the warrant
+     He leaves the inn
+   * He falls sound asleep
+   evidence: In the end the tinker fell sound asleep while in the act of trying to get a tankard to his lips.
+   explanation shown to the child: He falls sound asleep while trying to get the tankard to his lips (p. 168).
+[mc-9] What does Robin take from the sleeping tinker’s pouch and put in his own wallet?
+   * The warrant
+     The leather coat
+     The hammer
+     The staff
+   evidence: Then the stranger deftly opened the snoring man’s pouch, took out the warrant, read it, and put it in his own wallet.
+   explanation shown to the child: He opens the pouch, takes out the warrant, reads it, and puts it in his own wallet (p. 168).
+[mc-10] Where does Robin hide to watch Middle wake?
+     Under the kitchen table
+   * Outside behind a window shutter
+     At the Sheriff’s gate
+     Inside a barrel
+   evidence: So he hid outside behind a window shutter and waited.
+   explanation shown to the child: Robin hides outside behind a window shutter and waits (p. 169).
+[mc-11] What does the host demand as well as Middle’s bag and hammer?
+     His crabtree staff
+     His boots
+   * His leather coat
+     His horse
+   evidence: “Give me your leather coat as well,” said the host.
+   explanation shown to the child: The host says to give him the leather coat as well (p. 171).
+[mc-12] Who tells Middle the stranger was Robin Hood?
+     The Sheriff’s daughter
+     Little John
+     Will Scarlet
+   * The host
+   evidence: “Enough of your ‘items’!” said the host. “I marvel greatly to hear you speak in such fashion of your friend Robin Hood.
+   explanation shown to the child: The host speaks of Middle’s friend Robin Hood, who was just with him (p. 170).
+[mc-13] Who gave Robin his finely tempered steel blade?
+   * The Queen
+     The innkeeper
+     The tinker
+     The Sheriff’s daughter
+   evidence: Robin thought at first that he could hack the cudgel to pieces, for his blade was one of finely tempered steel—which the Queen had given him.
+   explanation shown to the child: The Queen had given Robin the finely tempered steel blade (p. 173).
+[mc-14] Why is Middle’s staff so tough?
+     It is covered with gold
+   * It has been fired, hardened, and seasoned by the tinker’s arts
+     It is the Queen’s steel blade
+     It was made by the Sheriff
+   evidence: But the crabtree staff had been fired and hardened and seasoned by the tinker’s arts until it was like a bar of iron—no pleasant neighbor for one’s ribs.
+   explanation shown to the child: The tinker had fired, hardened, and seasoned the crabtree staff until it was like iron (p. 173).
+[mc-15] What does Robin do when he finds a moment’s grace?
+     Counts his pennies
+     Runs back to London
+   * Grasps his horn and blows three well-known blasts
+     Hands over his sword
+   evidence: But as he spoke, Robin found the moment’s grace for which he longed and immediately grasped his horn and blew the three well-known blasts.
+   explanation shown to the child: He grasps his horn and blows the three well-known blasts (pp. 173–174).
+[mc-16] What good reason does Robin admit Middle has for quarreling with him?
+     Robin spoiled all his pans
+     Robin broke his staff
+     Robin sent him to London
+   * Robin stole his warrant for the arrest
+   evidence: Besides, he had a good quarrel with me. He had a warrant for my arrest, which I stole from him.
+   explanation shown to the child: Robin says Middle has a good quarrel because Robin stole his warrant for the arrest (p. 174).
+[mc-17] What does Robin give in place of the twelve silver pennies?
+   * Gold
+     A feather
+     A horse
+     A new pot
+   evidence: Here they are again and the twelve silver pennies are turned by magic into gold.
+   explanation shown to the child: Robin returns the losses with gold in place of the twelve silver pennies (p. 175).
+[mc-18] What does Middle ask the outlaws to do at the end?
+     Arrest the Sheriff’s daughter
+   * Take him as a tinker who will serve honestly
+     Pay the King a reward
+     Send him back to Banbury
+   evidence: If you and your men here will take me, I swear I’ll serve you honestly. Do you want a tinker?
+   explanation shown to the child: Middle said he would serve them honestly if they took him (p. 175).
+
+== FACT OR FIB ==
+[tf-1] The Sheriff’s daughter wants to meet Robin’s tricks with tricks of her own.  -> True   evidence: We must meet his tricks with tricks of our own.
+[tf-2] The Sheriff easily finds the outlaws’ chief hiding-place.  -> False   evidence: But he never saw the shadow of an outlaw, for Robin’s men lay close, and the Sheriff’s men could not find their chief hiding-place.
+[tf-3] The young stranger carries his cloak over his arm because of the heat.  -> True   evidence: The young man carried his light cloak over his arm because of the heat, and was unarmed save for a light sword at his side.
+[tf-4] Middle gladly gives the stranger his warrant to inspect.  -> False   evidence: “That I will not,” replied the tinker. “I trust none with it.
+[tf-5] Robin says the tinker will pay the whole bill when he wakes.  -> True   evidence: Calling the host to him, he winked at him with a half smile and told him that the tinker would pay the whole bill when he awoke.
+[tf-6] Middle pays the bill with a bag of gold that he has kept hidden.  -> False   evidence: “Then take my bag and my good hammer too, and if I find that knave I will soon come back after them.” “Give me your leather coat as well,” said the host.
+[tf-7] The fight is steel against wood.  -> True   evidence: It was steel against wood, and they made a terrible clattering when they came together.
+[tf-8] The Queen gave Middle his crabtree staff.  -> False   evidence: Robin thought at first that he could hack the cudgel to pieces, for his blade was one of finely tempered steel—which the Queen had given him.
+[tf-9] Robin admits he stole Middle’s warrant.  -> True   evidence: He had a warrant for my arrest, which I stole from him.
+[tf-10] Middle takes an oath of loyalty and never thinks more of the Sheriff’s daughter.  -> True   evidence: So amid great merriment and good fellowship the outlaws shook Middle by the hand; he took the oath of loyalty and never thought more of the Sheriff’s daughter.
+
+== ORDER ==
+  The Sheriff’s daughter gives Middle the warrant.
+     evidence: Then here is a warrant made out this morning by the Sheriff himself.
+  Middle meets the young stranger on the road.
+     evidence: He had not gone a quarter of a mile when he met a young man with curling brown hair and merry eyes.
+  The tinker falls sound asleep at the inn.
+     evidence: In the end the tinker fell sound asleep while in the act of trying to get a tankard to his lips.
+  Robin takes the warrant from the pouch.
+     evidence: Then the stranger deftly opened the snoring man’s pouch, took out the warrant, read it, and put it in his own wallet.
+  Middle leaves the Blue Boar in a black mood.
+     evidence: Middle thought this was good advice, so he left the Blue Boar in a black mood.
+  Robin blows the three well-known blasts.
+     evidence: But as he spoke, Robin found the moment’s grace for which he longed and immediately grasped his horn and blew the three well-known blasts.
+  Middle takes an oath of loyalty.
+     evidence: So amid great merriment and good fellowship the outlaws shook Middle by the hand; he took the oath of loyalty and never thought more of the Sheriff’s daughter.
+
+== CAUSE -> EFFECT ==
+  Thoughts of his bravery spurred Middle on.  =>  He left town and proceeded towards Barnesdale.
+     evidence: Spurred on by thoughts of his bravery, he left the town and proceeded towards Barnesdale.
+  The wine was expensive and the other man had invited him.  =>  The tinker asked for it.
+     evidence: Nonetheless, the tinker asked for it, since it was expensive and the other man had invited him to drink.
+  Robin had a whim to see what the tinker might do when he awoke.  =>  He hid outside behind a window shutter and waited.
+     evidence: He had the whim to stay awhile and see what the tinker might do when he awoke. So he hid outside behind a window shutter and waited.
+
+== BOOK QUOTES ("real words") ==
+[quote-robin] "Would not this tinker be a good recruit?" said by Robin Hood (p. 175)
+   attribution sentence: “What do say you, fellows?” asked Robin. “Would not this tinker be a good recruit?”
+[quote-middle] "I take it gladly, with the pennies!" said by Middle (p. 175)
+   attribution sentence: “I take it gladly, with the pennies!” cried Middle.
+[quote-will] "That he would" said by Will Scarlet (p. 175)
+   attribution sentence: “That he would,” answered Will Scarlet, clapping the new man on the back.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank inn: words = ['crown', 'shutter', 'trade', 'warrant', 'whim', 'word']
+bank fight: words = ['antagonist', 'arrow', 'coat', 'fray', 'gold', 'loyalty']
+[fill-word] (book, p. 161) King Harry kept his ___.
+   -> ['word']
+[fill-trade] (book, p. 165) I am a tinker by ___, Middle by name, and come from over near Banbury.
+   -> ['trade']
+[fill-warrant] (book, p. 166) I have a ___ from the Sheriff, sealed with the King’s own seal, to take him where I can, and if you can tell me where he is, I will make a man of you.
+   -> ['warrant']
+[fill-whim] (book, p. 169) He had the ___ to stay awhile and see what the tinker might do when he awoke.
+   -> ['whim']
+[fill-shutter] (book, p. 169) So he hid outside behind a window ___ and waited.
+   -> ['shutter']
+[fill-coat] (book, p. 171) “Give me your leather ___ as well,” said the host.
+   -> ['coat']
+[fill-fray] (book, p. 173) The greenwood rang with the noise of the ___.
+   -> ['fray']
+[fill-antagonist] (book, p. 173) The long reach and long stick got to him when it was impossible for him to touch his ___, so his sides began to ache sorely.
+   -> ['antagonist']
+[fill-gold] (book, p. 175) Here they are again and the twelve silver pennies are turned by magic into ___.
+   -> ['gold']
+[fill-loyalty] (book, p. 176) So amid great merriment and good fellowship the outlaws shook Middle by the hand; he took the oath of ___ and never thought more of the Sheriff’s daughter.
+   -> ['loyalty']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (sample) Does the King keep his word to the Queen about the outlaws?
+   model: Yes. Robin and his men were allowed to depart from London, and no hand was raised against them for forty days. After that time, the King sent word to the Sheriff to capture them without further delay.
+   mention: For forty days no hand was raised against the outlaws (p. 161)
+   mention: After that time, the King sent word to the Sheriff to capture them (p. 161)
+   TEACHER GUIDE ORIGINAL: 1. Does the King keep his word to the Queen about the outlaws?
+[qa-2] (sample) Why does the Sheriff’s daughter hate Robin Hood?
+   model: Robin had refused to give her the golden arrow and shamed her before all the people. His tricks on her father did not lessen her hatred. She wanted the Sheriff to catch him.
+   mention: Robin refused to bestow the golden arrow on her (p. 162)
+   mention: His public refusal and his tricks on her father made her hate him (p. 162)
+   TEACHER GUIDE ORIGINAL: 2. Why does the Sheriff’s daughter hate Robin Hood?
+[qa-3] (sample) Who is Middle and what does he brag he can do?
+   model: Middle is a tinker, a man who repairs metal household utensils. He is also a gossip and braggart. He boasted about catching Robin Hood and vowed to crack Robin’s ribs with his staff, even if every outlaw in Sherwood surrounded him.
+   mention: Middle repairs pots and pans and is a gossip and braggart (p. 163)
+   mention: He boasted about catching Robin and vowed to use his staff against him (p. 163-164)
+   TEACHER GUIDE ORIGINAL: 3. Who is Middle and what does he brag he can do?
+[qa-4] (sample) What boast does the tinker make to the stranger with the curling brown hair?
+   model: Middle says he is especially commissioned to seek Robin Hood. He has the Sheriff’s warrant, sealed with the King’s own seal. He says he will make a man of the stranger if the stranger can tell him where Robin is.
+   mention: He boasts about being especially commissioned to seek Robin (p. 166)
+   mention: His warrant is sealed with the King’s seal; he says he will reward the stranger for help (p. 166)
+   TEACHER GUIDE ORIGINAL: 4. What boast does the tinker make to the stranger with the curling brown hair?
+[qa-5] CORE (sample) Why does the tinker ask for wine? Why is drinking wine not a good idea?
+   model: Middle asked for wine because it was expensive and the other man had invited him to drink. The book says it was not the most cooling drink or the clearest-headed choice. He emptied one cup after another and fell sound asleep, so Robin could take his warrant.
+   mention: He chooses expensive wine because the other man invited him (p. 168)
+   mention: Wine is not the most cooling or clearest-headed choice (p. 168)
+   mention: Middle emptied one cup after another and fell asleep; Robin took the warrant (p. 168)
+   TEACHER GUIDE ORIGINAL: 5. Why does the tinker ask for wine? Why is drinking wine not a good idea?
+[qa-6] CORE (sample) What does the stranger do after the tinker falls asleep?
+   model: Robin opened Middle’s pouch, took out the warrant, read it, and put it in his own wallet. He told the host that Middle would pay the whole bill. Then he hid outside behind a window shutter to see what Middle would do when he awoke.
+   mention: Robin took and read the warrant, then put it in his wallet (p. 168)
+   mention: He left the whole bill to Middle (p. 168-169)
+   mention: He hid behind a window shutter to see what happened (p. 169)
+   TEACHER GUIDE ORIGINAL: 6. What does the stranger do after the tinker falls asleep?
+[qa-7] (sample) How does the tinker have to pay his bill after Robin has taken all of his money?
+   model: The host wanted ten shillings for both men’s bill. Middle said to take his bag and good hammer, and the host said to give him the leather coat as well. Middle left his things at the inn, then left the Blue Boar in a black mood.
+   mention: The bill is ten shillings (p. 171)
+   mention: Middle left his bag, hammer, and leather coat (p. 171-172)
+   TEACHER GUIDE ORIGINAL: 7. How does the tinker have to pay his bill after Robin has taken all of his money?
+[qa-8] CORE (sample) Why doesn’t Robin allow his men to fight the tinker?
+   model: Robin says the tinker had a good quarrel with him because Robin stole the warrant for his arrest. He also says he hated to spoil the Queen’s blade on Middle’s tough stick.
+   mention: Middle had a good quarrel because Robin stole his warrant (p. 174)
+   mention: Robin also said he hated to spoil the Queen’s blade (p. 174)
+   TEACHER GUIDE ORIGINAL: 8. Why doesn’t Robin allow his men to fight the tinker?
+[qa-9] (sample) What does Robin Hood give the tinker at the end of the story? Why do you suppose he does this?
+   model: Robin returned Middle’s losses, with gold in place of the twelve silver pennies, and said, “Here also, if you will, is my hand.” I think he wanted good fellowship after his trick. The book shows these generous actions, but it does not state a reason for them.
+   mention: Robin returns the losses and gives gold in place of silver (p. 175)
+   mention: Middle took Robin’s hand gladly (p. 175)
+   mention: You said why you think he gave gold and his hand (p. 175)
+   TEACHER GUIDE ORIGINAL: 9. What does Robin Hood give the tinker at the end of the story? Why do you suppose he does this?
+[qa-10] CORE (sample) What does the tinker ask at the end of the chapter?
+   model: Middle asked Robin and his men to take him into their band and said he would serve honestly. He said he could mend and grind swords, fight when needed, and mend pots and pans. The outlaws shook him by the hand, and he took the oath of loyalty.
+   mention: Middle asked the band to take him and said he would serve honestly (p. 175)
+   mention: He can mend swords, pots, and pans as well as fight (p. 175)
+   mention: The outlaws shook his hand and he took the oath of loyalty (p. 176)
+   TEACHER GUIDE ORIGINAL: 10. What does the tinker ask at the end of the chapter? QUESTIONS FOR FURTHER DISCUSSION 1. Irony of situation refers to a situation in which the opposite of what is expected occurs. Explain one example of irony of situation from this chapter. 2. Robin sometimes robs or steals from others and is sometimes surprisingly generous, as he is in this story. Can you figure out what rules seem to govern his behavior?
+
+== DEEP QUESTIONS ==
+[why] Why is Middle’s wooden staff harder for Robin to defeat than Robin expects?
+   premise: Robin thought his finely tempered steel blade could hack the cudgel to pieces. (p. 173)
+   premise: The staff had been fired, hardened, and seasoned by the tinker’s arts until it was like a bar of iron. (p. 173)
+   premise: The long reach and long stick reached Robin when he could not touch his antagonist. (p. 173)
+   starter: Robin expects... But Middle’s staff...
+   checklist: You explained how the tinker’s craft made the staff tough. (p. 173)
+   checklist: You also considered the long reach and long stick. (p. 173)
+   talk: What does this scene show about Middle’s skill as well as his strength?
+[compare] Irony of situation refers to a situation in which the opposite of what is expected occurs. Explain one example of irony of situation from this chapter.
+   premise: Middle had a warrant to capture Robin Hood. (p. 166)
+   premise: Robin took the warrant while Middle was sound asleep. (p. 168)
+   premise: Middle took the oath of loyalty with the outlaws. (p. 176)
+   starter: Middle expects... The opposite happens when...
+   checklist: You named what someone expected and compared it with what happened. (p. 166-176)
+   checklist: You used a specific example, such as the search for Robin ending in joining his band. (p. 166-176)
+   talk: How does the innkeeper’s reply about Middle returning with Robin add to the irony?
+[whatif] What might happen if Robin lets Little John and Will Scarlet fight Middle instead of stopping them?
+   premise: Little John and Will Scarlet offered to fight the tinker. (p. 174)
+   premise: Robin said Middle had a good quarrel because Robin stole his warrant. (p. 174)
+   premise: Middle took Robin’s hand and asked to serve him honestly. (p. 175)
+   starter: If the fighting continues, Middle might...
+   checklist: You predicted how Middle might feel after more fighting. (p. 174)
+   checklist: You explained how his choice about joining the band might change. This is your prediction. (p. 175)
+   talk: Which of Robin’s actions helps turn this quarrel into friendship?
+[judge] Robin sometimes robs or steals from others and is sometimes surprisingly generous, as he is in this story. Can you figure out what rules seem to govern his behavior?
+   premise: Robin took Middle’s warrant and left him to pay the whole bill. (p. 168-169)
+   premise: Robin said that Middle had a good quarrel because he stole the warrant. (p. 174)
+   premise: Robin returned Middle’s losses with gold in place of the silver pennies and offered his hand. (p. 175)
+   starter: One rule Robin seems to follow is... I think this because...
+   checklist: You supported your idea with both his theft and his later generosity. (p. 168-175)
+   checklist: You treated your rule as an interpretation, not a rule the narrator directly states. (p. 174-175)
+   talk: Does returning more than he took make the earlier theft fair? Give reasons for your view.
+
+== PANELS ==
+--- panel 1 (Reader p. 161)
+  caption: King Harry kept his word. Robin and his men left London safely, though Marian was sad to part. For forty days, no hand was raised against them.
+  alt text: Marian watches sadly as Robin prepares to leave London.
+  Maid Marian: It is hard to part.
+--- panel 2 (Reader p. 161)
+  caption: When those days ended, the King sent a new order. The Sheriff must capture the outlaws without delay if he wanted to keep his office.
+  alt text: King Henry decides the Sheriff must capture the outlaws.
+  King Henry: Capture the outlaws without further delay.
+--- panel 3 (Reader p. 162)
+  caption: The Sheriff led three new searches, each with three hundred men. Yet he never found an outlaw. Robin’s band stayed hidden, and the soldiers could not find their main hiding-place.
+  alt text: The Sheriff leads soldiers through the trees but finds no outlaws.
+  The Sheriff: Where are they?
+--- panel 4 (Reader p. 162)
+  caption: The Sheriff’s daughter still hated Robin. He had refused to give her the golden arrow and had shamed her publicly. His tricks on her father made her angrier.
+  alt text: The Sheriff’s daughter thinks bitterly of Robin’s earlier refusal.
+  Sheriff’s daughter: There must be a way to catch him.
+--- panel 5 (Reader p. 162-163)
+  caption: She told her father there was no need to use force against Robin. They must meet Robin’s tricks with tricks of their own. The worried Sheriff agreed to let her plan.
+  alt text: The Sheriff’s daughter proposes answering Robin’s tricks with tricks.
+  Sheriff’s daughter: We must meet his tricks with tricks of our own.
+--- panel 6 (Reader p. 163)
+  caption: A  tinker  named Middle came to mend pots and pans. He was a gossip and a  braggart . As he worked, he loudly boasted about what he could do to Robin.
+  alt text: Middle repairs pots and pans while boasting in the kitchen.
+  Middle: If Robin came within my reach!
+--- panel 7 (Reader p. 163)
+  caption: The Sheriff’s daughter heard him. She offered to add to the reward if he succeeded, then gave him the Sheriff’s  warrant . Middle eagerly accepted the task.
+  alt text: The Sheriff’s daughter gives Middle a warrant to capture Robin.
+  Sheriff’s daughter: Keep this warrant safely.
+  Middle: Yes, your ladyship!
+--- panel 8 (Reader p. 164)
+  caption: Proud of his  commission , Middle swung his crabtree staff and boasted that he could beat Robin. He left town and headed toward Barnesdale.
+  alt text: Middle swings his staff proudly on the road toward Barnesdale.
+  Middle: I am especially commissioned!
+--- panel 9 (Reader p. 164)
+  caption: At noon, Middle stopped at the Blue Boar Inn. The road was hot and dusty. After eating and drinking, he began to doze.
+  alt text: Middle rests at the Blue Boar after eating and drinking.
+  Middle: A rest in the shade.
+--- panel 10 (Reader p. 164)
+  caption: The innkeeper was discussing Robin with a cattle driver. When Middle spoke up, the host doubted him. Could a tinker succeed where the Sheriff and Guy had failed?
+  alt text: The innkeeper doubts that a tinker can succeed where others failed.
+  Innkeeper: No mere tinker will succeed.
+--- panel 11 (Reader p. 165)
+  caption: Middle paid his  reckoning , or bill, and prepared to leave. He told the innkeeper not to be surprised if he next returned with Robin Hood himself!
+  alt text: Middle leaves his payment on the table and boasts to the innkeeper.
+  Middle: Next time I may bring Robin Hood himself!
+--- panel 12 (Reader p. 165)
+  caption: Soon he met a friendly young man with curling brown hair and merry eyes. The stranger carried his cloak over his arm and wore only a light sword.
+  alt text: Middle meets a young stranger with brown hair and a cloak over his arm.
+  The stranger: Good day to you!
+  Middle: And a morrow less hot!
+--- panel 13 (Reader p. 166)
+  caption: Middle said he was “especially commissioned” to find Robin Hood. His warrant bore the King’s seal. He promised to reward the stranger if he helped.
+  alt text: Middle boasts about his warrant to the stranger.
+  Middle: I have a warrant sealed with the King’s own seal!
+--- panel 14 (Reader p. 166)
+  caption: The stranger offered help and asked to see the warrant. Middle refused: he trusted no one with it. He said he would have to catch Robin by himself if the stranger would not help.
+  alt text: Middle refuses to let the stranger inspect the warrant.
+  The stranger: Let me see the warrant.
+  Middle: I trust none with it.
+--- panel 15 (Reader p. 166-168)
+  caption: The stranger suggested a cooler place to talk: the inn just beyond the bend. Middle happily turned back with him to the Blue Boar.
+  alt text: The stranger invites Middle back to the inn to talk in the shade.
+  The stranger: Let us cool our heads for thinking.
+--- panel 16 (Reader p. 168)
+  caption: Middle asked for wine; Robin asked for ale. Middle chose wine because it was expensive and the stranger had invited him. The book says it was not the most cooling or clearest-headed choice.
+  alt text: Middle and Robin sit at the inn with their chosen drinks.
+  Middle: He invited me, so I will choose the expensive drink.
+--- panel 17 (Reader p. 168)
+  caption: Robin talked at length about plans for catching Robin Hood. Middle kept emptying cups. The man he hoped to capture was sitting right beside him!
+  alt text: Robin talks about capturing himself while Middle lingers over his drink.
+  Robin Hood: Now, about the best plan for catching Robin...
+--- panel 18 (Reader p. 168)
+  caption: At last Middle fell sound asleep, even as he tried to lift a tankard. Now he could not guard his pouch.
+  alt text: Middle falls asleep at the table while Robin watches.
+  Robin Hood: He is sound asleep.
+--- panel 19 (Reader p. 168)
+  caption: Robin opened the sleeping man’s pouch, took out the warrant, and read it. Then he put it in his own wallet.
+  alt text: Robin takes the warrant from the sleeping tinker’s pouch.
+  Robin Hood: So this warrant is for my arrest.
+--- panel 20 (Reader p. 168-169)
+  caption: Robin told the host that Middle would pay the whole bill when he woke. The tinker was left in the lurch: left with the trouble.
+  alt text: Robin tells the innkeeper to charge the whole bill to Middle.
+  Robin Hood: He will pay the whole bill when he wakes.
+--- panel 21 (Reader p. 169)
+  caption: Robin had a  whim  to stay and see what happened next. He hid outside behind a window shutter and waited for Middle to wake.
+  alt text: Robin hides behind an outside window shutter to watch Middle wake.
+  Robin Hood: What will he do when he wakes?
+--- panel 22 (Reader p. 169)
+  caption: Middle woke with a great yawn. He began speaking to his companion—then saw an empty place. Where was the man who was to pay?
+  alt text: Middle wakes and sees that the stranger’s place is empty.
+  Middle: Where has he gone?
+--- panel 23 (Reader p. 169-170)
+  caption: The host suggested looking in his purse. Middle found his pouch opened and cried that he had been robbed. He angrily said he was on the King’s business.
+  alt text: Middle looks in his pouch and cries that he has been robbed.
+  Middle: I have been robbed!
+--- panel 24 (Reader p. 170)
+  caption: Middle listed his losses: the warrant, bread,  solder , twine, keys, and twelve silver pennies earned that week. His grand list mixed state business with everyday belongings.
+  alt text: Middle counts through his missing possessions while the innkeeper listens.
+  Middle: My warrant—and my crust of bread—and my pennies!
+--- panel 25 (Reader p. 170-171)
+  caption: The innkeeper named the stranger: Robin Hood! Hadn’t Middle said he might return with Robin himself? Middle finally understood the trick.
+  alt text: The innkeeper reveals that Middle’s companion was Robin Hood.
+  Innkeeper: Your friend Robin Hood was with you.
+  Middle: Robin Hood?
+--- panel 26 (Reader p. 171)
+  caption: The host still wanted payment for both men: ten shillings. Middle had no money. The innkeeper would not wait for him to collect it from Robin.
+  alt text: The innkeeper demands payment for both men’s bill.
+  Innkeeper: The bill is ten shillings.
+  Middle: But I have no money!
+--- panel 27 (Reader p. 171-172)
+  caption: Middle offered his bag and hammer. The host demanded his leather coat too. Furious, Middle left his things and hurried after Robin.
+  alt text: Middle leaves his tool bag, hammer, and leather coat to settle the bill.
+  Middle: I will find him and get my things back.
+--- panel 28 (Reader p. 172)
+  caption: Less than half a mile away, Middle spotted Robin walking calmly ahead and shouted for him to stop. Robin turned around with a surprised face. Middle rushed up and demanded his warrant and the money for drink.
+  alt text: Middle catches up with Robin and demands his warrant and money.
+  Middle: I want that warrant and the money for drink!
+--- panel 29 (Reader p. 172-173)
+  caption: Middle rushed in with his  cudgel . Robin dodged, trying to draw his sword, but received three thwacks first. Once his blade was out, he drove Middle back.
+  alt text: Middle advances with his cudgel while Robin struggles to draw his sword.
+  Robin Hood: I must get my sword out!
+--- panel 30 (Reader p. 173)
+  caption: The greenwood rang with the  fray . Steel clattered against wood. Robin thought his fine sword, a gift from the Queen, could chop the staff to pieces.
+  alt text: Robin’s steel blade meets Middle’s wooden staff.
+  Robin Hood: This fine steel should cut that wood.
+--- panel 31 (Reader p. 173)
+  caption: But Middle had fired, hardened, and seasoned the crabtree staff with his craft. It was like a bar of iron. Robin’s sword did not easily break it.
+  alt text: Middle’s specially hardened staff holds against Robin’s blade.
+  Robin Hood: That is a very tough stick!
+--- panel 32 (Reader p. 173)
+  caption: Middle’s long reach and long staff gave him an advantage. Robin could not reach his  antagonist , or opponent, while the blows made Robin’s sides ache.
+  alt text: Middle keeps Robin at a distance with his long staff.
+  Robin Hood: I cannot get close enough.
+--- panel 33 (Reader p. 173-174)
+  caption: Robin asked Middle to stop for a favor. As the tinker answered, Robin seized the moment. He grasped his horn and blew three familiar blasts.
+  alt text: Robin takes a brief chance to blow three blasts on his horn.
+  Robin Hood: Hold your hand, tinker!
+--- panel 34 (Reader p. 174)
+  caption: Little John and Will Scarlet arrived with a score of yeomen. They seized Middle. Robin sat by the road to catch his breath.
+  alt text: Little John and Will Scarlet arrive, and Middle is held while Robin rests.
+  Little John: What is the matter?
+--- panel 35 (Reader p. 174)
+  caption: Robin joked that Middle had paid the bill on his hide. Little John and Will Scarlet offered to fight the tinker next. Robin would not allow it.
+  alt text: Little John and Will Scarlet offer to fight the tinker too.
+  Little John: Can he do as much for me?
+  Will Scarlet: Or me?
+--- panel 36 (Reader p. 174)
+  caption: Robin said he hated to spoil the Queen’s blade on that tough stick. He also admitted Middle had a good quarrel with him: Robin had stolen his warrant.
+  alt text: Robin admits that Middle had a good reason to be angry.
+  Robin Hood: He had a good quarrel with me. I stole his warrant.
+--- panel 37 (Reader p. 175)
+  caption: Middle reminded him of the other losses. Robin returned them, with gold in place of the twelve silver pennies. He joked that the pennies had turned to gold “by magic.”
+  alt text: Robin returns Middle’s belongings and gives gold in place of the silver pennies.
+  Robin Hood: Here are your things again—and gold for silver!
+--- panel 38 (Reader p. 175)
+  caption: Robin offered his hand too. Middle gladly accepted. Now, he said, he could get his leather coat and tools back from the host.
+  alt text: Middle gladly takes Robin’s offered hand.
+  Middle: I take your hand gladly!
+--- panel 39 (Reader p. 175)
+  caption: Middle asked to join the band and promised honest service. He could mend and grind swords, repair pots and pans, and fight when needed. Would they take a tinker?
+  alt text: Middle offers to mend the band’s swords, pots, and pans.
+  Middle: Do you want a tinker?
+--- panel 40 (Reader p. 175-176)
+  caption: Will Scarlet welcomed the idea. The outlaws shook Middle’s hand, and he took an  oath of loyalty . The man sent to capture Robin had joined his band!
+  alt text: The outlaws welcome Middle, who takes an oath of loyalty.
+  Will Scarlet: He will be a good recruit!
+--- vocabulary tinker: Someone who repaired metal household utensils.
+--- vocabulary braggart: A person who boasts about what they can do.
+--- vocabulary warrant: An official document giving authority to do something, such as make an arrest.
+--- vocabulary commission: A task or duty officially given to someone.
+--- vocabulary reckoning: A bill showing what must be paid.
+--- vocabulary whim: A sudden wish to do something.
+--- vocabulary solder: A mixture of tin and lead that is melted to bond two pieces of metal together.
+--- vocabulary cudgel: A stout stick used as a club.
+--- vocabulary fray: A noisy fight.
+--- vocabulary antagonist: An opponent; someone fighting against another person.
+--- vocabulary recruit: A new member of a group.
+--- vocabulary oath: A serious promise.
+--- vocabulary loyalty: Faithfulness to a person or group.
+--- true/false 1: The Sheriff’s daughter wants to meet Robin’s tricks with tricks of her own. True. She says they must meet his tricks with tricks of their own (p. 162).
+--- true/false 2: The Sheriff easily finds the outlaws’ chief hiding-place. Fib. His men could not find their chief hiding-place (p. 162).
+--- true/false 3: The young stranger carries his cloak over his arm because of the heat. True. He carries his light cloak over his arm because of the heat (p. 165).
+--- true/false 4: Middle gladly gives the stranger his warrant to inspect. Fib. Middle refuses and says he trusts none with it (p. 166).
+--- true/false 5: Robin says the tinker will pay the whole bill when he wakes. True. Robin tells the host that the tinker will pay the whole bill (pp. 168–169).
+--- true/false 6: Middle pays the bill with a bag of gold that he has kept hidden. Fib. He has no money and left his bag, hammer, and leather coat (pp. 171–172).
+--- true/false 7: The fight is steel against wood. True. Robin has a steel blade and Middle has a hardened wooden staff (p. 173).
+--- true/false 8: The Queen gave Middle his crabtree staff. Fib. The Queen gave Robin his steel blade (p. 173).
+--- true/false 9: Robin admits he stole Middle’s warrant. True. Robin says he stole the warrant for his arrest (p. 174).
+--- true/false 10: Middle takes an oath of loyalty and never thinks more of the Sheriff’s daughter. True. He took the oath of loyalty amid good fellowship with the outlaws (p. 176).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab braggart: Child-level definition; Reader p. 163 calls Middle a braggart and describes his loud boasts.
+  vocab warrant: Child-level definition; Reader p. 166 says the Sheriff’s warrant permits Middle to take Robin where he can.
+  vocab commission: Child-level definition; Reader pp. 163–164 describes the task given to Middle by the Sheriff’s daughter.
+  vocab reckoning: Child-level definition; Reader pp. 165 and 169 uses reckoning for the inn bill.
+  vocab whim: TG List 2 word; Reader p. 169 says Robin has the whim to stay and watch. Definition authored for this comic.
+  vocab cudgel: Child-level definition; Reader pp. 172–173 calls Middle’s wooden staff a cudgel.
+  vocab fray: TG List 2 word; Reader p. 173 uses fray for the noisy fight between Robin and Middle. Definition authored for this comic.
+  vocab antagonist: TG List 2 word; Reader p. 173 calls Middle Robin’s antagonist during their fight. Definition authored for this comic.
+  vocab recruit: Child-level definition; Reader p. 175 asks whether Middle would be a good recruit for the band.
+  vocab oath: Child-level definition; Reader p. 176 says Middle takes the oath of loyalty.
+  vocab loyalty: Child-level definition; Reader pp. 175–176 gives Middle’s promise of honest service and his oath.
+  neg mc-1: The evidence’s no hand was raised against them states the protected condition; the answer gives the forty-day duration.
+  neg mc-14: The evidence’s no pleasant neighbor describes the stick’s painful effect, not how the stick was hardened.
+  comicSays speakers (confirm each is one person): Innkeeper, Little John, Middle, Robin Hood, Sheriff’s daughter

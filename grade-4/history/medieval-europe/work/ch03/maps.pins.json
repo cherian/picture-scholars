@@ -1,0 +1,47 @@
+{
+ "western": {
+  "title": "Western Church, Latin-speaking and Catholic (Reader p. 23). Red shading follows the Reader’s approximate Church region, not an exact political boundary. Dashed country borders are modern reference lines.",
+  "pins": [
+   [
+    1,
+    75.8,
+    61.8,
+    "Rome: the bishop of Rome is the pope, head of the Roman Catholic Church.",
+    true
+   ]
+  ]
+ },
+ "eastern": {
+  "title": "Eastern Church, Greek-speaking and Orthodox (Reader p. 23). Red shading follows the Reader’s approximate Church region, not an exact political boundary. Dashed country borders are modern reference lines. Numbers locate cities whose bishops are named on p. 21.",
+  "pins": [
+   [
+    1,
+    101.5,
+    61.7,
+    "Constantinople: eastern bishops joined with its bishop.",
+    true
+   ],
+   [
+    2,
+    106.7,
+    81.6,
+    "Alexandria: one of the four eastern cities whose bishop saw himself as a Church leader.",
+    false
+   ],
+   [
+    3,
+    115.1,
+    69,
+    "Antioch: one of the four eastern cities whose bishop saw himself as a Church leader.",
+    false
+   ],
+   [
+    4,
+    115.8,
+    78.3,
+    "Jerusalem: one of the four eastern cities whose bishop saw himself as a Church leader.",
+    false
+   ]
+  ]
+ }
+}

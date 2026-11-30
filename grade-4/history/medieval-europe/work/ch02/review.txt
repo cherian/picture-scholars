@@ -1,0 +1,394 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-daily-life] What happened to day-to-day life for most people after the Roman government ceased to exist?
+   * It went on as before.
+     Everyone moved into Rome.
+     All farming stopped.
+     Everyone became a merchant.
+   evidence: Even though the Roman government ceased to exist, day-to-day life went on as before for most people.
+   explanation shown to the child: For most people, day-to-day life went on as before. (p. 10)
+[mc-roman-ways] What did many people the Romans called barbarians respect?
+     Only their own new laws
+   * Roman ways
+     The end of farming
+     A life of travel for everyone
+   evidence: Many of the barbarians respected Roman ways.
+   explanation shown to the child: Many respected Roman ways. (p. 10)
+[mc-customs] What does the Reader say about religions, customs, and laws?
+     They all disappeared.
+     They all changed at once.
+   * They did not change all at once.
+     They were forgotten by every family.
+   evidence: Religions, customs, and laws did not change all at once, either.
+   explanation shown to the child: Change did not happen all at once. (p. 10)
+[mc-main-concern] What was the main concern of most people?
+     Writing histories of Rome
+     Building bigger ships
+     Moving to the eastern Mediterranean
+   * Preserving law and order and feeding their families
+   evidence: For most people, their main concern was that law and order be preserved, and that they were able to feed themselves and their families.
+   explanation shown to the child: Their main concern was preserving law and order and feeding their families. (p. 10)
+[mc-road-funding] What was missing when roads needed repairs?
+   * There was no longer a central government with money to fix the roads.
+     There were no local rulers anywhere.
+     There were no roads outside Rome.
+     There were no skilled Roman builders in the past.
+   evidence: Although there were many local governments, there was no longer a central government with money to fix the roads.
+   explanation shown to the child: Local governments remained, but the central government with road money was gone. (p. 12)
+[mc-trade-region] Where does the Reader say trade declined over time?
+     Only within Rome
+   * Northern Europe
+     Only in the Pyrenees Mountains
+     Only in the Czech Republic
+   evidence: Over time, trade declined in northern Europe.
+   explanation shown to the child: Trade declined in northern Europe. (p. 13)
+[mc-trade-difficulty] From around 600, what was nearly impossible for those northern regions?
+     To grow food for families
+     To repair a road within one region
+   * To sell goods to northern Africa or the eastern Mediterranean
+     To keep any Roman custom
+   evidence: From around 600, it was nearly impossible for these regions to sell goods to northern Africa or to the eastern Mediterranean.
+   explanation shown to the child: It was nearly impossible to sell goods to those distant regions. (p. 13)
+[mc-cities] What happened to cities as trade declined?
+     They grew without stopping.
+     They all became Roman capitals.
+     They moved across the sea.
+   * They began to shrink.
+   evidence: With the decline of trade, cities also began to shrink.
+   explanation shown to the child: Cities began to shrink as trade declined. (p. 13)
+[mc-governors] Who had once carried out Roman laws?
+   * The governors
+     Renaissance writers
+     The Angles alone
+     Every younger worker
+   evidence: The governors who had once carried out Roman laws were gone.
+   explanation shown to the child: The Roman governors had once carried out Roman laws. (p. 13)
+[mc-survival] How did most people survive?
+     By writing history books
+   * By farming or soldiering
+     By building aqueducts alone
+     By selling goods to every distant region
+   evidence: Most people survived by farming or soldiering.
+   explanation shown to the child: Most people survived by farming or soldiering. (p. 13)
+[mc-old-name] What was the period from about 500 to 800 once called?
+     The Roman Empire
+     The Renaissance
+   * The Dark Ages
+     The Pyrenees
+   evidence: Because people forgot, or no longer used certain skills that were known by the Greeks and Romans, this period from about 500 to 800 was once called the Dark Ages.
+   explanation shown to the child: Some skills were forgotten or no longer used, so this period was once called the Dark Ages. (p. 14)
+[mc-later-writers] Who introduced the term Dark Ages?
+     The Roman governors
+     The Visigoth farmers
+     The Angles crossing the sea
+   * Writers and scholars of the Renaissance
+   evidence: The term was introduced by writers and scholars during the period in history that followed the Middle Ages. This period is known as the Renaissance.
+   explanation shown to the child: Writers and scholars of the Renaissance introduced the term. (p. 14)
+[mc-balanced-view] What do today’s historians include in a balanced view of the Middle Ages?
+   * Its shortcomings and its strengths
+     Only its shortcomings
+     Only stories about the Roman capital
+     Only the views of Renaissance writers
+   evidence: Today, historians present a more balanced view, admitting the shortcomings of the Middle Ages but also noting its strengths.
+   explanation shown to the child: Historians admit the shortcomings and also note the strengths. (p. 14)
+[mc-travel] Because travel was difficult and sometimes dangerous, what did most people do?
+     They crossed the sea every day.
+   * They stayed in their own areas.
+     They moved to the Roman capital.
+     They became Renaissance writers.
+   evidence: Because travel was difficult and sometimes dangerous, most people stayed in their own areas.
+   explanation shown to the child: Most people stayed in their own areas. (p. 14)
+[mc-visigoth-farming] Where did the Visigoths settle into a life of farming?
+     England
+     The eastern Mediterranean
+   * Spain and Portugal
+     Northern Africa
+   evidence: Then they crossed the Pyrenees Mountains and moved into Spain and Portugal, where they settled into a life of farming.
+   explanation shown to the child: After crossing the Pyrenees, they moved into Spain and Portugal. (p. 15)
+[mc-ostrogoth-area] Which modern places help locate the area where the Ostrogoths moved?
+     Spain and Portugal
+     England and France
+     Northern Africa and Rome
+   * The Czech Republic and Hungary
+   evidence: The Ostrogoths moved into the area of central Europe that is now the Czech Republic and Hungary.
+   explanation shown to the child: The Reader names the Czech Republic and Hungary in central Europe. (p. 15)
+[mc-huns] What happened to the Huns?
+   * They were absorbed by other ethnic groups.
+     They became the new central Roman government.
+     They all settled in Portugal.
+     They gave England its name.
+   evidence: The Huns were absorbed by other ethnic groups.
+   explanation shown to the child: The Huns became part of other ethnic groups. (p. 15)
+[mc-angles-saxons] Where did the Angles and Saxons move across the sea?
+     France
+   * England
+     Spain
+     Hungary
+   evidence: The Angles and Saxons moved across the sea to England, whose name comes from the Angles—“Angle-land.”
+   explanation shown to the child: The Angles and Saxons crossed the sea to England. (p. 15)
+[mc-england-name] Which group gave England its name?
+     The Huns
+     The Ostrogoths
+   * The Angles
+     The Visigoths
+   evidence: The Angles and Saxons moved across the sea to England, whose name comes from the Angles—“Angle-land.”
+   explanation shown to the child: England’s name comes from the Angles—Angle-land. (p. 15)
+[mc-growth] How do modern historians also describe these years?
+     As a period of endless Roman victories
+     As a return to one central Roman government
+     As a time when every skill was lost
+   * As a time of change and growth
+   evidence: Modern historians see these years as a time of change and growth, contributing to the rise of Western civilization in many ways.
+   explanation shown to the child: Modern historians see change and growth contributing to Western civilization. (p. 14)
+
+== FACT OR FIB ==
+[tf-roman-ways] Many people the Romans called barbarians respected Roman ways.  -> True   evidence: Many of the barbarians respected Roman ways.
+[tf-all-at-once] Religions, customs, and laws all changed at once.  -> False   evidence: Religions, customs, and laws did not change all at once, either.
+[tf-local-government] After the Roman government collapsed, all local governments disappeared.  -> False   evidence: Although there were many local governments, there was no longer a central government with money to fix the roads.
+[tf-survival] Most people survived by farming or soldiering.  -> True   evidence: Most people survived by farming or soldiering.
+[tf-renaissance-view] Renaissance writers praised the Middle Ages as a time full of learning.  -> False   evidence: They looked down on the Middle Ages as a time when there was no learning, so they called these years the Dark Ages.
+[tf-violence] Historians agree that the Middle Ages was probably not any more violent than Roman times or the Renaissance.  -> True   evidence: However, today historians agree that the Middle Ages was probably not any more violent than the time of the Roman Empire, or the Renaissance.
+[tf-farming] The Visigoths settled into farming in Spain and Portugal.  -> True   evidence: Then they crossed the Pyrenees Mountains and moved into Spain and Portugal, where they settled into a life of farming.
+[tf-england-name] England’s name comes from the Saxons.  -> False   evidence: The Angles and Saxons moved across the sea to England, whose name comes from the Angles—“Angle-land.”
+
+== CAUSE -> EFFECT ==
+  Many newcomers respected Roman ways.  =>  The language and structure of society remained the same.
+     evidence: Many of the barbarians respected Roman ways. As a result, the language and the structure of society remained the same.
+  Trade declined.  =>  Cities began to shrink.
+     evidence: With the decline of trade, cities also began to shrink.
+  Skills were no longer used and passed on.  =>  People often forgot those skills.
+     evidence: When the skills were no longer used and passed on, people often forgot them.
+  Travel was difficult and sometimes dangerous.  =>  Most people stayed in their own areas.
+     evidence: Because travel was difficult and sometimes dangerous, most people stayed in their own areas.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['Huns', 'Merchants', 'cake', 'culture', 'farming', 'order', 'skills', 'trade']
+[fill-order] (book, p. 10) For most people, their main concern was that law and ____ be preserved, and that they were able to feed themselves and their families.
+   -> ['order']
+[fill-culture] (book, p. 11) Even after the collapse of the Roman Empire, Roman ____ was much admired.
+   -> ['culture']
+[fill-trade] (book, p. 13) Over time, ____ declined in northern Europe.
+   -> ['trade']
+[fill-merchants] (book, p. 13) ____ sought new items closer to home to trade.
+   -> ['Merchants']
+[fill-farming] (book, p. 13) Most people survived by ____ or soldiering.
+   -> ['farming']
+[fill-skills] (book, p. 14) When the ____ were no longer used and passed on, people often forgot them.
+   -> ['skills']
+[fill-huns] (book, p. 15) The ____ were absorbed by other ethnic groups.
+   -> ['Huns']
+[fill-cake] (book, p. 15) History is a little bit like a ____.
+   -> ['cake']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-government] CORE (sample) List the things the Roman government had once done that were no longer done after 476.
+   model: Many roads and aqueducts began to fall apart. There was no longer a central Roman government with money to fix the roads. The governors who had carried out Roman laws were gone. Without stores and government offices, cities had fewer jobs. There was no central government to pay for big public buildings or ships. Local governments still existed, and a local ruler could decide to repair roads in his own region.
+   mention: Central support for roads, big public buildings, and ships was gone. (p. 12-13)
+   mention: Roman governors were gone, but many local governments remained. (p. 12-13)
+[qa-dark-name] CORE (sample) Why was the term Dark Ages first used?
+   model: Renaissance writers and scholars looked down on the Middle Ages. They thought of it as a time when there was no learning, so they called it the Dark Ages. That was the Renaissance writers’ view of the period.
+   mention: Writers and scholars of the Renaissance introduced the term. (p. 14)
+   mention: They looked down on the Middle Ages as a time when there was no learning. (p. 14)
+[qa-accurate] CORE (sample) In what ways is the term Dark Ages an accurate description of this time? In what ways is it inaccurate?
+   model: The name points to real problems: some valuable skills were forgotten, and travel was difficult and sometimes dangerous. The period also had strengths. Historians say it was probably not any more violent than Roman times or the Renaissance. They also see it as a time of change and growth.
+   mention: Use forgotten skills or difficult travel to explain a real problem. (p. 14)
+   mention: Include change and growth, and keep probably in what historians say about violence. (p. 14)
+[qa-spreading-out] CORE (sample) Why was this section included in the text? What additional information does it include?
+   model: The Spreading Out section shows how groups helped begin a new and different Europe. Its additional information includes where the groups went: the Visigoths moved through France into Spain and Portugal, the Ostrogoths moved into an area now in the Czech Republic and Hungary, and the Angles and Saxons crossed to England. It also says that the Huns were absorbed by other groups. Nations were being created slowly.
+   mention: Explain that the section connects groups on the move with a new Europe. (p. 15)
+   mention: Give examples of where groups moved or what happened to them. (p. 15)
+
+== DEEP QUESTIONS ==
+[why] Why could fixing one region’s roads leave a problem for travelers?
+   premise: Many local governments remained, but the central government had gone. (p. 12)
+   premise: A ruler could repair roads in his region without a guarantee that neighboring roads would be fixed. (p. 12)
+   starter: A ruler could fix… But a traveler might still…
+   checklist: Explain what one local ruler could decide to repair. (p. 12)
+   checklist: Explain that roads in a neighboring region might remain damaged. (p. 12)
+   talk: Why might it help rulers in neighboring regions to work together?
+[compare] How did daily life at first differ from the gradual changes that followed?
+   premise: For most people, day-to-day life went on as before. (p. 10)
+   premise: Over time, northern European trade declined and cities began to shrink. (p. 13)
+   starter: At first… Over time…
+   checklist: Describe something that continued in everyday life. (p. 10)
+   checklist: Describe a later change in trade, cities, or work. (p. 13)
+   talk: Why can a date in a history book mark a change that people experience slowly?
+[whatif] Imagine an artisan still had work and could teach a younger worker. What might happen to that skill?
+   premise: Without a central government to pay for big public buildings or ships, artisans could not practice their skills. (p. 13)
+   premise: When skills were no longer used and passed on, people often forgot them. (p. 14)
+   starter: If the artisan could keep working and teaching, perhaps…
+   checklist: The artisan might keep practicing the skill. (p. 13)
+   checklist: A younger worker might learn it and pass it on again. (p. 13-14)
+   talk: What skill would you want someone to pass on to you?
+[judge] Is Dark Ages a useful name for this period? Defend your opinion with two book facts.
+   premise: Some valuable skills were forgotten during this time. (p. 14)
+   premise: Modern historians see the period as a time of change and growth. (p. 14)
+   starter: I think the name is… because…
+   checklist: Use a problem the Reader describes, such as forgotten skills or difficult travel. (p. 14)
+   checklist: Consider a strength or change as well. Either opinion can be supported. (p. 14)
+   talk: What other name might describe both the problems and the strengths?
+
+== PANELS ==
+--- panel 1 (Reader p. 10)
+  caption: We usually date the start of the Middle Ages to 476, when the western half of Rome’s empire collapsed.
+  alt text: We usually date the start of the Middle Ages to 476, when the western half of Rome’s empire collapsed.
+  Guide: A date marks a change. Daily life may change slowly.
+--- panel 2 (Reader p. 10)
+  caption: For most people, day-to-day life went on as before.
+  alt text: For most people, day-to-day life went on as before.
+  Guide: Most people kept doing familiar things.
+--- panel 3 (Reader p. 10)
+  caption: People far from Rome probably did not even hear about its fall.
+  alt text: People far from Rome probably did not even hear about its fall.
+  Guide: They probably never heard about Rome’s fall.
+--- panel 4 (Reader p. 10)
+  caption: Many people the Romans called barbarians respected Roman ways.
+  alt text: Many people the Romans called barbarians respected Roman ways.
+  Guide: Many newcomers respected Roman ways.
+--- panel 5 (Reader p. 10)
+  caption: Religions, customs, and laws did not all change at once.
+  alt text: Religions, customs, and laws did not all change at once.
+  Guide: Change did not happen all at once.
+--- panel 6 (Reader p. 10)
+  caption: Most people wanted law and order and enough food for their families.
+  alt text: Most people wanted law and order and enough food for their families.
+  Guide: Keeping order and feeding the family mattered most.
+--- panel 7 (Reader p. 11)
+  caption: Roman culture was still admired after the empire’s collapse.
+  alt text: Roman culture was still admired after the empire’s collapse.
+  Guide: Roman culture still had admirers.
+--- panel 8 (Reader p. 12)
+  caption: Little by little, many Roman roads and aqueducts began to fall apart.
+  alt text: Little by little, many Roman roads and aqueducts began to fall apart.
+  Guide: The changes came little by little.
+--- panel 9 (Reader p. 12)
+  caption: Local governments remained, but there was no central government with money to fix the roads.
+  alt text: Local governments remained, but there was no central government with money to fix the roads.
+  Guide: Many local governments; no central road fund.
+--- panel 10 (Reader p. 12)
+  caption: A ruler could repair his own roads without knowing whether neighboring roads would be fixed.
+  alt text: A ruler could repair his own roads without knowing whether neighboring roads would be fixed.
+  Guide: One repaired stretch did not guarantee the next.
+--- panel 11 (Reader p. 12)
+  caption: An aqueduct carries water. The Roman aqueduct over the River Gard in France still stands.
+  alt text: An aqueduct carries water. The Roman aqueduct over the River Gard in France still stands.
+  Guide: An aqueduct is a raised canal that carries water.
+--- panel 12 (Reader p. 13)
+  caption: Under Rome, lively trade linked northern Europe with northern Africa and the eastern Mediterranean.
+  alt text: Under Rome, lively trade linked northern Europe with northern Africa and the eastern Mediterranean.
+  Guide: Trade connected distant regions.
+--- panel 13 (Reader p. 13)
+  caption: Over time, trade declined in northern Europe.
+  alt text: Over time, trade declined in northern Europe.
+  Guide: Those trade networks gradually stopped working.
+--- panel 14 (Reader p. 13)
+  caption: From around 600, selling goods from these northern regions to northern Africa or the eastern Mediterranean was nearly impossible.
+  alt text: From around 600, selling goods from these northern regions to northern Africa or the eastern Mediterranean was nearly impossible.
+  Guide: Nearly impossible is not the same as impossible.
+--- panel 15 (Reader p. 13)
+  caption: As trade declined, cities began to shrink.
+  alt text: As trade declined, cities began to shrink.
+  Guide: Merchants looked closer to home for items to trade.
+--- panel 16 (Reader p. 13)
+  caption: Roman governors were gone. Without stores and government offices, there were fewer city jobs.
+  alt text: Roman governors were gone. Without stores and government offices, there were fewer city jobs.
+  Guide: Fewer stores and offices meant fewer city jobs.
+--- panel 17 (Reader p. 13)
+  caption: Most people survived by farming or soldiering.
+  alt text: Most people survived by farming or soldiering.
+  Guide: Farming and soldiering supported most people.
+--- panel 18 (Reader p. 13)
+  caption: Without central funding for big buildings or ships, artisans could not practice their skills.
+  alt text: Without central funding for big buildings or ships, artisans could not practice their skills.
+  Guide: Skilled workers needed work to keep using their skills.
+--- panel 19 (Reader p. 14)
+  caption: When skills stopped being used and passed on, people often forgot them.
+  alt text: When skills stopped being used and passed on, people often forgot them.
+  Guide: A skill can be lost when no one passes it on.
+--- panel 20 (Reader p. 14)
+  caption: The period from about 500 to 800 was once called the Dark Ages because some older skills were forgotten or unused.
+  alt text: The period from about 500 to 800 was once called the Dark Ages because some older skills were forgotten or unused.
+  Guide: Does that old name tell the whole story?
+--- panel 21 (Reader p. 14)
+  caption: Writers and scholars of the Renaissance introduced the term after the Middle Ages.
+  alt text: Writers and scholars of the Renaissance introduced the term after the Middle Ages.
+  Guide: The name came from people looking back.
+--- panel 22 (Reader p. 14)
+  caption: Those writers looked down on the Middle Ages as a time with no learning.
+  alt text: Those writers looked down on the Middle Ages as a time with no learning.
+  Guide: That was their judgment about the earlier period.
+--- panel 23 (Reader p. 14)
+  caption: Today, historians look at both the shortcomings and the strengths of the Middle Ages.
+  alt text: Today, historians look at both the shortcomings and the strengths of the Middle Ages.
+  Guide: Look for strengths as well as problems.
+--- panel 24 (Reader p. 14)
+  caption: Difficult, sometimes dangerous travel kept most people in their own areas.
+  alt text: Difficult, sometimes dangerous travel kept most people in their own areas.
+  Guide: Travel could be difficult and dangerous.
+--- panel 25 (Reader p. 14)
+  caption: Historians think the Middle Ages was probably no more violent than Roman times or the Renaissance.
+  alt text: Historians think the Middle Ages was probably no more violent than Roman times or the Renaissance.
+  Guide: Keep the word probably in that comparison.
+--- panel 26 (Reader p. 14)
+  caption: Modern historians also see a time of change and growth that helped shape Western civilization.
+  alt text: Modern historians also see a time of change and growth that helped shape Western civilization.
+  Guide: There was change and growth, too.
+--- panel 27 (Reader p. 15)
+  caption: After Rome fell, nations that would influence Europe were slowly being created.
+  alt text: After Rome fell, nations that would influence Europe were slowly being created.
+  Guide: A different Europe was taking shape slowly.
+--- panel 28 (Reader p. 15)
+  caption: The Visigoths continued westward into present-day France.
+  alt text: The Visigoths continued westward into present-day France.
+  Guide: The Visigoths kept moving westward.
+--- panel 29 (Reader p. 15)
+  caption: They crossed the Pyrenees and settled into farming in Spain and Portugal.
+  alt text: They crossed the Pyrenees and settled into farming in Spain and Portugal.
+  Guide: Their journey led to a life of farming.
+--- panel 30 (Reader p. 15)
+  caption: The Ostrogoths moved into an area of central Europe now in the Czech Republic and Hungary.
+  alt text: The Ostrogoths moved into an area of central Europe now in the Czech Republic and Hungary.
+  Guide: Find the two modern places named by the Reader.
+--- panel 31 (Reader p. 15)
+  caption: The Huns were absorbed by other ethnic groups.
+  alt text: The Huns were absorbed by other ethnic groups.
+  Guide: The Huns became part of other groups.
+--- panel 32 (Reader p. 15)
+  caption: The Angles and Saxons crossed the sea to England.
+  alt text: The Angles and Saxons crossed the sea to England.
+  Guide: The Angles and Saxons moved across the sea.
+--- panel 33 (Reader p. 15)
+  caption: The name England comes from the Angles—“Angle-land.”
+  alt text: The name England comes from the Angles—“Angle-land.”
+  Guide: The Angles gave England its name.
+--- panel 34 (Reader p. 15)
+  caption: Like ingredients in a cake, different groups helped create a new Europe.
+  alt text: Like ingredients in a cake, different groups helped create a new Europe.
+  Guide: Many ingredients; something different comes out.
+--- vocabulary aqueduct: a raised canal that carries water from one place to another
+--- vocabulary trade: buying and selling goods among different peoples
+--- vocabulary merchant: a person who buys and sells goods to earn money
+--- vocabulary artisan: a person with a certain skill in making things
+--- vocabulary scholar: a person with special knowledge about a subject
+--- map ostrogoths title: Central Europe: pins locate modern places named in the Reader. Dashed country borders are modern reference lines. No historical settlement boundary or migration route is shown.
+--- map ostrogoths pin 1: The Czech Republic: one modern place named to locate the Ostrogoths’ move.
+--- map ostrogoths pin 2: Hungary: the other modern place named to locate the Ostrogoths’ move.
+--- true/false 1: Many people the Romans called barbarians respected Roman ways. True. Many respected Roman ways. (p. 10)
+--- true/false 2: Religions, customs, and laws all changed at once. Fib. They did not change all at once. (p. 10)
+--- true/false 3: After the Roman government collapsed, all local governments disappeared. Fib. Many local governments remained; the central government was gone. (p. 12)
+--- true/false 4: Most people survived by farming or soldiering. True. These were the ways most people survived. (p. 13)
+--- true/false 5: Renaissance writers praised the Middle Ages as a time full of learning. Fib. Those writers looked down on it as a time when there was no learning. (p. 14)
+--- true/false 6: Historians agree that the Middle Ages was probably not any more violent than Roman times or the Renaissance. True. The Reader says probably when describing violence in these periods. (p. 14)
+--- true/false 7: The Visigoths settled into farming in Spain and Portugal. True. They settled there after crossing the Pyrenees Mountains. (p. 15)
+--- true/false 8: England’s name comes from the Saxons. Fib. Its name comes from the Angles—Angle-land. (p. 15)
+--- big question: Many local governments remained. Central support for roads, big buildings, and ships was gone, while trade, cities, and some skills declined.
+--- big question reason: Roads and aqueducts Many began to fall apart. There was no central government with money to fix roads.
+--- big question reason: Trade and cities Trade declined, cities shrank, and city jobs became fewer.
+--- big question reason: Artisans and skills Central funding for big buildings and ships was gone. Some skills were no longer practiced or passed on.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  neg mc-old-name: The question asks for the period's name, Dark Ages. The Reader evidence's separate explanation says some skills were "no longer used"; that negation does not negate the name. The marked label is correct, and the explanation preserves the no-longer-used wording.

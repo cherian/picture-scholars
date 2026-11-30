@@ -1,0 +1,512 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What was a highly popular sport at the Nottingham Fair?
+   * Quarterstaff
+     Sword fighting
+     Horse racing
+     Wrestling
+   evidence: Here and there, stages had been erected for matches at quarterstaff, a highly popular sport.
+   explanation shown to the child: Stages had been erected for matches at quarterstaff, a highly popular sport (p. 43).
+[mc-2] Who was thought to be the finest man with the staff for miles around?
+   * Eric of Lincoln
+     Little John
+     The Sheriff's cook
+     Will Stutely
+   evidence: One fellow, Eric of Lincoln, was thought to be the finest man with the staff for miles around.
+   explanation shown to the child: Eric of Lincoln was thought to be the finest man with the staff for miles around (p. 43).
+[mc-3] What did Eric offer to do for a shilling?
+   * Crack any man's head
+     Sing a ballad
+     Teach archery
+     Carry a heavy load
+   evidence: He was a great boaster, and today he strutted about on one of these corner stages and offered to crack any man’s head for a shilling.
+   explanation shown to the child: He offered to crack any man's head for a shilling (pp. 43-44).
+[mc-4] What did the beggar do every time a head was whacked?
+   * He grinned
+     He cried
+     He ran away
+     He clapped and cheered
+   evidence: A beggar sat near Eric’s stage and grinned every time a head was whacked.
+   explanation shown to the child: A beggar sat near Eric's stage and grinned every time a head was whacked (p. 44).
+[mc-5] Before fighting Eric, what did the beggar say would be a huge pleasure?
+   * Take a braggart down a notch
+     Buy a stout quarterstaff
+     Win a golden arrow
+     Join the Sheriff's men
+   evidence: It will be a huge pleasure to me to take a braggart down a notch, if some good man will lend me a stout quarterstaff.”
+   explanation shown to the child: He said it would be a huge pleasure to take a braggart down a notch (p. 44).
+[mc-6] On the stage, how much taller was the beggar than Eric?
+   * A full head
+     Just an inch
+     Twice as tall
+     He was shorter
+   evidence: He made a sorry figure as he climbed awkwardly upon the stage, but once there he towered a full head above Eric of Lincoln.
+   explanation shown to the child: Once there he towered a full head above Eric of Lincoln (p. 45).
+[mc-7] How did the beggar first knock Eric down?
+   * With a backhanded blow
+     With a kick
+     By tripping him with a rope
+     By pushing him off the stage
+   evidence: Like a flash he dealt Eric a backhanded blow, such as he had never before seen.
+   explanation shown to the child: Like a flash he dealt Eric a backhanded blow (p. 45).
+[mc-8] What did Eric's fast, fierce blows sound like?
+   * A hailstorm pounding the roof
+     A drum in a parade
+     Thunder far away
+     A horse galloping
+   evidence: But he grew mad at last and began to send down blows so fierce and fast that you would have sworn a hailstorm was pounding the roof over your head.
+   explanation shown to the child: You would have sworn a hailstorm was pounding the roof over your head (p. 46).
+[mc-9] Why did the beggar's victory make him so popular?
+   * Eric had been a great bully
+     The beggar gave away gold
+     The beggar sang a song
+     The Sheriff told them to cheer
+   evidence: Eric had been a great bully, and many had suffered insults at his hands.
+   explanation shown to the child: Eric had been a great bully, and many had suffered insults at his hands (p. 46).
+[mc-10] What was the prize in the longbow contest?
+   * A team of oxen
+     A golden arrow
+     A silver horn
+     Three good suits
+   evidence: each man would shoot three shots, and he who shot best would win the prize of a team of oxen.
+   explanation shown to the child: He who shot best would win the prize of a team of oxen (p. 48).
+[mc-11] What did the beggar use as his own mark?
+   * A slender, peeled sapling
+     A round straw target
+     An apple on a post
+     A ring hung from a tree
+   evidence: And he walked down the field with a slender, peeled sapling, which he stuck upright in the ground.
+   explanation shown to the child: He walked down the field with a slender, peeled sapling and stuck it upright (p. 48).
+[mc-12] Why would no archer shoot at the beggar's mark?
+   * They would not risk their reputation on so small a target
+     The Sheriff told them not to
+     They had used all their arrows
+     It was too far away to see
+   evidence: But no archer would risk his reputation on so small a target.
+   explanation shown to the child: No archer would risk his reputation on so small a target (p. 48).
+[mc-13] What name did the beggar give the Sheriff?
+   * Reynold Greenleaf
+     Rob the Stroller
+     John Little
+     Eric of Lincoln
+   evidence: “In Holderness, where I was born,” the man replied, “men call me Reynold Greenleaf.”
+   explanation shown to the child: He said, "Men call me Reynold Greenleaf" (p. 49).
+[mc-14] What did the Sheriff offer the beggar to enter his service?
+   * Twenty marks a year and three good suits of clothes
+     A golden arrow and a horse
+     A team of oxen and a farm
+     Two hundred pounds
+   evidence: I will give you twenty marks a year, above your living, and three good suits of clothes.”
+   explanation shown to the child: He offered twenty marks a year, above his living, and three good suits of clothes (p. 49).
+[mc-15] What did Reynold Greenleaf do with the prize steers?
+   * Gave them to the people to feast on
+     Sold them in the market
+     Gave them to the Sheriff
+     Drove them to Sherwood
+   evidence: “Hear ye, good people, I have entered the Sheriff’s service and do not need the steers for a prize, so take them for yourselves to feast on.”
+   explanation shown to the child: He told the people to take them for themselves to feast on (p. 49).
+[mc-16] Who was Reynold Greenleaf really?
+   * Little John
+     Robin Hood
+     Will Stutely
+     The Sheriff's cook
+   evidence: Now, you may have guessed, by this time, who Reynold Greenleaf really was: Little John.
+   explanation shown to the child: Reynold Greenleaf really was Little John (p. 50).
+[mc-17] Whom did Little John see when he went into the banqueting hall?
+   * Robin Hood himself
+     Eric of Lincoln
+     Maid Marian
+     The King
+   evidence: When he entered the banqueting hall, whom should he see but Robin Hood himself.
+   explanation shown to the child: When he entered the banqueting hall, he saw Robin Hood himself (p. 50).
+[mc-18] Who was locking up the pantry for the night?
+   * The fat steward
+     The Sheriff
+     The cook
+     Robin Hood
+   evidence: But there, locking up for the night, stood the fat steward.
+   explanation shown to the child: There, locking up for the night, stood the fat steward (p. 51).
+[mc-19] What did Little John bring out of the pantry?
+   * A venison pie and cold roast pheasant
+     Bread and cheese
+     A bowl of porridge
+     Apples and nuts
+   evidence: He kicked open the pantry door and brought out a venison pie and cold roast pheasant.
+   explanation shown to the child: He brought out a venison pie and cold roast pheasant (p. 52).
+[mc-20] How long did Little John and the cook fight?
+   * A full hour
+     A few minutes
+     All night long
+     Three whole days
+   evidence: But for a full hour neither could touch the other.
+   explanation shown to the child: For a full hour neither could touch the other (p. 52).
+[mc-21] Why did the cook agree to stop and eat?
+   * He loved good food as well as a good fight
+     He was afraid of Little John
+     The Sheriff called him
+     His sword was broken
+   evidence: “Agreed!” said the cook, who loved good food as well as a good fight, and they both laid down their swords and began eating heartily.
+   explanation shown to the child: The cook loved good food as well as a good fight (p. 54).
+
+== FACT OR FIB ==
+[tf-1] The book says Eric of Lincoln was a great boaster.  -> True   evidence: He was a great boaster, and today he strutted about on one of these corner stages and offered to crack any man’s head for a shilling.
+[tf-2] The beggar was clean and well dressed.  -> False   evidence: He was a ragged fellow, dirty and unshaven.
+[tf-3] The beggar held his stick so clumsily that the crowd laughed.  -> True   evidence: Still, he held his stick so clumsily that the crowd laughed with glee.
+[tf-4] After the first blow, Eric stayed down on the floor.  -> False   evidence: But he was up again almost as soon as he had fallen, and he quickly retreated to his own ringside to gather his wits and watch for an opening.
+[tf-5] A dozen bowmen were at the longbow contest.  -> True   evidence: A dozen bowmen were there, and among them some of the best fellows in the Forester’s and Sheriff’s companies.
+[tf-6] The Sheriff said the beggar was the best archer he ever yet saw.  -> True   evidence: The Sheriff swore a curse and said: “This man is the best archer that I ever yet saw.”
+[tf-7] Reynold Greenleaf said he was born in Nottingham.  -> False   evidence: “In Holderness, where I was born,” the man replied, “men call me Reynold Greenleaf.”
+[tf-8] On the day of the banquet, Little John lay in bed the greater part of the day.  -> True   evidence: All the servants were bustling about preparing for the feast, except Little John, who lay in bed the greater part of the day.
+[tf-9] The steward kindly gave Little John his supper.  -> False   evidence: Since you have waited this long to be hungry, you can take your appetite back to bed again.”
+[tf-10] The cook drew a sword that hung at his side.  -> True   evidence: “Is this how you ask for your supper?” said the cook, as he drew a sword that hung at his side.
+
+== ORDER ==
+  The beggar knocks Eric of Lincoln off the stage.
+     evidence: With another he tapped Eric on the head, and with a third broad swing, before Eric could recover, knocked him off the stage.
+  He splits the peeled sapling with an arrow.
+     evidence: Shortly, the beggar drew his bow with seeming carelessness and split the sapling with his arrow.
+  He enters the Sheriff's service as Reynold Greenleaf.
+     evidence: “Three good suits, you say? Then I will enter your service gladly, for my back has been bare many long days.”
+  At the banquet he sees Robin Hood.
+     evidence: When he entered the banqueting hall, whom should he see but Robin Hood himself.
+  He fights the cook for a full hour.
+     evidence: But for a full hour neither could touch the other.
+  Robin walks in: "I am Robin Hood."
+     evidence: “Mine,” answered the would-be butcher, entering the room, “and I am Robin Hood.”
+
+== CAUSE -> EFFECT ==
+  Eric had been a great bully.  =>  The beggar's victory made him immensely popular.
+     evidence: The victory of the beggar made him immensely popular. Eric had been a great bully, and many had suffered insults at his hands.
+  He had not eaten at all that day.  =>  Little John felt faint.
+     evidence: After the feast was over and the hour grew late, Little John felt faint and remembered that he had not eaten at all that day.
+  The pantry door was locked.  =>  Little John hammered his fist on the door panel.
+     evidence: Saying this, he brushed past the steward and tried the door, but it was locked. The fat steward chuckled and jangled his keys again. Then Little John was mad. He hammered his huge fist on the door panel with a blow that split an opening you could put your hand through.
+  The cook heard the noise.  =>  He came in to see what had happened.
+     evidence: Now the Sheriff had in his kitchen a cook, a man strong and brave, who heard the noise and came in to see what had happened.
+
+== BOOK QUOTES ("real words") ==
+[quote-manners] "I am always ready to mend my manners to my betters" said by the beggar (p. 44)
+   attribution sentence: The beggar still grinned.
+[quote-archer] "This man is the best archer that I ever yet saw." said by the Sheriff (p. 49)
+   attribution sentence: The Sheriff swore a curse and said: “This man is the best archer that I ever yet saw.”
+[quote-paunch] "Your own paunch of fat would be enough for any bear to sleep on through the winter." said by Little John (p. 51)
+   attribution sentence: “Now, that I will not do,” cried Little John.
+[quote-supper] "Is this how you ask for your supper?" said by the cook (p. 52)
+   attribution sentence: “Is this how you ask for your supper?” said the cook, as he drew a sword that hung at his side.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['beckoned', 'beggar', 'boaster', 'braggart', 'bully', 'clashed', 'esteem', 'parried', 'quarterstaff', 'reputation', 'sapling', 'steward', 'wary']
+bank tg: words = ['donned', 'esteem', 'wary']
+[fill-quarterstaff] (book, p. 43) Here and there, stages had been erected for matches at ___, a highly popular sport.
+   -> ['quarterstaff']
+[fill-boaster] (book, p. 43-44) He was a great ___, and today he strutted about on one of these corner stages and offered to crack any man’s head for a shilling.
+   -> ['boaster']
+[fill-beggar] (book, p. 44) A ___ sat near Eric’s stage and grinned every time a head was whacked.
+   -> ['beggar']
+[fill-braggart] (book, p. 44) It will be a huge pleasure to me to take a ___ down a notch, if some good man will lend me a stout quarterstaff.
+   -> ['braggart']
+[fill-parried] (book, p. 46) Again and again Eric sought an opening under the other’s guard, and just as often his blows were ___.
+   -> ['parried']
+[fill-bully] (book, p. 46) Eric had been a great ___, and many had suffered insults at his hands.
+   -> ['bully']
+[fill-reputation] (book, p. 48) But no archer would risk his ___ on so small a target.
+   -> ['reputation']
+[fill-esteem] (book, p. 50) Still, the Sheriff held him in high ___ and talked of taking him along on the next hunting trip.
+   -> ['esteem']
+[fill-steward] (book, p. 51) But there, locking up for the night, stood the fat ___.
+   -> ['steward']
+[fill-clashed] (book, p. 52) Back and forth they ___.
+   -> ['clashed']
+[fill-wary] (book, p. 46) For a long time their blows met with steady cracks and Eric tried to be ___.
+   -> ['wary']
+[fill-beckoned] (book, p. 49) He ___ to him and asked: “Good fellow, what is your name, and where were you born?”
+   -> ['beckoned']
+[fill-l1p1-1] (tg, TG List 1, Part I, item 1, p. 46) Because Robin Hood and his men were outlaws, they had to be ___ when they approached a stranger on the road.
+   -> ['wary']
+[fill-l1p1-5] (tg, TG List 1, Part I, item 5, p. 44) Little John ___ the clothing of a beggar and entered the village in disguise.
+   -> ['donned']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (sample) Who is Eric Lincoln? Describe him and his behavior.
+   model: Eric of Lincoln was thought to be the finest man with the staff for miles around, and ballads were sung about him. He was a great boaster. He strutted about on a stage and offered to crack any man’s head for a shilling, and he called the beggar a "dirty villain."
+   mention: He was thought the finest man with the staff for miles around (p. 43)
+   mention: He was a great boaster (p. 43-44)
+   mention: He offered to crack any man’s head for a shilling (p. 44)
+   TEACHER GUIDE ORIGINAL: 1. Who is Eric Lincoln? Describe him and his behavior.
+[qa-2] (sample) Describe the beggar. Why does the crowd laugh when he first faces Eric of Lincoln?
+   model: He was a ragged fellow, dirty and unshaven, and he towered a full head above Eric. He made a sorry figure as he climbed awkwardly upon the stage, and he held his stick so clumsily that the crowd laughed with glee.
+   mention: Ragged, dirty and unshaven, and towering over Eric (p. 44-45)
+   mention: He climbed up awkwardly and held his stick clumsily (p. 45)
+   TEACHER GUIDE ORIGINAL: 2. Describe the beggar. Why does the crowd laugh when he first faces Eric of Lincoln?
+[qa-3] CORE (sample) Describe their match. Who attacks first? What happens? Who wins? How?
+   model: Eric attacked first and cracked the beggar on the shoulder. Then like a flash the beggar dealt Eric a backhanded blow, and down Eric went. Eric was up again, and they fenced with fine skill, but his fierce blows never broke the beggar’s guard. At last, one upward stroke sent Eric’s staff whirling through the air. Another tapped Eric on the head, and a third knocked him off the stage. The beggar won.
+   mention: Eric attacked first (p. 45)
+   mention: A backhanded blow knocked Eric down (p. 45)
+   mention: Eric never broke his guard (p. 46)
+   mention: Three strokes knocked Eric off the stage (p. 46)
+   TEACHER GUIDE ORIGINAL: 3. Describe their match. Who attacks first? What happens? Who wins? How?
+[qa-4] (sample) Why is the crowd so pleased with the result of the fight?
+   model: Eric had been a great bully, and many people had suffered insults at his hands. So the beggar found money and food and drink offered everywhere.
+   mention: Eric had been a great bully (p. 46)
+   mention: Many had suffered insults at his hands (p. 46)
+   TEACHER GUIDE ORIGINAL: 4. Why is the crowd so pleased with the result of the fight?
+[qa-5] CORE (sample) What new contest does the beggar suggest when the time for archery comes?
+   model: He said he would like to shoot with any man at a mark of his own placing. He stuck a slender, peeled sapling upright in the ground. No archer would risk his reputation on so small a target, and the beggar split the sapling with his arrow.
+   mention: A mark of his own placing: a slender, peeled sapling (p. 48)
+   mention: No other archer would try it (p. 48)
+   mention: He split the sapling (p. 48-49)
+   TEACHER GUIDE ORIGINAL: 5. What new contest does the beggar suggest when the time for archery comes?
+[qa-6] CORE (sample) What does the beggar do with the steers he wins in the contest?
+   model: He said he had entered the Sheriff’s service and did not need the steers, so he gave them to the people to feast on. The crowd shouted merrily and threw their caps into the air.
+   mention: He had entered the Sheriff’s service and did not need them (p. 49)
+   mention: He told the people to take them to feast on (p. 49)
+   TEACHER GUIDE ORIGINAL: 6. What does the beggar do with the steers he wins in the contest?
+[qa-7] (sample) The day of the butcher’s banquet, Little John “lay in bed the greater part of the day.” What might this suggest about how he is feeling? Why might this be?
+   model: All the other servants were bustling about, but Little John lay in bed. Perhaps he did not care to serve the Sheriff well, because he was really one of Robin’s outlaws. He also insisted on eating the Sheriff’s best bread and drinking his best wine.
+   mention: The other servants were bustling about, but he lay in bed (p. 50)
+   mention: He was really one of Robin’s outlaws (p. 50)
+   mention: You said what you think he felt (p. 50)
+   TEACHER GUIDE ORIGINAL: 7. The day of the butcher’s banquet, Little John “lay in bed the greater part of the day.” What might this suggest about how he is feeling? Why might this be?
+[qa-8] (sample) How do you think Little John feels when he sees Robin Hood at the feast?
+   model: The book says to imagine the surprise each of them felt on seeing the other. Perhaps Little John was surprised and glad, but he kept his secret and arranged to meet Robin that night.
+   mention: He was surprised to see Robin there (p. 50)
+   mention: They kept their secrets and arranged to meet (p. 50)
+   TEACHER GUIDE ORIGINAL: 8. How do you think Little John feels when he sees Robin Hood at the feast?
+[qa-9] (sample) Describe the encounter between Little John and the steward. Whose side would you have been on? Why? Do you feel any sympathy for the other side?
+   model: Little John had not eaten all day, but the fat steward was locking the pantry and told him to take his appetite back to bed. Little John hammered his fist on the door and split it, the steward’s keys came down on his crown, and Little John gave him such a rap that he went rolling on the floor. I would side with Little John because he had not eaten all day, but I would still feel sorry for the steward, because Little John gave him such a rap that he went rolling on the floor.
+   mention: The steward would not give him food (p. 51)
+   mention: Little John split the door, and they fought (p. 51-52)
+   mention: You said whose side you are on and why (p. 51-52)
+   mention: You said if you feel any sympathy for the other side (p. 51-52)
+   TEACHER GUIDE ORIGINAL: 9. Describe the encounter between Little John and the steward. Whose side would you have been on? Why? Do you feel any sympathy for the other side?
+[qa-10] CORE (sample) Describe the fight between Little John and the cook. Why does Little John hope the cook will join the band?
+   model: The cook drew his sword, and they fought for a full hour, but neither could touch the other. Little John said the cook was the best swordsman that he ever yet saw. After they ate the venison pie, Little John said that his master and he had need of him, and that the cook could turn his blade to better service than the Sheriff’s.
+   mention: They fought for a full hour and neither could touch the other (p. 52)
+   mention: Little John called him the best swordsman he ever saw (p. 54)
+   mention: He could turn his blade to better service than the Sheriff’s (p. 54)
+   TEACHER GUIDE ORIGINAL: 10. Describe the fight between Little John and the cook. Why does Little John hope the cook will join the band? QUESTIONS FOR FURTHER DISCUSSION 1. What hints are there in the chapter that the beggar is really Little John? 2. Why do you think Little John agrees to enter the Sheriff’s service? What might he be thinking? Do you feel he is being disloyal to Robin Hood and his men? 3. Dramatic irony occurs when the reader knows something a character in a story does not know. What causes dramatic irony in this chapter? 4. Look at the way the chapter ends. What makes the last line such an effective way to finish this part of the story? 5. Imagine that you are Little John. What will you say to Robin Hood? How will you explain what you are doing in the Sheriff’s service? Compose a dialogue between Robin Hood and Little John before you read the next chapter.
+
+== DEEP QUESTIONS ==
+[why] Why did the crowd love the beggar after he beat Eric of Lincoln?
+   premise: Eric had been a great bully, and many had suffered insults at his hands. (p. 46)
+   premise: The ragged stranger found money and food and drink offered everywhere. (p. 46)
+   starter: The crowd loved the beggar because...
+   checklist: Eric was a great bully who insulted many people. (p. 46)
+   checklist: Eric was a great boaster who cracked heads for a shilling. (p. 43-44)
+   checklist: It was a new sight to see Eric of Lincoln beaten. (p. 45)
+   talk: Why do people cheer when someone stands up to a bully?
+[compare] Compare Little John's fight with the steward and his fight with the cook. How did each one end?
+   premise: The steward would not give him food, and Little John gave him such a rap that he went rolling on the floor. (p. 51-52)
+   premise: Little John and the cook fought for a full hour, then ate the venison pie and smiled like best friends. (p. 52-54)
+   starter: The fight with the steward ended... but the fight with the cook ended...
+   checklist: The steward was grim and would not share food. (p. 51)
+   checklist: The cook was strong and brave, and a good swordsman. (p. 52-54)
+   checklist: Little John and the cook became friends. (p. 54)
+   talk: Why do you think Little John made friends with the cook but not the steward?
+[whatif] What if the steward had given Little John some food when he asked?
+   premise: Little John said, "Good Sir Steward, give me food, please." (p. 51)
+   premise: The steward told him to take his appetite back to bed. (p. 51)
+   starter: If the steward had given him food, maybe...
+   checklist: You said what Little John might have done instead. (p. 51)
+   checklist: You thought about the pantry door and the fight. (p. 51-52)
+   checklist: You thought about whether Little John would have met the cook. (p. 52)
+   talk: Little John asked politely first. Does how you ask matter?
+[judge] Little John ate the Sheriff's best bread, lay in bed, and broke the pantry door. Was he a good servant to the Sheriff? Use two facts from the book.
+   premise: Little John insisted on eating the Sheriff's best bread and drinking his best wine. (p. 50)
+   premise: He lay in bed the greater part of the day while the others prepared the feast. (p. 50)
+   starter: I think Little John was / was not a good servant, because...
+   checklist: You said what you think. (p. 50)
+   checklist: You used one fact, such as his eating the Sheriff's best bread. (p. 50)
+   checklist: You used a second fact, such as his lying in bed or breaking the pantry door. (p. 50-51)
+   checklist: You explained how your facts support what you think. Either side can be a good answer. (p. 43-55)
+   talk: Little John was really one of Robin's outlaws. Does that change what you think?
+
+== PANELS ==
+--- panel 1 (Reader p. 43)
+  caption: It was a  Fair day  at Nottingham. There were gaily colored booths, free shows on every corner, and stages for  quarterstaff  matches, a very popular sport.
+  alt text: A busy Fair day in Nottingham, with colorful booths and fighting stages.
+  A showman: Come and see!
+--- panel 2 (Reader p. 43-44)
+  caption:  Eric of Lincoln  was thought to be the best man with the staff for miles around. He was a great  boaster . He strutted on a stage and offered to crack any man's head for a  shilling !
+  alt text: A boastful fighter in red struts on a stage with his staff.
+  Eric of Lincoln: Who will face me? Only a shilling!
+--- panel 3 (Reader p. 44)
+  caption: Several men tried their skill against Eric, but he soon sent them  spinning , while the crowd jeered.
+  alt text: Eric sends a challenger spinning while the crowd jeers.
+  Eric of Lincoln: Next!
+--- panel 4 (Reader p. 44)
+  caption: A ragged  beggar , dirty and unshaven, sat near the stage and  grinned  every time a head was whacked. Eric saw him scoffing (making fun) and told him to mend his manners!
+  alt text: A giant ragged beggar sits near the stage, grinning.
+  Eric of Lincoln: Mend your manners, you dirty villain!
+--- panel 5 (Reader p. 44)
+  caption: The beggar said Eric could no more teach him manners than dust his jacket! He would be glad to take a  braggart  (a boaster) down a notch, if someone would lend him a staff.
+  alt text: The beggar stands up slowly and holds out his hand for a staff.
+  The beggar: Will some good man lend me a stout quarterstaff?
+--- panel 6 (Reader p. 45)
+  caption: He took the stoutest, heaviest staff and climbed up  awkwardly . But on the stage he  towered  a full head above Eric! He held his stick so clumsily that the crowd laughed.
+  alt text: The ragged beggar stands on the stage, a full head taller than Eric.
+  The crowd: Look how he holds his stick!
+--- panel 7 (Reader p. 45)
+  caption: Eric attacked boldly and cracked him on the  shoulder . The beggar danced about as if he would drop his staff from the pain. The crowd roared!
+  alt text: The beggar hops about as if in pain while Eric raises his staff.
+  Eric of Lincoln: Ha!
+--- panel 8 (Reader p. 45)
+  caption: But then the beggar came to life! Like a flash he gave Eric a  backhanded blow . Down went Eric with a heavy thump. The crowd yelled: Eric of Lincoln was eating dust!
+  alt text: Like a flash, the beggar swings his staff and Eric falls to the stage floor.
+  The crowd: Down goes Eric!
+--- panel 9 (Reader p. 45-46)
+  caption: Eric was up again at once. Then came the merriest game of quarterstaff ever played in Nottingham. Both men fenced with fine  skill , and every blow was  parried  (blocked). Eric tried to be  wary  (careful).
+  alt text: The two men fence with their staffs with great skill.
+  The staffs: Crack! Crack!
+--- panel 10 (Reader p. 46)
+  caption: Eric grew mad. His blows came so fierce and fast you would think a  hailstorm  was pounding the roof! Yet he never broke the tall beggar's  guard .
+  alt text: Eric rains down fast, fierce blows, but the beggar blocks every one.
+  The beggar: Block, block, block.
+--- panel 11 (Reader p. 46)
+  caption: Then the beggar changed his style. One upward stroke sent Eric's staff  whirling  through the air. Another tapped Eric on the head. A third knocked him  off the stage !
+  alt text: Eric's staff whirls through the air as the beggar knocks him off the stage.
+  The beggar: Off you go!
+--- panel 12 (Reader p. 46)
+  caption: People cheered so loudly that shopkeepers left their stalls! Eric had been a great  bully , and many people had suffered his insults. So the beggar found money, food and drink offered everywhere.
+  alt text: Cheering people offer the beggar money, food and drink.
+  The crowd: Well done, beggar!
+--- panel 13 (Reader p. 46-48)
+  caption: In the afternoon came a  longbow contest , in the same arena where Robin had won. Each archer would shoot three times. The best would win a  team of oxen !
+  alt text: Archers line up in the arena, with the Sheriff watching from his box.
+  The herald: The prize: a team of oxen!
+--- panel 14 (Reader p. 48)
+  caption: The Sheriff noticed the tall beggar. “Who is that ragged fellow?” he asked. The answer: the man who cracked the crown of Eric of Lincoln!
+  alt text: The Sheriff leans over and asks about the ragged giant.
+  The Sheriff: Who is that ragged fellow?
+--- panel 15 (Reader p. 48)
+  caption: At his turn, the beggar asked to shoot at a mark of his own. He walked down the field and stuck a slender, peeled  sapling  (a very thin young tree) upright in the ground.
+  alt text: The beggar plants a thin peeled sapling upright in the field.
+  The beggar: There is a right good mark!
+--- panel 16 (Reader p. 48)
+  caption: Would any man try it? No archer would risk his  reputation  (his good name) on such a small target.
+  alt text: The other archers shake their heads and step back.
+  An archer: Too small. I will not try it.
+--- panel 17 (Reader p. 48-49)
+  caption: Then the beggar drew his bow, as if he hardly cared, and  split the sapling  with his arrow! “Long live the beggar!” yelled the crowd.
+  alt text: The beggar's arrow splits the thin sapling in two.
+  The crowd: Long live the beggar!
+--- panel 18 (Reader p. 49)
+  caption: The Sheriff said he was the best archer he ever saw, and he  beckoned  to him. The beggar said his name was  Reynold Greenleaf , from Holderness. The Sheriff offered him twenty  marks  a year and three good suits of clothes, and he took the job!
+  alt text: The Sheriff talks with the giant beggar, offering him a job.
+  The Sheriff: Will you enter my service?
+  Reynold Greenleaf: Gladly!
+--- panel 19 (Reader p. 49)
+  caption: Reynold told the crowd that he did not need the oxen ( steers ) now. They should take them and feast on them! The crowd threw their caps high in the air.
+  alt text: The crowd throws their caps in the air as the oxen are led away.
+  Reynold Greenleaf: Take them for yourselves!
+--- panel 20 (Reader p. 50)
+  caption: Have you guessed who Reynold Greenleaf really was?  Little John !
+  alt text: Little John, now in a servant's tunic, winks.
+  Little John: Reynold Greenleaf? It is me, Little John!
+--- panel 21 (Reader p. 50)
+  caption: For two days Little John ate the Sheriff's  best bread  and drank his best wine. Still, the Sheriff held him in high  esteem  (thought very well of him).
+  alt text: Little John eats fine bread and drinks wine at the Sheriff's house.
+  Little John: The Sheriff's best bread!
+--- panel 22 (Reader p. 50)
+  caption: On the day of the butchers' banquet, all the servants were busy, except Little John, who lay in  bed  most of the day!
+  alt text: Little John lies in bed while other servants rush about.
+  A servant: Hurry, the feast!
+--- panel 23 (Reader p. 50)
+  caption: At last he served wine at the banquet, and whom did he see? Robin Hood himself! They kept their secrets. The proud Sheriff did not know he had the  two chief outlaws  under his roof!
+  alt text: Little John at the banquet door sees Robin at the Sheriff's table.
+  Little John: Two outlaws under the Sheriff's roof!
+--- panel 24 (Reader p. 51)
+  caption: Late that night Little John felt faint. He had not eaten all day! He went to the  pantry , but the fat  steward  was locking it for the night.
+  alt text: A fat steward with keys locks the pantry door.
+  Little John: Good Sir Steward, give me food, please.
+--- panel 25 (Reader p. 51)
+  caption: The steward called him “Sir  Lie-a-bed ” and rattled his keys. Since he had waited so long to be hungry, he could take his  appetite  back to bed!
+  alt text: The steward grimly rattles his keys at Little John.
+  The steward: Take your appetite back to bed!
+--- panel 26 (Reader p. 51)
+  caption: Little John tried the door, but it was  locked . Then he was mad! He hammered his huge fist on the door, and it split a hole you could put your hand through.
+  alt text: Little John punches a hole in the pantry door.
+  Little John: Food it shall have!
+--- panel 27 (Reader p. 51-52)
+  caption: As Little John peered through the hole, the steward's keys came down crack on his head! Little John turned and gave the steward such a rap that the fat fellow went  rolling  on the floor.
+  alt text: The fat steward rolls across the floor.
+  Little John: Lie there!
+--- panel 28 (Reader p. 52)
+  caption: He kicked open the pantry door and brought out a  venison pie  and a cold roast  pheasant . Then he ate and drank as much as he wished.
+  alt text: Little John eats a venison pie and roast pheasant from a shelf.
+  Little John: Supper at last!
+--- panel 29 (Reader p. 52)
+  caption: The Sheriff's  cook , a man strong and brave, heard the noise and came in. He drew the sword that hung at his side.
+  alt text: A strong cook draws a sword at the kitchen door.
+  The cook: Is this how you ask for your supper?
+--- panel 30 (Reader p. 52)
+  caption: Little John drew his own sword. Back and forth they  clashed . For a  full hour  neither could touch the other!
+  alt text: Little John and the cook fight with swords in the kitchen.
+  The swords: Clang!
+--- panel 31 (Reader p. 54)
+  caption: Little John said the cook was the best  swordsman  he ever saw. Why not rest, eat and drink, and then fight again? “Agreed!” said the cook, who loved good food as well as a good fight.
+  alt text: Little John lowers his sword and smiles, inviting the cook to eat.
+  Little John: Let us rest and eat!
+  The cook: Agreed!
+--- panel 32 (Reader p. 54)
+  caption: They ate the whole venison pie. Then they rested, patted their stomachs and smiled like  best friends . As the book says, when a man has eaten he looks out pleasantly on the world.
+  alt text: Little John and the cook pat their full stomachs and smile.
+  Little John: A full stomach and a new friend.
+--- panel 33 (Reader p. 54)
+  caption: Little John called the cook his friend. He and his  master  needed him, he said. The cook could use his sword in better service than the Sheriff's.
+  alt text: Little John leans forward to make the cook an offer.
+  Little John: Turn your blade to better service!
+--- panel 34 (Reader p. 55)
+  caption: “Whose service?” asked the cook. Then the “butcher” walked in: “Mine,” he said, “and I am  Robin Hood .”
+  alt text: Robin, still dressed as a butcher, steps into the kitchen doorway.
+  Robin Hood: Mine, and I am Robin Hood.
+--- vocabulary lady: A reference to the Virgin Mary, used as a prayer or promise.
+--- vocabulary boaster: Someone who brags about how great he is.
+--- vocabulary scoffing: Making fun of someone.
+--- vocabulary braggart: A person who brags a lot; a boaster.
+--- vocabulary parried: Blocked a blow.
+--- vocabulary bully: Someone who hurts or frightens people who are weaker.
+--- vocabulary oxen: Cattle; the book also calls them steers.
+--- vocabulary sapling: A very young, thin tree.
+--- vocabulary reputation: What people think of you; your good name.
+--- vocabulary marks: Old English money.
+--- vocabulary esteem: Respect; a good opinion of someone.
+--- vocabulary wary: Careful and watchful, on the lookout for danger.
+--- vocabulary beckon: To wave or nod to someone to come to you.
+--- vocabulary steward: A servant in charge; in this chapter, the one who locks up the pantry.
+--- vocabulary appetite: Wanting to eat; hunger.
+--- vocabulary swordsman: A man who fights with a sword.
+--- true/false 1: The book says Eric of Lincoln was a great boaster. True. He was a great boaster (pp. 43-44).
+--- true/false 2: The beggar was clean and well dressed. Fib. He was a ragged fellow, dirty and unshaven (p. 44).
+--- true/false 3: The beggar held his stick so clumsily that the crowd laughed. True. He held his stick so clumsily that the crowd laughed with glee (p. 45).
+--- true/false 4: After the first blow, Eric stayed down on the floor. Fib. He was up again almost as soon as he had fallen (p. 45).
+--- true/false 5: A dozen bowmen were at the longbow contest. True. A dozen bowmen were there (p. 48).
+--- true/false 6: The Sheriff said the beggar was the best archer he ever yet saw. True. He said, "This man is the best archer that I ever yet saw" (p. 49).
+--- true/false 7: Reynold Greenleaf said he was born in Nottingham. Fib. He said he was born in Holderness (p. 49).
+--- true/false 8: On the day of the banquet, Little John lay in bed the greater part of the day. True. All the servants were bustling about, except Little John, who lay in bed (p. 50).
+--- true/false 9: The steward kindly gave Little John his supper. Fib. He told Little John to take his appetite back to bed (p. 51).
+--- true/false 10: The cook drew a sword that hung at his side. True. The cook drew a sword that hung at his side (p. 52).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab boaster: kid-level meaning (not a Teacher's Guide word); book p. 44 ("He was a great boaster") uses it without a definition.
+  vocab scoffing: kid-level meaning; book p. 44 ("the beggar scoffing at one of his boasts") uses it without a definition.
+  vocab braggart: kid-level meaning; book p. 44 ("take a braggart down a notch") uses it without a definition.
+  vocab parried: kid-level meaning; book p. 46 ("his blows were parried") uses it without a definition.
+  vocab bully: kid-level meaning drawn from the book: "Eric had been a great bully, and many had suffered insults at his hands" (p. 46).
+  vocab oxen: kid-level meaning; book pp. 48-49 calls the prize "a team of oxen" and then "the steers".
+  vocab sapling: kid-level meaning; book p. 48 ("a slender, peeled sapling") uses it without a definition.
+  vocab reputation: kid-level meaning; book p. 48 ("risk his reputation") uses it without a definition.
+  vocab marks: kid-level meaning; book p. 49 ("twenty marks a year") uses it without a definition.
+  vocab esteem: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 50 "held him in high esteem".
+  vocab wary: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 46 "Eric tried to be wary".
+  vocab beckon: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 49 "He beckoned to him".
+  vocab steward: kid-level meaning; book p. 51 ("the fat steward", locking up the pantry) uses it without a definition.
+  vocab appetite: kid-level meaning; book p. 51 ("take your appetite back to bed") uses it without a definition.
+  vocab swordsman: kid-level meaning; book p. 54 ("the best swordsman that I ever yet saw") uses it without a definition.
+  neg mc-7: the evidence's "such as he had never before seen" describes the blow; "he dealt Eric a backhanded blow" is stated positively.
+  neg mc-15: the evidence's "do not need the steers" is the reason; "take them for yourselves to feast on" is stated positively.
+  neg mc-20: the evidence "neither could touch the other" is what happened for the full hour; the time (a full hour) is stated positively.

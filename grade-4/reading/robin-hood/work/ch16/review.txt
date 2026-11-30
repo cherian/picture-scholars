@@ -1,0 +1,429 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Where did the Sheriff go to ask for troops?
+   * London
+     York
+     Sherwood
+     Barnesdale
+   evidence: He went to London to lay his troubles before the King and get more troops to cope with the outlaws.
+   explanation shown to the child: London (p. 201).
+[mc-2] What did Prince John tell the Sheriff to devise?
+     A feast
+   * Some trick to trap the rebels
+     A wedding
+     A bridge
+   evidence: Go, get gone, and by yourself devise some trick to trap these rebels.
+   explanation shown to the child: Some trick to trap the rebels (p. 202).
+[mc-3] What did the Sheriff’s daughter propose?
+     A hunt
+     A wedding
+   * A shooting match
+     A sea journey
+   evidence: We will hold another shooting match!
+   explanation shown to the child: A shooting match (p. 202).
+[mc-4] What material was the prize arrow’s shaft?
+     Wood
+     Gold
+     Iron
+   * Silver
+   evidence: Furthermore, an arrow with a golden head and silver shaft would be given to the winner, who would be named the finest archer in all the North Country.
+   explanation shown to the child: Silver (p. 202).
+[mc-5] What did David warn Robin about?
+   * The match was a trap
+     The forest was flooded
+     The King was hunting
+     Gilbert was absent
+   evidence: To tell the truth, I’m well informed that the match is a trap.
+   explanation shown to the child: The match was a trap (p. 204).
+[mc-6] How did John suggest disguising the men?
+     As monks
+   * One white, another red, one yellow, another blue
+     As soldiers
+     By wearing armor
+   evidence: One shall wear white, another red, one yellow, another blue, and thus all shall go in disguise.
+   explanation shown to the child: One white, another red, one yellow, another blue (p. 204).
+[mc-7] Who helped Marian and Mistress Dale prepare costumes?
+     Gilbert
+     The Sheriff
+   * Friar Tuck
+     Prince John
+   evidence: This advice met with general favor and Maid Marian and Mistress Dale, assisted by Friar Tuck, prepared some colored costumes and fitted out the men so that others would take them for villagers dressed for the holiday.
+   explanation shown to the child: Friar Tuck (p. 204).
+[mc-8] Who was among Robin’s five chosen companions?
+     The Bishop
+     The Sheriff
+     Prince John
+   * Will Stutely
+   evidence: These five were Little John, Will Scarlet, Will Stutely, Much, and Allan-a-Dale.
+   explanation shown to the child: Will Stutely (p. 205).
+[mc-9] Who remained to shoot against Robin?
+   * Gilbert of the White Hand
+     Queen Eleanor
+     David of Doncaster
+     Arthur-a-Bland
+   evidence: The contest narrowed down until in the end Gilbert and Robin alone were left to shoot for the possession of the arrow with the golden head.
+   explanation shown to the child: Gilbert of the White Hand (p. 205).
+[mc-10] Who ordered his guards to close round the group?
+     Friar Tuck
+   * The Sheriff
+     Little John
+     Marian
+   evidence: The Sheriff believed the winner of the golden arrow to be Robin Hood, so he secretly sent word for his men-at-arms to close round the group.
+   explanation shown to the child: The Sheriff (p. 206).
+[mc-11] Whom did the Sheriff recognize after being struck?
+     David
+     Allan
+   * Little John
+     Arthur
+   evidence: Turning to see who had struck him, he recognized Little John.
+   explanation shown to the child: Little John (p. 206).
+[mc-12] What did Robin order with a bugle note?
+     A feast
+     A new match
+     A roll call
+   * A retreat
+   evidence: Then with a clear bugle note, Robin ordered a retreat.
+   explanation shown to the child: A retreat (p. 207).
+[mc-13] Who carried John more than a mile?
+   * Robin
+     The Sheriff
+     Gilbert
+     Marian
+   evidence: Robin seized the big fellow with almost superhuman strength, took him on his back and carried him more than a mile.
+   explanation shown to the child: Robin (p. 207).
+[mc-14] Who carried his kinsman into the forest?
+     The Sheriff
+   * Arthur-a-Bland
+     Gilbert
+     Prince John
+   evidence: “God forbid!” cried Arthur-a-Bland, who was Little John’s cousin, as he hurried to the rescue. And, packing his wounded kinsman upon his own broad shoulders, he soon brought him within the shelter of the forest.
+   explanation shown to the child: Arthur-a-Bland (p. 208).
+[mc-15] When could John expect to get about again?
+     The same hour
+     The next morning
+   * In two or three weeks
+     After a year
+   evidence: Little John’s injury was the most serious of any, but he was assured that in two or three weeks’ time he could get about again, news which caused the active giant to groan mightily.
+   explanation shown to the child: In two or three weeks (p. 208).
+[mc-16] Who was missing with Will Stutely?
+     Friar Tuck
+     Gilbert
+     Prince John
+   * Maid Marian
+   evidence: Will Stutely was missing, and Maid Marian also was nowhere to be found.
+   explanation shown to the child: Maid Marian (p. 209).
+[mc-17] Who had fallen into the Sheriff’s hands?
+   * Stutely
+     Little John
+     David
+     Robin
+   evidence: That evening, while the Sheriff and his wife and daughter sat at supper in the Mansion House, the Sheriff boasted of how he would make an example of the captured outlaw, for Stutely had indeed fallen into his hands.
+   explanation shown to the child: Stutely (p. 209).
+[mc-18] What was tied to the arrow’s shaft?
+     A ring
+   * A little note
+     A feather cap
+     A purse
+   evidence: It was the golden arrow, and on its shaft a little note was tied.
+   explanation shown to the child: A little note (p. 210).
+
+== FACT OR FIB ==
+[tf-1] The Sheriff went to London for help.  -> True   evidence: He went to London to lay his troubles before the King and get more troops to cope with the outlaws.
+[tf-2] The prize arrow had a wooden shaft.  -> False   evidence: Furthermore, an arrow with a golden head and silver shaft would be given to the winner, who would be named the finest archer in all the North Country.
+[tf-3] David warned Robin about treachery.  -> True   evidence: To tell the truth, I’m well informed that the match is a trap.
+[tf-4] Little John proposed leaving their green suits behind.  -> True   evidence: We will leave our suits of Lincoln green behind us.
+[tf-5] Gilbert was the last archer left against Robin.  -> True   evidence: The contest narrowed down until in the end Gilbert and Robin alone were left to shoot for the possession of the arrow with the golden head.
+[tf-6] Robin ordered a retreat with a drum.  -> False   evidence: Then with a clear bugle note, Robin ordered a retreat.
+[tf-7] Arthur-a-Bland carried his kinsman to the forest.  -> True   evidence: “God forbid!” cried Arthur-a-Bland, who was Little John’s cousin, as he hurried to the rescue. And, packing his wounded kinsman upon his own broad shoulders, he soon brought him within the shelter of the forest.
+[tf-8] Marian and Will Stutely were missing.  -> True   evidence: Will Stutely was missing, and Maid Marian also was nowhere to be found.
+[tf-9] Stutely had escaped capture.  -> False   evidence: That evening, while the Sheriff and his wife and daughter sat at supper in the Mansion House, the Sheriff boasted of how he would make an example of the captured outlaw, for Stutely had indeed fallen into his hands.
+[tf-10] A note was tied to the golden arrow.  -> True   evidence: It was the golden arrow, and on its shaft a little note was tied.
+
+== ORDER ==
+  The Sheriff feared Robin’s growing power. He went to London to ask for more troops.
+     evidence: He went to London to lay his troubles before the King and get more troops to cope with the outlaws.
+  She proposed another shooting match with a promise of safety for all. But she meant to trap the outlaws.
+     evidence: We will hold another shooting match!
+  David of Doncaster warned Robin that the match was a trap.
+     evidence: To tell the truth, I’m well informed that the match is a trap.
+  Robin sounded a bugle to order a retreat.
+     evidence: Then with a clear bugle note, Robin ordered a retreat.
+  Arthur-a-Bland, John’s cousin, came to help. He carried John to the forest.
+     evidence: “God forbid!” cried Arthur-a-Bland, who was Little John’s cousin, as he hurried to the rescue. And, packing his wounded kinsman upon his own broad shoulders, he soon brought him within the shelter of the forest.
+  At the evening roll call, Will Stutely and Maid Marian were missing. Robin feared for both.
+     evidence: Will Stutely was missing, and Maid Marian also was nowhere to be found.
+  It was the prize arrow, with a note tied to its shaft. Robin rejected gifts from liars and warned of no mercy.
+     evidence: It was the golden arrow, and on its shaft a little note was tied.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank bank-1: words = ['blue', 'harp', 'note', 'retreat', 'shaft']
+bank bank-2: words = ['Marian', 'Much', 'abbess', 'shoulders', 'winner']
+[fill-6] (book, p. 202) Furthermore, an arrow with a golden head and silver ___ would be given to the winner, who would be named the finest archer in all the North Country.
+   -> ['shaft']
+[fill-10] (book, p. 204) One shall wear white, another red, one yellow, another ___, and thus all shall go in disguise.
+   -> ['blue']
+[fill-21] (book, p. 207) Then with a clear bugle note, Robin ordered a ___.
+   -> ['retreat']
+[fill-33] (book, p. 210) It was the golden arrow, and on its shaft a little ___ was tied.
+   -> ['note']
+[fill-13] (book, p. 205) These five were Little John, Will Scarlet, Will Stutely, ___, and Allan-a-Dale.
+   -> ['Much']
+[fill-29] (book, p. 209) Will Stutely was missing, and Maid ___ also was nowhere to be found.
+   -> ['Marian']
+[fill-26] (book, p. 208) “God forbid!” cried Arthur-a-Bland, who was Little John’s cousin, as he hurried to the rescue. And, packing his wounded kinsman upon his own broad ___, he soon brought him within the shelter of the forest.
+   -> ['shoulders']
+[fill-16] (book, p. 206) The Sheriff believed the ___ of the golden arrow to be Robin Hood, so he secretly sent word for his men-at-arms to close round the group.
+   -> ['winner']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (sample) What foolish thing does the Sheriff do because he cannot capture Robin Hood? Why is this foolish?
+   model: He went to London to get more troops. King Richard was away. Prince John heard him with scorn and told him to devise his own trick. He came away sorrier than ever.
+   mention: He went to London to lay his troubles before the King and get more troops to cope with the outlaws. (p. 201)
+   mention: King Richard was not yet returned from the Holy Land, but Prince John heard him with scorn. (p. 201)
+   mention: Go, get gone, and by yourself devise some trick to trap these rebels. (p. 202)
+   TEACHER GUIDE ORIGINAL: 1. What foolish thing does the Sheriff do because he cannot capture Robin Hood? Why is this foolish?
+[qa-2] CORE (sample) What is the Sheriff’s daughter’s plan? Explain why her plan is sneaky and dishonest.
+   model: She planned a shooting match with a general amnesty. No one would be molested in going and coming, said the proclamation. But the Sheriff planned to arrest Robin. That made the plan dishonest.
+   mention: We will hold another shooting match! (p. 202)
+   mention: As Robin received his prize, bowed and turned away, the Sheriff grasped him about the neck and called upon his men to arrest him. (p. 206)
+   TEACHER GUIDE ORIGINAL: 2. What is the Sheriff’s daughter’s plan? Explain why her plan is sneaky and dishonest.
+[qa-3] CORE (sample) What is Little John’s plan? Why are Robin Hood and his men recognized despite this plan?
+   model: Little John suggested leaving their Lincoln green behind and wearing white, red, yellow and blue. They treated each other as strangers, but their great shooting revealed the archers.
+   mention: We will leave our suits of Lincoln green behind us. (p. 204)
+   mention: Each treated the other as a perfect stranger. (p. 206)
+   mention: Nonetheless, such great shooting could not pass without revealing the archers. (p. 206)
+   TEACHER GUIDE ORIGINAL: 3. What is Little John’s plan? Why are Robin Hood and his men recognized despite this plan?
+[qa-4] (sample) What happens when the Sheriff lays hold of Robin Hood?
+   model: Little John strikes the Sheriff. The Sheriff lets Robin go and recognizes John. Fighting breaks out.
+   mention: As Robin received his prize, bowed and turned away, the Sheriff grasped him about the neck and called upon his men to arrest him. (p. 206)
+   mention: Turning to see who had struck him, he recognized Little John. (p. 206)
+   mention: Meanwhile the other outlaws in the rear fell upon them and put them in confusion. (p. 206)
+   TEACHER GUIDE ORIGINAL: 4. What happens when the Sheriff lays hold of Robin Hood?
+[qa-5] (sample) Describe the battle.
+   model: The crowd confused the guards, and the outlaws in the rear put them in confusion. Robin ordered a retreat. Men were killed and injured. John was wounded. Robin and then Arthur carried him to the forest.
+   mention: Meanwhile the other outlaws in the rear fell upon them and put them in confusion. (p. 206)
+   mention: Then with a clear bugle note, Robin ordered a retreat. (p. 207)
+   mention: David of Doncaster threw a third soldier into the moat, and out through the gate went the foresters in good order, keeping a safe distance between themselves and the soldiers by means of their well-aimed arrows. (p. 207)
+   TEACHER GUIDE ORIGINAL: 5. Describe the battle.
+[qa-6] CORE (sample) Who is missing after the fight?
+   model: Will Stutely was missing, and Maid Marian also was nowhere to be found.
+   mention: Will Stutely was missing. (p. 209)
+   mention: Maid Marian also was nowhere to be found. (p. 209)
+   TEACHER GUIDE ORIGINAL: 6. Who is missing after the fight?
+[qa-7] (sample) What message does the Sheriff receive at the end of the chapter? Explain it.
+   model: The golden arrow came back with a note. Robin said he would take no gifts from liars and show no mercy. The Sheriff had said no one would be molested in going and coming, but he tried to arrest Robin.
+   mention: It was open to all comers, said the proclamation, and no one would be molested in their going and coming. (p. 202)
+   mention: It was the golden arrow, and on its shaft a little note was tied. (p. 210)
+   TEACHER GUIDE ORIGINAL: 7. What message does the Sheriff receive at the end of the chapter? Explain it. QUESTIONS FOR FURTHER DISCUSSION 1. Robin Hood tells the Sheriff that from now on, he will show him no mercy. What do you think changes his mind about how to treat the Sheriff? 2. The mood of a story is the atmosphere, the way it makes the reader feel. Although the mood of many of the Robin Hood tales is light and cheerful, here it turns dark and ominous. What details make this so? 3. Do you think Robin Hood should have listened to his men and avoided the tournament? Why or why not?
+[qa-8] (sample) Robin Hood tells the Sheriff that from now on, he will show him no mercy. What do you think changes his mind about how to treat the Sheriff?
+   model: I think the treachery and the battle change his mind. Men were killed and injured, and Will was captured. Robin had been told that no one would be molested in going and coming.
+   mention: It was open to all comers, said the proclamation, and no one would be molested in their going and coming. (p. 202)
+   mention: Five of the Sheriff’s men were killed outright and a dozen others injured. (p. 207)
+   mention: That evening, while the Sheriff and his wife and daughter sat at supper in the Mansion House, the Sheriff boasted of how he would make an example of the captured outlaw, for Stutely had indeed fallen into his hands. (p. 209)
+   TEACHER GUIDE ORIGINAL: 1. What foolish thing does the Sheriff do because he cannot capture Robin Hood? Why is this foolish?
+[qa-9] (sample) The mood of a story is the atmosphere, the way it makes the reader feel. Although the mood of many of the Robin Hood tales is light and cheerful, here it turns dark and ominous. What details make this so?
+   model: Men were killed and injured. John was wounded, and Will and Marian were missing. The Sheriff said he would hang Will. These details make the mood dark and ominous.
+   mention: Five of the Sheriff’s men were killed outright and a dozen others injured. (p. 207)
+   mention: Robin seized the big fellow with almost superhuman strength, took him on his back and carried him more than a mile. (p. 207)
+   mention: Will Stutely was missing, and Maid Marian also was nowhere to be found. (p. 209)
+   TEACHER GUIDE ORIGINAL: 2. What is the Sheriff’s daughter’s plan? Explain why her plan is sneaky and dishonest.
+[qa-10] (sample) Do you think Robin Hood should have listened to his men and avoided the tournament? Why or why not?
+   model: I think he should have listened to David. David knew the match was a trap. Men were killed and injured, and Will was captured. Another answer is possible with reasons from the book.
+   mention: To tell the truth, I’m well informed that the match is a trap. (p. 204)
+   mention: Five of the Sheriff’s men were killed outright and a dozen others injured. (p. 207)
+   mention: That evening, while the Sheriff and his wife and daughter sat at supper in the Mansion House, the Sheriff boasted of how he would make an example of the captured outlaw, for Stutely had indeed fallen into his hands. (p. 209)
+   TEACHER GUIDE ORIGINAL: 3. What is Little John’s plan? Why are Robin Hood and his men recognized despite this plan?
+
+== DEEP QUESTIONS ==
+[why] Why did the disguises fail?
+   premise: One shall wear white, another red, one yellow, another blue, and thus all shall go in disguise. (p. 204)
+   premise: Nonetheless, such great shooting could not pass without revealing the archers. (p. 206)
+   starter: The disguises failed because...
+   checklist: You used details from the book. (p. 204)
+   checklist: You explained your answer with reasons. (p. 206)
+   talk: Can skill reveal someone as well as clothes?
+[compare] Compare Robin’s response to David with his response to Little John.
+   premise: To tell the truth, I’m well informed that the match is a trap. (p. 204)
+   premise: Let come what will, I’ll try my skill at the tourney. (p. 204)
+   premise: One shall wear white, another red, one yellow, another blue, and thus all shall go in disguise. (p. 204)
+   starter: Robin rejected... but accepted...
+   checklist: You used details from the book. (p. 204)
+   checklist: You explained your answer with reasons. (p. 204)
+   talk: What did each man want Robin to do?
+[whatif] What might have happened if Robin had stayed in the forest?
+   premise: To tell the truth, I’m well informed that the match is a trap. (p. 204)
+   premise: Five of the Sheriff’s men were killed outright and a dozen others injured. (p. 207)
+   starter: If Robin had stayed, he might...
+   checklist: You suggested what might happen. (p. 204)
+   checklist: You explained your answer with reasons. (p. 207)
+   talk: Keep your prediction separate from what the book actually says.
+[judge] Was Robin right to risk going to the match? Use two details.
+   premise: To tell the truth, I’m well informed that the match is a trap. (p. 204)
+   premise: Robin seized the big fellow with almost superhuman strength, took him on his back and carried him more than a mile. (p. 207)
+   starter: I think the risk was... because...
+   checklist: You used details from the book. (p. 204)
+   checklist: You explained your answer with reasons. (p. 207)
+   talk: Can you understand both sides?
+
+== PANELS ==
+--- panel 1 (Reader p. 201)
+  caption: The Sheriff feared Robin’s growing power. He went to London to ask for more troops.
+  alt text: The Sheriff travels toward London.
+  The Sheriff: I need more troops.
+--- panel 2 (Reader p. 201)
+  caption: King Richard had not returned from the Holy Land. Prince John heard the Sheriff with scorn.
+  alt text: Prince John hears the Sheriff’s complaint.
+  Prince John: What have I to do with this?
+--- panel 3 (Reader p. 202)
+  caption: Prince John told the Sheriff to devise his own trick. He must bring a better tale before returning to court.
+  alt text: Prince John sends the Sheriff away.
+  Prince John: Devise your own trick!
+--- panel 4 (Reader p. 202)
+  caption: The Sheriff’s daughter heard what the Prince had said. It gave her an idea.
+  alt text: The Sheriff talks with his daughter.
+  The Sheriff’s daughter: I have an idea.
+--- panel 5 (Reader p. 202)
+  caption: She proposed another shooting match with a promise of safety for all. But she meant to trap the outlaws.
+  alt text: The Sheriff’s daughter explains her plan.
+  The Sheriff’s daughter: We will announce a shooting match.
+--- panel 6 (Reader p. 202)
+  caption: The prize would be an arrow with a golden head and silver shaft. The winner would be named the finest archer in the North Country.
+  alt text: The prize arrow has a gold head and silver shaft.
+  Narrator: A tempting prize.
+--- panel 7 (Reader p. 204)
+  caption: Robin eagerly planned to go to the Fair. His excitement was stronger than his caution.
+  alt text: Robin eagerly speaks to Little John.
+  Robin Hood: We will go to the Fair!
+--- panel 8 (Reader p. 204)
+  caption: David of Doncaster warned Robin that the match was a trap.
+  alt text: David warns Robin about the trap.
+  David of Doncaster: The match is a trap.
+--- panel 9 (Reader p. 204)
+  caption: Robin called the warning cowardly. He insisted on trying his skill.
+  alt text: Robin insists on entering the match.
+  Robin Hood: I will try my skill.
+--- panel 10 (Reader p. 204)
+  caption: Little John suggested leaving their green clothes behind. Different colors could disguise them.
+  alt text: Little John suggests a disguise.
+  Little John: We will wear different colors.
+--- panel 11 (Reader p. 204)
+  caption: Marian, Mistress Dale, and Friar Tuck prepared colored costumes. The men would look like holiday villagers.
+  alt text: Marian, Mistress Dale, and Friar Tuck prepare colored clothes.
+  Maid Marian: These will look like holiday clothes.
+--- panel 12 (Reader p. 205)
+  caption: The men entered Nottingham noisily with other Fair visitors. The guards failed to recognize them.
+  alt text: Disguised Robin and John pass watchful gate guards.
+  Little John: Keep up the disguise.
+--- panel 13 (Reader p. 205)
+  caption: Robin chose five companions to shoot with him. The rest mingled with the crowd and watched the gates.
+  alt text: Robin and his five companions hold their bows at the match.
+  Robin Hood: The others will watch the gates.
+--- panel 14 (Reader p. 205)
+  caption: Gilbert of the White Hand shot very well. At last only he and Robin remained in the contest.
+  alt text: Robin and Gilbert are the two remaining archers.
+  Narrator: Only two archers remain.
+--- panel 15 (Reader p. 205-206)
+  caption: Robin defeated Gilbert by the end of the third round. The excellent shooting gave the outlaws away.
+  alt text: Robin lowers his bow at the target.
+  Narrator: Their skill reveals them.
+--- panel 16 (Reader p. 206)
+  caption: The Sheriff believed the winner was Robin. He secretly ordered his guards to close around the group.
+  alt text: The Sheriff quietly gives a guard orders.
+  The Sheriff: Close round them.
+--- panel 17 (Reader p. 206)
+  caption: The Sheriff delayed the prize ceremony to give the soldiers time. Robin’s men saw the trap closing.
+  alt text: Little John watches the trap closing.
+  Little John: The trap is closing.
+--- panel 18 (Reader p. 206)
+  caption: As Robin turned away with the prize, the Sheriff grabbed his neck and called for his arrest.
+  alt text: The Sheriff reaches toward Robin as Robin turns with the prize.
+  The Sheriff: Arrest him!
+--- panel 19 (Reader p. 206)
+  caption: Little John struck the Sheriff, who let go of Robin. The Sheriff recognized John.
+  alt text: John stands firmly near the surprised Sheriff after freeing Robin.
+  Narrator: Little John frees Robin.
+--- panel 20 (Reader p. 206)
+  caption: The crowd made it hard for the guards to tell visitors from outlaws. Other outlaws attacked from behind.
+  alt text: Guards turn in confusion as outlaws approach.
+  Narrator: The guards are confused.
+--- panel 21 (Reader p. 207)
+  caption: Robin sounded a bugle to order a retreat.
+  alt text: Robin sounds his bugle by the gate.
+  Robin Hood: Retreat!
+--- panel 22 (Reader p. 207)
+  caption: Two guards were killed at the gate, and David threw another into the moat. The outlaws escaped through the gate.
+  alt text: Robin and David escape through the gate.
+  Narrator: The foresters escape in order.
+--- panel 23 (Reader p. 207)
+  caption: The soldiers pressed after them. Five soldiers died, others were injured, and four outlaws had severe cuts.
+  alt text: Soldiers pause outside the forest after the costly fight.
+  Narrator: The fight has a terrible cost.
+--- panel 24 (Reader p. 207)
+  caption: An arrow pierced Little John’s knee. Robin carried him for more than a mile.
+  alt text: Robin carries John along a path outside the forest.
+  Narrator: Robin carries his friend.
+--- panel 25 (Reader p. 207-208)
+  caption: John grew weak. He asked Robin to kill him rather than let the Sheriff capture him. Robin refused both choices.
+  alt text: Robin speaks firmly to his weary friend.
+  Robin Hood: I will not do either thing.
+--- panel 26 (Reader p. 208)
+  caption: Arthur-a-Bland, John’s cousin, came to help. He carried John to the forest.
+  alt text: Arthur carries John into the shelter of the forest.
+  Narrator: Arthur brings his cousin to safety.
+--- panel 27 (Reader p. 208)
+  caption: John and the other four injured men were taken to Friar Tuck’s hermitage. Their wounds were dressed there.
+  alt text: Friar Tuck holds clean cloth near seated John.
+  Friar Tuck: You are safe here.
+--- panel 28 (Reader p. 208)
+  caption: John was told he could get about again in two or three weeks. Waiting made the active giant groan.
+  alt text: John looks impatient at the long recovery ahead.
+  Little John: Two or three weeks!
+--- panel 29 (Reader p. 208-209)
+  caption: At the evening roll call, Will Stutely and Maid Marian were missing. Robin feared for both.
+  alt text: Robin and Will Scarlet wait anxiously after roll call.
+  Robin Hood: Where are Will and Marian?
+--- panel 30 (Reader p. 209)
+  caption: The men knew Will would need rescue if captured. None shrank from the danger.
+  alt text: Robin and David exchange determined looks.
+  Narrator: They are ready to help Will.
+--- panel 31 (Reader p. 209)
+  caption: Will had indeed been captured. At supper the Sheriff boasted that he would have him hanged.
+  alt text: The Sheriff boasts at supper with his wife and daughter.
+  The Sheriff: I have captured Stutely.
+--- panel 32 (Reader p. 209)
+  caption: A message flew through the window and clattered onto the Sheriff’s plate. He sprang back in alarm.
+  alt text: The Sheriff recoils at the arrow on his plate.
+  The Sheriff: What is that?
+--- panel 33 (Reader p. 210)
+  caption: It was the prize arrow, with a note tied to its shaft. Robin rejected gifts from liars and warned of no mercy.
+  alt text: A folded note is tied to the returned prize arrow.
+  Narrator: Robin has returned the prize.
+--- vocabulary impetuous: Acting quickly from strong feelings, without enough thought.
+--- vocabulary kinsman: A male relative.
+--- vocabulary amnesty: A promise to forgive offenses instead of punishing people for them.
+--- vocabulary treachery: Betraying someone’s trust.
+--- vocabulary hermitage: A small home where a person lives apart from others.
+--- vocabulary flinched: Drew back in fear.
+--- true/false 1: The Sheriff went to London for help. He went to London to lay his troubles before the King and get more troops to cope with the outlaws. (p. 201).
+--- true/false 2: The prize arrow had a wooden shaft. Furthermore, an arrow with a golden head and silver shaft would be given to the winner, who would be named the finest archer in all the North Country. (p. 202).
+--- true/false 3: David warned Robin about treachery. To tell the truth, I’m well informed that the match is a trap. (p. 204).
+--- true/false 4: Little John proposed leaving their green suits behind. We will leave our suits of Lincoln green behind us. (p. 204).
+--- true/false 5: Gilbert was the last archer left against Robin. The contest narrowed down until in the end Gilbert and Robin alone were left to shoot for the possession of the arrow with the golden head. (p. 205).
+--- true/false 6: Robin ordered a retreat with a drum. Then with a clear bugle note, Robin ordered a retreat. (p. 207).
+--- true/false 7: Arthur-a-Bland carried his kinsman to the forest. “God forbid!” cried Arthur-a-Bland, who was Little John’s cousin, as he hurried to the rescue. And, packing his wounded kinsman upon his own broad shoulders, he soon brought him within the shelter of the forest. (p. 208).
+--- true/false 8: Marian and Will Stutely were missing. Will Stutely was missing, and Maid Marian also was nowhere to be found. (p. 209).
+--- true/false 9: Stutely had escaped capture. That evening, while the Sheriff and his wife and daughter sat at supper in the Mansion House, the Sheriff boasted of how he would make an example of the captured outlaw, for Stutely had indeed fallen into his hands. (p. 209).
+--- true/false 10: A note was tied to the golden arrow. It was the golden arrow, and on its shaft a little note was tied. (p. 210).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab impetuous: Meaning written for this comic, checked in Reader context p204.
+  vocab kinsman: Meaning written for this comic, checked in Reader context p208.
+  vocab amnesty: Meaning written for this comic, checked in Reader context p202.
+  vocab treachery: Meaning written for this comic, checked in Reader context p204.
+  vocab hermitage: Meaning written for this comic, checked in Reader context p208.
+  vocab flinched: Meaning written for this comic, checked in Reader context p209.
+  comicSays speakers (confirm each is one person): David of Doncaster, Little John, Prince John, Robin Hood, The Sheriff

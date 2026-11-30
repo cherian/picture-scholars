@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 13: How Robin Was Sought by a Tinker ==
+Reader text: 347 lines (pdf p175-190); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

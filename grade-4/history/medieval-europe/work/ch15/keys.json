@@ -1,0 +1,41 @@
+{
+  "source": "Bundled CKHG Medieval Europe Teacher Guide: Chapter 15 report and Timeline Image Card; Unit Assessment Q19, printed p. 193/PDF 199, official c at printed p. 214/PDF 220. Full Q19 and key appended to tg.txt. No activity page exists for this chapter.",
+  "answers": {},
+  "vocab": [
+    "devout",
+    "loophole",
+    "feud",
+    "excommunication",
+    "pilgrimage",
+    "shrine"
+  ],
+  "bqPoints": 6,
+  "timelineYears": [
+    "1170"
+  ],
+  "officialAssessment": [
+    {
+      "id": "unit-q19",
+      "q": "What led to the murder of Thomas Becket?",
+      "o": [
+        "Henry went after Becket because Becket wanted to become the next king.",
+        "Henry’s friends sent soldiers to stop Becket from becoming pope.",
+        "Henry’s angry words were probably misunderstood, and this led to the death of Becket.",
+        "Becket angered the powerful king of England by excommunicating him."
+      ],
+      "officialAnswer": "c",
+      "officialIndex": 2,
+      "scored": false,
+      "reason": "The official option calls Henry’s words probably misunderstood. Reader p. 113 explicitly leaves Henry’s meaning unknown. Keep the official item as a source record; Reader-supported practice mc-meaning-unknown and mc-four-knights teach the uncertainty and the knights’ response."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "source": "Teacher Guide Check for Understanding, printed p. 144/PDF 150",
+      "teacher": "he didn’t actually want Becket to be killed",
+      "reader": "No one really knows what Henry meant by these words.",
+      "pg": 113,
+      "resolution": "Keep the Reader’s uncertainty; do not claim Henry’s intention as fact."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "CKHG Medieval Europe Teacher Guide, validated bundled PDF. Guided reading: printed pp. 46–48. Unit Assessment Q3 and Q4: printed p. 191; official Answer Key: printed p. 214. AP3.1 official key: printed p. 214, also copied in report.txt. Timeline placement: TG printed p. 48.",
+  "answers": {
+    "mc-unit-q3": 0,
+    "mc-unit-q4": 1
+  },
+  "vocab": [
+    "bishop",
+    "victor",
+    "Christian",
+    "convert",
+    "custom",
+    "heir",
+    "holy ceremony"
+  ],
+  "bqPoints": 5,
+  "timelineYears": [
+    "500s",
+    "1054"
+  ],
+  "activityKeys": {
+    "AP3.1": {
+      "1": "Rose Window",
+      "2": "Flying Buttress",
+      "3": "Spire",
+      "4": "Statues",
+      "5": "Pointed Arch",
+      "6": "Gargoyle"
+    }
+  },
+  "activityNotes": {
+    "AP3.1": "The official exercise identifies pictures of architectural elements. Its key is preserved here; no substitute scorable exercise is invented from the Reader."
+  },
+  "timelineNotes": "The Teacher Guide places Gregory’s card under the 500s and the split under the 1000s. The timeline card text in report.txt gives Gregory’s appointment as 590 CE and the split as 1054 CE. The lesson uses the TG placement period 500s and the Reader’s exact split year 1054."
+}

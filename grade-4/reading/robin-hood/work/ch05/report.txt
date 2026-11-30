@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 5: How the Sheriff Lost Three Servants and Found Them Again ==
+Reader text: 257 lines (pdf p70-80); heading check: OK
+
+NO TEACHER'S GUIDE: no official keys or assessment. tg.txt is empty. Practice items need Reader evidence; keys.json gets "answers": {}.

@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 12: How the Outlaws Shot in King Harry’s Tournament ==
+Reader text: 502 lines (pdf p154-174); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

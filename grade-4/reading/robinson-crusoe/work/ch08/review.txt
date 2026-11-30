@@ -1,0 +1,786 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did Crusoe catch sight of to the west, on a very clear day?
+   * Land, far away across the sea
+     A ship, far away at sea
+     Smoke rising from a far island
+     A whale far out in the sea
+   evidence: When I passed my bower and came in view of the sea to the west, it being a very clear day, I caught sight of land.
+   explanation shown to the child: It was a very clear day, and he caught sight of land (pp. 80-81).
+[mc-2] How did Crusoe get his parrot?
+   * He knocked a young parrot down with a stick
+     He caught a young parrot in a net
+     He tamed a parrot that flew to his tent
+     He took a young parrot from its nest
+   evidence: After some pains, I did knock a young parrot down with a stick, and I brought it home, but it was years before I could make him speak.
+   explanation shown to the child: After some pains he knocked a young parrot down with a stick and brought it home (p. 81).
+[mc-3] Why was it harder to come near the goats on the other side of the island?
+   * The country was flat, so they saw him sooner
+     The goats were wilder on that side
+     The woods there were too thick
+     His dog barked and scared them off
+   evidence: Because the country was flat and even, they saw me much sooner.
+   explanation shown to the child: The country was flat and even, so the goats saw him much sooner (pp. 81-82).
+[mc-4] What did Crusoe set up on the shore for a mark?
+   * A large pole
+     A pile of stones
+     A tall wooden cross
+     A flag on a stick
+   evidence: I traveled along the shore to the east, I suppose about twelve miles, and set up a large pole on the shore for a mark.
+   explanation shown to the child: He set up a large pole on the shore for a mark (p. 82).
+[mc-5] How did Crusoe find the kid when he went back to his bower to fetch it?
+   * Almost starved
+     Fat and well fed
+     Gone into the woods
+     Sick with a fever
+   evidence: I found it where I left it, but almost starved.
+   explanation shown to the child: He found it where he left it, but almost starved (p. 83).
+[mc-6] How long had Crusoe been on the island when he began to feel his life was happier than his past life?
+   * Two years
+     Two months
+     Ten years
+     Six weeks
+   evidence: I had been there now two years and had no more prospect of being rescued than the first day I came.
+   explanation shown to the child: He had been there two years, and he began to feel his life now was more happy than his wicked past life (p. 83).
+[mc-7] Before his thoughts changed, what did Crusoe do when the anguish of his situation broke out on him?
+   * He would wring his hands and cry
+     He would sing loudly to cheer himself
+     He would run along the beach and shout
+     He would sit and write in his journal
+   evidence: I would wring my hands and cry like a child.
+   explanation shown to the child: He would wring his hands and cry like a child (p. 83).
+[mc-8] How long did going out with his gun take Crusoe every morning?
+   * Three hours
+     One hour
+     Half an hour
+     Five hours
+   evidence: Daily tasks, such as going out with my gun, which took three hours every morning, and butchering, preserving and cooking what I killed or caught took up a great part of the day.
+   explanation shown to the child: Going out with his gun took three hours every morning (p. 84).
+[mc-9] How many days did Crusoe spend making a long shelf for his cave?
+   * 42 days
+     12 days
+     100 days
+     Two weeks
+   evidence: I spent 42 days to make a long shelf for my cave, which two sawyers could have cut six of from the same tree in half a day.
+   explanation shown to the child: He spent 42 days to make one long shelf (p. 84).
+[mc-10] What did Crusoe do when goats and hares ate his young crop?
+   * He made a hedge around it
+     He moved it to his bower
+     He planted it again by the sea
+     He let the goats have it
+   evidence: I saw no remedy but to make a hedge around it.
+   explanation shown to the child: He saw no remedy but to make a hedge around it (p. 85).
+[mc-11] How did Crusoe guard his crop at night?
+   * He tied his dog by the gate to bark
+     He slept in the field with his gun
+     He kept a fire burning all night
+     He hung Poll's cage by the gate
+   evidence: I shot some of the creatures in daytime and set my dog to guard at night by tying him to a stake by the gate, where he barked all night long so that my enemies left the place.
+   explanation shown to the child: He tied his dog to a stake by the gate, and it barked all night long (p. 85).
+[mc-12] What did Crusoe use to cut his crop?
+   * A sword he had saved from the ship
+     A knife he had saved from the ship
+     The hatchet he had brought ashore
+     A sharp stone he had shaped himself
+   evidence: I cut my crop as well as I could with a sword I had saved out of the ship, cutting off nothing but the ears of grain and carrying them in one of my baskets.
+   explanation shown to the child: He cut his crop with a sword he had saved out of the ship (p. 86).
+[mc-13] What did Crusoe decide to do with the grain from his harvest?
+   * Save it for seed
+     Eat it all at once
+     Feed it to the goats
+     Grind it into flour
+   evidence: I resolved not to taste this crop but to save it for seed, and in the meantime to study how to accomplish this great work of providing myself with bread.
+   explanation shown to the child: He resolved not to taste this crop but to save it for seed (p. 86).
+[mc-14] What did Crusoe want a pot to do that his smaller pots still could not do?
+   * Hold liquid and bear the fire
+     Hold his flour and grain
+     Keep his raisins dry
+     Stand up without a basket
+   evidence: I made smaller pots with better success, but none of these would answer my aim, which was to have an earthen pot that would hold liquid and bear the fire.
+   explanation shown to the child: His aim was an earthen pot that would hold liquid and bear the fire (p. 88).
+[mc-15] What gave Crusoe the idea of how to make pots that bear the fire?
+   * A piece of pot burnt hard as stone in the embers
+     A pot he left out to dry in the hot sun all day
+     A clay jar that held water all through the night
+     A pot that cracked when he set it on the fire
+   evidence: It happened once that, after making a big fire to cook my meat, I found in the embers a broken piece of one of my pots, burnt as hard as stone.
+   explanation shown to the child: After a big fire he found a broken piece of one of his pots in the embers, burnt as hard as stone (p. 88).
+[mc-16] What could Crusoe do once his earthen pot would bear the fire?
+   * Boil meat and make broth
+     Bake loaves of bread
+     Make butter and cheese
+     Dry grapes into raisins
+   evidence: Now I could boil meat and make broth.
+   explanation shown to the child: Now he could boil meat and make broth (p. 90).
+[mc-17] Why was the ship's boat no use to Crusoe?
+   * It lay bottom side up and he could not turn it
+     It had sunk in deep water off the shore
+     It had been smashed to pieces on the rocks
+     It had been carried out to sea by a storm
+   evidence: She would have done well enough, but I could not turn her over any better than I could move the island.
+   explanation shown to the child: He could not turn her over any better than he could move the island (pp. 90-91).
+[mc-18] How many men could Crusoe's big canoe have carried?
+   * 26 men
+     12 men
+     100 men
+     Two men
+   evidence: In the end, I had a very handsome canoe that would have carried 26 men, big enough for me and all my cargo.
+   explanation shown to the child: He had a very handsome canoe that would have carried 26 men (p. 91).
+[mc-19] What did Crusoe forget to think about before he made his canoe?
+   * The difficulty of moving it to the water
+     The difficulty of finding a big enough tree
+     How long it would take to shape the inside
+     How he would make a mast and sail for it
+   evidence: But I did not consider the difficulty, once it was made, of moving it to the water.
+   explanation shown to the child: He did not consider the difficulty, once it was made, of moving it to the water (p. 91).
+[mc-20] What happened to Crusoe's money?
+   * It grew moldy in the damp of the cave
+     He buried it under the floor of the cave
+     He lost it when the current took his boat
+     He kept it locked away in a sea chest
+   evidence: I had no benefit from the parcel of money I had; it grew moldy in the damp of the cave.
+   explanation shown to the child: He had no benefit from his money; it grew moldy in the damp of the cave (p. 92).
+[mc-21] What was the first thing Crusoe made from the skins?
+   * A cap for his head
+     A pair of shoes
+     A coat for the rain
+     A bag for his grain
+   evidence: The first thing I made was a cap for my head, with the fur on the outside to shed rain.
+   explanation shown to the child: The first thing he made was a cap for his head, with the fur on the outside (pp. 93-95).
+[mc-22] What was the main difficulty in making the umbrella?
+   * To make it let down
+     To find enough skins
+     To make it big enough
+     To keep it from leaking
+   evidence: The main difficulty I had was to make it let down.
+   explanation shown to the child: The main difficulty he had was to make it let down (p. 95).
+[mc-27] Why did Crusoe give up his plan to go to the land 40 miles away?
+   * The smallness of his canoe
+     A storm broke his canoe
+     He saw no people there
+     His canal was not finished
+   evidence: However, once it was finished, the smallness of my canoe put an end to my design of venturing to the land I had seen 40 miles away.
+   explanation shown to the child: Once the canal was finished, the smallness of his canoe put an end to that plan (pp. 95-96).
+[mc-23] What did Crusoe find on the east side of the island?
+   * A ledge of rocks stretching two leagues out to sea
+     A sandy bay where a ship lay at anchor
+     A wide river running down to the sea
+     A cliff too steep for his boat to pass
+   evidence: Though the island was not large, when I came to the east side of it, I found a great ledge of rocks that stretched two leagues out to sea, some above water, some under it.
+   explanation shown to the child: He found a great ledge of rocks stretching two leagues out to sea (p. 96).
+[mc-24] What did Crusoe say the current at the point was like?
+   * A millrace
+     A brook
+     A waterfall
+     A whirlpool
+   evidence: But no sooner did I reach the point, not even my boat’s length from it, than I found myself in a great depth of water and in a current like a millrace.
+   explanation shown to the child: He was in a great depth of water and in a current like a millrace (p. 97).
+[mc-25] While the current carried him away, how did Crusoe now see his island?
+   * As the most pleasant place in the world
+     As a prison he was glad to escape
+     As an empty, unlucky rock
+     As too small and lonely to live on
+   evidence: I looked back at my desolate, solitary island as the most pleasant place in the world, and all my heart wished for was just to be there again.
+   explanation shown to the child: He looked back at his island as the most pleasant place in the world (p. 97).
+[mc-26] Who woke Crusoe at his bower by calling his name?
+   * Poll, his parrot
+     His old dog
+     A sailor from a ship
+     His own voice in a dream
+   evidence: I saw my Poll sitting on top of the hedge and immediately knew it was he that spoke to me.
+   explanation shown to the child: He saw his Poll sitting on top of the hedge and knew it was he that spoke (p. 99).
+
+== FACT OR FIB ==
+[tf-1] Crusoe could tell that the faraway land was an island.  -> False   evidence: I could not tell if it was an island or a continent.
+[tf-2] Crusoe saved the young kid alive from his dog.  -> True   evidence: I, running to take hold of it, caught it and saved it alive from the dog.
+[tf-3] Crusoe was very seldom idle.  -> True   evidence: In this frame of mind, I began my third year. I was very seldom idle.
+[tf-4] Crusoe cut his crop with a hatchet.  -> False   evidence: I cut my crop as well as I could with a sword I had saved out of the ship, cutting off nothing but the ears of grain and carrying them in one of my baskets.
+[tf-5] "Poll" was the first word Crusoe heard on the island from any mouth but his own.  -> True   evidence: “Poll” was the first word I ever heard on the island by any mouth but my own.
+[tf-6] Crusoe's first sun-dried pots were handsome jars.  -> False   evidence: In two months of labor, I could make but two ugly earthen things.
+[tf-7] Crusoe's big canoe would have carried 26 men.  -> True   evidence: In the end, I had a very handsome canoe that would have carried 26 men, big enough for me and all my cargo.
+[tf-8] Crusoe made his coat and britches with the fur on the inside.  -> False   evidence: After this I made a suit of clothes, a loose coat and britches that came to the knee, both also with the fur on the outside.
+[tf-9] Crusoe fixed his umbrella at the stern of his boat to keep the sun off.  -> True   evidence: I fixed my umbrella at the stern, like an awning, to keep the sun off me.
+[tf-10] When Crusoe got back to land, he fell on his knees and thanked God.  -> True   evidence: When I was on shore, I fell on my knees and thanked God for delivering me.
+
+== ORDER ==
+  He makes a skin cap with the fur on the outside.
+     evidence: The first thing I made was a cap for my head, with the fur on the outside to shed rain.
+  He makes a loose coat and britches of skins.
+     evidence: After this I made a suit of clothes, a loose coat and britches that came to the knee, both also with the fur on the outside.
+  He makes an umbrella.
+     evidence: After this I spent a great deal of time and pains to make an umbrella.
+  During five quiet years, he digs the canal for his canoe.
+     evidence: For five years after this, nothing extraordinary happened. Besides my plantings, I had one labor, digging the canal, six feet wide and four feet deep, to bring my canoe to the creek, almost a half a mile away.
+  He plans to sail around the island.
+     evidence: My next plan was to make a tour around the island.
+
+== CAUSE -> EFFECT ==
+  Goats and hares ate the young blades of his crop.  =>  He saw no remedy but to make a hedge around it.
+     evidence: Goats and wild creatures I called hares, tasting its sweetness, ate the blades so close, as soon as they came up, that they could get no time to shoot up into stalks. I saw no remedy but to make a hedge around it.
+  He found a piece of pot burnt as hard as stone in the embers.  =>  He began studying how to burn his pots.
+     evidence: It happened once that, after making a big fire to cook my meat, I found in the embers a broken piece of one of my pots, burnt as hard as stone. This set me to studying how to burn my pots.
+  The country was flat and even.  =>  It was much more difficult to come near the goats.
+     evidence: Though there were more goats here than on my side of the island, it was much more difficult to come near them. Because the country was flat and even, they saw me much sooner.
+  He felt a little breeze in his face about noon.  =>  He set up his mast and spread his sail.
+     evidence: However, I worked hard, with all my strength, to keep my boat toward the side of the current and about noon I felt a little breeze in my face. This cheered me a little. By this time I was a frightful distance from the island and should never have known which way to steer if I lost sight of it. I set up my mast and spread my sail to the breeze.
+
+== BOOK QUOTES ("real words") ==
+[quote-poll] "Robin, Robin, Robin, Robinson Crusoe. Poor Robin Crusoe. Where are you, Robin Crusoe?" said by Poll (p. 99)
+   attribution sentence: I saw my Poll sitting on top of the hedge and immediately knew it was he that spoke to me.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['anguish', 'bemoaning', 'covet', 'enterprise', 'folly', 'idle', 'infinite', 'ingratitude', 'reckoning', 'remedy', 'venture']
+bank today: words = ['anguish', 'bemoan', 'covet', 'enterprise', 'folly', 'idle', 'infinite', 'ingratitude', 'reckoning', 'remedy', 'venture']
+[fill-l2e3-10] (book, TG List 2, Exercise 3, item 10, p. 81) Here was also an ___ number of fowl, some of which I had never seen before, and many of them were good meat.
+   -> ['infinite']
+[fill-l2e3-11] (book, TG List 2, Exercise 3, item 11, p. 83) Before, as I walked about hunting, the ___ of my situation, how I was a prisoner locked up with the eternal bars of the ocean, would break out on me suddenly.
+   -> ['anguish']
+[fill-l2e3-12] (book, TG List 2, Exercise 3, item 12, p. 84) I was very seldom ___.
+   -> ['idle']
+[fill-l2e3-13] (book, TG List 2, Exercise 3, item 13, p. 85) I saw no ___ but to make a hedge around it.
+   -> ['remedy']
+[fill-b-folly] (book, p. 92) Now I saw the ___ of beginning the work before we count the cost and judge rightly our own strength to go through with it.
+   -> ['folly']
+[fill-l2e3-14] (book, TG List 2, Exercise 3, item 14, p. 92) There was nothing to ___. I was king over the whole country and had no rivals.
+   -> ['covet']
+[fill-l2e3-15] (book, TG List 2, Exercise 3, item 15, p. 93) All our discontent about what we want springs from our ___ for what we have.
+   -> ['ingratitude']
+[fill-l3e3-1] (book, TG List 3, Exercise 3, item 1, p. 96-97) I thought of giving up my ___, not knowing how far it might take me out to sea and doubting that I should ever get back again.
+   -> ['enterprise']
+[fill-l3e3-2] (book, TG List 3, Exercise 3, item 2, p. 97) When I saw the full extent of it, I decided to ___ on.
+   -> ['venture']
+[fill-l3e3-3] (book, TG List 3, Exercise 3, item 3, p. 99) It was in such ___ language that I used to talk to him, and he had learned it perfectly.
+   -> ['bemoaning']
+[fill-l2e2-3] (tg, TG List 2, Exercise 2, item 3, p. 81) Looking up into the sky on a clear night makes space appear to be ___.
+   -> ['infinite']
+[fill-l2e2-7] (tg, TG List 2, Exercise 2, item 7, p. 83) It's hard to imagine the ___ that young parents felt when both their children were reported missing after school.
+   -> ['anguish']
+[fill-l2e2-15] (tg, TG List 2, Exercise 2, item 15, p. 84) Cindy's mother accused her of being ___ because she liked to smell the flowers lazily instead of working in the garden.
+   -> ['idle']
+[fill-l2e2-6] (tg, TG List 2, Exercise 2, item 6, p. 85) After the treehouse fell down, Peter and Beth decided the only ___ was to build it again with a better design.
+   -> ['remedy']
+[fill-l2e2-12] (tg, TG List 2, Exercise 2, item 12, p. 92) Erika couldn't help but ___ her neighbor's new, fuzzy, yellow kittens, even though she knew she couldn't have one.
+   -> ['covet']
+[fill-l2e2-2] (tg, TG List 2, Exercise 2, item 2, p. 93) The teacher thought the new student displayed ___ when really Luisa just didn't know how to say “thank you” in English.
+   -> ['ingratitude']
+[fill-l3e2-7] (tg, TG List 3, Exercise 2, item 7, p. 96) All the people working on the ___ to put a man on the moon by 1970 were filled with excitement.
+   -> ['enterprise']
+[fill-l3e2-4] (tg, TG List 3, Exercise 2, item 4, p. 97) Frank decided to ___ into the deep end of the pool even though he had never swum in water over his head.
+   -> ['venture']
+[fill-l3e2-11] (tg, TG List 3, Exercise 2, item 11, p. 99) Because Mrs. O'Malley was known to ___ her fate, no one believed her when she really did have something to complain about.
+   -> ['bemoan']
+
+== ASIDES (our framing, not the book: is it fair, short, attributed to Crusoe, and recorded in tg-edits.md?) ==
+[savages] after panel 4: What Crusoe thinks, and what we know:  This story is told by Crusoe himself, in a book written long ago. He calls the people who come to the island “savages.” People used that word then to look down on others, and we do not use it today. The visitors were Indigenous people of the Caribbean, and the book tells only Crusoe’s side of the story. As you read, ask: what does Crusoe think, and how might the other people see it? 
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-4] CORE (tg) Show how Crusoe finds ways to save his first crop of barley from being eaten before he harvests it?
+   model: He fenced the crop in with a hedge, shot some of the creatures, and tied his dog to a stake by the gate at night, where it barked all night. Then the birds were a problem, so he fired at them and hung the three he killed in the plot as scarecrows. This worked: the birds would not come at the grain.
+   mention: A hedge around the crop (p. 85)
+   mention: His dog tied by the gate at night (p. 85)
+   mention: Scarecrows to keep the birds away (p. 86)
+   TEACHER GUIDE ORIGINAL: 4. Show how Crusoe comes up with ways to save his first crop of barley from being eaten before he harvests it. He fences it in with a hedge, shoots some of the creatures, and keeps his dog tied up there at night to protect the plot. The birds are still a problem, so he shoots at them and hangs the three he kills in the plot as scarecrows. This works.
+[qa-6] CORE (tg) How is he finally able to figure out how to make a pot that will serve his needs?
+   model: After a big fire, he found a broken piece of one of his pots in the embers, burnt as hard as stone. This gave him the idea of burning his pots. He piled three large pots together, put firewood all around them, and fed the fire until the pots glowed red-hot. He watched them all night so the fire did not die down too fast. He said, "No joy was ever equal to mine" when he found his pot would bear the fire.
+   mention: The broken piece burnt hard as stone in the embers (p. 88)
+   mention: He built a fire all around the pots until they glowed red-hot (p. 88)
+   mention: He watched them all night (p. 90)
+   TEACHER GUIDE ORIGINAL: 6. How is he finally able to figure out how to make a pot that will serve his needs? 48 He finds a broken piece of one of his early attempts at making a pot burned as hard as stone in the fire. This gives him the idea of creating a kind of kiln of flame around the pots and building up the fire till they glow inside it. He stays up all night so the fire doesn't die down too fast and says "No joy could ever equal mine" when the project is successful.
+[qa-8] CORE (tg) What mistake does Crusoe make when he builds a canoe?
+   model: He did not think about how he would move the canoe to the water before he built it. When it was finished, it lay about 100 yards from the creek with a hill in the way, and it was too heavy for him to move. He decided to cut a canal to bring the water to it, and found that would take ten or twelve years.
+   mention: He did not consider how to move it to the water before he built it (p. 91)
+   mention: It was too heavy to move, with a hill in the way (p. 92)
+   TEACHER GUIDE ORIGINAL: 8. What mistake does Crusoe make when he builds a canoe? When it is finished it is 100 yards away from water and too heavy for Crusoe to move so he resolves to cut a canal to it, even if this job takes years.
+[qa-12] CORE (tg) What happens that makes Crusoe think he will never get back on shore?
+   model: He had to go far out to sea to get around a ledge of rocks. At the point he was caught in a current like a millrace that carried him farther and farther out to sea, and his paddles did nothing. He worked hard to keep his boat toward the side of the current. About noon a breeze came, so he spread his sail, found another current going toward the island, and got back to land.
+   mention: He had to go out to sea to get around the rocks (p. 96)
+   mention: A current carried him farther and farther out to sea (p. 97)
+   mention: There was no wind, and his paddles did nothing (p. 97)
+   TEACHER GUIDE ORIGINAL: 12. What happens that makes Crusoe think he will never get back on shore? 49 He is forced to go out to sea to get around a point of rocks and, once out there, he gets caught in a current that is taking him further out to sea. He keeps his boat turned sideways to the current, and when a breeze lifts he hoists his sail and heads back to land, catching a favorable current on the way in.
+[qa-1] (tg) What is dangerous about the people who live on the savage coast?
+   model: Crusoe thought the land he saw might be the "savage coast," between Spanish country and Brazil. He had heard that the people there were cannibals: he said they killed and ate the people who fell into their hands. (This is what Crusoe believed.)
+   mention: Crusoe believed the people there were cannibals (p. 81)
+   mention: He says he "had heard" this: it is what he was told, not something he saw (p. 90)
+   TEACHER GUIDE ORIGINAL: 1. What is dangerous about the people who live on the savage coast? It is the land between the Spanish Coast and Brazil, where cannibals live who eat any men that fall into their hands.
+[qa-2] (tg) Summarize how Crusoe says his attitude changed after two years on the island, especially concerning what makes him happy.
+   model: He felt that his life now, even with all its miseries, was happier than the "wicked" life he led in his past days. Before, he felt like a prisoner and would cry like a child. Now he said that if God did not forget him, it did not matter if all the world should forget him.
+   mention: Before: he felt like a prisoner and would cry like a child (p. 83)
+   mention: Now: his life felt happier than his wicked past life (p. 83)
+   mention: If God remembered him, being forgotten by the world mattered less (p. 83)
+   TEACHER GUIDE ORIGINAL: 2. Summarize how Crusoe says his attitude has changed after two years on the island, especially concerning what makes him happy. He realizes this life is happier than the one he led in his "wicked" days. He believes that nothing matters as long as God has not forgotten him.
+[qa-3] (tg) Based on his insights about happiness, what does Crusoe admit is strange about his primary goal?
+   model: He saw it was strange to be thankful for "a condition that I wished so heartily to be delivered from." In other words, he was happier, but he still wanted to be rescued.
+   mention: He might be happier alone than in the world (p. 83-84)
+   mention: He still wished to be delivered (rescued) (p. 84)
+   TEACHER GUIDE ORIGINAL: 3. Based on his insights about happiness, what does Crusoe admit is strange about his primary goal? He sees the irony in being thankful for "a condition that I wished so heartily to be delivered from." In other words, despite being content he still wants to be rescued.
+[qa-5] (tg) Why is Crusoe determined to make pots?
+   model: He wanted an earthen pot that would hold liquid and bear the fire. With one, he could boil meat and make broth.
+   mention: A pot that would hold liquid and bear the fire (p. 88)
+   mention: Now he could boil meat and make broth (p. 90)
+   TEACHER GUIDE ORIGINAL: 5. Why is Crusoe determined to make pots? He wants to be able to heat liquids over the fire.
+[qa-7] (tg) Why is the longboat from his original ship of no use to Crusoe?
+   model: The ship's boat had been blown up on the shore with its bottom side up, and Crusoe could not turn it over, even when he tried with levers and digging away the sand. After four weeks he gave up.
+   mention: It lay on the shore bottom side up (p. 90)
+   mention: He could not turn it over, even with levers (p. 90-91)
+   TEACHER GUIDE ORIGINAL: 7. Why is the longboat from his original ship of no use to Crusoe? It had blown up on the shore upside down and Crusoe isn't strong enough to turn it over, even when he tries with levers.
+[qa-9] (tg) After four years on the island, what has Crusoe learned about wealth and money?
+   model: He learned that things are only good as far as we can use them. His money grew moldy in the damp cave, and he would have given it all for a dozen tobacco pipes, a handmill, some beans and peas, or a bottle of ink. He said, "All our discontent about what we want springs from our ingratitude for what we have."
+   mention: Things are only good as far as we can use them (p. 92)
+   mention: His money was no use and grew moldy (p. 92)
+   mention: "All our discontent ... springs from our ingratitude for what we have" (p. 93)
+   TEACHER GUIDE ORIGINAL: 9. After four years on the island, what has Crusoe learned about wealth and money? He realizes that things only have worth if people can use them so there is no point in acquiring more things than one really needs. He has a major insight about human nature: "All our discontent about what we want springs from our ingratitude for what we have."
+[qa-10] (tg) Explain how Crusoe’s clothes are well suited to his environment.
+   model: The sun blistered his skin, so he needed clothes; with a shirt and a hat he was twice as cool. His skin cap, coat and britches had the fur on the outside to shed the rain, and they kept him very dry. His umbrella helped against the heat.
+   mention: Clothes protected him from the hot sun (p. 93)
+   mention: The fur on the outside shed the rain and kept him dry (p. 95)
+   TEACHER GUIDE ORIGINAL: 10. Explain how Crusoe's clothes are well suited to his environment. They are made to protect him from the sun and to keep rain from getting inside them. They keep him both cool and dry.
+[qa-11] (tg) Once Crusoe finally gets the canoe in the water, where does he intend to go?
+   model: He wanted to sail all around the island, to tour his "kingdom." His canoe was too small to sail to the land he had seen 40 miles away, so he gave up that plan.
+   mention: His canoe was too small to go to the land 40 miles away (p. 95-96)
+   mention: His next plan was a tour around the island (p. 96)
+   TEACHER GUIDE ORIGINAL: 11. Once Crusoe finally gets the canoe in the water, where does he intend to go? He wants to sail all around his "kingdom" and make a tour of it. He has realized that the boat is not big enough to attempt to sail to the land he can see in the distance.
+[qa-13] (tg) What has Crusoe learned from this experience?
+   model: When he was afraid he would never get back, he looked back at his island as "the most pleasant place in the world." He said, "We never know how to value what we enjoy, except by the lack of it."
+   mention: Out at sea, his island seemed the most pleasant place in the world (p. 97)
+   mention: We never know how to value what we enjoy, except by the lack of it (p. 97)
+   TEACHER GUIDE ORIGINAL: 13. What has Crusoe learned from this experience? When he's afraid he'll never get back to his island, he looks back to it as "the most pleasant place in the world." He universalizes this insight when he says, "We never know how to value what we enjoy, except by the lack of it."
+[qa-14] (tg) What does Crusoe’s parrot know how to say?
+   model: Poll could say his own name, "Poll," and Crusoe's name: "Robin, Robin, Robin, Robinson Crusoe. Poor Robin Crusoe. Where are you, Robin Crusoe?" He also said "How did I come here?" and "Where have I been?"
+   mention: His own name, Poll (p. 86)
+   mention: Crusoe's name: "Poor Robin Crusoe" (p. 99)
+   mention: "How did I come here?" and "Where have I been?" (p. 100)
+   TEACHER GUIDE ORIGINAL: 14. What does Crusoe's parrot know how to say? It can say Crusoe's name and various laments about how he came to the island.
+[qa-15] (tg) Based on the parrot’s tone, what can you tell about Crusoe’s mood when he taught the bird to say these things?
+   model: Crusoe said the parrot spoke in "bemoaning language," the way he used to talk to him. So when Crusoe taught Poll these words, he must have been feeling sad and miserable ("Poor Robin Crusoe").
+   mention: Poll spoke in sad "bemoaning" words, the way Crusoe used to talk to him (p. 99)
+   mention: So Crusoe was sad and complaining when he taught Poll (p. 99)
+   TEACHER GUIDE ORIGINAL: 15. Based on the parrot's tone, what can you tell about Crusoe's mood when he taught the bird to say these things? Because he refers to the "bemoaning language," Crusoe seems to recognize that he taught the parrot in the early days when he was still complaining about his situation and had not yet had the insight that allows him to be content. 50
+
+== DEEP QUESTIONS ==
+[why] Why did Crusoe say he saw "the folly" of building his big canoe?
+   premise: He did not consider the difficulty of moving the canoe to the water. (p. 91)
+   premise: It lay about 100 yards from the creek, with a hill in the way, and he could not stir it. (p. 92)
+   starter: Crusoe saw the folly because...
+   checklist: He began the work before he thought about moving the canoe to the water. (p. 91)
+   checklist: The canoe was too heavy to move, and a hill was in the way. (p. 92)
+   checklist: A canal would take ten or twelve years: he had not counted the cost first. (p. 92)
+   talk: Have you ever started something before you planned how to finish it? What happened?
+[compare] Compare how Crusoe felt about his island in his early days with how he felt when the current was carrying him out to sea.
+   premise: Before, he felt like a prisoner locked up with the eternal bars of the ocean. (p. 83)
+   premise: Out at sea, he looked back at his island as the most pleasant place in the world. (p. 97)
+   starter: In his early days Crusoe felt... but out at sea he felt...
+   checklist: Early on, the island felt like a prison, and he cried like a child. (p. 83)
+   checklist: Out at sea, all he wished for was to be back on his island. (p. 97)
+   checklist: His lesson: "We never know how to value what we enjoy, except by the lack of it." (p. 97)
+   talk: Is there something you only found out you loved when you could not have it?
+[whatif] What if Crusoe had not found a way to keep the birds away from his grain?
+   premise: He foresaw that the birds would devour all his hopes and that he would be starved. (p. 85)
+   premise: He saved the crop he did get for seed. (p. 86)
+   starter: If the birds had eaten the grain, then...
+   checklist: You said what might have happened to his crop. (p. 85)
+   checklist: You used a book fact, such as his saving the crop for seed. (p. 86)
+   checklist: You explained how losing the crop might affect his food or his future planting. (p. 86)
+   talk: What do you think was Crusoe's smartest idea for saving his crop?
+[judge] Crusoe says things are only good as far as we can use them, so his money was worth nothing on the island. Do you agree? Use two facts from the book.
+   premise: His money grew moldy in the damp of the cave. (p. 92)
+   premise: He would have given it all for tobacco pipes, a handmill, beans and peas, or a bottle of ink. (p. 92-93)
+   starter: I think Crusoe is / is not right, because...
+   checklist: You said what you think: is Crusoe right or not? (p. 92)
+   checklist: You used one fact, such as his money growing moldy in the cave. (p. 92)
+   checklist: You used a second fact, such as the things he would have traded it all for. (p. 92-93)
+   checklist: You explained how your two facts support what you think. Either side can be a good answer. (p. 80-100)
+   talk: If you were alone on an island, what would you trade a bag of gold for?
+
+== PANELS ==
+--- panel 1 (Reader p. 80)
+  caption: Crusoe wants to see the  whole island . He sets out to cross it, with his gun, a hatchet, his dog, extra powder and shot, two biscuits and a big bunch of raisins.
+  alt text: Crusoe sets out on a journey with his gun, a hatchet and his dog.
+  Crusoe: Today I cross the whole island!
+--- panel 2 (Reader p. 80-81)
+  caption: Past his bower he can see the sea to the  west . It is a very clear day, and far across the water he sees  land !
+  alt text: Crusoe sees land far away across the sea to the west.
+  Crusoe: Land! Far away across the sea!
+--- panel 3 (Reader p. 81)
+  caption: He cannot tell if it is an island or a  continent . It lies very high and very far away. He thinks it must be part of  America , near Spanish lands.
+  alt text: Crusoe shades his eyes and studies the faraway land.
+  Crusoe: An island, or a continent? Part of America, I think.
+--- panel 4 (Reader p. 81)
+  caption: If it is not the Spanish coast, he thinks, it is the “savage coast” between Spanish country and  Brazil . Crusoe has heard that the people there are  cannibals : people who eat other people.
+  alt text: Crusoe looks at the distant land with a worried face.
+  Crusoe: If it is not the Spanish coast... who lives there?
+--- panel 5 (Reader p. 81)
+  caption: This side of the island is much more  pleasant  than his. The open fields are sweet, with flowers, grass and fine woods.
+  alt text: Open fields full of flowers and grass, with fine woods.
+  Crusoe: This side is even nicer than mine.
+--- panel 6 (Reader p. 81)
+  caption: He sees many  parrots . He wants a tame one to teach to talk. After some work he knocks a young parrot down with a stick and takes it home. It will be years before it speaks!
+  alt text: Crusoe holds a young parrot gently in his hands while parrots sit in the trees.
+  Crusoe: I will teach you to speak to me.
+--- panel 7 (Reader p. 81)
+  caption: There are so many birds that Crusoe calls their number  infinite . He means they seem to have no end. Some he has never seen before, and many are good to eat.
+  alt text: Many kinds of birds by the shore.
+  Crusoe: So many birds I have never seen!
+--- panel 8 (Reader p. 81-82)
+  caption: There are more  goats  here than on his side, but they are harder to get near. The land is flat and even, so they see him much sooner.
+  alt text: Goats on flat open ground run off while Crusoe is still far away.
+  Crusoe: They see me coming from so far away!
+--- panel 9 (Reader p. 82)
+  caption: He walks along the shore to the  east , about twelve miles. He sets up a large  pole  on the shore as a mark, then heads home.
+  alt text: Crusoe plants a large pole upright on the beach as a mark.
+  Crusoe: My mark. Next time I will come around to here.
+--- panel 10 (Reader p. 82)
+  caption: On the way, his dog catches a young  kid  (a baby goat). Crusoe runs and saves it alive from the dog. Maybe he could raise tame goats for food!
+  alt text: Crusoe holds a young goat safe in his arms while his dog looks up.
+  Crusoe: Got you, little one. You are safe.
+--- panel 11 (Reader p. 82)
+  caption: He makes a  collar  for the kid and leads it along. At his bower he leaves it inside the fence.
+  alt text: Crusoe leads the little goat by a collar toward his bower.
+  Crusoe: Stay here at my bower for now.
+--- panel 12 (Reader p. 82)
+  caption: He has been away a whole  month . He is so happy to come back to his old home and lie down in his  hammock . He decides never to go far from it again.
+  alt text: Crusoe lies happily in his hammock at home.
+  Crusoe: Home! Nothing is better.
+--- panel 13 (Reader p. 82-83)
+  caption: For a week he rests, and makes a  cage  for his parrot. He names him  Poll . Poll starts to get tame and to know him.
+  alt text: Crusoe makes a small cage for his parrot.
+  Crusoe: A home for you, Poll.
+--- panel 14 (Reader p. 83)
+  caption: Then he fetches the kid. It is almost  starved , so he feeds it branches. After that it follows him like a dog and never wants to leave him.
+  alt text: The little goat follows Crusoe like a dog.
+  Crusoe: You follow me like a dog!
+--- panel 15 (Reader p. 83)
+  caption: He has been on the island two years now, with no more hope of rescue than on the first day. But he feels his life now is  happier  than the wicked life he led before.
+  alt text: Crusoe sits peacefully by his home, looking calm.
+  Crusoe: Somehow I am happier now than I was before.
+--- panel 16 (Reader p. 83)
+  caption: Before, when he walked about hunting, the  anguish  (great suffering) of his situation would break out suddenly. He felt like a  prisoner , locked up by the ocean. He wrung his hands and cried like a child.
+  alt text: A memory: Crusoe crying alone on the beach, wringing his hands.
+  Crusoe: I am a prisoner, and the ocean is my bars.
+--- panel 17 (Reader p. 83)
+  caption: But now he has new thoughts. He tells himself: if  God  does not forget me, what does it matter if all the world forgets me?
+  alt text: Crusoe looks up at the sky with a calm, hopeful face.
+  Crusoe: If God does not forget me, that is enough.
+--- panel 18 (Reader p. 83-84)
+  caption: He thinks he may be happier alone than he would have been in the world. That thought  shocks  him. How can he be thankful for a life he wishes so much to be rescued from?
+  alt text: Crusoe stops, surprised by his own thought.
+  Crusoe: How can I be thankful for this, and still want to leave?
+--- panel 19 (Reader p. 84)
+  caption: So he begins his  third year . He is very seldom  idle . Hunting with his gun takes three hours every morning, and the middle of the day is too hot to go out.
+  alt text: Crusoe comes home in the morning with his gun, busy with his day.
+  Crusoe: Hunting, cooking, working: always busy.
+--- panel 20 (Reader p. 84)
+  caption: With no proper tools, everything takes a long time. He spends  42 days  making one long shelf for his cave. Two sawyers with a saw could have cut six from the same tree in half a day!
+  alt text: Crusoe chops a big log by hand to make one plank.
+  Crusoe: 42 days for one shelf!
+--- panel 21 (Reader p. 84)
+  caption: He hacks away both sides of the log until it is light enough to move, then makes each side smooth.  Labor and patience  carry him through.
+  alt text: Crusoe smooths one side of a thick wooden plank.
+  Crusoe: Labor and patience.
+--- panel 22 (Reader p. 84-85)
+  caption: His second crop of barley and rice looks good. But  goats  and wild creatures he calls  hares  eat the young blades as soon as they come up.
+  alt text: Goats and hares nibble the young green shoots of Crusoe's crop.
+  Crusoe: Oh no! They are eating it all!
+--- panel 23 (Reader p. 85)
+  caption: He sees no other  remedy  (way to fix it): he must make a  hedge  around it. The field is small, so he fences it all in three weeks.
+  alt text: Crusoe builds a hedge fence around his small field.
+  Crusoe: A hedge will keep them out.
+--- panel 24 (Reader p. 85)
+  caption: He ties his dog to a stake by the  gate  at night. The dog barks all night long, and the animals leave the field alone.
+  alt text: At night, Crusoe's dog is tied by the gate and barks.
+  Crusoe: Bark all night, good dog!
+--- panel 25 (Reader p. 85)
+  caption: Soon the grain grows strong and begins to ripen. But now  birds  of many kinds surround his crop, as if waiting for him to leave.
+  alt text: Many kinds of birds stand around Crusoe's grain field, watching him.
+  Crusoe: They are waiting for me to go!
+--- panel 26 (Reader p. 85)
+  caption: He fires his gun among them, and a whole  cloud of birds  rises up out of the grain itself! He fears they will eat everything and he will starve.
+  alt text: A cloud of birds bursts up out of the grain after Crusoe fires his gun.
+  Crusoe: There were even more hiding in it!
+--- panel 27 (Reader p. 85-86)
+  caption: As he walks away, he sees the  thieves  sitting in all the trees. As soon as he is out of sight, they drop down into the grain again.
+  alt text: Birds sit in all the trees around the field, waiting.
+  Crusoe: Thieves, all of you!
+--- panel 28 (Reader p. 86)
+  caption: He shoots and kills three birds, then hangs them up as  scarecrows  to scare the others away. It works: the birds stay away from the grain.
+  alt text: The grain field is safe; birds keep away in the distant trees.
+  Crusoe: Now they keep away.
+--- panel 29 (Reader p. 86)
+  caption: At harvest time he cuts his crop with a  sword  he saved from the ship. He cuts off only the ears of grain and carries them in one of his  baskets .
+  alt text: Crusoe cuts the heads of grain with a sword and puts them in a basket.
+  Crusoe: Only the ears of grain. Into the basket!
+--- panel 30 (Reader p. 86)
+  caption: He rubs the husks off in his hands. He has two  bushels  of rice and two and a half bushels of barley.
+  alt text: Crusoe rubs husks off grain in his hands beside two piles of grain.
+  Crusoe: Two bushels of rice, two and a half of barley.
+--- panel 31 (Reader p. 86)
+  caption: But how can he make  bread ? He does not know how to grind the grain or bake it. He decides to save this crop for  seed  and work it out.
+  alt text: Crusoe scratches his head, looking at his grain.
+  Crusoe: How do I grind grain? How do I bake bread?
+--- panel 32 (Reader p. 86-88)
+  caption: When it rains, he teaches his parrot to speak. Poll quickly learns his own name. “Poll” is the first word Crusoe hears on the island from any mouth but his own!
+  alt text: Inside the cave on a rainy day, Crusoe teaches Poll to talk.
+  Poll: Poll! Poll!
+  Crusoe: He said his name!
+--- panel 33 (Reader p. 88)
+  caption: He has long wanted to make  pottery . If he can find clay, he might  botch up  (make clumsily) a pot to dry in the sun, for dry things like flour.
+  alt text: Crusoe shapes a lumpy pot from clay.
+  Crusoe: A pot for dry things, like flour.
+--- panel 34 (Reader p. 88)
+  caption: Many pots crack in the sun or fall to pieces when he picks them up. After two months he has only two  ugly  pots. He says he cannot even call them jars.
+  alt text: Cracked and broken clay pots lie in the sun.
+  Crusoe: I cannot even call them jars.
+--- panel 35 (Reader p. 88)
+  caption: He sets the two pots inside  wicker baskets  he makes on purpose to protect them.
+  alt text: Two ugly clay pots sit inside wicker baskets.
+  Crusoe: The baskets will keep them safe.
+--- panel 36 (Reader p. 88)
+  caption: Smaller pots go better, but they still cannot do what he really wants: hold  liquid  and bear the  fire .
+  alt text: Crusoe looks at small dried pots, wishing for one he could cook in.
+  Crusoe: I need a pot that can go on the fire.
+--- panel 37 (Reader p. 88)
+  caption: One day, after a big fire to cook his meat, he finds a broken piece of pot in the  embers . It is burnt as hard as  stone !
+  alt text: Crusoe notices a hardened piece of pot among the embers.
+  Crusoe: Hard as stone! The fire did this!
+--- panel 38 (Reader p. 88)
+  caption: So he piles three large pots together and puts firewood all around them. He feeds the fire until the pots glow  red-hot , and lets them stand in that heat for six hours.
+  alt text: Three pots in a pile glow red-hot inside a ring of burning wood.
+  Crusoe: Red-hot, all the way through!
+--- panel 39 (Reader p. 90)
+  caption: He watches them all night so the fire does not die too fast. In the morning he has three very good pots. They are not handsome, but they are good!
+  alt text: In the morning Crusoe holds up a hard, plain pot.
+  Crusoe: Three good pots!
+--- panel 40 (Reader p. 90)
+  caption: No joy is ever equal to his when his pot can bear the fire. Now he can  boil meat  and make  broth !
+  alt text: A clay pot of broth bubbles over a fire.
+  Crusoe: Hot broth at last!
+--- panel 41 (Reader p. 90)
+  caption: All this time he thinks about the far-off land. He secretly wishes to be on that shore, so he might escape. He does not think yet about the dangers there. Those fears come to him later.
+  alt text: Crusoe looks toward the far side of the island, dreaming.
+  Crusoe: From there, maybe I could escape...
+--- panel 42 (Reader p. 90-91)
+  caption: He thinks of the ship's  boat , blown up on the shore  bottom side up . He tries to turn it over with levers and digging, but he cannot. After four weeks he gives up.
+  alt text: Crusoe pushes a lever under a big upside-down boat on the sand.
+  Crusoe: I could no more turn her over than move the island!
+--- panel 43 (Reader p. 91)
+  caption: Next he thinks of making a  canoe , the way the native people do, by hollowing out a tree trunk. It seems easy. But he does not think about how he will get it to the water.
+  alt text: Crusoe looks up at a huge cedar tree, planning a canoe.
+  Crusoe: Make it first, then find a way to move it!
+--- panel 44 (Reader p. 91)
+  caption: He cuts down a  cedar  tree. The stump is five feet, ten inches across, and the trunk goes 22 feet before the branches begin.
+  alt text: A huge felled cedar trunk lies beside its broad stump.
+  Crusoe: What a giant tree!
+--- panel 45 (Reader p. 91)
+  caption: It takes him many months: weeks to cut it down and trim it, a month to shape the outside, and three more months to clear the inside, with only a  mallet and chisel .
+  alt text: Crusoe chips out the inside of the trunk with a mallet and chisel.
+  Crusoe: Tap, tap, tap... month after month.
+--- panel 46 (Reader p. 91)
+  caption: At last he has a very handsome canoe. It could carry  26 men , big enough for him and all his cargo!
+  alt text: A huge finished canoe lies in the woods, far from the water.
+  Crusoe: A canoe big enough for 26 men!
+--- panel 47 (Reader p. 92)
+  caption: Now it must get into the water. But it lies about  100 yards  from the creek, with a hill in the way. He cannot move it at all.
+  alt text: Crusoe pushes with all his might but the big canoe does not move.
+  Crusoe: It will not move even an inch!
+--- panel 48 (Reader p. 92)
+  caption: He plans a  canal  to bring the water to the canoe. Then he sees it would take ten or twelve years! He sees the  folly  of starting work before counting the cost.
+  alt text: Crusoe looks from a short, freshly started ditch toward the faraway creek.
+  Crusoe: I should have counted the cost first.
+--- panel 49 (Reader p. 92)
+  caption: He finishes his  fourth year . Here there is nothing to  covet  (to want what others have). He thinks of himself as king over the whole country, with no rivals.
+  alt text: Crusoe looks out over the island, calm and content.
+  Crusoe: Nothing to covet. No rivals.
+--- panel 50 (Reader p. 92-93)
+  caption: His money is no use to him. It grows  moldy  in the damp cave. He would give it all for a dozen tobacco pipes, a handmill to grind grain, some beans and peas, or a bottle of ink.
+  alt text: Crusoe holds moldy coins in the damp cave.
+  Crusoe: I would trade it all for a bottle of ink!
+--- panel 51 (Reader p. 93)
+  caption: He learns to look on the  bright side : to think about what he has, not what he wants. He says all our discontent about what we want comes from  ingratitude : not being thankful for what we have.
+  alt text: Crusoe smiles, looking at the things he has around him.
+  Crusoe: Think of what I have, not what I want.
+--- panel 52 (Reader p. 93)
+  caption: His clothes begin to wear out. He cannot go without them, because the hot  sun  blisters his skin and gives him headaches. With a shirt and a hat he is twice as cool.
+  alt text: Crusoe in a ragged shirt squints in the blazing sun.
+  Crusoe: This sun burns my skin!
+--- panel 53 (Reader p. 93)
+  caption: He has saved the  skins  of the animals he killed and stretched them out in the sun. Some dry too hard, but others are useful.
+  alt text: Animal skins stretched out flat, drying in the sun.
+  Crusoe: These skins will make clothes.
+--- panel 54 (Reader p. 93-95)
+  caption: The first thing he makes is a  cap , with the fur on the outside to shed the rain.
+  alt text: Crusoe puts on a shaggy fur cap.
+  Crusoe: Fur on the outside to shed the rain.
+--- panel 55 (Reader p. 95)
+  caption: Then he makes a loose  coat  and  britches  to the knee, also with the fur outside. They are badly made, but in the rain they keep him very dry.
+  alt text: Crusoe stands in his rough fur suit while rain falls.
+  Crusoe: Not handsome, but dry!
+--- panel 56 (Reader p. 95)
+  caption: Next he spends a lot of time and work making an  umbrella . He had seen them made in  Brazil , where they are useful against the heat.
+  alt text: Crusoe works on an umbrella.
+  Crusoe: I saw these made in Brazil.
+--- panel 57 (Reader p. 95)
+  caption: He spoils two or three. The hardest part is making it fold down. At last he has one that works, covered with  skins .
+  alt text: Crusoe holds up his finished umbrella covered with skins.
+  Crusoe: It opens and it folds down!
+--- panel 58 (Reader p. 95)
+  caption: For  five years  nothing unusual happens. Besides his farming, he digs a canal, six feet wide and four feet deep, to bring his canoe to the creek.
+  alt text: A long canal stretches through the land toward the creek.
+  Crusoe: Dig, dig, dig. One day I will go to sea.
+--- panel 59 (Reader p. 95-96)
+  caption: When the canal is finished, the book says his canoe is too  small  to sail to the land  40 miles  away. So he gives up that plan. His next plan: sail  around the island . (Earlier, the book told of a much bigger canoe, closer to the creek. This shortened book does not explain the change.)
+  alt text: Crusoe looks at his canoe floating in the canal, then out to sea.
+  Crusoe: Too small for the open sea. But I could sail around my island!
+--- panel 60 (Reader p. 96)
+  caption: He puts a  mast  and sail on his boat. He makes lockers to keep food dry, a dry place for his gun, and fixes his umbrella at the back to keep off the sun.
+  alt text: Crusoe's canoe with a small mast, sail and an umbrella at the back.
+  Crusoe: My umbrella keeps the sun off me!
+--- panel 61 (Reader p. 96)
+  caption: Eager to tour his "kingdom," he packs  two dozen loaves  of barley bread, a pot of toasted rice, a little rum, half a goat, powder, shot and two coats for the night.
+  alt text: Crusoe loads bread, a pot and other supplies into his canoe.
+  Crusoe: Plenty of food for my voyage.
+--- panel 62 (Reader p. 96)
+  caption: On the  east  side of the island he finds a great  ledge of rocks  that stretches two leagues out to sea, with a sandbank beyond it. He must go far out to sea to get around.
+  alt text: A long ledge of rocks stretches far out to sea, some above the water.
+  Crusoe: Those rocks go so far out!
+--- panel 63 (Reader p. 96-97)
+  caption: He thinks of giving up his  enterprise  (his plan), afraid he might never get back. So he anchors, goes on shore with his gun, and climbs a hill to look at the point.
+  alt text: Crusoe stands on a hill looking down at the point of rocks.
+  Crusoe: Should I give up? Let me look first.
+--- panel 64 (Reader p. 97)
+  caption: When he sees how far it goes, he decides to  venture  on (to go ahead, even though it is risky). He waits two days for the wind to calm, then sets out.
+  alt text: When the wind calms, Crusoe pushes off in his canoe.
+  Crusoe: I will go on.
+--- panel 65 (Reader p. 97)
+  caption: At the point he finds deep water and a  current  like a  millrace  (the fast stream that turns a mill wheel). It carries his boat out to sea. His paddles do nothing.
+  alt text: A fast current sweeps the little canoe out to sea.
+  Crusoe: The current is pulling me away!
+--- panel 66 (Reader p. 97)
+  caption: He gives himself up as  lost . Now his lonely island looks like the most pleasant place in the world. He learns that we never know how to value what we have until we lose it.
+  alt text: Crusoe looks back at his island getting smaller and smaller.
+  Crusoe: My island! I only want to be back there!
+--- panel 67 (Reader p. 98)
+  caption: He works hard to keep his boat at the side of the current. About  noon  he feels a little breeze. He puts up his sail.
+  alt text: A breeze fills the little sail and the canoe turns toward the island.
+  Crusoe: A breeze! Up with the sail!
+--- panel 68 (Reader p. 98)
+  caption: He finds another  current  that runs toward the island. He turns his sail to it and runs cheerfully home with the wind.
+  alt text: The canoe runs before the wind toward the island.
+  Crusoe: This current is taking me home!
+--- panel 69 (Reader p. 98)
+  caption: About four o'clock in the evening he reaches  land . On shore he falls on his knees and thanks God. He gives up all thoughts of escaping by his boat.
+  alt text: On the beach, Crusoe kneels and thanks God.
+  Crusoe: Thank you, God, for bringing me back.
+--- panel 70 (Reader p. 98)
+  caption: He brings his boat into a little  cove  under some trees and lies down to sleep, worn out.
+  alt text: Crusoe sleeps under trees beside his canoe in a little cove.
+  Crusoe: So tired...
+--- panel 71 (Reader p. 98-99)
+  caption: Next morning he heads west, about three miles along the coast, and finds an  inlet , a harbor like a dock made just for his boat. He leaves it there and walks, carrying his gun and umbrella.
+  alt text: Crusoe walks away from his canoe resting in a small inlet like a dock.
+  Crusoe: A perfect harbor. Now I walk home.
+--- panel 72 (Reader p. 99)
+  caption: He reaches his old  bower , climbs over the fence and falls asleep. Then a voice wakes him, calling his name: “Robin, Robin, Robin, Robinson Crusoe.”
+  alt text: Crusoe, asleep in the shade at his bower, hears a voice.
+  Poll: Robin, Robin, Robin, Robinson Crusoe!
+--- panel 73 (Reader p. 99)
+  caption: He sits up and sees  Poll  on top of the hedge! Crusoe used to talk to him in sad,  bemoaning  (complaining) words, and Poll has learned them perfectly.
+  alt text: Poll the parrot sits on top of the hedge, talking.
+  Poll: Poor Robin Crusoe. Where are you, Robin Crusoe?
+--- panel 74 (Reader p. 100)
+  caption: Crusoe holds out his hand, and Poll comes and sits on his  thumb , as he used to. Poll keeps talking, as if he is overjoyed to see him. Crusoe carries him home.
+  alt text: Poll sits on Crusoe's thumb.
+  Poll: How did I come here? Where have I been?
+--- panel 75 (Reader p. 100)
+  caption: He has had enough of the sea. He would like his boat on his side of the island, but he is afraid of the currents. So he does without his boat.
+  alt text: Crusoe walks home with Poll on his shoulder, leaving the sea behind.
+  Crusoe: No more rambling to sea for me.
+--- vocabulary infinite: So many that they never end. The Teacher's Guide says: limitless.
+--- vocabulary anguish: extreme pain or suffering
+--- vocabulary idle: Not doing anything; not busy. The Teacher's Guide says: lazy.
+--- vocabulary remedy: solution to a problem, cure
+--- vocabulary covet: To want something that belongs to someone else. The Teacher's Guide says: to be jealous of another’s possessions or lifestyle.
+--- vocabulary ingratitude: Not being thankful. The Teacher's Guide says: failure to be appropriately grateful.
+--- vocabulary enterprise: a project or plan
+--- vocabulary venture: To go ahead and try something, even though it is risky. The Teacher's Guide says: to attempt an action, often at a certain risk.
+--- vocabulary bemoan: To complain in a sad way. The Teacher's Guide says: complain, whine.
+--- vocabulary folly: A foolish idea or action.
+--- vocabulary millrace: The fast-moving stream of water that turns a mill wheel.
+--- vocabulary botch: Make clumsily.
+--- vocabulary kid: A young goat.
+--- vocabulary hutch: A small, plain home (Crusoe means his cave and tent).
+--- vocabulary sawyers: Workers whose job is sawing logs into boards.
+--- vocabulary hares: Wild animals like big rabbits.
+--- vocabulary scarecrows: Things put in a field to scare birds away from the crop.
+--- vocabulary bushels: A bushel is a unit for measuring dry things, such as grain.
+--- vocabulary perplexed: Puzzled; not sure what to do.
+--- vocabulary earthen: Made of clay or earth.
+--- vocabulary embers: The glowing, hot pieces left in a fire that is dying down.
+--- vocabulary levers: Strong bars pushed under something heavy to help lift or move it.
+--- vocabulary canoe: A long, narrow boat; this one is made by hollowing out a tree trunk.
+--- vocabulary canal: A long ditch dug and filled with water, made by people.
+--- vocabulary britches: Short pants that come to the knee.
+--- vocabulary stern: The back end of a boat.
+--- vocabulary leagues: A league is an old way to measure distance: about three miles.
+--- vocabulary cove: A small, sheltered bay along the shore.
+--- vocabulary inlet: A narrow strip of water reaching into the land.
+--- true/false 1: Crusoe could tell that the faraway land was an island. Fib. He could not tell if it was an island or a continent (p. 81).
+--- true/false 2: Crusoe saved the young kid alive from his dog. Fact. He ran, caught the kid and saved it alive from the dog (p. 82).
+--- true/false 3: Crusoe was very seldom idle. Fact. In his third year he says he was very seldom idle (p. 84).
+--- true/false 4: Crusoe cut his crop with a hatchet. Fib. He cut it with a sword he had saved out of the ship (p. 86).
+--- true/false 5: "Poll" was the first word Crusoe heard on the island from any mouth but his own. Fact. "Poll" was the first word he ever heard on the island by any mouth but his own (pp. 86-88).
+--- true/false 6: Crusoe's first sun-dried pots were handsome jars. Fib. In two months he made only two ugly earthen things that he could not call jars (p. 88).
+--- true/false 7: Crusoe's big canoe would have carried 26 men. Fact. It was a very handsome canoe that would have carried 26 men (p. 91).
+--- true/false 8: Crusoe made his coat and britches with the fur on the inside. Fib. Both had the fur on the outside (p. 95).
+--- true/false 9: Crusoe fixed his umbrella at the stern of his boat to keep the sun off. Fact. He fixed his umbrella at the stern, like an awning (p. 96).
+--- true/false 10: When Crusoe got back to land, he fell on his knees and thanked God. Fact. On shore he fell on his knees and thanked God for delivering him (p. 98).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book pollwasthefirstwordiever-258a5cb6: p. 86-88: "“Poll” was the first word / I ever heard on the island by any mouth but my own." is split by the p. 87 illustration caption (WHEN IT RAINED AND I COULD NOT GO OUT, I TAUGHT MY PARROT TO SPEAK.).
+  book ificouldfindsomeclayimig-b31500ff: p. 88: "...dried in the sun, / would be hard enough to hold things that were dry, such as flour." is interrupted by the book's own glossary sidebar (BOTCH UP Make clumsily.).
+  book thefirstthingimadewasaca-b522ab7b: p. 93-95: "The first thing I made was a cap for my head, with / the fur on the outside to shed rain." is split by the p. 94 illustration caption (AFTER THIS I SPENT A GREAT DEAL OF TIME AND PAINS TO MAKE AN UMBRELLA.).
+  vocab infinite: first sentence is a kid-level restatement; the second quotes the TG List 2 definition (L) word for word.
+  vocab infinite: first sentence is a kid-level restatement; the second quotes the TG List 2 definition (L) word for word.
+  vocab idle: first sentence is a kid-level restatement of the book's sense ("very seldom idle", p. 84 = always busy); the second quotes the TG List 2 definition (I).
+  vocab idle: first sentence is a kid-level restatement of the book's sense ("very seldom idle", p. 84 = always busy); the second quotes the TG List 2 definition (I).
+  vocab covet: first sentence is a kid-level restatement; the second quotes the TG List 2 definition (F) word for word.
+  vocab covet: first sentence is a kid-level restatement; the second quotes the TG List 2 definition (F) word for word.
+  vocab ingratitude: first sentence is a kid-level restatement; the second quotes the TG List 2 definition (G) word for word.
+  vocab ingratitude: first sentence is a kid-level restatement; the second quotes the TG List 2 definition (G) word for word.
+  vocab venture: first sentence is a kid-level restatement; the second quotes the TG List 3 definition (J) word for word.
+  vocab venture: first sentence is a kid-level restatement; the second quotes the TG List 3 definition (J) word for word.
+  vocab bemoan: first sentence is a kid-level restatement; the second quotes the TG List 3 definition (H) word for word.
+  vocab bemoan: first sentence is a kid-level restatement; the second quotes the TG List 3 definition (H) word for word.
+  vocab folly: kid-level meaning; book p. 92 uses it without a definition.
+  vocab millrace: the book's own glossary sidebar (p. 97), word for word: headword MILLRACE, definition "The fast-moving stream of water that turns a mill wheel." (the "The" is printed before the headword in sr.txt: "TheMILLRACEfast-moving"); interleaved with the story text.
+  vocab kid: kid-level meaning; book p. 82 uses "kid" (a young goat) without a definition.
+  vocab hutch: kid-level meaning; book p. 82 ("my old hutch") uses it without a definition.
+  vocab sawyers: kid-level meaning; book p. 84 uses it without a definition.
+  vocab hares: kid-level meaning; book p. 85 uses it without a definition.
+  vocab scarecrows: kid-level meaning; book p. 86 uses it without a definition.
+  vocab bushels: kid-level meaning; book p. 86 uses it without a definition.
+  vocab perplexed: kid-level meaning; book p. 86 uses it without a definition.
+  vocab earthen: kid-level meaning; book p. 88 uses it without a definition.
+  vocab embers: kid-level meaning; book p. 88 uses it without a definition.
+  vocab levers: kid-level meaning; book p. 90 uses it without a definition.
+  vocab canoe: kid-level meaning; the second half restates the book's own clause ("by hollowing out the trunk of a tree", p. 91).
+  vocab canal: kid-level meaning; book p. 92 uses it without a definition.
+  vocab britches: kid-level meaning; book p. 95 ("britches that came to the knee") uses it without a definition.
+  vocab stern: kid-level meaning; book p. 96 uses it without a definition.
+  vocab leagues: kid-level meaning; book p. 96 uses it without a definition (a league is about three miles).
+  vocab cove: kid-level meaning; book p. 98 uses it without a definition.
+  vocab inlet: kid-level meaning; book p. 99 uses it without a definition.
+  neg mc-6: the evidence's "no" is in "no more prospect of being rescued"; the answer (two years) is the time stated in the same clause, not a negated fact.
+  neg mc-10: the evidence "I saw no remedy but to make a hedge around it" means the hedge was the one remedy: the answer is the positive half.
+  neg mc-12: the evidence's "nothing" is in "cutting off nothing but the ears of grain"; the sword is stated plainly.
+  neg mc-13: the evidence says he resolved "not to taste this crop but to save it for seed": the answer is the positive half.
+  neg mc-14: the evidence's "none" is about the smaller pots ("none of these would answer my aim"); the aim itself (hold liquid, bear the fire) is stated positively.
+  neg mc-19: the question asks what he forgot to think about; the evidence "I did not consider the difficulty ... of moving it to the water" names it.
+  neg mc-20: the evidence's "no" is in "no benefit from the parcel of money"; the answer (it grew moldy) is the second clause, stated positively.
+  evidence thefirstthingimadewasaca-b522ab7b: same sentence as above (mc-21 and order step o1 evidence), split by the p. 94 caption.
+  neg mc-23: the evidence's "not" is in "the island was not large"; the ledge of rocks is stated positively.
+  neg mc-24: the evidence's "no sooner ... not even my boat's length" is about timing; "a current like a millrace" is stated positively.
+  evidence pollwasthefirstwordiever-258a5cb6: same sentence as above (tf-5 evidence), split by the p. 87 caption.
+  evidence thefirstthingimadewasaca-b522ab7b: same sentence as above (mc-21 and order step o1 evidence), split by the p. 94 caption.

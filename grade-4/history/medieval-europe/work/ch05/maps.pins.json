@@ -1,0 +1,68 @@
+{
+ "conquests": {
+  "title": "Map key: Charlemagne's empire, 814 (the shaded area; the outline is approximate)",
+  "pins": [
+   [
+    1,
+    94.5,
+    39.1,
+    "Aachen, the capital of the empire",
+    true
+   ],
+   [
+    2,
+    112.1,
+    69.2,
+    "Rome, where the pope crowned him emperor in 800 (the empire did not reach this far south)",
+    false
+   ],
+   [
+    3,
+    100,
+    52.9,
+    "Switzerland",
+    false
+   ],
+   [
+    4,
+    89.6,
+    41,
+    "The Netherlands, Belgium, and Luxembourg",
+    false
+   ],
+   [
+    5,
+    77.4,
+    69.7,
+    "Northern Spain. Only parts of northern Spain were in the empire.",
+    false
+   ],
+   [
+    6,
+    105.9,
+    58.1,
+    "Northern Italy",
+    false
+   ],
+   [
+    7,
+    66.1,
+    84.3,
+    "The Moors controlled most of Spain and Portugal. This land was not in the empire.",
+    false
+   ]
+  ]
+ },
+ "hre": {
+  "title": "Map key: the Holy Roman Empire, 1200s (the shaded area; the outline is approximate)",
+  "pins": [
+   [
+    1,
+    84.6,
+    83.4,
+    "Rome. The empire still included Rome.",
+    true
+   ]
+  ]
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "01-sheriff-troubled": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:56:45"
+ },
+ "02-prince-hears": {
+  "note": "Prince John is a PRINCE, not King Richard: no crown, coronet or royal headpiece on his head. He has dark hair and short beard, fine princely clothes, seated facing standing Sheriff. Show interior timbered chamber only: opaque shutters or wall, no exterior castle, towers or other buildings through windows. Exactly two people, no text.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:20:30"
+ },
+ "03-sent-away": {
+  "note": "Prince John is not King Richard. He wears NO CROWN or coronet, no headpiece. Dark hair and short beard, fine princely clothes. Prince John points toward chamber door, Sheriff stands worried. Exactly two people. Interior only; no exterior castle or buildings visible.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:20:30"
+ },
+ "04-daughter-thinks": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:48"
+ },
+ "05-false-promise": {
+  "note": "Remove ALL MAPS, parchment plans, papers, scrolls, diagrams and writing. The daughter simply explains a shooting match verbally to the Sheriff, seated or standing in a timbered room. Only two people. No castle or other buildings outside windows: opaque shutters or plain wall instead. No text.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:20:30"
+ },
+ "06-prize-arrow": {
+  "note": "OBJECT-ONLY STILL LIFE. Absolutely ZERO people, faces, hands, bodies or figures. One single arrow lies horizontally on a plain wooden tabletop: distinctly golden METAL head and silver-colored METAL shaft, feather fletching. Tight close crop of arrow and tabletop only, NO background landscape, forest, town, castle or buildings. No text, no labels, no writing, no diagram.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:20:30"
+ },
+ "07-robin-eager": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:29"
+ },
+ "08-david-warns": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:29"
+ },
+ "09-robin-refuses": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:29"
+ },
+ "10-john-plan": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:02:29"
+ },
+ "11-costumes": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:03:43"
+ },
+ "12-through-gates": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:03:43"
+ },
+ "13-six-archers": {
+  "note": "Clothing overrides are mandatory for disguises: ALL GREEN garments removed completely. Robin: plain solid BLUE tunic and blue hose. Giant John: plain solid YELLOW tunic, yellow hose. Fair-haired WillScarlet: plain solid WHITE tunic and hose, no scarlet silk, no feather hat. Dark-haired Stutely: RED tunic and red hose. Bald Much: BLUE tunic, blue hose, NO APRON. Allan: YELLOW tunic and hose. Exactly SIX men with bows. No green cloaks, no green hoods, no green tunics anywhere. No castle or buildings: tight crop on archery field and trees.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:20:30"
+ },
+ "14-gilbert": {
+  "note": "Robin is DISGUISED for Nottingham match: plain solid BLUE tunic and blue hose, no green garment, no green hood, no green cloak. Gilbert remains a different fair-haired archer with short fair beard and simple archery clothes. Exactly TWO archers. No castle/buildings anywhere in background: only open grass archery field, targets and trees.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:20:31"
+ },
+ "15-winner": {
+  "note": "Robin wears a plain BLUE tunic and blue hose ONLY. No green tunic, green cloak, green hood or green fabric on Robin anywhere. He is disguised for the Nottingham Fair. Robin alone lowering his bow toward a distant archery target. Background grass field and trees ONLY, no castle/town/buildings.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:20:45"
+ },
+ "16-sheriff-closes": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:07:15"
+ },
+ "17-prize-delay": {
+  "note": "ONE PERSON ONLY: giant LittleJohn. No Robin, companion, bystander or extra person. John is disguised in solid YELLOW tunic and yellow hose ONLY. No cloak, no hood, no green garment or green fabric on John anywhere. Close view of John looking worried across the Nottingham archery field, simple trees/sky background, no castle/town/building.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:23:45"
+ },
+ "18-arrest": {
+  "note": "Robin is disguised in plain solid BLUE tunic and blue hose only. Remove every green cloak, green hood, green tunic, green sash and all green fabric from Robin completely. Exactly two people: Robin turning with one golden-headed silver-shaft prize arrow, Sheriff reaching toward him but no contact. Keep tight field/trees crop, no buildings.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:23:45"
+ },
+ "19-john-intervenes": {
+  "note": "LittleJohn is disguised in solid YELLOW tunic and yellow hose ONLY: remove every green cloak, green hood or green garment from him. Exactly two people: tall broad John with hands lowered stands near surprised Sheriff stepping back. No contact or blow. Plain Nottingham field and trees, no buildings.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:23:45"
+ },
+ "20-confusion": {
+  "note": "Exactly FOUR people, two guards turning in confusion and two outlaws in plain red and white tunics approaching safely. Show only field grass and nearby trees behind them. Absolutely NO distant castle, town, houses, towers or buildings anywhere. No contact or weapon strike.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:23:45"
+ },
+ "21-bugle": {
+  "note": "Robin wears ONLY a solid BLUE tunic and blue hose, no cloak or hood. Absolutely no green fabric on Robin. He is disguised. One person blowing bugle by Nottingham gate, no other people. Gate doors open for impending escape, no killing shown.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:23:45"
+ },
+ "22-escape": {
+  "note": "Costumes mandatory: Robin ONLY solid BLUE tunic and hose, David ONLY solid WHITE tunic and hose. NO green cloak, no green garment on either man. Exactly two men running away from open Nottingham town gate, no other people, no bodies/contact/injuries.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:24:26"
+ },
+ "23-costly-fight": {
+  "note": "Only TWO standing medieval soldiers in open countryside looking toward forest, no other people. Remove ALL town, castle, house, bridge and buildings from entire picture. Background only open fields, hills, trees and sky. No bodies, wounds, blood, fighting or dead people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:24:26"
+ },
+ "24-john-hurt": {
+  "note": "Robin ONLY solid BLUE tunic and hose, John ONLY solid YELLOW tunic and hose. No green cloak/hood/garment on either man. Robin carries John on his back on open countryside path OUTSIDE forest; distant tree line. John is weak and weary with eyes closed, NOT smiling or laughing. Robin determined and concerned, NOT smiling. Fully clothed covered knees, no injury/blood/arrow visible. Exactly two people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:25:35"
+ },
+ "25-friendship": {
+  "note": "Mandatory clothing: Robin BLUE tunic ONLY, John YELLOW tunic ONLY. NO green cloak, green hood or green garment anywhere on either man. Tight close view of concerned Robin and weak tired John, faces and shoulders only, outside forest. Background plain hills and distant tree line: NO castle, town, house, towers or buildings. No injuries visible, no blade.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:25:35"
+ },
+ "26-arthur": {
+  "note": "Arthur is also in Fair disguise: plain RED tunic and red hose only, no green garment or cloak. John on his back wears onlyYELLOW. Neither smiles: John weak and tired, Arthur concerned. No injuries visible.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:26:58"
+ },
+ "27-hermitage": {
+  "note": "John is seated in ONLY solid YELLOW tunic, no cloak/hood, NO green garment or green fabric on his person anywhere. FriarTuck holds folded clean cloth beside him in small timbered hermitage. Exactly two people, upper-body crop, no treatment/injury/blood visible. John tired but reassured rather than laughing.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:26:58"
+ },
+ "28-recovery": {
+  "note": "ONE PERSON ONLY: LittleJohn. Absolutely NO woman, servant, friar, visitor or other person. NO food or plate. He sits awake looking impatient in a simple timbered hermitage. ONLY solid YELLOW tunic and yellow hose on John, no cloak, no hood, no green garment or green fabric anywhere on him. No injury or bandage procedure visible.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:26:58"
+ },
+ "29-roll-call": {
+  "note": "Robin ONLY solid BLUE tunic and hose, no green cloak/hood/garment. WillScarlet ONLY plain WHITE wool tunic and hose, NO scarlet silk, red hat or feather. Exactly two men, Robin and fair-haired WillScarlet, anxiously listening at evening roll call in forest. NO missing Stutely or Marian. No green clothing on either man.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:28:52"
+ },
+ "30-resolve": {
+  "note": "Mandatory: Robin only solid BLUE tunic and hose, David only solid WHITE tunic and hose. NO green garment/cloak/hood on Robin and NO brown clothes on David. Exactly two men exchanging determined looks in forest at dusk; no buildings or extra people.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:28:52"
+ },
+ "31-supper-boast": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:12:51"
+ },
+ "32-window": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:14:24"
+ },
+ "33-arrow-returned": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:14:24"
+ }
+}

@@ -1,0 +1,734 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What does something do when it vibrates?
+   * It moves back and forth quickly
+     It stays perfectly still
+     It melts into a liquid
+     It floats up into the sky
+   evidence: When something vibrates, it moves back and forth quickly.
+   explanation shown to the child: When something vibrates, it moves back and forth quickly.
+[mc-2] Even when we cannot see a vibration, how can we often tell that something is vibrating?
+   * We can hear it as sound
+     It turns a bright color
+     It gets very cold
+     It starts to smell
+   evidence: Even if the vibrations cannot be seen, we can often hear evidence that something is vibrating—sound!
+   explanation shown to the child: Even if the vibrations cannot be seen, we can often hear evidence that something is vibrating: sound!
+[mc-3] When a vocal cord vibrates, where does its motion energy go?
+   * To the surrounding air
+     Down into your feet
+     Into your eyes
+     Nowhere at all
+   evidence: When a vocal cord vibrates, it transfers its motion energy to the surrounding air.
+   explanation shown to the child: When a vocal cord vibrates, it transfers its motion energy to the surrounding air.
+[mc-4] What kind of matter is air?
+   * A gas
+     A solid
+     A liquid
+     A kind of light
+   evidence: Air is a type of matter, a gas.
+   explanation shown to the child: Air is a type of matter, a gas.
+[mc-5] Why can a vibrating object send sound waves through the air?
+   * Because air is matter
+     Because air is empty space
+     Because air is very cold
+     Because air is always still
+   evidence: Because air is matter, a vibrating object can transfer its motion energy through air as sound waves.
+   explanation shown to the child: Because air is matter, a vibrating object can transfer its motion energy through air as sound waves.
+[mc-6] What is the matter that sound energy passes through called?
+   * A medium
+     A crest
+     A source
+     A pitch
+   evidence: Matter that sound energy passes through is called a medium.
+   explanation shown to the child: Matter that sound energy passes through is called a medium.
+[mc-7] Whales make certain sounds in the ocean. How far away can other whales detect them?
+   * Hundreds (maybe thousands) of miles away
+     Only a few feet away
+     Only across a small pond
+     Whales cannot hear in water
+   evidence: For example, whales make certain sounds in the ocean that other whales can detect hundreds (maybe thousands) of miles away!
+   explanation shown to the child: Sound travels very well through water. Other whales can detect certain whale sounds hundreds (maybe thousands) of miles away!
+[mc-8] What is the loudness of a sound called?
+   * Volume
+     Pitch
+     Frequency
+     Wavelength
+   evidence: The loudness of a sound is called volume.
+   explanation shown to the child: The loudness of a sound is called volume.
+[mc-9] Loudness is measured in which unit?
+   * Decibels (dB)
+     Miles
+     Seconds
+     Pounds
+   evidence: Loudness is also called intensity and is measured in decibels (dB).
+   explanation shown to the child: Loudness is also called intensity and is measured in decibels (dB).
+[mc-10] What do we call the quality of whether a sound is high or low?
+   * Pitch
+     Volume
+     Intensity
+     Speed
+   evidence: The quality of whether a sound is high or low is called pitch.
+   explanation shown to the child: The quality of whether a sound is high or low is called pitch.
+[mc-11] What is frequency?
+   * The number of times a sound wave crests over a period of time
+     How loud a sound is
+     How far a sound can travel
+     The color of a sound
+   evidence: Frequency is the number of times a sound wave crests over a period of time.
+   explanation shown to the child: Frequency is the number of times a sound wave crests over a period of time.
+[mc-12] A sound wave has a greater frequency. What happens to its pitch?
+   * The pitch is higher
+     The pitch is lower
+     The pitch stays the same
+     The sound has no pitch
+   evidence: The greater the frequency, the higher the pitch.
+   explanation shown to the child: The greater the frequency, the higher the pitch.
+[mc-13] What do scientists call a model of a sound wave that takes the form of a graph?
+   * A wave line
+     A sound box
+     A pitch map
+     A volume chart
+   evidence: Scientists call this type of model a wave line, and it takes the form of a graph.
+   explanation shown to the child: Scientists call this type of model a wave line, and it takes the form of a graph.
+[mc-14] What can a diagram of a sound wave’s characteristics suggest?
+   * Whether a sound is loud or soft, or deep or sharp
+     What color the sound source is
+     Who made the sound
+     What time of day it is
+   evidence: A diagram of a sound wave’s characteristics can suggest whether a sound is loud or soft, or deep or sharp.
+   explanation shown to the child: A diagram of a sound wave’s characteristics can suggest whether a sound is loud or soft, or deep or sharp.
+[mc-ap6.2-whisper] A whisper is a quiet sound. Which wave line matches a whisper?
+   * (picture: panel 23)
+     (picture: panel 22)
+   evidence: The wave line with the lower crest represents a quieter sound.
+   explanation shown to the child: The wave line with the lower crest represents a quieter sound, like a whisper.
+[mc-ap6.2-train] A train makes a loud sound. Which wave line matches a train?
+   * (picture: panel 22)
+     (picture: panel 23)
+   evidence: The wave with greater height (the biggest difference between the crest and trough) models a louder sound.
+   explanation shown to the child: The wave line with greater height models a louder sound, like a train.
+[mc-ap6.2-mouse] A mouse squeaking makes a high-pitched sound. Which wave line matches it?
+   * (picture: panel 25)
+     (picture: panel 26)
+   evidence: The wave line with the greater frequency is a sound with a higher pitch.
+   explanation shown to the child: The wave line with the greater frequency is a sound with a higher pitch, like a squeak.
+[mc-ap6.2-tuba] A tuba makes a deep, low-pitched sound. Which wave line matches a tuba?
+   * (picture: panel 26)
+     (picture: panel 25)
+   evidence: The wave line with less frequency represents a sound with a lower pitch.
+   explanation shown to the child: The wave line with less frequency represents a sound with a lower pitch, like a deep tuba.
+[mc-15] About how fast does sound move through air?
+   * About 1,124 feet (343 meters) per second
+     About one foot per minute
+     About as fast as a person walks
+     Sound does not move through air
+   evidence: Sound moves through air at a speed of about 1,124 feet (343 meters) per second.
+   explanation shown to the child: Sound moves through air at a speed of about 1,124 feet (343 meters) per second.
+[mc-16] Through which kind of matter do sound waves move most quickly?
+   * Solid matter
+     Liquid matter
+     Gas
+     Empty space
+   evidence: And sound waves move even more quickly through solid matter than they do through liquids.
+   explanation shown to the child: Sound waves move more quickly through liquid matter than through gas, and even more quickly through solid matter than through liquids.
+[mc-17] About how long does it take a sound to travel across the Brooklyn Bridge?
+   * About five seconds
+     About two minutes
+     About one hour
+     About one day
+   evidence: It takes a sound about five seconds to travel across the length of this bridge.
+   explanation shown to the child: It takes a sound about five seconds to travel across the length of the bridge. A car at thirty miles per hour takes two minutes.
+[mc-18] About how much faster does sound travel than you do in a car on a highway?
+   * About twelve times faster
+     About half as fast
+     About the same speed
+     About two times slower
+   evidence: In other words, sound travels about twelve times faster than you do in a car on a highway.
+   explanation shown to the child: Sound travels about twelve times faster than you do in a car on a highway.
+[mc-19] What can sound at a particular pitch do to certain glasses?
+   * Shatter them
+     Fill them with water
+     Make them grow bigger
+     Paint them
+   evidence: Sound at a particular pitch can shatter certain glasses.
+   explanation shown to the child: Sound at a particular pitch can shatter certain glasses.
+[mc-20] What has to be matched just right to the glass to make it vibrate and break apart?
+   * The sound’s pitch
+     The color of the light
+     The size of the room
+     The time of day
+   evidence: The sound’s pitch, when matched just right to the glass, causes the glass to vibrate in a way that can make it break apart.
+   explanation shown to the child: The sound’s pitch, when matched just right to the glass, causes the glass to vibrate in a way that can make it break apart.
+[mc-21] How can sound waves help people who have kidney stones?
+   * They break the kidney stones into smaller pieces
+     They make the stones bigger
+     They turn the stones into water
+     They make the stones glow
+   evidence: The sound waves go from the source into the body and break the kidney stones into smaller pieces.
+   explanation shown to the child: The sound waves go from the source into the body and break the kidney stones into smaller pieces.
+[mc-22] In humans, sound is transferred from air to what before we hear?
+   * Liquid
+     Sand
+     Light
+     Wood
+   evidence: In humans, sound is transferred from air to liquid before we hear.
+   explanation shown to the child: In humans, sound is transferred from air to liquid before we hear.
+[mc-23] How many ways does a shark have to hear?
+   * Two
+     None
+     Only one
+     Ten
+   evidence: A shark has two ways to hear.
+   explanation shown to the child: A shark has two ways to hear: a hole below its eye and small pores along its body.
+[mc-24] A spider has no ears. How does it hear?
+   * Hairs on the outside of its body vibrate
+     It reads the web like a book
+     It hears with its eyes
+     It cannot hear at all
+   evidence: Much like the pores on a shark’s body, a spider has hairs on the outside of its body that vibrate to alert the spider about prey and predators.
+   explanation shown to the child: A spider has hairs on the outside of its body that vibrate to alert it about prey and predators.
+[mc-25] Which animal can hear sounds at pitches too high for people to hear?
+   * Dogs
+     Spiders
+     Sharks
+     Worms
+   evidence: Dogs can hear sounds at pitches too high for people to hear.
+   explanation shown to the child: Dogs can hear sounds at pitches too high for people to hear.
+[mc-26] Which animal can hear sounds at pitches way too low for people to hear?
+   * Elephants
+     Moths
+     Spiders
+     Fish
+   evidence: Elephants can hear sounds at pitches way too low for people to hear.
+   explanation shown to the child: Elephants can hear sounds at pitches way too low for people to hear.
+[mc-27] Which animal has the greatest sound sensitivity of any animal?
+   * The greater wax moth
+     The dog
+     The owl
+     The elephant
+   evidence: The greater wax moth has the greatest sound sensitivity of any animal—better than dogs or owls or bats that prey on them.
+   explanation shown to the child: The greater wax moth has the greatest sound sensitivity of any animal, better than dogs or owls or bats.
+[mc-28] Which TWO reasons does the book give for why animals make sounds?
+   * To warn others of a threat
+   * To attract a mate
+     To make the moon shine
+     To change the color of the sky
+   evidence: Animals can make sounds to warn others of a threat or to attract a mate.
+   explanation shown to the child: Animals can make sounds to warn others of a threat or to attract a mate.
+
+== TRAPS ("Wait, is that true?"; confirm every marked answer) ==
+[trap-1] myth: Air is just empty space.
+   Sam says, “Air is just empty space.” What does the book say?
+   * Air is a type of matter, a gas
+     Air is empty space with nothing in it
+   evidence: Air is a type of matter, a gas. (p. 6, panel 7)
+   explanation shown to the child: Air is not empty space. Air is a type of matter, a gas.
+[trap-2] myth: Sound can only travel through air.
+   Ana says, “Sound can only travel through air.” What does the book say?
+     Sound can travel only through air
+   * Sound waves can transfer energy through liquid and solid matter, as well as through gas
+   evidence: Sound waves can transfer energy through liquid and solid matter, as well as through gas. (p. 6, panel 11)
+   explanation shown to the child: Sound waves can travel through liquids and solids too. Sound travels very well through water.
+[trap-3] myth: Only a super loud sound can break a glass.
+   Max says, “Only a super loud sound can break a glass.” What does the book say?
+   * The sound’s pitch, matched just right to the glass, can make it break apart
+     Only a super loud sound can break a glass
+   evidence: The sound’s pitch, when matched just right to the glass, causes the glass to vibrate in a way that can make it break apart. (p. 10, panel 38)
+   explanation shown to the child: A sound that can break a glass does not have to be extremely loud. Its pitch has to be matched just right to the glass.
+[trap-4] myth: Sound gets to you instantly. It takes no time at all.
+   Zoe says, “Sound gets to you instantly. It takes no time at all.” What does the book say?
+     Sound needs no time to travel
+   * It does take time for the vibrations to move through the air
+   evidence: But it does take time for the vibrations to move through the air from one place to another. (p. 9, panel 29)
+   explanation shown to the child: It seems almost immediate, but it does take time for the vibrations to move through the air from one place to another.
+[trap-5] myth: Sound moves slowest through solids.
+   Leo says, “Sound moves slowest through solids.” What does the book say?
+   * Sound waves move even more quickly through solid matter than through liquids
+     Sound moves slowest through solid matter
+   evidence: And sound waves move even more quickly through solid matter than they do through liquids. (p. 9, panel 32)
+   explanation shown to the child: Sound waves move more quickly through liquids than gases, and even more quickly through solids.
+[trap-6] myth: You need ears to hear.
+   Kim says, “You need ears to hear.” What does the book say?
+     Animals without ears cannot hear anything
+   * A spider has no ears, but it can hear just fine
+   evidence: A spider doesn’t have ears, but it can hear just fine. (p. 11, panel 43)
+   explanation shown to the child: A spider has hairs on the outside of its body that vibrate to alert it about prey and predators.
+[trap-7] myth: More crests in the box means a louder sound.
+   Raj says, “More crests in the box means a louder sound.” What does the book say?
+   * More crests means a greater frequency, which is a higher pitch
+     More crests always means a louder sound
+   evidence: The wave line with the greater frequency is a sound with a higher pitch. (p. 8, panel 25)
+   explanation shown to the child: Crests over a period of time are the frequency. The greater the frequency, the higher the pitch. Height is what shows loudness.
+
+== TRY IT YOURSELF (safe to do alone? does the result match the Reader sentence?) ==
+[try-1] Feel your voice
+   1. Put your fingertips gently on the front of your throat.
+   2. Say the word vibrate. Then hum a long hmmm.
+   3. Now hum very softly, then a little louder. Does the buzzing feel different?
+   notice: You can feel your vocal cords vibrate in your neck.
+   evidence: You can feel your vocal cords vibrate in your neck. (p. 5)
+[try-2] The desk test
+   1. Sit at a table or desk. Tap it gently with a pencil and listen.
+   2. Now put one ear flat on the table.
+   3. Tap again, just as gently. Which way sounds bigger?
+   notice: The sound seems bigger and louder when you hear it through the solid desk.
+   evidence: The sound seems bigger and louder when you hear it through the solid desk. (p. 6)
+[try-3] Whisper across the room
+   1. Ask a grown-up to stand on the far side of a room.
+   2. Whisper a word to them. Can they hear it?
+   3. Now walk close and whisper it again.
+   notice: A whisper barely travels across a small room.
+   evidence: Other sounds, such as a whisper, barely travel across a small room. (p. 7)
+[try-4] Find the source
+   1. Stretch a rubber band around an open box or a plastic tub.
+   2. Pluck it gently and listen.
+   3. Look closely at the rubber band while it makes the sound.
+   notice: The rubber band vibrates and creates the sound, so it is the source of the sound.
+   evidence: An object that vibrates and creates a sound is called the source of the sound. (p. 10)
+
+== LAB READOUTS (shown when a slider reaches the condition) ==
+  [loud] The wave with greater height (the biggest difference between the crest and trough) models a louder sound. (p. 8)
+     evidence: The wave with greater height (the biggest difference between the crest and trough) models a louder sound.
+  [quiet] The wave line with the lower crest represents a quieter sound. (p. 8)
+     evidence: The wave line with the lower crest represents a quieter sound.
+  [pitch-high] The wave line with the greater frequency is a sound with a higher pitch. (p. 8)
+     evidence: The wave line with the greater frequency is a sound with a higher pitch.
+  [pitch-low] The wave line with less frequency represents a sound with a lower pitch. (p. 8)
+     evidence: The wave line with less frequency represents a sound with a lower pitch.
+
+== MATCH THE SOUND (the marked wave line must be the sound that plays) ==
+title: Match the sound
+intro: Turn your sound on. Play the mystery sound, then pick the wave line that matches it.
+[snd-1] Is the mystery sound high or low? Pick its wave line.
+   plays: {'n': 8, 'vol': 50}  options: [{'n': 8, 'vol': 50}, {'n': 3, 'vol': 50}]  marked: 0
+   explanation shown to the child: It is a high sound. The wave line with more crests has the greater frequency and a higher pitch.
+   evidence: The wave line with the greater frequency is a sound with a higher pitch. (p. 8)
+[snd-2] Is the mystery sound high or low? Pick its wave line.
+   plays: {'n': 3, 'vol': 50}  options: [{'n': 8, 'vol': 50}, {'n': 3, 'vol': 50}]  marked: 1
+   explanation shown to the child: It is a low sound. The wave line with fewer crests has less frequency and a lower pitch.
+   evidence: The wave line with less frequency represents a sound with a lower pitch. (p. 8)
+[snd-3] Is the mystery sound loud or quiet? Pick its wave line.
+   plays: {'n': 5, 'vol': 95}  options: [{'n': 5, 'vol': 15}, {'n': 5, 'vol': 95}]  marked: 1
+   explanation shown to the child: It is a loud sound. The wave line with greater height models a louder sound.
+   evidence: The wave with greater height (the biggest difference between the crest and trough) models a louder sound. (p. 8)
+[snd-4] Is the mystery sound loud or quiet? Pick its wave line.
+   plays: {'n': 5, 'vol': 15}  options: [{'n': 5, 'vol': 95}, {'n': 5, 'vol': 15}]  marked: 1
+   explanation shown to the child: It is a quiet sound. The wave line with the lower crest represents a quieter sound.
+   evidence: The wave line with the lower crest represents a quieter sound. (p. 8)
+
+== PROBES (grown-up page) ==
+[probe-1] ask: Put your fingers on your throat and talk. What do you feel, and what does vibrate mean?
+   listen for: The vocal cords vibrate. Vibrate means to move back and forth quickly.
+   common wrong: "It shakes" with no idea of back and forth, or "my voice is loud".
+   fix: Do the throat test together, then show the vocal cord panel.
+   evidence: When something vibrates, it moves back and forth quickly. (p. 5, panel 2)
+[probe-2] ask: How does the sound of a bell get from the bell to your ear?
+   listen for: The bell vibrates, the air around it vibrates, the energy moves from air particle to air particle as a sound wave, and you hear the bell.
+   common wrong: "The sound flies through empty air", with no mention of air being matter or of vibration.
+   fix: Show the bell chain panel and the particles panel.
+   evidence: The matter in the air around the bell vibrates, and you hear the bell! (p. 6, panel 9)
+[probe-3] ask: Through which travels sound most quickly: a gas, a liquid or a solid?
+   listen for: A solid. Then a liquid. A gas is slowest.
+   common wrong: Air (gas) is fastest because it is "thin".
+   fix: Do the desk test again, then show the gas, liquid and solid panel.
+   evidence: And sound waves move even more quickly through solid matter than they do through liquids. (p. 9, panel 32)
+[probe-4] ask: Draw two wave lines: one for a loud sound and one for a quiet sound. Then two for a high and a low pitch.
+   listen for: Loud = taller (greater height); quiet = lower crest. High pitch = more crests (greater frequency); low pitch = fewer crests.
+   common wrong: Drawing a high pitch as a taller wave.
+   fix: Use the sound lab: change only the pitch, then only the loudness.
+   evidence: The wave line with the greater frequency is a sound with a higher pitch. (p. 8, panel 25)
+[probe-5] ask: Does a sound have to be very loud to break a glass? Explain.
+   listen for: No. The pitch has to match the glass just right; then the glass vibrates and can break apart.
+   common wrong: "Yes, it has to be super loud."
+   fix: Read the glass panels together (p. 10).
+   evidence: A sound that can break a glass does not have to be extremely loud. (p. 10, panel 38)
+[probe-6] ask: Name two animals that hear sounds people cannot, and say how.
+   listen for: Dogs hear pitches too high for people; elephants hear pitches too low. (Also: a spider hears with hairs, a shark with a hole and pores.)
+   common wrong: Only "they have big ears".
+   fix: Show the dog and elephant panels.
+   evidence: Dogs can hear sounds at pitches too high for people to hear. (p. 12, panel 44)
+
+== FACT OR FIB ==
+[tf-1] When something vibrates, it moves back and forth slowly.  -> False   evidence: When something vibrates, it moves back and forth quickly.
+[tf-2] Air is made up of tiny particles that are too small to be seen.  -> True   evidence: Like all gases, air is made up of tiny particles that are too small to be seen.
+[tf-3] Air is a type of matter, a liquid.  -> False   evidence: Air is a type of matter, a gas.
+[tf-4] Sound waves can transfer energy through liquids and solids, as well as through gas.  -> True   evidence: Sound waves can transfer energy through liquid and solid matter, as well as through gas.
+[tf-5] A pencil tap sounds quieter when you hear it through the solid desk.  -> False   evidence: The sound seems bigger and louder when you hear it through the solid desk.
+[tf-6] Loudness is also called intensity.  -> True   evidence: Loudness is also called intensity and is measured in decibels (dB).
+[tf-7] Frequency is the number of times a sound wave crests over a period of time.  -> True   evidence: Frequency is the number of times a sound wave crests over a period of time.
+[tf-8] The greater the frequency, the lower the pitch.  -> False   evidence: The greater the frequency, the higher the pitch.
+[tf-9] The loudness and pitch of your voice can vary.  -> True   evidence: The loudness and pitch of your voice can vary depending on how you vibrate your vocal cords.
+[tf-10] A wave line is a type of model.  -> True   evidence: Scientists call this type of model a wave line, and it takes the form of a graph.
+[tf-11] The wave line with the lower crest represents a louder sound.  -> False   evidence: The wave line with the lower crest represents a quieter sound.
+[tf-12] The wave line with less frequency represents a sound with a lower pitch.  -> True   evidence: The wave line with less frequency represents a sound with a lower pitch.
+[tf-13] Sound moves through air at about 1,124 feet per second.  -> True   evidence: Sound moves through air at a speed of about 1,124 feet (343 meters) per second.
+[tf-14] The speed of sound is a little slower in hotter air.  -> False   evidence: The speed of sound is a little faster in hotter air and a little slower in colder air.
+[tf-15] Sound waves move more quickly through gas than through liquid.  -> False   evidence: Sound waves also move more quickly through liquid matter than they do through gas.
+[tf-16] Sound is a form of energy.  -> True   evidence: Remember that sound is a form of energy, and energy causes change.
+[tf-17] A sound that can break a glass has to be extremely loud.  -> False   evidence: A sound that can break a glass does not have to be extremely loud.
+[tf-18] Speakers, tuning forks, and instruments have parts that vibrate to be the source of sounds.  -> True   evidence: Speakers, tuning forks, and instruments all have parts that vibrate to be the source of sounds.
+[tf-19] The sound moves the eardrum, which pushes fluid inside the inner ear.  -> True   evidence: The sound moves the eardrum, which pushes fluid inside the inner ear.
+[tf-20] Many aquatic animals can detect sound over much longer distances than most animals that live on land.  -> True   evidence: Many aquatic animals can detect sound over much longer distances than most animals that live on land.
+
+== ORDER ==
+  The ear funnels sound to the ear canal.
+     evidence: The human ear funnels sound to the ear canal.
+  The sound moves the eardrum.
+     evidence: The sound moves the eardrum, which pushes fluid inside the inner ear.
+  The eardrum pushes fluid inside the inner ear.
+     evidence: The sound moves the eardrum, which pushes fluid inside the inner ear.
+  The hairs inside the cochlea vibrate.
+     evidence: This makes the hairs inside the cochlea vibrate, and we hear sound.
+  We hear sound.
+     evidence: This makes the hairs inside the cochlea vibrate, and we hear sound.
+
+== CAUSE -> EFFECT ==
+  A mallet or hammer hits the bell  =>  Causing the bell to vibrate
+     evidence: A mallet or hammer may hit the bell, causing it to vibrate.
+  The matter in the air around the bell vibrates  =>  You hear the bell
+     evidence: The matter in the air around the bell vibrates, and you hear the bell!
+  A vocal cord vibrates  =>  It transfers its motion energy to the surrounding air
+     evidence: When a vocal cord vibrates, it transfers its motion energy to the surrounding air.
+  The sound’s pitch is matched just right to the glass  =>  The glass vibrates in a way that can make it break apart
+     evidence: The sound’s pitch, when matched just right to the glass, causes the glass to vibrate in a way that can make it break apart.
+  The sound moves the eardrum  =>  The eardrum pushes fluid inside the inner ear
+     evidence: The sound moves the eardrum, which pushes fluid inside the inner ear.
+
+== DEEP QUESTIONS ==
+[why] Why can you hear a bell that is ringing far away?
+   premise: A mallet or hammer may hit the bell, causing it to vibrate. (p. 6)
+   premise: Because air is matter, a vibrating object can transfer its motion energy through air as sound waves. (p. 6)
+   starter: I can hear the far-away bell because...
+   checklist: The bell vibrates when the mallet hits it. (p. 6)
+   checklist: Air is matter, so the motion energy can travel through it as sound waves. (p. 6)
+   checklist: The air around the bell vibrates, and the sound reaches your ear. (p. 6)
+   talk: Tell a grown-up the path of the energy, from the mallet to your ear.
+[compare] How are volume and pitch different?
+   premise: The loudness of a sound is called volume. (p. 7)
+   premise: The quality of whether a sound is high or low is called pitch. (p. 7)
+   starter: Volume and pitch are different because...
+   checklist: Volume is how loud a sound is. (p. 7)
+   checklist: Pitch is whether a sound is high or low. (p. 7)
+   checklist: On a wave line, height shows loudness and frequency shows pitch. (p. 8)
+   talk: Make one sound that is loud and low, and one that is quiet and high. Which wave lines would match them?
+[whatif] What if there were no air between you and a ringing bell? What might happen to the sound?
+   premise: Because air is matter, a vibrating object can transfer its motion energy through air as sound waves. (p. 6)
+   premise: Matter that sound energy passes through is called a medium. (p. 6)
+   starter: If there were no air, the sound might...
+   checklist: Sound waves need matter to move through. Air is matter. (p. 6)
+   checklist: With no air, there might be nothing for the sound to move through. (p. 6)
+   checklist: Solids and liquids are also a medium, so sound might still travel through them. (p. 6)
+   talk: Could sound still reach you some other way? Use the word medium in your answer.
+[judge] Which would you rather have: a dog’s hearing or a greater wax moth’s hearing? Use facts from the book.
+   premise: Dogs can hear sounds at pitches too high for people to hear. (p. 12)
+   premise: The greater wax moth has the greatest sound sensitivity of any animal—better than dogs or owls or bats that prey on them. (p. 12)
+   starter: I would rather have a... hearing because...
+   checklist: A dog can hear pitches too high for people. (p. 12)
+   checklist: A moth’s hearing is about fifteen times better than a human’s. (p. 12)
+   checklist: Hearing can warn animals about danger. (p. 12)
+   talk: Which fact from the book is your best reason?
+
+== PANELS ==
+--- panel 1 (Reader p. 5)
+  caption: Try this with Mia. Put your fingertips gently on your throat and say the word  vibrate . Can you feel something moving in your neck?
+  alt text: A girl at a kitchen table presses her fingertips against her throat and looks up in surprise.
+  Mia: Vibrate! Ooh, my neck is buzzing.
+  Ms. Reyes: That is your vocal cords. You can feel them vibrate.
+--- panel 2 (Reader p. 5)
+  caption: When something  vibrates , it moves  back and forth quickly . Your vocal cords do this when you talk.
+  alt text: A drawing of two vocal cords inside a throat. Red arrows show them moving back and forth quickly.
+  Mia: Back and forth, back and forth.
+  Ms. Reyes: Quickly! That is what vibrate means.
+  test note: When something vibrates, it moves back and forth quickly.
+--- panel 3 (Reader p. 5)
+  caption: Sometimes a  vibration  cannot be seen. But we can often  hear  it. Sound is the evidence that something is vibrating.
+  alt text: A girl plucks a guitar string. The string is a blur because it moves so fast. She leans in to listen.
+  Mia: I can hardly see the string move.
+  Ms. Reyes: But you can hear it. Sound tells you it is vibrating.
+--- panel 4 (Reader p. 5)
+  caption: When a vocal cord vibrates, it passes its  motion energy  to the air around it. Then the air vibrates too.
+  alt text: A vibrating vocal cord on the left. The air particles next to it start to move. An arrow says motion energy.
+  Mia: The air next to it starts wiggling.
+  Ms. Reyes: The vocal cord gave its motion energy to the air.
+--- panel 5 (Reader p. 5)
+  caption: Air is made of tiny particles you cannot see. They  bump into each other  and pass the motion energy along, from air particle to air particle, in a pattern.
+  alt text: A row of air particles. Each one bumps the next, passing the push along the row from left to right.
+  Mia: Each one bumps the next one, like a line of dominoes.
+  Ms. Reyes: The energy moves along in a pattern.
+--- panel 6 (Reader p. 5)
+  caption: This moving pattern is a  sound wave . The energy of the vibrating pattern moves through the air.
+  alt text: A speaker on the left and rows of air particles. Each particle rocks back and forth in place while a crowded pattern moves away to the right.
+  Mia: So a sound wave is the pattern moving through the air?
+  Ms. Reyes: Yes. It carries energy away from what is vibrating.
+--- panel 7 (Reader p. 6)
+  caption: Air may look empty, but it is not. Air is  matter , a gas. It is made of tiny particles that are too small to be seen.
+  alt text: A magnifying glass shows tiny particles in the air. The words say air is matter, a gas.
+  Mia: Air looks like nothing at all.
+  Ms. Reyes: Air is not empty space. It is matter, a gas.
+--- panel 8 (Reader p. 6)
+  caption: Because air is matter, a vibrating object can send its motion energy through the air as  sound waves . Imagine a big bell ringing far away.
+  alt text: Far away on a hill a person swings a mallet at a big bell. Near the front, a girl in a meadow turns to listen.
+  Mia: I can hear that bell from way over here!
+  Ms. Reyes: Its sound waves travel to you through the air.
+--- panel 9 (Reader p. 6)
+  caption: A mallet hits the bell, so the bell  vibrates . The air around the bell vibrates. Then  you hear the bell .
+  alt text: A bell, then wavy lines, then air particles, then an ear. The labels say the bell vibrates, the air vibrates, you hear the bell.
+  Mia: Bell, then air, then my ear.
+  Ms. Reyes: Each step passes the vibration along.
+--- panel 10 (Reader p. 6)
+  caption: Sound travels very well through  water . Whales make sounds that other whales can detect hundreds (maybe thousands) of miles away!
+  alt text: Two humpback whales swim very far apart in the deep blue ocean.
+  Mia: That whale is so far away.
+  Ms. Reyes: Sound travels very well through water.
+--- panel 11 (Reader p. 6)
+  caption: Sound waves can travel through gases, liquids and solids. The matter sound passes through is called a  medium .
+  alt text: Three boxes: a solid block, a liquid, and a gas. The words say each one is a type of medium.
+  Mia: Solid, liquid, gas. Sound goes through all three?
+  Ms. Reyes: Yes. Each one is a type of medium.
+  test note: Solids, liquids, and gases are each a type of medium.
+--- panel 12 (Reader p. 6)
+  caption: Try it. Tap a pencil gently on your desk and listen. This sound reaches your ear through the  air .
+  alt text: A girl sits upright at a wooden desk and taps a pencil gently on the desk top, listening.
+  Mia: Tap, tap. I hear it through the air.
+  Ms. Reyes: Now try it a different way.
+--- panel 13 (Reader p. 6)
+  caption: Now put your ear on the desk and tap again. Through the  solid  desk, the sound seems  bigger and louder .
+  alt text: The girl rests her ear flat on the desk and taps it with a pencil, eyes wide with surprise.
+  Mia: Whoa! It sounds so much louder now.
+  Ms. Reyes: Sound travels easily through solid matter.
+--- panel 14 (Reader p. 7)
+  caption: Some sounds are very  strong and loud . Other sounds are  faint and quiet .
+  alt text: A split picture. Left: a drummer hits a huge drum and people cover their ears. Right: a girl taps a tiny triangle softly while a cat sleeps.
+  Mia: That drum is so loud!
+  Ms. Reyes: And the triangle is faint and quiet.
+--- panel 15 (Reader p. 7)
+  caption: The song of a whale can be heard over a very long distance. A  whisper  barely travels across a small room.
+  alt text: A split picture. Left: a whale sings in the wide ocean. Right: in a small room a girl whispers to a boy, who cups his ear and frowns because he can barely hear.
+  Mia: He can barely hear me, even close up!
+  Ms. Reyes: A whisper barely travels across a small room.
+--- panel 16 (Reader p. 7)
+  caption: The loudness of a sound is called  volume . Loudness is also called  intensity , and it is measured in  decibels (dB) .
+  alt text: A dial that goes from faint and quiet to strong and loud. The words say volume is the loudness of a sound, measured in decibels (dB).
+  Mia: Volume means how loud it is.
+  Ms. Reyes: Scientists measure it in decibels.
+--- panel 17 (Reader p. 7)
+  caption: Is a sound high or low? That is its  pitch . Some pitches are  booming and deep . Others are  squeaky and sharp .
+  alt text: A split picture. Left: a big ship blows its horn in a harbor. Right: a hand squeezes a small squeaky toy.
+  Mia: The ship horn is booming. The toy is squeaky!
+  Ms. Reyes: Those are different pitches.
+--- panel 18 (Reader p. 7)
+  caption: Pitch is related to the  frequency  of a sound wave. Frequency is how many times the wave crests in a period of time. Count the crests in the box.
+  alt text: A wave line in a box. Red dots mark each crest. A dashed frame shows a period of time.
+  Mia: One, two, three, four, five, six crests.
+  Ms. Reyes: That count over a period of time is the frequency.
+--- panel 19 (Reader p. 7)
+  caption: Here is the big rule:  the greater the frequency, the higher the pitch .
+  alt text: Two wave lines. The top one has few crests and says lower pitch. The bottom one has many crests and says higher pitch.
+  Mia: More crests means a higher pitch.
+  Ms. Reyes: The greater the frequency, the higher the pitch.
+  test note: The greater the frequency, the higher the pitch.
+--- panel 20 (Reader p. 7)
+  caption: Your voice can change. Its loudness and pitch can  vary , depending on how you vibrate your vocal cords. Vary means to differ.
+  alt text: A girl sings happily in her living room while her little brother claps along on the sofa.
+  Mia: I can sing high, low, loud or soft.
+  Ms. Reyes: Your loudness and pitch can vary.
+--- panel 21 (Reader p. 8)
+  caption: Scientists draw sound as a  wave line . It is a model that looks like a graph. It can show if a sound is loud or soft, or deep or sharp.
+  alt text: A wave line drawn in a box like a graph. The words say a wave line is a model that takes the form of a graph.
+  Mia: It looks like a wiggly line on a chart.
+  Ms. Reyes: Scientists call this model a wave line.
+--- panel 22 (Reader p. 8)
+  caption: A wave line with  greater height  (a big difference between the crest and the trough) models a  louder  sound.
+  alt text: A wave line with tall crests and deep troughs. A red arrow measures its height. The label says louder.
+  Mia: Tall wave line, loud sound.
+  Ms. Reyes: Greater height models a louder sound.
+--- panel 23 (Reader p. 8)
+  caption: A wave line with a  lower crest  represents a  quieter  sound.
+  alt text: A wave line with low crests and shallow troughs. The label says quieter.
+  Mia: This one is short and flat.
+  Ms. Reyes: The lower crest means a quieter sound.
+--- panel 24 (Reader p. 8)
+  caption: Your turn. Here are two wave lines, one for a loud sound and one for a soft sound.  Which one represents a louder sound? 
+  alt text: Two wave lines marked A and B. B has much taller crests than A. The words ask which represents a louder sound.
+  Mia: I will look for the one with greater height.
+  Ms. Reyes: Good plan. Height tells you about loudness.
+--- panel 25 (Reader p. 8)
+  caption: A wave line with  greater frequency  (more crests) is a sound with a  higher pitch .
+  alt text: A wave line with many crests close together. The label says higher pitch.
+  Mia: Lots of crests, squished together.
+  Ms. Reyes: Greater frequency: a higher pitch.
+--- panel 26 (Reader p. 8)
+  caption: A wave line with  less frequency  (fewer crests) represents a sound with a  lower pitch .
+  alt text: A wave line with only a few crests spread far apart. The label says lower pitch.
+  Mia: Only three crests here.
+  Ms. Reyes: Less frequency: a lower pitch.
+--- panel 27 (Reader p. 8)
+  caption: Put it together. The  height  of a wave line tells you about loud or soft. The  frequency  tells you about high or low pitch.
+  alt text: Four wave lines. On the left, loud and soft. On the right, high-pitched and low-pitched.
+  Mia: Height for loud. Crests for pitch.
+  Ms. Reyes: Now you can read a wave line like a scientist.
+--- panel 28 (Reader p. 9)
+  caption: When someone talks to you across a room, the sound seems to reach you  almost immediately .
+  alt text: A teacher at the front of a classroom speaks to a girl sitting at the back, and the girl looks up at once.
+  Mia: I heard you right away!
+  Ms. Reyes: It seems that way. But it did take a little time.
+--- panel 29 (Reader p. 9)
+  caption: But sound is not instant. It  does take time  for the vibrations to move through the air from one place to another.
+  alt text: A speaker on the left and an ear on the right. Sound lines travel along a dashed path between them.
+  Mia: So sound needs time to travel?
+  Ms. Reyes: Yes. The vibrations have to move through the air.
+--- panel 30 (Reader p. 9)
+  caption: Sound moves through air at about  1,124 feet (343 meters) per second . That is over  three football fields  in one second!
+  alt text: Three football fields in a row with a long red arrow over them. The words say about 1,124 feet (343 meters) per second.
+  Mia: Three football fields in one second!
+  Ms. Reyes: When the conditions are right.
+--- panel 31 (Reader p. 9)
+  caption: Air temperature changes the speed of sound. Sound is a little  faster in hotter air  and a little  slower in colder air .
+  alt text: A hot red thermometer with a longer arrow labeled hotter air, a little faster, and a cold blue thermometer with a shorter arrow labeled colder air, a little slower.
+  Mia: Hot air helps sound go faster?
+  Ms. Reyes: A little faster. Cold air makes it a little slower.
+--- panel 32 (Reader p. 9)
+  caption: Sound moves more quickly through a  liquid  than through a gas, and  even more quickly through a solid .
+  alt text: Three arrows labeled gas, liquid and solid. The gas arrow is shortest and the solid arrow is longest.
+  Mia: Solids are the fastest!
+  Ms. Reyes: Then liquids. Then gases.
+  test note: Sound waves move even more quickly through solid matter than they do through liquids.
+--- panel 33 (Reader p. 9)
+  caption: The Brooklyn Bridge is about a mile long. A car going thirty miles per hour could cross it in  two minutes . A sound takes about  five seconds .
+  alt text: A long bridge with a car on it. The words say about a mile long, a car two minutes, a sound about five seconds.
+  Mia: Two minutes for the car.
+  Ms. Reyes: And only about five seconds for a sound.
+--- panel 34 (Reader p. 9)
+  caption: A car on the highway at sixty miles per hour goes one mile per minute. Sound can travel one mile in  five seconds . That is about  twelve times faster .
+  alt text: A car with a short arrow, one mile per minute, and a speaker with a long arrow, one mile in five seconds. The words say about twelve times faster.
+  Mia: Sound beats the car by a lot.
+  Ms. Reyes: About twelve times faster.
+--- panel 35 (Reader p. 10)
+  caption: Sound is a form of  energy , and energy causes change. A low airplane can be loud enough to  rattle the windows .
+  alt text: A girl in a living room covers her ears as a big airplane flies low over the houses and the window panes rattle.
+  Mia: The windows are shaking!
+  Ms. Reyes: Sound is energy, and energy causes change.
+--- panel 36 (Reader p. 10)
+  caption: Thunder can be such a loud BOOM that you can  feel it  as well as hear it.
+  alt text: During an evening storm a girl stands at a window with her palms on the glass as lightning flashes far away.
+  Mia: I could feel that thunder in the glass!
+  Ms. Reyes: A loud sound can be felt as well as heard.
+--- panel 37 (Reader p. 10)
+  caption: Sound at a  particular pitch  can  shatter  certain glasses.
+  alt text: On a table, a thin glass breaks apart into a few pieces beside a small speaker.
+  Mia: A sound broke the glass?
+  Ms. Reyes: Sound at a particular pitch can do that.
+--- panel 38 (Reader p. 10)
+  caption: The sound does  not  have to be extremely loud. Its  pitch  has to match the glass just right. Then the glass vibrates in a way that can make it break apart.
+  alt text: A speaker sends a wave toward a glass that is shaking. The words say pitch matched just right and does not have to be extremely loud.
+  Mia: So the pitch has to match the glass?
+  Ms. Reyes: Yes, just right. It does not have to be extremely loud.
+  test note: A sound that can break a glass does not have to be extremely loud. Its pitch, matched just right, can make the glass vibrate and break apart.
+--- panel 39 (Reader p. 10)
+  caption: An object that vibrates and makes a sound is the  source  of the sound. Speakers, tuning forks and instruments all have parts that vibrate.
+  alt text: A small speaker, a tuning fork and a guitar on a wooden table.
+  Mia: Each of these can make a sound.
+  Ms. Reyes: Each one has parts that vibrate. Each is a source.
+--- panel 40 (Reader p. 10)
+  caption: Sound can even help in medicine. Doctors can send  sound waves  into the body to break  kidney stones  into smaller pieces, instead of surgery.
+  alt text: A speaker sends sound waves to a stone. An arrow points to smaller pieces of the stone.
+  Mia: Sound can break a stone inside the body?
+  Ms. Reyes: Into smaller pieces, without surgery.
+--- panel 41 (Reader p. 11)
+  caption: Many living things detect sound with  hairs  that sense vibration. In people, sound goes from air to liquid: ear, ear canal,  eardrum , fluid, then the hairs in the  cochlea  vibrate, and we hear.
+  alt text: A row of parts: the ear, the ear canal, the eardrum, fluid, and hairs in the cochlea. An arrow shows sound moving along.
+  Mia: Sound takes a trip inside my ear!
+  Ms. Reyes: Air, then liquid, then the hairs vibrate.
+--- panel 42 (Reader p. 11)
+  caption: A shark has  two ways to hear . A hole below its eye funnels sound inside its skull, and small pores along its body have hairs inside. Both sense vibration.
+  alt text: A grey shark swims through clear blue water, seen from the side.
+  Mia: A shark hears in two ways?
+  Ms. Reyes: With hairs that sense vibration.
+--- panel 43 (Reader p. 11)
+  caption: A spider has no ears, but it can hear just fine. Hairs on the outside of its body  vibrate  to warn it about prey and predators.
+  alt text: A garden spider sits in its web, with fine hairs on its legs. A small fly has just landed on the edge.
+  Mia: It has no ears. How does it know about the fly?
+  Ms. Reyes: Hairs on its body vibrate and alert it.
+--- panel 44 (Reader p. 12)
+  caption: Dogs can hear sounds at pitches  too high  for people to hear.
+  alt text: In a park, a dog sits alert with its ears up, listening. The girl holding its leash cannot hear anything.
+  Mia: I do not hear anything. Do you?
+  Ms. Reyes: Your dog might. Dogs hear pitches too high for us.
+--- panel 45 (Reader p. 12)
+  caption: Elephants can hear sounds at pitches  way too low  for people to hear.
+  alt text: A family of elephants stands on the savanna. One spreads its big ears wide, as if listening.
+  Mia: Elephants hear very low sounds?
+  Ms. Reyes: Way too low for people to hear.
+--- panel 46 (Reader p. 12)
+  caption: Some animals hear without eardrums. Many insects have tiny  hairlike structures  on their antennae, legs or wings that feel vibrations in the air.
+  alt text: A green cricket on a leaf, with long thin antennae and tiny hairs on its legs.
+  Mia: It hears with its legs?
+  Ms. Reyes: Tiny hairs on it feel vibrations in the air.
+--- panel 47 (Reader p. 12)
+  caption: Many animals that live in water can detect sound over  much longer distances  than most animals on land.
+  alt text: Two dolphins very far apart in the blue ocean, turning toward each other.
+  Mia: They can hear each other from so far!
+  Ms. Reyes: Sound travels well through water.
+--- panel 48 (Reader p. 12)
+  caption: Hearing helps animals survive. It can warn them of danger. Many  nocturnal  animals, the ones most active at night, have very sensitive hearing.
+  alt text: At night in a moonlit forest, an owl on a branch turns its head to listen. A mouse moves in the leaves below.
+  Mia: It is so dark. How does it find anything?
+  Ms. Reyes: Many night animals have very sensitive hearing.
+--- panel 49 (Reader p. 12)
+  caption: Animals make sounds too: to  warn others  of a threat or to  attract a mate .
+  alt text: Two small songbirds on a blossoming branch. One sings with its beak wide open; the other listens.
+  Mia: That bird is singing so loudly.
+  Ms. Reyes: Animals make sounds to warn others or attract a mate.
+--- panel 50 (Reader p. 12)
+  caption: The  greater wax moth  has the greatest sound sensitivity of any animal, better than dogs, owls or the bats that hunt it.
+  alt text: A small pale moth rests on tree bark at dusk. Far away in the sky, a bat flies.
+  Mia: A tiny moth has the best hearing?
+  Ms. Reyes: The best of any animal.
+--- panel 51 (Reader p. 12)
+  caption: A dog hears about  four times better  than a person. A moth hears about  fifteen times better !
+  alt text: Three bars: a short one for a human, a longer one for a dog labeled about four times better, and the longest for the greater wax moth labeled about fifteen times better.
+  Mia: Fifteen times better than me!
+  Ms. Reyes: That is the greater wax moth.
+--- vocabulary vibrate: To move back and forth quickly.
+--- vocabulary vibration: The motion of an object or material that is vibrating.
+--- vocabulary soundwave: A transfer of energy through a material as it is disturbed by vibrations.
+--- vocabulary medium: Matter that sound energy passes through is called a medium.
+--- vocabulary volume: The way humans perceive loudness from the intensity of a sound wave.
+--- vocabulary intensity: The measurable strength or power of a vibration.
+--- vocabulary pitch: The quality of sound that is described as high or low and is related to a wave’s frequency.
+--- vocabulary frequency: The number of times a wave peaks over a period of time.
+--- vocabulary vary: Vary means to differ.
+--- vocabulary source: An object that vibrates and creates a sound is called the source of the sound.
+--- true/false 1: When something vibrates, it moves back and forth slowly. A fib. It moves back and forth quickly (p. 5).
+--- true/false 2: Air is made up of tiny particles that are too small to be seen. Yes. Like all gases, air is made of tiny particles too small to be seen (p. 6).
+--- true/false 3: Air is a type of matter, a liquid. A fib. Air is a type of matter, a gas (p. 6).
+--- true/false 4: Sound waves can transfer energy through liquids and solids, as well as through gas. Yes. Sound travels through all three (p. 6).
+--- true/false 5: A pencil tap sounds quieter when you hear it through the solid desk. A fib. Through the solid desk the sound seems bigger and louder (p. 6).
+--- true/false 6: Loudness is also called intensity. Yes. Loudness is also called intensity (p. 7).
+--- true/false 7: Frequency is the number of times a sound wave crests over a period of time. Yes. That is what frequency means (p. 7).
+--- true/false 8: The greater the frequency, the lower the pitch. A fib. The greater the frequency, the higher the pitch (p. 7).
+--- true/false 9: The loudness and pitch of your voice can vary. Yes. They can vary depending on how you vibrate your vocal cords (p. 7).
+--- true/false 10: A wave line is a type of model. Yes. Scientists call this type of model a wave line (p. 8).
+--- true/false 11: The wave line with the lower crest represents a louder sound. A fib. The lower crest represents a quieter sound (p. 8).
+--- true/false 12: The wave line with less frequency represents a sound with a lower pitch. Yes. Less frequency means a lower pitch (p. 8).
+--- true/false 13: Sound moves through air at about 1,124 feet per second. Yes. About 1,124 feet (343 meters) per second (p. 9).
+--- true/false 14: The speed of sound is a little slower in hotter air. A fib. Sound is a little faster in hotter air and a little slower in colder air (p. 9).
+--- true/false 15: Sound waves move more quickly through gas than through liquid. A fib. Sound waves move more quickly through liquid matter than through gas (p. 9).
+--- true/false 16: Sound is a form of energy. Yes. Sound is a form of energy, and energy causes change (p. 10).
+--- true/false 17: A sound that can break a glass has to be extremely loud. A fib. It does not have to be extremely loud. Its pitch has to be matched just right to the glass (p. 10).
+--- true/false 18: Speakers, tuning forks, and instruments have parts that vibrate to be the source of sounds. Yes. Each has parts that vibrate (p. 10).
+--- true/false 19: The sound moves the eardrum, which pushes fluid inside the inner ear. Yes. Then the hairs inside the cochlea vibrate, and we hear sound (p. 11).
+--- true/false 20: Many aquatic animals can detect sound over much longer distances than most animals that live on land. Yes. Many animals that live in water can (p. 12).
+--- big question: When something vibrates, it passes its motion energy to the matter around it. The energy moves through that matter as a sound wave. Sound is a form of energy, and energy causes change.
+--- big question reason: Something vibrates A vocal cord or a bell moves back and forth quickly.
+--- big question reason: The energy moves into the air Air particles bump into each other and pass the motion energy along.
+--- big question reason: That is a sound wave The vibrating pattern of motion moves through the air as a sound wave.
+--- big question reason: Sound energy causes change Sound can rattle windows and can even break a glass.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  Bridge, Brooklyn
+
+Exceptions applied / notes:
+  neg mc-2: the "cannot" is in the question premise (the vibration cannot be seen); the marked answer (we hear it as sound) is the positive claim of the same sentence

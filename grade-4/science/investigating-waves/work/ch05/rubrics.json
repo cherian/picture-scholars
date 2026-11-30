@@ -1,0 +1,38 @@
+{
+ "unitAssessment": "Unit Assessment: Investigating Waves, TG printed pp. 148-155 and 159-161.",
+ "items": [
+  {
+   "id": "ua-q13",
+   "ch": 5,
+   "ref": "Unit Assessment Q13 (TG p. 154; model response p. 161; 3 points)",
+   "kind": "explain",
+   "q": "Provide three examples of a pattern being transformed from one form to another to communicate information. Why might engineers transform patterns from one form to another?",
+   "answer": "Official: examples such as light over distance; physical symbols such as flags, dots/dashes; sound (telegraph). Engineers do this to send information quickly across long distances or to many people.",
+   "note": "Reader examples: Morse code dots and dashes translated into clicking sounds (p. 29); a phone turning sounds into electrical energy and back (p. 31); a two-way radio turning sound into radio waves and back (p. 32). Flags are not in the Reader.",
+   "pg": 31,
+   "panel": 25
+  },
+  {
+   "id": "ua-q14",
+   "ch": 5,
+   "ref": "Unit Assessment Q14 (TG p. 155; 5 points)",
+   "kind": "create",
+   "q": "Make a code and a code key you could use to send a simple message to another student, using sound or light. Write your message, describe your code, and give the code key.",
+   "answer": "Official: accept all plausible codes and keys simple enough for another student to decipher.",
+   "note": "Her try-its (click a pattern, flashlight signals, sound signals) are practice for this. A code is a pattern of symbols (p. 29).",
+   "pg": 29,
+   "panel": 11
+  },
+  {
+   "id": "ua-q15",
+   "ch": 5,
+   "ref": "Unit Assessment Q15 (TG p. 155; 3 points)",
+   "kind": "argue",
+   "q": "Compare the ways people use light and sound to transfer information. Which is better? List criteria and constraints for each.",
+   "answer": "Official: accept plausible arguments that list criteria and constraints and argue logically.",
+   "note": "The Reader gives her the evidence: lighthouses use light, but sailors can't see it in fog, so foghorns use sound (pp. 30-31). Accept either side if she uses facts like these.",
+   "pg": 31,
+   "panel": 21
+  }
+ ]
+}

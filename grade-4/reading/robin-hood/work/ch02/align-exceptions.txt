@@ -1,0 +1,16 @@
+# kind|key|reason   (every line read by eye in read.txt / sr.txt, 2026-10-25)
+vocab|quiver|kid-level meaning (not a Teacher's Guide word); book p. 23 ("slung his quiver over his shoulder") uses it without a definition.
+vocab|tarry|kid-level meaning; book p. 23 ("you tarry behind") uses it without a definition.
+vocab|agile|kid-level meaning; book p. 23 ("his agile body erect") uses it without a definition.
+vocab|torrent|kid-level meaning; book p. 23 ("swollen by recent rains into quite a torrent") uses it without a definition.
+vocab|yield|kid-level meaning; book p. 24 ("neither would yield an inch", followed by "Give way") uses it without a definition.
+vocab|cudgel|kid-level meaning; book p. 24 ("cut a cudgel") uses it without a definition.
+vocab|nimble|kid-level meaning; book p. 25 ("quick and nimble") uses it without a definition.
+vocab|bond|kid-level meaning; book p. 29 ("I give the bond, on my life") uses it without a definition.
+vocab|christen|kid-level meaning drawn from the book: Will splashes water on the giant and names him (p. 29).
+vocab|drubbing|kid-level meaning; book p. 30 ("even though he had got a drubbing") uses it without a definition.
+neg|mc-2|the evidence's "no" is in "meant them no harm"; the answer (took from the rich and gave to the poor) is stated positively in the same sentence.
+neg|mc-5|the evidence's "neither would yield" is the second clause; "They met at the middle of the log" is stated positively.
+neg|mc-10|the evidence's "not moving backward or forward a foot" is what the question asks about; the time (a good half hour) is stated positively.
+neg|mc-12|the evidence's "could not help laughing" is about laughing; "he also thrust down his long staff to Robin" is stated positively.
+neg|tf-9|the evidence's "does not suit the purpose" is about his old name; "so small of bone and muscle" (Will's joke) is stated positively.

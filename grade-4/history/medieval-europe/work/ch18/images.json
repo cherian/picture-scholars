@@ -1,0 +1,221 @@
+{
+ "01-young-henry": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:45:51"
+ },
+ "02-council-rules": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:47:23"
+ },
+ "03-discussion": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:47:23"
+ },
+ "04-peace": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:47:23"
+ },
+ "05-local-sheriff": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:48:18"
+ },
+ "06-three-judges": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:48:18"
+ },
+ "07-same-laws": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:48:18"
+ },
+ "08-henry-rules": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:49:02"
+ },
+ "09-jobs-for-relatives": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:49:44"
+ },
+ "10-barons-rebel": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:49:44"
+ },
+ "11-changes-his-mind": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:50:35"
+ },
+ "12-captured-king": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:50:35"
+ },
+ "13-another-way": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:51:32"
+ },
+ "14-groups-meet": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:51:32"
+ },
+ "15-representatives": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:51:32"
+ },
+ "16-serfs-excluded": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:52:17"
+ },
+ "17-two-months": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:53:03"
+ },
+ "18-new-idea": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:53:03"
+ },
+ "19-parliament-ends": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:53:03"
+ },
+ "20-next-king": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:54:01"
+ },
+ "21-money-needed": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:54:01"
+ },
+ "22-costly-projects": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:54:45"
+ },
+ "23-cooperation": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:55:32"
+ },
+ "24-westminster": {
+  "note": "EMPTY ARCHITECTURE ONLY: show ONLY the exterior of a thirteenth-century stone meeting hall, closed wooden doors, grass and sky. ZERO humans, ZERO faces, ZERO animals, ZERO tables, ZERO chairs, ZERO crowns, ZERO bishops. No gathering or meeting is visible. This is a quiet building establishing shot. Ignore all subjects and arrangements in the style references. Entire picture has no people even in background.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:02:48"
+ },
+ "25-two-knights": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:55:32"
+ },
+ "26-two-citizens": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:56:23"
+ },
+ "27-elected": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:57:13"
+ },
+ "28-other-members": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:57:13"
+ },
+ "29-model": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:02"
+ },
+ "30-money-agreed": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:50"
+ },
+ "31-approval": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:58:02"
+ },
+ "32-two-houses": {
+  "note": "Historically appropriate medieval parliamentary representatives are adult MEN only in this scene. Show exactly SIX MEN: three town citizens seated together at left and three male nobles seated together at right. ALL SIX are adult men with male faces, short or shoulder-length hair, no feminine dress or feminine head coverings. No women, no children, no king, no crown. Separate groups at two nearby benches in the same continuous hall.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:04:25"
+ },
+ "33-commons-and-lords": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T12:59:42"
+ },
+ "34-power-struggle": {
+  "note": "Historically appropriate medieval parliamentary representatives are adult MEN only. Exactly one King Edward I in his plain circlet and blue mantle sits at left facing exactly THREE adult male representatives at right. No women, no children, no feminine headdress. Two representatives can wear good wool tunics and the third a plain priest robe. Exactly FOUR adult men total.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-15T13:04:25"
+ },
+ "35-parliament-today": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:32"
+ },
+ "36-monarchy": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-15T13:00:32"
+ }
+}

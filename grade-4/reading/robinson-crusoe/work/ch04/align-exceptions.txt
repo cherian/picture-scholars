@@ -1,0 +1,15 @@
+# Each exception verified against the continuous main text or the named sidebar.
+book|beingveryhungryifilledmy-89987be7|pp.31-33: ate them as / I went about other things is split by p.32 full-page illustration caption; complete main-text sentence copied.
+evidence|beingveryhungryifilledmy-89987be7|Same pp.31-33 illustration-caption interruption; main-text sentence verified for the cause and biscuit blank.
+book|ididmyutmostbysettingmyb-25af396a|p.36 SHOAL sidebar interrupts I did my utmost / by setting my back ... keep them in their places; main text verified.
+evidence|ididmyutmostbysettingmyb-25af396a|Same p.36 SHOAL sidebar interruption; main-text sentence verified.
+vocab|shoal|Book p.36 sidebar says A sandbar that makes the water very shallow; words are interleaved with main text by extraction, copied continuously from sidebar.
+vocab|inlet|Kid-level dictionary gloss for a book word, not a quotation.
+vocab|raft|Kid-level dictionary gloss for a book word, not a quotation.
+vocab|ebbed|Kid-level dictionary gloss for a book word, not a quotation.
+vocab|cove|Kid-level dictionary gloss for a book word, not a quotation.
+vocab|grindstone|Kid-level dictionary gloss for a book word, not a quotation.
+vocab|barricaded|Kid-level dictionary gloss for a book word, not a quotation.
+vocab|gale|Kid-level dictionary gloss for a book word, not a quotation.
+neg|mc-7|Knowing nothing of the coast is an introductory clause, not a negation of running the raft aground on a shoal.
+neg|mc-9|No land could be seen except rocks and two small islands describes the view; it does not negate I was on an island.

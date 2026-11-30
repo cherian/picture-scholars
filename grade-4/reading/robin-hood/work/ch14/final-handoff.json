@@ -1,0 +1,54 @@
+{
+  "scope": "Ch14 authoring, raw image review, lifecycle acceptance, bubble-only layout, composites and preservation",
+  "status": "done",
+  "panels": 40,
+  "core_panels": 16,
+  "accepted_pngs": 40,
+  "redos": 5,
+  "redo_slugs": [
+    "02-seasons-pass",
+    "07-autumn-thoughts",
+    "11-blocked-shot",
+    "29-counting-silver",
+    "40-steadfast-friend"
+  ],
+  "raw_images_reviewed": 45,
+  "archived_originals": [
+    "retired-07-record.json",
+    "retired-11-record.json"
+  ],
+  "layout_findings_resolved": 23,
+  "bubble_placement_fields_changed": 32,
+  "final_review_fingerprint": "e51463f16d7d17da33fa9c1f7bbc3ca0ce63f510ec36b494b9a15930141e1e50",
+  "final_visual_review": "PASS: all 40 panels at 1280/740; replacement P7 and sheet 2 rechecked by this subagent and parent.",
+  "composite_preservation": "PASS: 96 unchanged; only P7 and sheet 2 changed at 1280/740.",
+  "source_and_image_preservation": "PASS: 9 sources, 40 PNGs, lesson semantics unchanged.",
+  "prior_standalone_gates": {
+    "timing": "After final bubble layout but BEFORE P7 image replacement. Logs retained; parent runs all original ready gates on final image.",
+    "align": "PASS exit0 logs/layout-align.log",
+    "qa_check": "PASS exit0 logs/layout-qa-check.log",
+    "qa_js": "PASS exit0 logs/layout-browser.log",
+    "study_js": "PASS exit0 logs/layout-study.log",
+    "review_check": "REVIEW OK exit0 logs/layout-review-check.log"
+  },
+  "final_local_commands": {
+    "images_borders_07": "PASS exit0",
+    "images_accept_07": "accepted exit0",
+    "images_status": "accepted40of40 exit0",
+    "build_page": "built exit0",
+    "comp_js_1280": "exit0 logs/post-p7-comp-1280.log",
+    "comp_js_740": "exit0 logs/post-p7-comp-740.log",
+    "verify_preservation": "PASS exit0 logs/post-p7-preservation.log",
+    "composite_hash_comparison": "PASS post-p7-composite-preservation.json"
+  },
+  "parent_remaining": [
+    "original ready gates against final P7 image",
+    "unit review",
+    "ready.py",
+    "chapter commit"
+  ],
+  "open_findings": [],
+  "deferred_findings": [],
+  "questions": [],
+  "recorded_at": "2026-11-09T11:21:00.968877+00:00"
+}

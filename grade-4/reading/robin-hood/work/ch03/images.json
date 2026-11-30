@@ -1,0 +1,140 @@
+{
+ "01-sheriffs-men": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "02-all-fours": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "03-no-closer": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "04-sheriff-red": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "05-john-missing": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "06-i-must-go": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "07-west-gate": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "08-butcher-cart": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "09-terror": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "10-not-a-penny": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "11-five-gold": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "12-change-clothes": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "13-no-notion": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "14-song": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "15-crowd": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "16-angry-butchers": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "17-sang-louder": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "18-guild": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "19-innkeeper": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "20-profit": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-25T21:55:01"
+ },
+ "21-right-hand": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "22-willing-to-cheat": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "23-grace": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "24-pay-for-all": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "25-five-hundred-head": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "26-greed": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "27-twenty-gold": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "28-nudge": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "29-near-gamewell": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "30-overnight": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "31-servingman": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "32-faithful": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "33-chair-song": {
+  "status": "accepted",
+  "tries": 0
+ },
+ "34-pantry": {
+  "status": "accepted",
+  "tries": 0
+ }
+}

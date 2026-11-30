@@ -1,0 +1,268 @@
+{
+  "viewport": 390,
+  "cssZoom": "2",
+  "method": "DOM-only longest-option labels in all blank buttons; chapter files and answers unchanged",
+  "options": [
+    {
+      "word": "money",
+      "letters": 5,
+      "renderedTextWidth": 111.796875
+    },
+    {
+      "word": "queen",
+      "letters": 5,
+      "renderedTextWidth": 103.828125
+    },
+    {
+      "word": "power",
+      "letters": 5,
+      "renderedTextWidth": 103.53125
+    },
+    {
+      "word": "poets",
+      "letters": 5,
+      "renderedTextWidth": 95.359375
+    },
+    {
+      "word": "freed",
+      "letters": 5,
+      "renderedTextWidth": 90.234375
+    },
+    {
+      "word": "eight",
+      "letters": 5,
+      "renderedTextWidth": 86.859375
+    },
+    {
+      "word": "book",
+      "letters": 4,
+      "renderedTextWidth": 83.296875
+    },
+    {
+      "word": "laws",
+      "letters": 4,
+      "renderedTextWidth": 75.546875
+    },
+    {
+      "word": "land",
+      "letters": 4,
+      "renderedTextWidth": 72.703125
+    },
+    {
+      "word": "son",
+      "letters": 3,
+      "renderedTextWidth": 60.6875
+    }
+  ],
+  "longest": "money",
+  "page": {
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "horizontalOverflow": false
+  },
+  "bank": [
+    {
+      "id": "power",
+      "word": "power",
+      "scrollWidth": 75,
+      "clientWidth": 75,
+      "clipped": false,
+      "left": 81,
+      "right": 236.9375,
+      "offscreen": false
+    },
+    {
+      "id": "queen",
+      "word": "queen",
+      "scrollWidth": 75,
+      "clientWidth": 75,
+      "clipped": false,
+      "left": 81,
+      "right": 237.21875,
+      "offscreen": false
+    },
+    {
+      "id": "freed",
+      "word": "freed",
+      "scrollWidth": 68,
+      "clientWidth": 68,
+      "clipped": false,
+      "left": 81,
+      "right": 223.640625,
+      "offscreen": false
+    },
+    {
+      "id": "book",
+      "word": "book",
+      "scrollWidth": 66,
+      "clientWidth": 66,
+      "clipped": false,
+      "left": 81,
+      "right": 218.609375,
+      "offscreen": false
+    },
+    {
+      "id": "money",
+      "word": "money",
+      "scrollWidth": 79,
+      "clientWidth": 79,
+      "clipped": false,
+      "left": 81,
+      "right": 245.203125,
+      "offscreen": false
+    },
+    {
+      "id": "poets",
+      "word": "poets",
+      "scrollWidth": 71,
+      "clientWidth": 71,
+      "clipped": false,
+      "left": 81,
+      "right": 228.75,
+      "offscreen": false
+    },
+    {
+      "id": "eight",
+      "word": "eight",
+      "scrollWidth": 67,
+      "clientWidth": 67,
+      "clipped": false,
+      "left": 81,
+      "right": 220.25,
+      "offscreen": false
+    },
+    {
+      "id": "land",
+      "word": "land",
+      "scrollWidth": 61,
+      "clientWidth": 61,
+      "clipped": false,
+      "left": 81,
+      "right": 208.015625,
+      "offscreen": false
+    },
+    {
+      "id": "laws",
+      "word": "laws",
+      "scrollWidth": 62,
+      "clientWidth": 62,
+      "clipped": false,
+      "left": 81,
+      "right": 210.859375,
+      "offscreen": false
+    },
+    {
+      "id": "son",
+      "word": "son",
+      "scrollWidth": 55,
+      "clientWidth": 55,
+      "clipped": false,
+      "left": 81,
+      "right": 197.921875,
+      "offscreen": false
+    }
+  ],
+  "blanks": [
+    {
+      "id": "fill-land",
+      "word": "money",
+      "scrollWidth": 76,
+      "clientWidth": 76,
+      "clipped": false,
+      "left": 102,
+      "right": 259.796875,
+      "offscreen": false
+    },
+    {
+      "id": "fill-queen",
+      "word": "money",
+      "scrollWidth": 76,
+      "clientWidth": 76,
+      "clipped": false,
+      "left": 102,
+      "right": 259.796875,
+      "offscreen": false
+    },
+    {
+      "id": "fill-son",
+      "word": "money",
+      "scrollWidth": 76,
+      "clientWidth": 76,
+      "clipped": false,
+      "left": 102,
+      "right": 259.796875,
+      "offscreen": false
+    },
+    {
+      "id": "fill-eight",
+      "word": "money",
+      "scrollWidth": 76,
+      "clientWidth": 76,
+      "clipped": false,
+      "left": 102,
+      "right": 259.796875,
+      "offscreen": false
+    },
+    {
+      "id": "fill-power",
+      "word": "money",
+      "scrollWidth": 76,
+      "clientWidth": 76,
+      "clipped": false,
+      "left": 102,
+      "right": 259.796875,
+      "offscreen": false
+    },
+    {
+      "id": "fill-poets",
+      "word": "money",
+      "scrollWidth": 76,
+      "clientWidth": 76,
+      "clipped": false,
+      "left": 102,
+      "right": 259.796875,
+      "offscreen": false
+    },
+    {
+      "id": "fill-freed",
+      "word": "money",
+      "scrollWidth": 76,
+      "clientWidth": 76,
+      "clipped": false,
+      "left": 102,
+      "right": 259.796875,
+      "offscreen": false
+    },
+    {
+      "id": "fill-money",
+      "word": "money",
+      "scrollWidth": 76,
+      "clientWidth": 76,
+      "clipped": false,
+      "left": 102,
+      "right": 259.796875,
+      "offscreen": false
+    },
+    {
+      "id": "fill-laws",
+      "word": "money",
+      "scrollWidth": 76,
+      "clientWidth": 76,
+      "clipped": false,
+      "left": 102,
+      "right": 259.796875,
+      "offscreen": false
+    },
+    {
+      "id": "fill-book",
+      "word": "money",
+      "scrollWidth": 76,
+      "clientWidth": 76,
+      "clipped": false,
+      "left": 102,
+      "right": 259.796875,
+      "offscreen": false
+    }
+  ],
+  "pass": true
+}

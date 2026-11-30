@@ -1,0 +1,14 @@
+# Authored definitions, each checked against the Reader context; no factual evidence waived.
+vocab|braggart|Child-level definition; Reader p. 163 calls Middle a braggart and describes his loud boasts.
+vocab|warrant|Child-level definition; Reader p. 166 says the Sheriff’s warrant permits Middle to take Robin where he can.
+vocab|commission|Child-level definition; Reader pp. 163–164 describes the task given to Middle by the Sheriff’s daughter.
+vocab|reckoning|Child-level definition; Reader pp. 165 and 169 uses reckoning for the inn bill.
+vocab|whim|TG List 2 word; Reader p. 169 says Robin has the whim to stay and watch. Definition authored for this comic.
+vocab|cudgel|Child-level definition; Reader pp. 172–173 calls Middle’s wooden staff a cudgel.
+vocab|fray|TG List 2 word; Reader p. 173 uses fray for the noisy fight between Robin and Middle. Definition authored for this comic.
+vocab|antagonist|TG List 2 word; Reader p. 173 calls Middle Robin’s antagonist during their fight. Definition authored for this comic.
+vocab|recruit|Child-level definition; Reader p. 175 asks whether Middle would be a good recruit for the band.
+vocab|oath|Child-level definition; Reader p. 176 says Middle takes the oath of loyalty.
+vocab|loyalty|Child-level definition; Reader pp. 175–176 gives Middle’s promise of honest service and his oath.
+neg|mc-1|The evidence’s no hand was raised against them states the protected condition; the answer gives the forty-day duration.
+neg|mc-14|The evidence’s no pleasant neighbor describes the stick’s painful effect, not how the stick was hardened.

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<rect x="420" y="420" width="68" height="90" rx="14" fill="#8aa0b0" stroke="#1f2f3d" stroke-width="5"/>
+<text x="390" y="482" class="t tm end" style="font-size:44px">a human</text>
+<rect x="420" y="570" width="272" height="90" rx="14" fill="#4fa8dc" stroke="#1f2f3d" stroke-width="5"/>
+<text x="390" y="632" class="t tm end" style="font-size:44px">a dog</text>
+<text x="716" y="632" class="t ts" style="font-size:42px">about four times better</text>
+<rect x="420" y="720" width="1020" height="90" rx="14" fill="#d1432f" stroke="#1f2f3d" stroke-width="5"/>
+<text x="390" y="782" class="t tm end" style="font-size:44px">greater wax moth</text>
+<text x="444" y="882" class="t tr" style="font-size:42px">about fifteen times better</text>
+<text x="800" y="320" class="t tm mid" style="font-size:50px">how well each one hears</text>
+</svg>

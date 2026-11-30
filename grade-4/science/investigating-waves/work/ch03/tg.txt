@@ -1,0 +1,922 @@
+66 INVESTIGATING WAVES
+LESSON 8
+Light
+Big Question: What is light?
+At a Glance
+Learning Objectives
+✓ ✓ Identifysourcesoflight.
+✓ ✓ Describedifferentcharacteristicsoflightseenin
+theworld.
+✓ ✓ Describethekindsofmatterthatlightcan
+travelthrough.
+Lesson Activities
+• teacher demonstration
+• student observation
+• writing, discussion
+NGSS References
+Disciplinary Core Idea PS4.A: Wave Properties
+Crosscutting Concept: Patterns
+Science and Engineering Practices: Asking
+Questions and Defining Problems
+Asking Questions and Defining Problems is
+important to this lesson because students are
+expected to have questions about concepts,
+including how light behaves, as they learn about
+them. As students discover the behaviors and
+qualities of light in this lesson, they will be asked
+to come up with questions that help them better
+understand how light travels and works.
+FordetailedinformationabouttheNGSSReferences,
+followthelinksintheOnlineResourcesGuidefor
+thisunit:
+www.coreknowledge.org/cksci-online-resources
+CKSci_G4Waves_TG.indb 66 6/25/19 12:34 PM
+67 LESSON 8 | LIGHT
+Instructional Resources
+Activity Page
+Find the Light (AP 8.1)
+Make sufficient copies for your
+students prior to conducting
+the lesson.
+Materials and Equipment
+Collect or prepare the following items:
+• lamp with light bulb
+• candle (for teacher demonstration only)
+• matches/candle lighter
+• glow sticks
+• prism
+• flashlight
+• glow-in-the-dark stickers
+• white poster board sheets (2)
+• piece of clear glass
+• wooden block
+• index cards for student vocabulary deck
+(5 per student)
+If the clear piece of glass is not in a frame, place
+foam around the edges. Be sure to tape it solidly
+so that it is unlikely to come off and cut students.
+You may also wish to use a clear glass bottle as an
+alternative for the activity.
+Activity Page
+AP 8.1
+CoreVocabulary
+CoreVocabularywordsareshowninbluebelow.Duringinstruction,exposestudentsrepeatedlytothese
+terms,whicharenotintendedforuseinisolateddrillormemorization.
+Language of Instruction: TheLanguageofInstructionconsistsofadditionalterms,notconsidereda
+partofCoreVocabulary,thatyoushouldusewhentalkingaboutandexplaininganyconceptsinthis
+lesson.Theintentisforyoutomodeltheuseofthesewordswithouttheexpectationthatstudents
+willuseorexplainthewordsthemselves.AGlossaryonpages162–163listsdefinitionsforbothCore
+VocabularyandLanguageofInstructiontermsandthepagenumberswheretheCoreVocabularywords
+areintroducedintheStudentReader.
+light light wave transparency/transparent
+light source reflect
+Core Vocabulary Deck: As a continuous vocabulary instruction strategy, have students develop a deck
+of vocabulary cards that will be used in various activities across this unit as a part of Word Work. The
+deck will include the Core Vocabulary terms designated in blue above.
+CKSci_G4Waves_TG.indb 67 6/25/19 12:34 PM
+68 INVESTIGATING WAVES
+The Core Lesson 45 min
+1. Focus student attention on the Big Question. 5 min
+What is light? Go over the directions for Find the Light (AP 8.1). Prompt students to
+look at familiar light sources in and around the classroom—as well as think about
+light sources that exist elsewhere or outside—while asking themselves, “How do I
+know that these things give off light?”
+Review the Activity Page with students. In answering the question, “How can you
+describe the light?” students should be encouraged to write any quality of light
+that comes to mind. Let students know that there is not one correct answer for this
+column and that all they need to do is describe light.
+Give students time to make and record their observations.
+SUPPORT—Some students may confuse things that emit light—or light
+sources—for light itself. For example, they may refer to a light bulb as light itself.
+Be sure to help students understand that sources of light are where the light
+comes from or are what emits/transforms other forms of energy to light and
+not the light itself. The light itself moves/transfers out of the thing that emits it,
+which is why students are able to see it.
+Prepare Core Vocabulary Cards
+Write the following terms on the board. Have students prepare cards for their Core
+Vocabulary decks by writing each term in the upper-left corner of a card. Remind
+students to pay special attention for these terms and to add notes and definitions
+to their cards over the next three lessons.
+light light wave transparency/transparent
+light source reflect
+2. Encourage student questions. 5 min
+Lead a discussion about the examples that students recorded. Ask volunteers to
+share some of their examples, and write them on the board or chart paper. Draw
+attention to the ones that are the same or similar. Then have students state any
+questions they have about light. As students ask questions, encourage them to
+think about how the questions could best be answered. Ask: Can the question be
+tested scientifically? If so, how?
+SUPPORT—Go back to the Big Questions about waves from Lessons 1–7.
+Have students reflect on and discuss how they came up with answers to
+these questions. In many cases, they conducted tests or learned about tests
+that other people conducted to answer those questions. Have students apply
+some of those tests to the questions about light. Which ones work, and which
+ones do not?
+Activity Page
+AP 8.1
+CKSci_G4Waves_TG.indb 68 6/25/19 12:34 PM
+69 LESSON 8 | LIGHT
+SUPPORT—Remind students of the vocabulary words they learned in Unit 1,
+including evidence, observation, and predict. If they need a refresher, have
+them pull out their Core Vocabulary card for evidence. Ask students how
+these words could be used to determine the answers to the questions they
+have formed.
+3. Demonstrate examples and guide discussion. 25 min
+Demonstratethefirstactivitytoshowstudentsanexampleofalightsource.Then
+setupstationsfortheremainderoftheactivitiestohelpstudentsunderstandlight
+sourcesandstimulatefurtherdiscussion.Youmaywishtowritesimpledirectionsfor
+eachactivityandplacethosedirectionsateachstation.Thenseparatestudentsinto
+smallgroups,andhavethemmovefromstationtostation,performingeachactivity
+forthemselves.Iftimepermits,performthesixthdemonstration.Studentsmaynotbe
+abletocompleteafullcyclethroughallthestations,sochooseaspecificnumber,such
+asthreeorfour,thatstudentshavetocomplete.Youmayalsowishtohaveadifferent
+studentturnoffthelightsforeachroundofstudentscyclingthroughthestations.
+Analyzethefollowingwithstudents:1)thequalitiesoflight,2)howthelightbehaves,
+and3)howweperceivethelight.(SeeKnowtheScience1–4forsupportwiththe
+analysis.)
+Know the Science
+1. What is the source of the light we see? Lightiseitheremittedfromitsoriginalsourceor
+reflectedoffothermaterials,enablingustoseethematerial/object. Certain objects, such as burning
+candles, emit their own light. The reason a table around the candle “lights up” is that light reflects
+(bounces) off its surface. The table itself is not emitting light and is therefore not a light source. Certain
+materials or surfaces reflect light better than others. For example, polished metal surfaces can reflect
+a lot of light, while dull or rough surfaces do not reflect much light. Reflection and absorption will be
+explored in more depth during Lesson 9.
+2. Is light bright or dim? Lightcanbedescribedaseitherbrightordim. Students may be familiar
+with the everyday terms bright and dim. These are subjective terms, but they get students thinking
+about characteristics and properties of light. Light that is very bright is more intense and carries more
+energy than light that is dull or dim.
+3. How does a prism work? Lightwavesarerefractedinasemitransparentprism. Transparency is a
+descriptive quality that means see-through. A prism works by refracting, or bending, light as light waves
+pass through it. Each frequency of light bends a bit differently than any other frequency. Refraction
+refers to changing the direction of a wave, such as a light wave. When a light source, such as a flashlight,
+is shined onto one side of the prism, the light will bend and appear on the other side of the prism. We
+will see different colors emerge because each color has a different frequency.
+4. Can light pass through all objects? No.Glassistransparent,butnotallobjectsare.Light travels
+through glass, so the glass is described by the property of transparency. However, light won’t go
+through all solids. Nontransparent objects reflect light by “blocking” light from passing through them.
+Objects that reflect light are described as opaque.
+CKSci_G4Waves_TG.indb 69 6/25/19 12:34 PM
+70 INVESTIGATING WAVES
+• Light a candle with a match or candle lighter. Exercise proper lab safety precautions
+and adhere to your school’s safety procedures at all times. Turn the lights off in the
+classroom so that the room is dark. Ask students what they observe.
+» » What colors do you see in the light? (Answerswillvarybutwilllikelyinclude
+yellow,orange,andpossiblyblue.)
+» » Is the light bright or dim? (dimcompared,forexample,todaylight)
+» » How are we able to see this light? (Lightenergytransferstooureyes.)
+» » Look at the table next to the candle. It is glowing. Does the table give off light?
+(no)
+• Stick glow-in-the-dark stickers onto a poster board. Turn the lights off in the
+classroom so that the room is dark. Ask students what they notice.
+» » Is this light? How do you know? (Yes.Iknowbecauseitisvisible.)
+» » What colors do you see in the light? (Theanswerdependsonthetypeofstickers.)
+» » Is the light bright or dim? (dim)
+» » Look at objects next to the stickers. Do they give off light? (little,ifany)
+• Show students an intact glow stick. Turn the lights off in the classroom so the room
+is dark. Break the glow stick so it activates and starts to glow. Ask students what
+they notice.
+» » Is this an example of light? (yes) How do you know? (Itisvisible.)
+» » What colors do you see in the light? (Answerdependsonvarietyofmaterials.)
+» » Is the light bright or dim? (dimcomparedtodaylight)
+» » Look at objects next to the glow stick. Do they give off light? (no)
+• Show students a prism. Arrange the prism next to a sheet of white poster board.
+Turn off the lights so that the classroom is dark. Shine a flashlight onto one side of
+the prism, and watch as a rainbow of colors appears on the white poster board. Ask
+students what they see.
+» » Is this an example of light? Why or why not? (Studentsshouldindicatethatthe
+sourceoflightistheflashlight,nottheprism.)
+» » What colors do you see? (Thefullspectrumshouldbevisible.)
+» » Is the light bright or dim? (brightinafocusedspotbutdimcomparedtodaylight)
+» » How else could you describe this light? (colored,rainbow)
+• Show students the clear piece of glass and the wooden block. Turn off the lights so
+that the classroom is dark. Shine a flashlight through the piece of glass. Then do the
+same for the wooden block. Ask students to describe the behavior of the light.
+» » What is the light doing? (Itpassesthroughtheglassbutisblockedbytheblock.)
+CKSci_G4Waves_TG.indb 70 6/25/19 12:34 PM
+71 LESSON 8 | LIGHT
+» » Why can the light go through the glass? (Theglassistransparent.)
+» » Why doesn’t the light go through the wooden block? (Thewoodisnot
+transparent.Itisopaque.)
+• Turn a lamp (with a light bulb) on and off in a dark classroom. Ask students what
+they observe.
+» » How would you describe this light? Is it bright? (Answerswillvarydependingon
+thelampandbulb.)
+» » What colors do you see in the light? (Studentswilllikelysay,“white”;thebulbmay
+produceslightlyyelloworbluelight.)
+4. Summarize and discuss. 5 min
+Tell students that they just observed different sources of light, or things that emit
+light energy. Discuss with students the qualities of light that they noticed in the
+demonstrations, such as dimness, brightness, color, and behaviors of light (such
+as how light interacts with matter, passing through some objects unchanged,
+changing when passing through others, or being “blocked” by others still). Explain
+that light is an example of energy transfer, referencing their previous learning
+from CKSci Grade 4 Unit 1 Energy Transfer and Transformation.
+SUPPORT—Return to students’ questions that they posed on Find the Light
+(AP 8.1). Ask if anyone’s questions have been answered and how or if they might
+refine their questions based on the new examples they have explored in this
+lesson.
+5. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Key (AP 8.1) for sample student responses.
+• Collect the completed Find the Light (AP 8.1). Scan the questions that students
+posed about the light sources observed in the classroom. Before starting the
+next lesson, choose one or two questions (such as “How does light behave?”) to
+present to the class to kickstart Lesson 9. Use the discussion as an opportunity to
+reinforce main ideas about the qualities of light and to correct misconceptions.
+For example, some students may believe that a transparent object may be
+nonreflective. However, all visible objects reflect some amount of light, or we
+would not be able to see them. For example, windows are transparent, but
+we can still see them, especially if we’re close up or there is bright light shining
+on them.
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 71 6/25/19 12:34 PM
+72 INVESTIGATING WAVES
+LESSON 9
+Light Waves
+Big Question: How does light behave?
+At a Glance
+Learning Objectives
+✓ ✓ Identify sources of light.
+✓ ✓ Describe examples that illustrate how light
+waves travel and interact with matter.
+✓ ✓ Draw a model of the path of light from its
+source to its interactions with an object.
+Lesson Activities
+• reading
+• observation
+• discussion and writing
+NGSS References
+Disciplinary Core Idea PS4.A: Wave Properties
+Crosscutting Concept: Patterns
+Science and Engineering Practices: Developing
+and Using Models, Scientific Knowledge Is Based
+on Empirical Evidence
+Developing and Using Models is important
+to this lesson because light waves are often
+represented by models. In this lesson, students
+read about light and its various behaviors and
+then develop their own simple drawing of how
+light behaves based on what they have learned.
+This will also help prepare students to investigate
+how light creates changes through a solar oven
+activity in Lesson 10.
+FordetailedinformationabouttheNGSSReferences,
+followthelinksintheOnlineResourcesGuidefor
+thisunit:
+www.coreknowledge.org/cksci-online-resources
+CKSci_G4Waves_TG.indb 72 6/25/19 12:34 PM
+73 LESSON 9 | LIGHT WAVES
+Instructional Resources
+Student Reader, Chapter 3
+“Light Waves”
+Activity Page
+Light Behaviors (AP 9.1)
+Make sufficient copies for your
+students prior to conducting
+the lesson.
+Materials and Equipment
+Collect or prepare the following items:
+• tracing paper
+• flashlight
+• clear glass
+• water
+• straw
+• internet access and the means to project
+images/video for whole-class viewing
+• index cards for student vocabulary deck
+(2 per student)
+Student Reader
+Ch. 3
+Activity Page
+AP 9.1
+CoreVocabulary
+CoreVocabularywordsareshowninbluebelow.Duringinstruction,exposestudentsrepeatedlytothese
+terms,whicharenotintendedforuseinisolateddrillormemorization.
+Language of Instruction: TheLanguageofInstructionconsistsofadditionalterms,notconsidereda
+partofCoreVocabulary,thatyoushouldusewhentalkingaboutandexplaininganyconceptsinthis
+lesson.Theintentisforyoutomodeltheuseofthesewordswithouttheexpectationthatstudents
+willuseorexplainthewordsthemselves.AGlossaryonpages162–163listsdefinitionsforbothCore
+VocabularyandLanguageofInstructiontermsandthepagenumberswheretheCoreVocabularywords
+areintroducedintheStudentReader.
+absorb emit light source reflect
+color light light wave transparency/transparent
+Core Vocabulary Deck: As a continuous vocabulary instruction strategy, have students develop a deck
+of vocabulary cards that will be used in various activities across this unit as a part of Word Work. The
+deck will include the Core Vocabulary terms designated in blue above.
+CKSci_G4Waves_TG.indb 73 6/25/19 12:34 PM
+74 INVESTIGATING WAVES
+The Core Lesson 45 min
+1. Focus student attention on the Big Question. 5 min
+How does light behave? To build on what students learned in Lesson 8, open
+this lesson with a brief video, “Flashlight Beam Tag,” that shows light and how it
+originates from a source and travels in straight lines as waves that reflect off of an
+object for us to see. This will act both as a refresher for students’ prior knowledge
+and to pique their interest in what they will learn in the Student Reader. (See
+the Online Resources for a link to a suggested video.) Ask what students can
+observe in the video and if they have any questions. Then use the following
+questions to promote discussion:
+» » What is an example of a light source? (lighthouse,flashlight,sun,laser)
+» » Why do we even see the light beam? (becauselightenergyreflectsoffofsome
+materialtoreachoureyes)
+» » How did the light travel? (astraightpath)
+» » What would happen if an object gets in the way of the light? (thelightmaybe
+blockedfromoursight,buttheobjectwillbelitatsomeplace.)
+Have students keep the different sources of light in mind as they go through the
+remainder of the lesson. They will be asked to compare what they have learned in
+the video to what they will learn from their Student Reader.
+2. Read and discuss:“LightWaves.” 20 min
+Read together, or have students read independently, “Light Waves,” Chapter 3 in the
+Student Reader. The selection reinforces the ideas that light is a form of energy that
+travels as waves and that light interacts in various ways with matter.
+Preview Core Vocabulary Terms
+Before students read, write these terms on the board. Encourage students to pay
+special attention to these terms as they read.
+absorb light light wave transparency/transparent
+color light source reflect
+Online Resources
+Student Reader
+Ch. 3
+CKSci_G4Waves_TG.indb 74 6/25/19 12:34 PM
+75 LESSON 9 | LIGHT WAVES
+Guided Reading Supports
+When reading aloud together as a class, always prompt students to follow along.
+Pause for discussion. Include suggested questions and prompts:
+Page 13 After students have read the page, ask them if they have ever seen the sunlight
+shine through a grouping of trees, bushes, or even clouds. Ask:
+» » What evidence is there that light transfers energy to the tree? (Thetree’sleaves
+andbranchesarelitbylight,andshadowsarecastbehindthem.)
+» » What happened when the sunlight passed between the tree’s leaves and
+branches? (Thelightcontinuedandwasnotinterrupted.)
+SUPPORT—The discussion of light in the text says that light waves transfer
+and pass through certain kinds of matter. Have students look at the picture
+more closely and use it to provide evidence for the statement. They should
+understand that the light waves cannot pass through the matter that makes up
+the trees but that they can pass through the matter that makes up air.
+Pages 14–15 Prompt students to reflect on Lesson 8 and the various light sources that they saw
+examples of (flashlight, glow stick, lamp, etc.). Then prompt them about what they
+have learned so far about waves, such as sound and water waves. Explain that light is
+another form of energy that moves in waves. Refer students to the part of the page
+that talks about how fast light waves travel. Note that 8 minutes and 20 seconds is
+an average, and briefly explain that Earth’s elliptical orbit varies Earth’s distance from
+the sun, so this number can sometimes change.
+SUPPORT—If needed and there’s time, allow students to watch a video about
+how light and heat from the sun are formed by a chemical reaction known as
+fusion. (See the Online Resources for a link to a suggested video.) (See Know the
+Science 1.)
+SUPPORT—To help students comprehend the relationship between the sun
+and Earth, use a globe to model Earth. Then use something, such as your desk,
+to represent the sun. Move the globe as far away from the desk as possible, and
+tell students that the distance between them represents the distance between
+Earth and the sun—93 million miles (150 million kilometers).
+Online Resources
+Know the Science
+1. Whatisfusion?Theprocessthatpowersthesunandotherstars!Whenthenucleioftwohydrogen
+atomscombine,orfusetogether,theyformaheliumatom.Ittakestremendousspeedandforcetocausethe
+twohydrogennucleitofuse.Thishappensbecausethesunisagiantmassofatomsanditsgravityisalways
+pullingthoseatomstogether.Theimpactbetweentheatomsissogreatthat,whiletheydofusetogether,
+theyalsoreleaseatremendousamountofenergy.Thisenergyisthelightweseeandheatwefeelfromthe
+sun,whichmovesoutwardfromthesuntoanythinginitspath,includingEarthandtheotherplanetsinour
+solarsystem.Lightandheatfromthesuniswhatenablesustoseethingsandtosurviveinourenvironments.
+CKSci_G4Waves_TG.indb 75 6/25/19 12:34 PM
+76 INVESTIGATING WAVES
+Pages 16–17 Discuss with students the light sources depicted in the image of the campsite.
+Ask students to name the objects that are lit up in the image. To help them in
+anticipation of the Activity Page exercise, ask the following:
+» » What sources of light might campers use to help light up the insides of their
+tents? (lamps,flashlights)
+» » The image shows the moon shining down on campers. What is the actual light
+source for the moon? (thesun)
+» » Why are the moon and tent lit up? (Themoonisreflectingsunlight.Thetentshave
+lightsourcesinsidethatarevisiblethroughtheirmaterial.)
+CHALLENGE—Ask: Why is moonlight a misleading term? What’s the actual
+source of the light we see from the moon? Have students supply evidence to
+support their answers.
+See if students can come up with other examples of translucent objects that are not
+mentioned in the Student Reader. Examples may include tracing paper, thin pieces
+of plastic, ice, and light bulbs.
+SUPPORT—If needed and there’s time, show students a piece of tracing paper,
+and shine a flashlight through it. Allow students to see firsthand how translucent
+objects allow light, or some light, to pass through them. You may need to turn
+the lights off in the classroom for this demonstration.
+Pages 18–19 Afterreadingthepages,returntotheBigQuestion,andask:Howdoeslightbehave?
+Havestudentsthinkofthedifferentcharacteristicsoflight,suchascolor(wavelength),
+brightness(amplitude),anditsinteractionswithmatter(absorption,reflection,etc.).
+Theseareexamplesofdifferentwaysthatlightcanbehave.Supportstudentsasthey
+compareandcontrastthediagramsofthetwolightwavesonpage19,andhelpthem
+connectthesemodelstoreal-worldexperience.Forexample,sincethetopwave
+hashighercrestsandlowertroughs,ithasagreateramplitude.Sinceweknowthat
+amplitudereferstobrightness,wecanconcludethatthetopwavewillbebrighter
+thanthebottomwave.Also,becausetheyhavethesamewavelength,theymustbe
+thesamecolor.
+SUPPORT—If needed and there’s time, review with students the different
+properties of waves. Draw a wave on the front board, and have the class help
+you label the wave. Ask:
+» » What is the crest of the wave? (thehighestpartofawave)
+» » What is the trough of the wave? (thelowestpartofawave)
+» » What is wavelength? (thedistancefromcresttocrest)
+Point out to students that the crests and troughs can vary in waves depending on
+the amount of energy transferred into them, making the light brighter or dimmer.
+CKSci_G4Waves_TG.indb 76 6/25/19 12:34 PM
+77 LESSON 9 | LIGHT WAVES
+Page 20 Explain that light is able to change direction and bend at the corners of barriers
+because light is a wave. A wave’s wavelength and speed can be affected by its
+interactions with different kinds of matter. (See Know the Science 2.) Different
+types of matter have varying effects on light and thus can change what the light
+does and how we experience it.
+SUPPORT—If needed and there’s time, demonstrate for students how light can
+bend. Fill a clear glass with water, and place a straw into the glass. Have students
+observe the way that the part of the straw that is underwater appears to be
+broken from the part of the straw that is above water. Encourage students to
+share their thinking about what causes this to occur, using evidence from the
+text to support their explanations.
+Refer to the paragraph that discusses how light waves can cause change and
+be converted (transformed) to other forms of energy. Refer students back to the
+examples in Unit 1 related to energy transfer and transformation. Energy can be
+transferred from place to place or from object to object (such as in collisions).
+Energy can also transform from one type of energy to another (such as from light
+to heat). Pique student interest in lessons to come by mentioning that students will
+learn more about this phenomenon of light causing change and transformation
+later in the unit, when they build and investigate solar ovens.
+Know the Science
+2. Whycanlightchangedirectionandbend?Refractionanddiffraction!Refractionisaphenomenon
+inwhichawave(inthiscase,alightwave)changesdirectionduetoachangeinspeedwhenthelightpasses
+fromonemediumtoanother.Diffractionoccurswhenlightspreadsouttogetaroundobstacles.Theseterms
+areusedtoidentifyspecificbehaviorsoflight,althoughstudentsarenotexpectedtodescribethedifferences
+betweenthesetwotermsandtheconceptofreflection.Thebelowdiagramscanbeusedtoenhanceteacher
+comprehension,thoughstudentsarenotrequiredtoseethesediagramsandthereisnoassessmentfor
+studentsatthisleveltodescribethetwophenomena.Itcanbediscussedwithstudentsthatengineersuse
+theconceptsofrefractionanddiffractiontodesignandbuildcertaintypesoftechnology,suchaslasers
+andhigh-poweredradios,thatcanbeusedforspaceorairtravel,aswellasforinformationtechnologies.
+CKSci_G4Waves_TG.indb 77 6/25/19 12:34 PM
+78 INVESTIGATING WAVES
+Pages 21–22 Reiterate for students that different animals have different types of eyes (for
+instance, the two eyes on a fish are different in number and structure when
+compared to the eight eyes of a spider!) but that all of them have one thing in
+common: they gather light, in some special way, to see. (You might also explain
+that some animals are born blind even though they have eyes, such as moles or
+certain types of fish, at which point they depend on other senses to navigate their
+environments.) (See Know the Science 3.)
+Focus student attention on the paragraph that discusses plants and how they are
+able to sense the direction of light. Ask students if they have ever seen a plant
+growing toward one side. This is because the plant is growing toward the light.
+(See Know the Science 4.)
+3. Facilitate student modeling. 10 min
+Introduce Light Behaviors (AP 9.1). Explain to students that they will complete the
+Activity Page based on what they have learned so far in this lesson. Introduce the
+directions with students, but do not make any drawings or models, as this activity
+is designed to help students model the behaviors of light on their own. Explain that
+their models will help them prepare for the next lesson, where they will design and
+build a device that uses light to make changes to solve a problem.
+SUPPORT—If needed, help students by writing terms related to the behavior
+of light on the board, but do not place them in any kind of context. These can
+include reflect, absorb, bending, changing direction, and radiating. You may also
+help students start their models by asking volunteers to identify the kinds of
+light sources and/or objects that they might represent in their illustrated model.
+Activity Page
+AP 9.1
+Know the Science
+3. Doallanimalshavethesamelevelofvision?No!Notonlydoanimaleyescomeinvariousshapes,
+sizes, colors, and numbers, but differentanimalsalsohavedifferentlevelsofvision.Eagles,forinstance,
+havetheability to shift their visual focussoquicklythattheycanpracticallyzoominonthingsthatare
+faraway. Eagles can also see a wider rangeofcolorsthanothertypesofbirds.Owleyes,onthe other
+hand, havemore light sensitivity, allowingthemtoseebetteratnightthanduringtheday.Mantisshrimp
+havespecialized eyes that give them theabilitytoseemorecolors(morethanhumans),allowingthemto
+detect changes in their environment thatwouldnotbenoticeabletothehumaneye.Theextreme range
+ofanimal vision plays an important role inananimal’sabilitytosurviveinitsenvironment.
+4. Howdoplantsdetectthedirectionofincominglight?Internalchemistry! Plantscanorient
+themselves inresponsetolight,eithergrowingtoward(positivephototropism)orawayfrom(negative
+phototropism)a light source. Growing toward lightgivesplantsachancetoreceivegreaterbenefitsthat
+light provides, and growing away fromcertaintypesoflightcanhelp protectaplantfromsomething
+that isrecognized as harmful or dangerous. During phototropism, the plant’s internal chemistry
+changes on a cellular level, telling the stem and leaves, for example, to enlarge in a specific direction.
+(See the Online Resources for a link to a suggested video.)
+CKSci_G4Waves_TG.indb 78 6/25/19 12:34 PM
+79 LESSON 9 | LIGHT WAVES
+After time enoughforstudentstocompletetheirdiagrams,approximately
+five minutes, leadadiscussionabouttheexamplesthatstudentsdrewonthe
+Activity Page. Askvolunteerstosharetheirmodels.Pointoutstudentdrawingsthat
+are similar, and askstudentstoexplainandidentifyanypredictablepatternsthat
+they see. (Lighttravelsinstraightlines,passesthroughsomeobjects/typesofmatter
+butnotothers,etc.)However,therecanbevariationsinlightwaves,whichwould
+affect whether lightbendsorisreflected,itscolor,itsbrightness,etc.Use the models
+to illustrate these variations,notingcreativewaysthatstudentsrepresentedthe
+phenomenon of light.Tohelp promotediscussion,askthefollowing:
+» » How is what you read in the Student Reader similar to what you saw in the
+video at the beginning of the lesson? (Sampleanswer:Itshowsthatlighttravels
+inastraightline.)
+» » How is what you read different from what you saw demonstrated in the
+previous lesson? (Answerswillvary.)
+You may also use the Activity Page Answer Key for AP 9.1 to help you look for and
+discuss key aspects of an exemplary model of light.
+4. Teach CoreVocabulary. 5 min
+Prepare Core Vocabulary Cards
+Direct student attention to the Core Vocabulary words (displayed on the board or
+chart paper earlier in the lesson). Ask students to prepare new cards for absorb and
+color and add notes to the cards that they previously prepared for the other terms.
+absorb light light wave transparency/transparent
+color light source reflect
+Word Work
+• absorb:(v.totakesomethinginandcontainit)Pointoutthatabsorbisatermthat
+studentsmayhaveheardinday-to-daylife,suchastoabsorbinformationlikea
+sponge.Askvolunteerstouseabsorbinasentence.Encouragesentencesthatuse
+absorbinrelationtolight.(Thecardboardabsorbsthesunlight.)Havestudentswrite
+ontheircardadefinitionofabsorbintheirownwords.Pointoutthatabsorbisthe
+oppositeofreflect.
+• light: (n. a form of energy that can transfer through empty space and can make
+things visible) Have students write the definition of light in their own words.
+Then have them use it in a sentence.
+• light source: (n. an object that gives off its own light) Ask students to name four
+sources of light. Tell them they can use examples from this lesson. Then have
+them draw the primary source of light for Earth. (thesun)
+CKSci_G4Waves_TG.indb 79 6/25/19 12:34 PM
+80 INVESTIGATING WAVES
+• light wave: (n. an energy disturbance that transfers, or radiates, light) Tell
+students that light waves transfer, or radiate, light energy. Then ask them to
+write down three other words that come to mind when they think about a light
+wave. (crest,trough,amplitude)
+• reflect: (v. to bounce off of) Point out that reflect is the opposite of absorb.
+Brainstorm with students three or more examples of objects that light can
+reflect off of. (mirrors,water,aluminumfoil) On their cards, have students draw a
+picture of light reflecting off of a surface.
+• color: (n. an aspect of light that enables otherwise identical objects to be
+distinguished from each other through the sense of sight [vision]) An intuitive
+interpretation of color and naming colors are among the first structured learning
+exercises many very young children experience. However, a precise definition of
+what color means can be challenging to articulate. Instruct students to write a
+sentence about color also using the words light and reflect.
+• transparency/transparent: (n. a property of matter that allows light to pass
+through it)/(adj. allowing light to pass through) Have students write examples of
+transparent materials on their Core Vocabulary card.
+Have students safely store their deck of Core Vocabulary cards in alphabetical order.
+They will add to the deck in later lessons.
+5. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Key (AP 9.1) for correct answers and sample student
+responses.
+• Collect the completed Light Behaviors (AP 9.1) as students work on their
+vocabulary words. Scan the drawings that students created to model light. If
+models do not clearly demonstrate understanding of light, engage in further
+discussion, emphasizing any labels or details that are missing and why they
+are important to the model (light source, path of light, how it interacts with
+an object/example of matter). Use the Activity Page Answer Key for AP 9.1 as
+a guide for exemplary work at this grade.
+• Choose one or two additional models to present to the class for a brief closing
+discussion. Use the discussion as an opportunity to reinforce main ideas about
+how light behaves.
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 80 6/25/19 12:34 PM
+81 LESSON 10 | INVESTIGATING LIGHT AND CHANGE
+LESSON 10
+Investigating Light and Change
+Big Question: How does light cause change?
+At a Glance
+Learning Objective
+✓ ✓ Describe examples of changes caused by the
+energy of light waves.
+Lesson Activities (2 days)
+• teacher demonstration
+• student investigation
+• discussion and writing
+NGSS References
+Disciplinary Core Idea PS4.A: Wave Properties
+Crosscutting Concept: Patterns
+Science and Engineering Practices: Developing
+and Using Models, Developing Possible Design
+Solutions
+DevelopingandUsingModels andDeveloping
+PossibleDesignSolutions areimportantto
+thislessonbecausemodelsoflightenergywill
+help studentsunderstandthatlightwavescause
+change.Inthistwo-daylesson,studentswill
+interpretscientificmodelsand developasolar
+ovenfromagivendesignplantoinvestigate how
+lightenergycancausechangestophysicalobjects.
+Studentswillalsodiscusswaysthatscientistsand
+engineersusethiscoreideatobenefitpeople.
+For detailed information about the NGSS
+References, follow the links in the Online
+Resources Guide for this unit:
+www.coreknowledge.org/cksci-online-resources
+CoreVocabulary
+Language of Instruction: TheLanguageofInstructionconsistsofadditionalterms,notconsidereda
+partofCoreVocabulary,thatyoushouldusewhentalkingaboutandexplaininganyconceptsinthis
+lesson.Theintentisforyoutomodeltheuseofthesewordswithouttheexpectationthatstudentswill
+useorexplainthewordsthemselves.NonewCoreVocabularytermsareintroducedinthislesson.
+absorb light light wave
+color light source reflect
+CKSci_G4Waves_TG.indb 81 6/25/19 12:34 PM
+82 INVESTIGATING WAVES
+Instructional Resources
+Activity Pages
+Build a Solar Oven (AP 10.1)
+Test Your Solar Oven (AP 10.2)
+Make sufficient copies for your students prior to conducting the lesson.
+Materials and Equipment
+Collect or prepare the following items:
+Activity Pages
+AP 10.1
+AP 10.2
+Advance Preparation
+• Blow up one of the clear balloons, temporarily clamping the end, but do not
+tie it off.
+• Partially insert the black balloon inside the clear balloon that is blown up, and
+partially inflate the black balloon inside the other balloon. Tie off both balloons,
+with the black balloon inside the clear balloon.
+• Repeat these steps with the remaining two clear balloons, putting one balloon
+inside the other. Use the video to help. (See the Online Resources for a link to a
+suggested video.)
+For Day 2, designate an outdoor or indoor area for students to test their solar
+ovens in direct sunlight for approximately fifteen to twenty minutes. If it is
+overcast or rainy on Day 2, you will need to wait for a clear day or supplement their
+investigation with a daylight lamp.
+Online Resources
+• internet access and the means to project
+images/video for whole-class viewing
+For Demonstration
+• 3 clear balloons
+• black balloon
+• magnifying glass
+Day 1 (one of each per pair of students)
+• scissors
+• glue bottles/glue sticks
+• pizza box (or similar small box)
+• aluminum foil
+• black construction paper
+• ruler
+• transparent plastic wrap
+Day 2 (one of each per pair of students)
+• pencils
+• crayons (with paper removed)
+• small amount of butter
+• rock
+• (optional) other objects that will change in a
+solar oven
+Encourage students to investigate different ways
+to make a solar cooker. You may choose to provide
+them with reference materials with images or a
+video. (The video is listed under Step 3 later in
+the lesson.)
+CKSci_G4Waves_TG.indb 82 6/25/19 12:34 PM
+83 LESSON 10 | INVESTIGATING LIGHT AND CHANGE
+The Core Lesson two days, 45 min each
+1. Day 1: Focus student attention on the Big Question. 5 min
+How does light cause change? Remind students that light energy travels as
+waves, using previous examples and models as support. Ask students to describe
+the energy of waves, using their prior knowledge as evidence of their thinking.
+As a reminder, ask the following:
+» » How do water waves cause change?
+» » How do sound waves cause change?
+Ask students to start thinking about how light energy can also cause change.
+Promote student thinking by asking them to consider sunlight. For example,
+“If people stand in direct sunlight for many hours, what happens?” (Sunlightcan
+causepeopletobecomeveryhotand/ortheirskintoburn.) Remind students that
+energy from the sun travels in waves, or patterns of energy transfer. Students
+can observe this energy when they see a beam of sunlight breaking through a
+cloud.
+Ask students to consider a blacktop or asphalt road on a sunny day. Promote
+student thinking by asking whether they have seen evidence of energy in/around
+the asphalt when the sun was shining on it. Explain that phenomena such as
+bubbles and steam rising from the asphalt are examples of changes caused by
+the energy of light waves. Have students come up with examples of other kinds
+of changes that light can cause. (Brightlightscancausetemporaryorpermanent
+blindnessinsomeorganismswitheyes.Lightcancauseobjectstoheatup,resultingin
+anobjectcooking,baking,ormelting.Lightthatisconcentratedcancausesomeobjects,
+suchaswoodordrygrass,tocatchfire.) (See Know the Science 1 to help with
+analysis.)
+Know the Science
+1. How does light cause changes? Energytransfer! Energy from the sun is transferred to Earth,
+where light waves interact with matter. This interaction between light waves and matter causes a
+change that we can observe because of energy transformations. When light strikes objects, those
+objects absorb the light, which causes molecules to vibrate or rotate. When molecules vibrate or
+rotate, energy is produced, making heat. Photons of light can also collide with electrons, which
+transfers energy from the photons to the electrons. These electrons can then transfer energy to
+atoms and molecules. One by-product of energy transfers is heat. Therefore, light transfer makes heat.
+Consider the example described earlier: Sunlight strikes blacktop or asphalt. The blacktop or asphalt
+absorbs some of that energy, while some of the energy is reflected. In the case of both the absorption
+and the reflection, heat is transferred, causing the surface of the roadway to become much hotter than
+the surrounding area.
+CKSci_G4Waves_TG.indb 83 6/25/19 12:34 PM
+84 INVESTIGATING WAVES
+2. Demonstrate examples and guide discussion. 10 min
+Take out the clear balloon with a black balloon partially inflated inside it (prepared
+before Day 1). Ask students to predict what will happen when you hold a magnifying
+glass to the balloons and focus the sunlight on the clear balloon. You can record their
+predictions on the front board or chart paper or have students write their questions
+down for reference later in the lesson. After allowing students to share their
+questions and ideas about possible answers, take the class outside or to a window
+where the sunlight is streaming in. Hold up the balloon in the sunlight. Place the
+magnifying glass between the sunlight and the balloon so that it focuses the light
+onto the balloon. Do this until the black balloon inside pops. Ask the following:
+» » Was your prediction correct? (yes,no,orpartiallycorrect)
+» » What changed, and what stayed the same? (Theblackballoongotbigger,butthe
+clearballoondidnotchangemuch.)
+» » What caused the black balloon to pop? (Theblackballoonabsorbsmorelight
+andheatenergythantheclearballoon,sotheblackballoonswellsfasterandpops
+fromtheheat.)
+» » Whatdoyouthinkwillhappenifwedothesameactivitywithtwoclearballoons?
+(Theinsideballoonprobablywillnotpop,becauseitwillnotabsorbmoreheat.)
+Repeat the activity with the two clear balloons you prepared before class. Ask the
+following:
+» » What changed, and what stayed the same? (Resultsmayvary,butthereshould
+belittlechangeintheinteriorballoon.)
+» » What caused the change? (energy)
+» » Was it the same thing as the black balloon example? (no)
+3. Preview the investigation. 5 min
+Introduce students to the concept of solar ovens. Tell students that, over the course
+of two days, there will be enough time to build their own ovens. On the first day,
+they will design a plan to build an oven using a given set of materials and then build
+it. On the second day, they will test their ovens to investigate how they work and the
+kinds of changes that light waves can cause.
+Use this link to download the CKSci Online Resources Guide for this unit, where a
+specific link to a supporting resource may be found:
+www.coreknowledge.org/cksci-online-resources
+Separate students into pairs, and distribute Build a Solar Oven (AP 10.1). Review the
+Activity Page with students, and pass out or direct students to the materials that
+each pair will use to investigate light.
+Explainthatstudentswillcraftasolarovenfromthematerialsprovidedbutthatthe
+finaldesignplanisuptothem.Leadadiscussionaboutthematerialsandhowsolar
+ovenswork(i.e.,theyuselightfromthesuntomakechangestoobjectsormaterials;
+Online Resources
+Activity Page
+AP 10.1
+CKSci_G4Waves_TG.indb 84 6/25/19 12:34 PM
+85 LESSON 10 | INVESTIGATING LIGHT AND CHANGE
+thisispossiblethankstoenergytransferandtransformationasthelightinteractswith
+matter).Studentsmayhavequestionsabouthowtomakecertainpartsoftheoven.
+Helpstudentsbrainstormwaysthateachofthematerialsmightbeused,andassure
+themthatyouwillgoaroundtheroomtoanswerquestionsastheygetstarted.
+4. Facilitate the design process. 25 min
+Givestudentsbetweenfiveandtenminutestocomeupwithadesignplantobuild
+theirsolarovensfromthematerialseachpairhasbeengiven.BuildaSolarOven(AP10.1)
+includesaspaceforstudentstodescribehowtheirovenwillbemade.Beforetheyput
+theirplanintomotion,haveeachpairdescribetheirdesigntoyouforyourapproval.You
+maychoosetocomparetheirplanstothesampleplanpresentedonthefollowingpage.
+SUPPORT—Ifpartsofthestudentpairs’plansappeartobetoofarfromthegoal,ask
+guidingquestionstogetthembackontrackratherthantellingthemoutrightwhat
+todo.Ifthisstilldoesnotwork,youmayallowthemtoresearchhowtomakeapizza
+boxsolarovenontheinternet.Youmaywishtogivestudentsasuggestedwebsite
+touseintheirresearch.
+Use Science Practices
+Circulate throughout the room, providing support as necessary. Encourage students
+to think about and describe what they know about energy that supports their
+design plan. Ask questions such as the following:
+• How will the aluminum foil help light make a change? (Thefoilisasmooth
+surface,soitwillbendthelightanddirectittotheoven.)
+• How will the black construction paper help light make a change? (Theblack
+paperwillabsorbthelightandincreasetheheat.) (See Know the Science 2–4.)
+Know the Science
+2. Howwillaluminumfoilhelplightmakeachange?Itdirectslightontotheobjectinthesolaroven.
+Smoothsurfacesreflectlightbetterthanroughsurfaces.Metalsurfacesalsotendtoreflectlightbetterthan
+nonmetalsurfaces.Aluminumfoilisasmoothmetalandhasahighpotentialtoreflectlight.Reflectingthe
+lightontoaspecificobjectorareacanresultinanenergytransformation,raisingthetemperatureofthat
+objectorinthatarea.Thistransformation,usinglightwaves(actuallytheinfraredwavelengths)toheat
+objects,canbeusefultopeoplesuchaswhenbakingfoodsorintentionallymeltingobjects.
+3. How will the black construction paper help light make a change? Itabsorbslight,helping
+warmorcookanyobjectsittingonit. Objects that are black absorb more light than objects that are
+different colors. The black construction paper, then, helps absorb light—in a specific area.
+4. What is the relationship between heat and light? Only certain wavelengths of light will
+heat matter. What we think of as the heat of sunlight is the result of the infrared wavelengths of
+light interacting with matter. These are the “heat-carrying” wavelengths because they interact
+with common matter to increase the movements of molecules. We feel sunlight hot on our arms
+on a summer day because infrared light rays stimulate the matter that makes up our skin.
+CKSci_G4Waves_TG.indb 85 6/25/19 12:34 PM
+86 INVESTIGATING WAVES
+As students check their plans with you, be sure to draw students’ attention to the
+engineering practices that they are engaged with: developing possible solutions to
+design problems. In this case, students are provided with the criteria and constraints
+of the problem (i.e., to build a solar oven with the given materials), but this scaffolded
+approach in Lesson 10 will provide students a concrete experience with the design
+process before they dive deeper into open-ended design problems later in this unit
+during Part D “People Use Waves to Transfer Information,” Lessons 12–14.
+As students finish building their solar ovens, have students write their names
+somewhere on their ovens and turn them in. They should also complete their
+Activity Pages and turn them in as well. Tell students that in the next class period,
+they will test their models to see if they work.
+Guidance for Building a Pizza Box Solar Oven
+STEP 1	 Use scissors to remove the folding edges of the pizza box lid, and place aluminum
+foil over the inside of the remaining lid. Make it as smooth as possible. Wrap the
+aluminum foil tightly around the edges of the lid so that it does not fall off. The
+shiny side of the foil should face out.
+STEP 2	 Line the bottom of the pizza box with black construction paper. Glue it down so that
+it cannot move or fall out if the box is moved.
+STEP 3	 Use the ruler to prop the lid of the box open. You may encourage students to use
+transparent wrap to keep the heat in.
+CKSci_G4Waves_TG.indb 86 6/25/19 12:35 PM
+87 LESSON 10 | INVESTIGATING LIGHT AND CHANGE
+1. Day 2: Refocus student attention on the Big Question. 5 min
+How does light cause change? Remind students that during Day 1, they observed
+a demonstration with balloons in which light waves caused a change. Remind them
+that they also made a solar oven to investigate the kinds of changes that light waves
+can cause. Ask a few student pairs the following questions:
+» » How does a solar oven work? (Itisheatedbythesun.)
+» » What do you think you can do with your solar oven? (Icanusesolarlightandfoil
+todirectthelightwavesandheatthesolaroven.)
+Prompt students to think about different things they can change using their solar
+ovens by directing or focusing light waves. Ask them to make a list of three to five
+different objects that might change when placed in their oven and then predict how
+they think the solar ovens would affect those objects. For example, “Would the solar
+ovens cause changes to the object? If so, what changes would they cause and why?”
+Point students to the area you have chosen, either in the classroom (such as along a
+window where the sun shines in) or on the school grounds, where students will test
+their solar ovens.
+NOTE: There may be times when, due to cloudy skies or the time of year (when the
+sun is less direct in the sky), the solar ovens do not work as intended. If this occurs,
+inform students as to the reason you believe the ovens didn’t work, and show them
+a video of one actually working.
+2. Encourage student questions. 5 min
+Before students begin testing their solar ovens, have them share any questions they
+may still have. These questions can be about anything they learned the day before
+or about the building of the ovens themselves. Engage in a short class discussion,
+encouraging other students to answer questions they know the answers to.
+3. Support the investigation. 25 min
+Let students know that, if necessary, they can use the first few minutes of class to
+complete their solar ovens if they did not get them finished during Day 1.
+Divide students into the same pairs from Day 1, and introduce the directions for
+Test Your Solar Oven (AP 10.2). Pass out the remaining materials (a pencil, a crayon,
+a small amount of butter, and a rock) to each pair. The paper should be removed
+from the crayon. Explain that students will now take their solar ovens and place
+them in the area you have chosen. Ask them to place their solar ovens in the area
+in such a way as to take full advantage of the sunlight. (The light should reflect off
+the aluminum foil and onto the black construction paper.) Have them place their
+objects inside the solar oven, spaced an equal distance apart. Explain that they will
+leave their solar ovens in the sun for approximately fifteen to twenty minutes.
+Activity Page
+AP 10.2
+CKSci_G4Waves_TG.indb 87 6/25/19 12:35 PM
+88 INVESTIGATING WAVES
+While students are waiting, have them predict what will happen to each of the
+objects in the solar ovens. Use the following prompts:
+» » What will happen to the pencil? (Itmaygetalittlewarm,butitwon’tgethot
+enoughtoburn.)
+» » What changesdoyouexpecttoseeinthecrayon?(Thecrayonwillslowlymelt.)
+» » What will happen to the butter? (Thebutterwillmeltquickly.)
+» » What changes do you expect to see in the rock? (Therockwillgettoohotto
+touch,butitwillnotchangeform.)
+Have students complete the prediction part of their Day 2 Activity Page, as well as
+answer the question that follows.
+When time is up, have students return to their solar ovens and complete the Activity
+Page. You may also choose to show students a video about harnessing the power
+of the sun to meet our energy needs. (See the Online Resources Guide for a link to a
+suggested video.)
+SUPPORT—Review the Activity Page table where students will record their
+observations. If students are confused, model how to complete the table for
+them using an object other than those the students used in the actual activity.
+Ask students whether their predictions were correct. If they were not, ask students
+what was different and why. In the end, students should observe that the pencil and
+the rock were warmer than they were before but that neither changed form. The
+crayon, however, began to melt or melted completely, depending on the heat. The
+butter likely melted completely.
+Have students remove the objects from the solar oven. The pencil can be reused,
+the crayon and butter discarded properly, and the rock placed in a garden or natural
+area around the school.
+Safety Note: The solar ovens and the objects inside them may be hot to the touch.
+When students pick up the ovens or remove the objects from them, make sure their
+hands are properly protected with gloves or other insulating materials.
+4. Summarize and discuss connections. 5 min
+Now that students have learned how light can cause change, lead them to
+understand how scientists and engineers use this knowledge to benefit people.
+Provide students with an example of one technology that makes use of light. For
+example, solar panels absorb light, convert it, and store the energy to be used later.
+The interactions of light and solar panels can generate energy that is used to heat
+homes and office buildings or power industries. Many streetlights along busy roads
+are also designed to be powered by energy from the sun. Ask students to provide
+examples of their own.
+Help students understand that science, engineering, and technology are all closely
+related. Scientists study the natural phenomenon of light to learn more about how
+it can be harnessed to produce energy. Engineers then design and build devices
+Online Resources
+CKSci_G4Waves_TG.indb 88 6/25/19 12:35 PM
+89 LESSON 10 | INVESTIGATING LIGHT AND CHANGE
+that can harness the energy from light to solve problems, such as heating buildings
+more efficiently or operating street lights. Technology includes the products that
+engineers design, such as solar panels, to harness the energy of light. In these
+ways, science, engineering, and technology have a real-world impact on humans,
+including students. Have students name other examples of science, engineering,
+and technology working together to solve a common problem. (Example:Scientists
+studyfrictiontocomeupwithwaystohelppeoplegetfromplacetoplacefaster.
+Engineersbuilddevicessuchasmaglevtrainsorsystemstofillpotholesinroads,thereby
+helpingpeopletogetfromplacetoplacefaster.)
+Preview future learning.Tellstudentsthat,duringLessons12–14,theywilllearnabout
+and design ways touselightand soundwavestotransmitinformation.Askstudents
+to name types of technologythatusewavestotransmitinformation.Examplesmight
+include cellphones,televisions,orotherinformationtechnologies.
+5. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Key (AP 10.1 and AP 10.2) for correct answers and
+sample student responses.
+• Collect the completed Build a Solar Oven (AP 10.1) and Test Your Solar Oven
+(AP 10.2). Review student responses.
+Day 1: Students should describe how their solar oven will work and build
+their models based on their designs. Students should be able to tell that a
+solar oven works when the aluminum foil directs energy from the sun onto
+the inside of the box.
+Day 2: Students should record their observations of the objects placed inside
+the solar oven and the reasons that explain why they observed what they
+did. For instance, the crayon could melt when hot enough, but a rock would
+not. However, a rock could still become hot from the sunlight.
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 89 6/25/19 12:35 PM

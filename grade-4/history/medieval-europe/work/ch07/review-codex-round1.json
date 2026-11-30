@@ -1,0 +1,58 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "f350f307daa4651009cc77adafb3252ae2b20bf900550b92f9bdd29282ef3c89",
+ "reviewed_at": "2026-10-31T16:01:13",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "panel 28",
+   "problem": "The bubble says skills passed from adults to children, but the book does not identify who taught the children. Likelihood 5/5; impact 2/5.",
+   "quote": "Children learned important skills so that they could continue to live and work on the estate.",
+   "page": "p. 54",
+   "fix": "Replace the bubble with: \"Children learned skills for life and work on the estate.\"",
+   "id": "F1",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "qa-lord",
+   "problem": "The checklist's land-access point cites only p. 51, but the supporting sentence begins on p. 50. Likelihood 5/5; impact 1/5.",
+   "quote": "The lord of the manor allowed serfs, farmers who were bound to the lord’s land, to use his land.",
+   "page": "p. 50–51",
+   "fix": "Change the pg value for \"Land, a mill, and equipment.\" from 51 to \"50-51\".",
+   "id": "F2",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "deep-compare",
+   "problem": "The first premise cites only p. 51 for the lord providing land; that supporting sentence spans pp. 50–51. Likelihood 5/5; impact 1/5.",
+   "quote": "The lord of the manor allowed serfs, farmers who were bound to the lord’s land, to use his land.",
+   "page": "p. 50–51",
+   "fix": "Change the first premise's pg value from 51 to \"50-51\".",
+   "id": "F3",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "panel 1",
+   "problem": "The panel cites only p. 49, but its bubble's comparison with a village appears on p. 50. Likelihood 5/5; impact 1/5.",
+   "quote": "The manor estate, as it was called, was a lot like a village.",
+   "page": "p. 50",
+   "fix": "Change the panel's pg value from 49 to \"49-50\".",
+   "id": "F4",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "panel 3",
+   "problem": "The panel cites only p. 50, but the bubble's definition of self-sufficient comes from p. 48. Likelihood 5/5; impact 1/5.",
+   "quote": "self-sufficient, adj. needing no help from others to live or survive",
+   "page": "p. 48",
+   "fix": "Change the panel's pg value from 50 to \"48, 50\".",
+   "id": "F5",
+   "status": "open"
+  }
+ ]
+}

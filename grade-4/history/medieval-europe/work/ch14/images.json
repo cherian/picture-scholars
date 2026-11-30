@@ -1,0 +1,201 @@
+{
+ "01-after-william": {
+  "note": "Replace the architecture entirely with a plain flat unbroken stone wall and simple horizontal timber ceiling. NO arches of any kind, NO windows, NO columns, NO carved stone decoration. The only furniture is the plain wooden throne. One lone successor king sits thoughtfully on it, below the upper quarter. Do not draw any pointed shapes in the architecture.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-10-31T20:09:54"
+ },
+ "02-nobles-seize-power": {
+  "note": "Both nobles must hold completely plain unmarked wooden shields: absolutely no animal emblems, lions, heraldry, painted stripes, patterns, symbols or coat of arms. Show only an empty open grass field and trees behind them. No distant tower or other building anywhere. Exactly two nobles, each with one sheathed sword, no fighting.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T20:05:02"
+ },
+ "03-ordinary-people-suffer": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:44:28"
+ },
+ "04-higher-taxes": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:43:57"
+ },
+ "05-unsafe-trade": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:46:02"
+ },
+ "06-williams-great-grandson": {
+  "note": "This panel shows young adult Henry before he becomes king. His head must be completely BARE: no crown, no circlet, no headband and no headwear. Ignore the optional circlet phrase in his generic appearance. Keep his short reddish-brown hair and short beard, russet tunic and green cloak. Only round semicircular Romanesque windows and arches in a plain stone room, no pointed Gothic architecture or extra people.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T20:05:02"
+ },
+ "07-too-young-to-rule": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:47:22"
+ },
+ "08-winning-support": {
+  "note": "This is BEFORE Henry becomes king. Henry and both nobles must have bare heads, with absolutely no crown, circlet, headband or headwear. Ignore the generic optional circlet phrase. Exactly three people with empty hands; no swords or other weapons, even at their belts. Young Henry with russet tunic, green mantle and reddish-brown hair talks calmly to two nobles. Plain round semicircular Romanesque openings only.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T20:05:02"
+ },
+ "09-crowned-in-westminster": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:49:26"
+ },
+ "10-bright-with-a-temper": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:49:26"
+ },
+ "11-the-sport-of-hawking": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:51:14"
+ },
+ "12-a-bird-on-his-glove": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:51:14"
+ },
+ "13-birds-in-the-banquet-hall": {
+  "note": "The banquet hall must be a plain early twelfth-century room: flat stone walls, a plain wooden-beam ceiling, and NO windows in view. No Gothic tracery, pointed arches, quatrefoils, decorative stonework or later medieval architecture. Preserve exactly two seated men, Henry in russet and green with his circlet and one noble, feeding exactly two falcons perched on leather gloves. No dead prey or visible bones.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T20:06:36"
+ },
+ "14-stronger-than-the-lords": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:51:37"
+ },
+ "15-challenging-powerful-lords": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:53:28"
+ },
+ "16-more-than-an-army": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:51:37"
+ },
+ "17-different-courts": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:53:28"
+ },
+ "18-trials-by-combat": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:53:28"
+ },
+ "19-a-dangerous-test": {
+  "note": "ABSOLUTELY ZERO PEOPLE in this picture. The room is completely EMPTY and UNINHABITED: no lord, judge, peasant, prisoner, person, face, figure, silhouette, reflection, portrait or human body part anywhere. Show only one plain wooden table and one empty bench in an ordinary simple stone room in daylight. No hot iron, fire, punishment equipment, writing or symbols. The reference people must not be copied.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T20:06:36"
+ },
+ "20-administrators-for-the-law": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:55:04"
+ },
+ "21-meetings-for-fairer-law": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:55:04"
+ },
+ "22-judges-travel": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:56:39"
+ },
+ "23-hearing-the-evidence": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:56:39"
+ },
+ "24-deciding-the-case": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:56:39"
+ },
+ "25-unreliable-support": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:58:16"
+ },
+ "26-requests-ignored": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:58:16"
+ },
+ "27-money-instead-of-soldiers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:58:16"
+ },
+ "28-his-own-soldiers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T20:00:46"
+ },
+ "29-rebuilding-castles": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T20:00:46"
+ },
+ "30-a-family-of-rulers": {
+  "note": "Show ONLY Henry seated on ONE plain wooden throne against a plain flat stone wall. No other furniture or objects. No table, maps, scrolls, documents, tapestries, banners, heraldry, animals, lions, fleurs-de-lis, emblems, symbols or coat of arms anywhere. No windows or arches in view. Exactly one person, Henry in russet and dark green with a simple smooth gold circlet, and no visible writing.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T20:06:36"
+ },
+ "31-a-flower-and-a-name": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T20:00:46"
+ },
+ "32-the-first-plantagenet-king": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T20:00:46"
+ }
+}

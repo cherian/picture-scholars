@@ -1,0 +1,439 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Whose knee has healed?
+   * Little John’s knee
+     Robin’s arm
+     Tuck’s hand
+     Scarlet’s ear
+   evidence: Friar Tuck nursed Little John’s wounded knee so skillfully that it was now healed.
+   explanation shown to the child: Little John’s knee (p. 234).
+[mc-2] What did Tuck pile on John’s legs?
+     Gold coins
+   * Holy books
+     Pillows of roses
+     Quivers
+   evidence: He would have done so, if the friar had not piled some holy books upon his legs and sat upon his stomach. Under this vigorous treatment Little John was forced to lie quiet until the friar gave him leave to get up.
+   explanation shown to the child: Holy books (pp. 234–235).
+[mc-3] Where does Tuck return in the rain?
+     Nottingham
+     A castle
+   * His little hermitage
+     London
+   evidence: A cold rain set in later, but the friar made his way back to his little hermitage.
+   explanation shown to the child: His little hermitage (p. 235).
+[mc-4] What does the knight wear?
+     Scarlet silk
+     A shepherd cloak
+     A plain white robe
+   * A black coat of mail
+   evidence: A tall knight clad in a black coat of mail, with a plumed helmet, stood before him. By his side stood his horse, also dressed in rich armor. “Have you no supper, brother?” asked the Black Knight curtly.
+   explanation shown to the child: A black coat of mail (p. 236).
+[mc-5] How does the knight know there is better food?
+   * He can smell it
+     He sees a menu
+     A servant tells him
+     He saw the cook
+   evidence: I can smell better food than that, brother,
+   explanation shown to the child: He can smell it (p. 236).
+[mc-6] What color are the knight’s eyes?
+     Brown
+   * Blue
+     Grey
+     Green
+   evidence: He was a bronzed and bearded man with blue eyes and hair shot with gold.
+   explanation shown to the child: Blue (p. 237).
+[mc-7] What language does the guest use to respond to grace?
+     French
+     English
+   * Latin
+     Welsh
+   evidence: He said grace with some haste and was surprised to hear his guest respond fittingly in the Latin tongue.
+   explanation shown to the child: Latin (p. 237).
+[mc-8] What is the knight stirring in the morning?
+     Wine
+     Pastry
+     Venison
+   * Hot gruel
+   evidence: Friar Tuck awoke in a surly mood but was speedily cheered by the sight of the Black Knight, who had already risen as happy as a lark, washed his face and hands, and was now stirring hot gruel over the fire.
+   explanation shown to the child: Hot gruel (p. 238).
+[mc-9] How does the knight travel with Tuck?
+   * He rides his charger
+     He swims
+     He walks barefoot
+     He travels in a cart
+   evidence: So without more ado they went into the forest, the knight riding upon his charger and Tuck pacing along by his side.
+   explanation shown to the child: He rides his charger (p. 239).
+[mc-10] How many men emerge at Robin’s signal?
+     Forty
+   * Ten
+     Twenty
+     Fifty
+   evidence: And instantly ten of his men came out of the bushes and stood beside him.
+   explanation shown to the child: Ten (pp. 240–241).
+[mc-11] How does Robin describe his loyalty?
+     He rejects the King
+     He serves the Sheriff alone
+   * The King has no more devoted subject
+     He serves the Bishop alone
+   evidence: I am Robin Hood, and the King has no more devoted subject than I. Nor have I taken anything of his save, perhaps, a few deer for my hunger. My chief war is against the clergy and barons of the land who bear down upon the poor.
+   explanation shown to the child: The King has no more devoted subject (p. 242).
+[mc-12] How much of the money does Robin return?
+     All of it
+     None of it
+     A quarter
+   * One half
+   evidence: One half he gave to his men and told them to drink to the King’s health with it. The other half he handed back to the knight.
+   explanation shown to the child: One half (p. 242).
+[mc-13] What does every man do before taking his place?
+   * Bends his knee to Robin Hood
+     Bows to the Sheriff
+     Puts down a crown
+     Climbs a tree
+   evidence: And every man bent his knee to Robin Hood before taking his place at the tables, which were already set.
+   explanation shown to the child: Bends his knee to Robin Hood (p. 243).
+[mc-14] What target is balanced on a branch?
+     A silver cup
+   * A garland of roses
+     A golden crown
+     A ring of iron
+   evidence: A branch was set up, far down the glade, and a garland of roses was balanced on it.
+   explanation shown to the child: A garland of roses (p. 244).
+[mc-15] Who shoots first?
+     Middle
+     Robin
+   * David of Doncaster
+     Friar Tuck
+   evidence: David of Doncaster shot first and landed safely through the rose garland.
+   explanation shown to the child: David of Doncaster (p. 244).
+[mc-16] Why does Robin’s arrow swerve?
+     The bow breaks
+     The branch falls
+     The knight moves it
+   * The shaft is badly feathered
+   evidence: He shot carefully, but as luck would have it, the shaft was badly feathered and swerved sidewise so that it missed the garland.
+   explanation shown to the child: The shaft is badly feathered (p. 245).
+[mc-17] Where do Robin’s next three shafts go?
+   * Clean through the garland
+     Outside the garland
+     Into a shield
+     Into the brook
+   evidence: Then suddenly picking up his bow again, he sped three shafts as fast as he could send them and every one went clean through the garland.
+   explanation shown to the child: Clean through the garland (p. 246).
+[mc-18] Whom does Robin say the knight stands for?
+     The Bishop
+   * The King
+     The Sheriff
+     The tinker
+   evidence: The good friar belongs to my company and has no authority to lift his hand against me. But you, Sir Knight, stand for the King.
+   explanation shown to the child: The King (p. 246).
+[mc-19] What happens when Tuck strikes the knight?
+     The knight falls
+     The knight runs away
+   * The knight does not budge from his tracks
+     The knight drops his helmet
+   evidence: But to the amazement of all, the knight did not budge from his tracks, though the upper half of his body twisted slightly to ease the force of the blow.
+   explanation shown to the child: The knight does not budge from his tracks (p. 247).
+[mc-20] What does Sir Richard do before the Black Knight?
+     He drew his sword
+     He stayed on horseback
+     He ran away
+   * He dismounted and knelt
+   evidence: Near the spot where the Black Knight stood, he dismounted and knelt before him.
+   explanation shown to the child: He dismounted and knelt (p. 249).
+
+== FACT OR FIB ==
+[tf-1] Little John’s knee has healed.  -> True   evidence: Friar Tuck nursed Little John’s wounded knee so skillfully that it was now healed.
+[tf-2] The knight’s coat of mail is scarlet.  -> False   evidence: A tall knight clad in a black coat of mail, with a plumed helmet, stood before him. By his side stood his horse, also dressed in rich armor. “Have you no supper, brother?” asked the Black Knight curtly.
+[tf-3] The knight has blue eyes.  -> True   evidence: He was a bronzed and bearded man with blue eyes and hair shot with gold.
+[tf-4] Tuck makes gruel before the knight wakes.  -> False   evidence: Friar Tuck awoke in a surly mood but was speedily cheered by the sight of the Black Knight, who had already risen as happy as a lark, washed his face and hands, and was now stirring hot gruel over the fire.
+[tf-5] Robin returns half the money.  -> True   evidence: One half he gave to his men and told them to drink to the King’s health with it. The other half he handed back to the knight.
+[tf-6] The archery target is a garland of roses.  -> True   evidence: A branch was set up, far down the glade, and a garland of roses was balanced on it.
+[tf-7] Robin’s first shaft is badly feathered.  -> True   evidence: He shot carefully, but as luck would have it, the shaft was badly feathered and swerved sidewise so that it missed the garland.
+[tf-8] Sir Richard remains mounted before the Black Knight.  -> False   evidence: Near the spot where the Black Knight stood, he dismounted and knelt before him.
+
+== ORDER ==
+  A tall Black Knight stands outside with his armored horse.
+     evidence: A tall knight clad in a black coat of mail, with a plumed helmet, stood before him. By his side stood his horse, also dressed in rich armor. “Have you no supper, brother?” asked the Black Knight curtly.
+  The knight’s stories make Tuck willing to share his food.
+     evidence: Tuck looked regretfully at the rapidly disappearing food but did not begrudge it, because of the stories his guest told to enliven the meal.
+  In the morning, the knight is already making hot gruel.
+     evidence: Friar Tuck awoke in a surly mood but was speedily cheered by the sight of the Black Knight, who had already risen as happy as a lark, washed his face and hands, and was now stirring hot gruel over the fire.
+  The knight rides while Tuck walks beside him.
+     evidence: So without more ado they went into the forest, the knight riding upon his charger and Tuck pacing along by his side.
+  Robin divides the guest’s money, returning half to him.
+     evidence: One half he gave to his men and told them to drink to the King’s health with it. The other half he handed back to the knight.
+  For archery practice, a rose garland balances on a branch.
+     evidence: A branch was set up, far down the glade, and a garland of roses was balanced on it.
+  Robin’s badly feathered arrow swerves and misses.
+     evidence: He shot carefully, but as luck would have it, the shaft was badly feathered and swerved sidewise so that it missed the garland.
+  Sir Richard of the Lea dismounts and kneels before the guest.
+     evidence: Near the spot where the Black Knight stood, he dismounted and knelt before him.
+  Sir Richard addresses the guest as Majesty. Robin and his men realize he is King Richard and kneel.
+     evidence: And he and all his men bent reverently on their knees.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader: words = ['blue', 'books', 'dogs', 'gruel', 'helmet', 'knee', 'roses', 'slowly', 'ten']
+[fill-knee] (book, p. 234) Friar Tuck nursed Little John’s wounded ___ so skillfully that it was now healed.
+   -> ['knee']
+[fill-books] (book, p. 234-235) He would have done so, if the friar had not piled some holy ___ upon his legs and sat upon his stomach. Under this vigorous treatment Little John was forced to lie quiet until the friar gave him leave to get up.
+   -> ['books']
+[fill-dogs] (book, p. 235) His kennel of ___ set up a furious uproar, proving the fact of a stranger’s presence.
+   -> ['dogs']
+[fill-helmet] (book, p. 236) A tall knight clad in a black coat of mail, with a plumed ___, stood before him. By his side stood his horse, also dressed in rich armor. “Have you no supper, brother?” asked the Black Knight curtly.
+   -> ['helmet']
+[fill-blue] (book, p. 237) He was a bronzed and bearded man with ___ eyes and hair shot with gold.
+   -> ['blue']
+[fill-gruel] (book, p. 238) Friar Tuck awoke in a surly mood but was speedily cheered by the sight of the Black Knight, who had already risen as happy as a lark, washed his face and hands, and was now stirring hot ___ over the fire.
+   -> ['gruel']
+[fill-ten] (book, p. 240-241) And instantly ___ of his men came out of the bushes and stood beside him.
+   -> ['ten']
+[fill-roses] (book, p. 244) A branch was set up, far down the glade, and a garland of ___ was balanced on it.
+   -> ['roses']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (sample) How does Friar Tuck force Little John to rest until his knee is healed?
+   model: Tuck held John down on his cot with holy books upon his legs and himself upon his stomach. He forces him to stay quiet until he gives leave to get up.
+   mention: Little John felt so well that he insisted upon getting up before the wound was healed. (p. 234)
+   mention: He would have done so, if the friar had not piled some holy books upon his legs and sat upon his stomach. Under this vigorous treatment Little John was forced to lie quiet until the friar gave him leave to get up. (p. 234-235)
+   TEACHER GUIDE ORIGINAL: 1. How does Friar Tuck force Little John to rest until his knee is healed?
+[qa-2] (sample) Describe the Friar’s response when he hears a knock on the door. Why is he wrong to respond this way?
+   model: Tuck is angry at being disturbed and tells the stranger to go away. I think this is wrong because the visitor is wet and needs shelter. That is what I think; later Tuck gives food and shelter.
+   mention: A cold rain set in later, but the friar made his way back to his little hermitage. (p. 235)
+   mention: He was putting the tankard to his lips when a thundering rap sounded upon the door, making it quiver, and causing Tuck almost to drop his tankard. (p. 235)
+   TEACHER GUIDE ORIGINAL: 2. Describe the Friar’s response when he hears a knock on the door. Why is he wrong to respond this way?
+[qa-3] (sample) How does the Black Knight know the Friar is lying to him?
+   model: The knight can smell better food than the bread and water Tuck says are all he has.
+   mention: I can smell better food than that, brother, (p. 236)
+   mention: The knight can smell better food. (p. 236)
+   TEACHER GUIDE ORIGINAL: 3. How does the Black Knight know the Friar is lying to him?
+[qa-4] CORE (sample) Describe the Black Knight’s appearance. Why does Friar Tuck like him despite his rudeness?
+   model: The knight is tall, is clad in black mail and a plumed helmet, and has an armored horse. Without his helmet he has a bronzed, bearded face, blue eyes and hair shot with gold. Tuck likes his masterful air despite his rudeness; his stories later make him a cheerful companion.
+   mention: A tall knight clad in a black coat of mail, with a plumed helmet, stood before him. By his side stood his horse, also dressed in rich armor. “Have you no supper, brother?” asked the Black Knight curtly. (p. 236)
+   mention: Something about his masterful air pleased Tuck, in spite of his rudeness. (p. 237)
+   TEACHER GUIDE ORIGINAL: 4. Describe the Black Knight’s appearance. Why does Friar Tuck like him despite his rudeness?
+[qa-5] (sample) What is Robin Hood’s reaction when he hears the Black Knight say he is a messenger of the King?
+   model: Robin raises his cap loyally and says the King has no more devoted subject. He invites the messenger to their forest hospitality, though he still takes and counts his money.
+   mention: I am Robin Hood, and the King has no more devoted subject than I. Nor have I taken anything of his save, perhaps, a few deer for my hunger. My chief war is against the clergy and barons of the land who bear down upon the poor. (p. 242)
+   mention: One half he gave to his men and told them to drink to the King’s health with it. The other half he handed back to the knight. (p. 242)
+   TEACHER GUIDE ORIGINAL: 5. What is Robin Hood’s reaction when he hears the Black Knight say he is a messenger of the King?
+[qa-6] (sample) What does the Black Knight notice about the way that Robin Hood’s men treat their leader? What else astonishes the knight?
+   model: The knight saw every man bent his knee to Robin and thinks the band more obedient than his own fellows. The smallness of the archery targets and the men’s shooting also astonish him.
+   mention: And every man bent his knee to Robin Hood before taking his place at the tables, which were already set. (p. 243)
+   mention: A handsome page stood at Robin’s right hand to pour his wine and that of the knight. (p. 243)
+   TEACHER GUIDE ORIGINAL: 6. What does the Black Knight notice about the way that Robin Hood’s men treat their leader? What else astonishes the knight?
+[qa-7] CORE (sample) How does Robin Hood fare in the contest? Why does he ask the knight to punish him for the bad shot?
+   model: Robin first misses because his arrow is badly feathered. His other three arrows go through the garland, but he must still take a blow. He says Tuck belongs to his company and has no authority to strike him, while the knight stands for the King.
+   mention: He shot carefully, but as luck would have it, the shaft was badly feathered and swerved sidewise so that it missed the garland. (p. 245)
+   mention: Then suddenly picking up his bow again, he sped three shafts as fast as he could send them and every one went clean through the garland. (p. 246)
+   TEACHER GUIDE ORIGINAL: 7. How does Robin Hood fare in the contest? Why does he ask the knight to punish him for the bad shot?
+[qa-8] (sample) Why do the Friar and the Black Knight fight? Describe their encounter.
+   model: Tuck challenges the knight to settle who will punish Robin. The knight gives Tuck the first blow and remains standing. Then the knight knocks Tuck to the ground with one blow.
+   mention: So we will prove it now, and thus settle who is to pay Robin Hood. (p. 247)
+   mention: But to the amazement of all, the knight did not budge from his tracks, though the upper half of his body twisted slightly to ease the force of the blow. (p. 247)
+   TEACHER GUIDE ORIGINAL: 8. Why do the Friar and the Black Knight fight? Describe their encounter.
+[qa-9] CORE (sample) How do the men learn their guest is actually King Richard? Did you suspect the truth?
+   model: Sir Richard of the Lea dismounts, kneels, and speaks to the knight as Your Majesty. Scarlet knows it is the King, and Robin and all his men kneel. I suspected the truth from the guest’s stories and royal manner; another reader may have another answer.
+   mention: He had been on Crusades, had fought the noble Saladin, had been in prison, and often in peril. (p. 238)
+   mention: Near the spot where the Black Knight stood, he dismounted and knelt before him. (p. 249)
+   TEACHER GUIDE ORIGINAL: 9. How do the men learn their guest is actually King Richard? Did you suspect the truth? QUESTIONS FOR FURTHER DISCUSSION 1. Friar Tuck is a poor host at first, but he becomes a better one as the story continues. Provide details, which prove this. 2. If the King were looking for men to join his army, what things about Robin Hood and his band would make them good recruits? 3. Before you read further, predict what the King might do to Robin and his band now. Do you think he will punish them for their past crimes? Why or why not?
+
+== DEEP QUESTIONS ==
+[why] Why does Tuck become willing to share his meal?
+   premise: Something about his masterful air pleased Tuck, in spite of his rudeness. (p. 237)
+   premise: Tuck looked regretfully at the rapidly disappearing food but did not begrudge it, because of the stories his guest told to enliven the meal. (p. 238)
+   starter: Tuck likes...
+   checklist: Use: Despite the stranger’s rudeness, Tuck likes his masterful air. (p. 237)
+   checklist: Use: The knight’s stories make Tuck willing to share his food. (p. 238)
+   talk: Support your reasoning with the story; opinions can differ.
+[compare] How does Tuck’s treatment of the knight change?
+   premise: He unbarred the door in order to keep it from being battered down. (p. 236)
+   premise: Half of my bed and board is yours, this night, (p. 237)
+   starter: At first... Later...
+   checklist: Use: Tuck finally unbars the door. (p. 236)
+   checklist: Use: Tuck offers half his bed and board. (p. 237)
+   talk: Support your reasoning with the story; opinions can differ.
+[whatif] What might Robin do differently if he knew his guest was the King?
+   premise: One half he gave to his men and told them to drink to the King’s health with it. The other half he handed back to the knight. (p. 242)
+   premise: And he and all his men bent reverently on their knees. (p. 250)
+   starter: Robin might...
+   checklist: You might use: Robin divides the guest’s money, returning half to him. (p. 242)
+   checklist: You might use: Sir Richard addresses the guest as Majesty. Robin and his men realize he is King Richard and kneel. (p. 250)
+   talk: Support your reasoning with the story; opinions can differ.
+[judge] Is the penalty for missing the garland fair? Use two details.
+   premise: Whoever failed to send his shaft through the garland, without knocking it off the branch, would be struck by the hand of Friar Tuck. (p. 244)
+   premise: He shot carefully, but as luck would have it, the shaft was badly feathered and swerved sidewise so that it missed the garland. (p. 245)
+   starter: I think... because...
+   checklist: Use: Missing or knocking off the garland brings a blow from Tuck. (p. 244)
+   checklist: Use: Robin’s badly feathered arrow swerves and misses. (p. 245)
+   talk: Support your reasoning with the story; opinions can differ.
+
+== PANELS ==
+--- panel 1 (Reader p. 234)
+  caption: Little John’s knee has healed under Tuck’s care.
+  alt text: Little John standing happily beside Friar Tuck in woodland
+--- panel 2 (Reader p. 234)
+  caption: Earlier, John had wanted to get up too soon.
+  alt text: Flashback: Little John on a cot, eagerly talking to Friar Tuck in a humble woodland shelter
+--- panel 3 (Reader p. 234-235)
+  caption: Tuck kept him down with holy books on his legs and by sitting on his stomach.
+  alt text: Close view of closed holy books on a blanket over Little John legs on a cot
+--- panel 4 (Reader p. 235)
+  caption: John and Tuck rejoin the band for a feast by the fire.
+  alt text: Little John, Friar Tuck and Robin Hood by a big woodland fire, cooked food in bowls.
+--- panel 5 (Reader p. 235)
+  caption: Tuck returns to his hermitage in cold rain.
+  alt text: Friar Tuck in a brown cloak walking to a little plain woodland hermitage in rain, no towers.
+--- panel 6 (Reader p. 235)
+  caption: Dry and warm, Tuck settles before wine and pastry.
+  alt text: Friar Tuck in dry robe sits by fire with tankard and pastry inside humble timber-and-stone hermitage.
+--- panel 7 (Reader p. 235)
+  caption: Barking dogs announce a stranger outside.
+  alt text: Several of hunting dogs barking outside humble woodland hermitage in rain
+--- panel 8 (Reader p. 235)
+  caption: A loud knock interrupts Tuck.
+  alt text: Friar Tuck inside hermitage pauses with tankard lifted, looking at closed wooden door.
+  Friar Tuck: Go your way in peace!
+--- panel 9 (Reader p. 236)
+  caption: Tuck finally unbars the door.
+  alt text: Friar Tuck standing inside hermitage opening wooden door, hands at the door
+--- panel 10 (Reader p. 236)
+  caption: A tall Black Knight stands outside with his armored horse.
+  alt text: the Black Knight STANDS outside humble hermitage in rain beside his richly armored horse
+  The Black Knight: Have you no supper, brother?
+--- panel 11 (Reader p. 236)
+  caption: The knight can smell better food than the bread and water Tuck claims to have.
+  alt text: the Black Knight facing Friar Tuck at open hermitage door, no food visible.
+  The Black Knight: I can smell better food than that, brother.
+--- panel 12 (Reader p. 237)
+  caption: Despite the stranger’s rudeness, Tuck likes his masterful air.
+  alt text: Friar Tuck watches the Black Knight inside humble hermitage, thoughtful rather than angry.
+--- panel 13 (Reader p. 237)
+  caption: Tuck offers half his bed and board.
+  alt text: Friar Tuck gestures toward table near hermitage hearth, the Black Knight listening.
+  Friar Tuck: Half of my bed and board is yours tonight.
+--- panel 14 (Reader p. 237)
+  caption: The knight removes his helmet, revealing a bronzed, bearded face and blue eyes.
+  alt text: the Black Knight helmet OFF, bronzed face, beard, blue eyes, hair shot with gold
+--- panel 15 (Reader p. 237)
+  caption: The knight surprises Tuck by responding to grace in Latin.
+  alt text: Helmetless the Black Knight and Friar Tuck seated at hermitage table, hands at rest before pastry and tankards.
+--- panel 16 (Reader p. 238)
+  caption: The knight’s stories make Tuck willing to share his food.
+  alt text: Helmetless the Black Knight telling stories at table while Friar Tuck laughs
+--- panel 17 (Reader p. 238)
+  caption: The guest tells of Crusades, Saladin, prison, and danger.
+  alt text: Helmetless the Black Knight talking at hermitage table to listening Friar Tuck
+--- panel 18 (Reader p. 238)
+  caption: The new companions fall asleep on opposite sides of the table.
+  alt text: Friar Tuck and helmetless the Black Knight asleep seated on opposite sides of table by low hearth.
+--- panel 19 (Reader p. 238)
+  caption: In the morning, the knight is already making hot gruel.
+  alt text: Helmetless the Black Knight standing stirring pot over hermitage fire
+--- panel 20 (Reader p. 239)
+  caption: The knight asks how to find Robin Hood; he says he has a message from the King.
+  alt text: the Black Knight seated with Friar Tuck at breakfast in hermitage, helmet beside him.
+  The Black Knight: I have a message to Robin from the King.
+--- panel 21 (Reader p. 239)
+  caption: Once assured Robin will not be harmed, Tuck offers to guide the knight.
+  alt text: Friar Tuck talking with the Black Knight in hermitage.
+  Friar Tuck: I can guide you to his hideaway.
+--- panel 22 (Reader p. 239)
+  caption: The knight rides while Tuck walks beside him.
+  alt text: the Black Knight helmet on riding his horse while Friar Tuck walks beside him on a woodland road from Fountain Abbey toward Barnesdale.
+--- panel 23 (Reader p. 240)
+  caption: Robin stops them, having suspected Tuck’s plan.
+  alt text: Robin Hood stands holding bridle of horse ridden by the Black Knight
+--- panel 24 (Reader p. 240-241)
+  caption: At Robin’s signal, ten men emerge.
+  alt text: Robin Hood and exactly ten unnamed outlaws in green stand by woodland road
+--- panel 25 (Reader p. 241)
+  caption: The Black Knight claims to be a royal messenger.
+  alt text: Mounted the Black Knight addresses standing Robin Hood beside forest road.
+  The Black Knight: We are messengers of the King.
+--- panel 26 (Reader p. 242)
+  caption: Robin declares his loyalty to the King.
+  alt text: Robin Hood stands raising cap respectfully before mounted the Black Knight on woodland road.
+  Robin Hood: The King has no more devoted subject than I.
+--- panel 27 (Reader p. 242)
+  caption: Robin divides the guest’s money, returning half to him.
+  alt text: Robin Hood holds coins out toward mounted the Black Knight beside woodland road
+  Robin Hood: Have this for your spending.
+--- panel 28 (Reader p. 243)
+  caption: At the glade, every man kneels to Robin before going to the tables.
+  alt text: Robin Hood stands while Little John, Will Stutely, outlaws in green kneel before him beside set woodland tables
+--- panel 29 (Reader p. 243)
+  caption: A page pours wine at Robin’s right hand. The knight marvels at the men’s obedience.
+  alt text: an unnamed handsome page stands at seated Robin Hood RIGHT hand pouring wine
+--- panel 30 (Reader p. 243)
+  caption: After grace, Robin toasts the King’s health.
+  alt text: Robin Hood seated lifts tankard beside helmetless the Black Knight
+  Robin Hood: Here is to the health of the King!
+--- panel 31 (Reader p. 244)
+  caption: For archery practice, a rose garland balances on a branch.
+  alt text: Rose garland balanced on upright branch far down woodland glade
+--- panel 32 (Reader p. 244)
+  caption: Missing or knocking off the garland brings a blow from Tuck.
+  alt text: Friar Tuck stands with arms folded near archery practice area
+--- panel 33 (Reader p. 244)
+  caption: David shoots first and sends his arrow through.
+  alt text: David, wearing a new suit of Lincoln green, lowering his new bow after shot in woodland glade
+--- panel 34 (Reader p. 245)
+  caption: Middle misses the garland. Tuck’s blow sends him rolling; others later suffer the same penalty.
+  alt text: Middle, wearing a new suit of Lincoln green instead of his leather coat, stands holding a lowered new bow looking disappointed at distant garland
+--- panel 35 (Reader p. 245)
+  caption: Robin’s badly feathered arrow swerves and misses.
+  alt text: Robin Hood holding lowered bow, looking toward distant rose garland after miss
+--- panel 36 (Reader p. 246)
+  caption: Robin follows his miss with three clean shots, but must still pay the penalty.
+  alt text: Robin Hood at full draw facing distant rose garland
+--- panel 37 (Reader p. 246)
+  caption: Robin asks the knight to give the blow because he represents the King.
+  alt text: Robin Hood talking to helmeted the Black Knight in glade
+  Robin Hood: You, Sir Knight, stand for the King.
+--- panel 38 (Reader p. 247)
+  caption: Tuck challenges the knight to settle who will punish Robin.
+  alt text: Friar Tuck faces helmeted the Black Knight with a safe gap in glade, hands down, no contact.
+  Friar Tuck: We will prove who is the better man!
+--- panel 39 (Reader p. 247-249)
+  caption: The knight stays on his feet after Tuck’s blow. He then knocks down Tuck and Robin.
+  alt text: Helmeted the Black Knight standing firmly in glade after blow, Friar Tuck outside crop
+--- panel 40 (Reader p. 249)
+  caption: A horn announces approaching knights.
+  alt text: Robin Hood looks up from grass, clearly alert and uninjured, toward distant mounted knights entering glade.
+--- panel 41 (Reader p. 249)
+  caption: Sir Richard of the Lea dismounts and kneels before the guest.
+  alt text: Sir Richard wearing fine medieval clothes KNEELS before standing the Black Knight in glade
+--- panel 42 (Reader p. 250)
+  caption: Sir Richard addresses the guest as Majesty. Robin and his men realize he is King Richard and kneel.
+  alt text: the Black Knight stands while Robin Hood, Little John, Will Stutely and outlaws in green kneel reverently in woodland glade.
+--- vocabulary vigorous: Strong and forceful.
+--- vocabulary begrudge: To resent having to give something.
+--- vocabulary clergy: People who hold religious offices.
+--- vocabulary tyranny: Cruel and unjust use of power.
+--- vocabulary curt: Brief and rude.
+--- vocabulary chastise: To punish.
+--- true/false 1: Little John’s knee has healed. Tuck nursed his knee skillfully. (p. 234).
+--- true/false 2: The knight’s coat of mail is scarlet. His coat of mail is black. (p. 236).
+--- true/false 3: The knight has blue eyes. The knight is bronzed and bearded with blue eyes. (p. 237).
+--- true/false 4: Tuck makes gruel before the knight wakes. The knight is already stirring gruel when Tuck awoke. (p. 238).
+--- true/false 5: Robin returns half the money. One half is handed back to the knight. (p. 242).
+--- true/false 6: The archery target is a garland of roses. The rose garland is balanced on a branch. (p. 244).
+--- true/false 7: Robin’s first shaft is badly feathered. The badly feathered shaft swerves and misses. (p. 245).
+--- true/false 8: Sir Richard remains mounted before the Black Knight. He dismounts and kneels before him. (p. 249).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab vigorous: Child-level definition authored from the word in Reader context.
+  vocab begrudge: Child-level definition authored from the word in Reader context.
+  vocab clergy: Child-level definition authored from the word in Reader context.
+  vocab tyranny: Child-level definition authored from the word in Reader context.
+  vocab curt: Child-level definition authored from the word in Reader context.
+  neg mc-2: The conditional states Tuck did pile books on the legs.
+  neg mc-4: No supper is the knight question, not a denial of his black mail.
+  neg mc-9: Without more ado does not negate that the knight rode.
+  neg mc-11: Nor have I taken concerns his conduct, not the explicit statement of loyalty.
+  neg mc-18: The negation concerns the friar authority, not the knight representing the King.
+  comicSays speakers (confirm each is one person): Friar Tuck, Robin Hood, The Black Knight

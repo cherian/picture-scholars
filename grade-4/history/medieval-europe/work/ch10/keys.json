@@ -1,0 +1,36 @@
+{
+  "source": "Bundled CKHG Medieval Europe Teacher Guide: Unit Assessment Q9, printed p. 192 / PDF p. 198; key d, printed p. 214 / PDF p. 220. Exact official item preserved unscored because Reader p. 52 also supports option c. Q27 peasant matching key h comes from printed p. 195 / PDF p. 201 and the same official key. Chapter 10 has no activity page or timeline card.",
+  "answers": {},
+  "vocab": [
+    "peasant",
+    "security",
+    "hearth",
+    "livestock",
+    "healer"
+  ],
+  "bqPoints": 4,
+  "officialItems": [
+    {
+      "id": "unit-q9",
+      "q": "Why were serfs an important part of the manor system?",
+      "options": [
+        "Serfs built cottages for the lords and ladies of the estate.",
+        "Serfs sold food and things they made to the lord of the manor.",
+        "Serfs protected the manor in times of war.",
+        "Serfs were necessary in order to farm the manor land to produce food."
+      ],
+      "officialAnswer": "d",
+      "officialIndex": 3,
+      "scored": false,
+      "reason": "The exact official key is preserved. Reader p. 52 also says serfs helped defend the lord’s land during war, so c is Reader-supported too. Ch10 uses a separate practice item about the work that filled most days."
+    },
+    {
+      "id": "unit-q27",
+      "term": "peasant",
+      "officialAnswer": "h",
+      "officialDefinition": "a person of low social rank, usually a farmer or unskilled worker",
+      "scored": false,
+      "reason": "The full unit matching exercise includes terms from other chapters. The Reader definition is taught here in the five-word matching game."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "unit": "grade-4/science/investigating-waves",
+  "chapters": {
+    "ch01-describing-water-waves": {
+      "before": "missing",
+      "after": "missing",
+      "converted": 14
+    },
+    "ch02-sound-energy-and-change": {
+      "before": "missing",
+      "after": "missing",
+      "converted": 24
+    },
+    "ch03-light-waves": {
+      "before": "missing",
+      "after": "missing",
+      "converted": 26
+    },
+    "ch04-invisible-energy": {
+      "before": "missing",
+      "after": "missing",
+      "converted": 14
+    },
+    "ch05-codes-and-signals": {
+      "before": "missing",
+      "after": "missing",
+      "converted": 18
+    },
+    "ch06-using-signals": {
+      "before": "missing",
+      "after": "missing",
+      "converted": 13
+    }
+  },
+  "checks": {
+    "ch01-describing-water-waves": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":44,\"panels\":37,\"bubbles\":72,\"scripts\":0}\nok   light 740 {\"imgs\":44,\"panels\":37,\"bubbles\":72,\"scripts\":0}\nok   light 660 {\"imgs\":44,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   light 390 {\"imgs\":44,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 1280 {\"imgs\":44,\"panels\":37,\"bubbles\":72,\"scripts\":0}\nok   dark 740 {\"imgs\":44,\"panels\":37,\"bubbles\":72,\"scripts\":0}\nok   dark 660 {\"imgs\":44,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nok   dark 390 {\"imgs\":44,\"panels\":37,\"bubbles\":0,\"scripts\":36}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 57 questions (1 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 4 try-its, lab tested, quick path 15 core panels\nnav: line + Contents checked (4 section(s), 37 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 2)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch02-sound-energy-and-change": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":67,\"panels\":52,\"bubbles\":102,\"scripts\":0}\nok   light 740 {\"imgs\":67,\"panels\":52,\"bubbles\":102,\"scripts\":0}\nok   light 660 {\"imgs\":67,\"panels\":52,\"bubbles\":0,\"scripts\":51}\nok   light 390 {\"imgs\":67,\"panels\":52,\"bubbles\":0,\"scripts\":51}\nok   dark 1280 {\"imgs\":67,\"panels\":52,\"bubbles\":102,\"scripts\":0}\nok   dark 740 {\"imgs\":67,\"panels\":52,\"bubbles\":102,\"scripts\":0}\nok   dark 660 {\"imgs\":67,\"panels\":52,\"bubbles\":0,\"scripts\":51}\nok   dark 390 {\"imgs\":67,\"panels\":52,\"bubbles\":0,\"scripts\":51}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 59 questions (1 choose-all), 4 game questions, 4 deep, badge tested\nscience extras: 4 try-its, lab tested, quick path 16 core panels\nnav: line + Contents checked (8 section(s), 52 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 3)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch03-light-waves": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":54,\"panels\":51,\"bubbles\":100,\"scripts\":0}\nok   light 740 {\"imgs\":54,\"panels\":51,\"bubbles\":100,\"scripts\":0}\nok   light 660 {\"imgs\":54,\"panels\":51,\"bubbles\":0,\"scripts\":50}\nok   light 390 {\"imgs\":54,\"panels\":51,\"bubbles\":0,\"scripts\":50}\nok   dark 1280 {\"imgs\":54,\"panels\":51,\"bubbles\":100,\"scripts\":0}\nok   dark 740 {\"imgs\":54,\"panels\":51,\"bubbles\":100,\"scripts\":0}\nok   dark 660 {\"imgs\":54,\"panels\":51,\"bubbles\":0,\"scripts\":50}\nok   dark 390 {\"imgs\":54,\"panels\":51,\"bubbles\":0,\"scripts\":50}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 57 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 4 try-its, lab tested, quick path 16 core panels\nnav: line + Contents checked (8 section(s), 51 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 4)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch04-invisible-energy": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   light 740 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   light 660 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nok   light 390 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nok   dark 1280 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   dark 740 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   dark 660 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nok   dark 390 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 55 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 4 try-its, lab n/a, quick path 13 core panels\nnav: line + Contents checked (4 section(s), 31 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 5)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch05-codes-and-signals": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   light 740 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   light 660 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nok   light 390 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nok   dark 1280 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   dark 740 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   dark 660 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nok   dark 390 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 55 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 4 try-its, lab n/a, quick path 13 core panels\nnav: line + Contents checked (6 section(s), 31 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 6)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch06-using-signals": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   light 740 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   light 660 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nok   light 390 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nok   dark 1280 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   dark 740 {\"imgs\":34,\"panels\":31,\"bubbles\":60,\"scripts\":0}\nok   dark 660 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nok   dark 390 {\"imgs\":34,\"panels\":31,\"bubbles\":0,\"scripts\":30}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 53 questions (0 choose-all), 0 game questions, 4 deep, badge tested\nscience extras: 3 try-its, lab n/a, quick path 14 core panels\nnav: line + Contents checked (6 section(s), 31 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (back to Science)\nSTUDY CHECK PASSED\n"
+      }
+    }
+  },
+  "complete": true
+}

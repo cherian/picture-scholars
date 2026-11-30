@@ -1,0 +1,396 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-village] What was a manor estate a lot like?
+   * A village
+     A royal army
+     A busy seaport
+     A traveling fair
+   evidence: The manor estate, as it was called, was a lot like a village.
+   explanation shown to the child: The manor estate was a lot like a village. (p. 50)
+[mc-goods] Which group of things did people make on the manor estate?
+     Coins, jewels, and crowns
+   * Soap, candles, furniture, leather, tools, and cloth
+     Ships, anchors, and sails
+     Printed newspapers and maps
+   evidence: In addition to their food, people who lived on the estate made their own soap, candles, furniture, leather, tools, and cloth.
+   explanation shown to the child: People made these things as well as growing food. (p. 50)
+[mc-blacksmith] Which workers made metal tools and horseshoes?
+     Millers
+     Bakers
+   * Blacksmiths
+     Priests
+   evidence: There were also some skilled workers, such as blacksmiths who made metal tools, horseshoes, and even swords.
+   explanation shown to the child: Blacksmiths were skilled workers who made metal tools, horseshoes, and even swords. (p. 50)
+[mc-serf] How did serfs use the land?
+     They built great seaports.
+     They opened royal schools.
+     They sold the estate to merchants.
+   * They grew food, kept grazing animals, and used forest wood.
+   evidence: The serfs grew food on the land, kept animals that grazed on the land, and used the wood from the forests.
+   explanation shown to the child: Serfs used the land for crops, animals, and wood. (p. 51)
+[mc-mill] Why did the lord provide a mill?
+   * To grind the grain grown on the manor
+     To train new knights
+     To make wool into cloth
+     To hold church services
+   evidence: The lord provided a mill to grind the grain grown on the manor, and large community ovens for baking the grain into bread.
+   explanation shown to the child: The mill ground grain; community ovens were used for bread. (p. 51)
+[mc-law] Who had the authority to make important decisions on the manor?
+     A visiting merchant
+   * The lord
+     The youngest child
+     A traveling singer
+   evidence: The lord had the authority to make important decisions.
+   explanation shown to the child: The lord provided law and order and made important decisions. (p. 51)
+[mc-protection] Who would protect the people if an enemy attacked the estate?
+     A group of merchants
+     The village children
+   * The lord’s army
+     The lord’s guests
+   evidence: If an enemy were to attack, the lord’s army would protect his people.
+   explanation shown to the child: Protecting people from attack was one of the lord’s responsibilities. (p. 51)
+[mc-field-work] What work took most of the serfs’ time?
+     Writing books for the Church
+     Sailing ships for merchants
+     Building roads for distant cities
+   * Working in the fields to produce food for the lord’s household
+   evidence: The serfs had to spend most of their time working in the fields, producing food for the lord of the manor and his household.
+   explanation shown to the child: Most of their time was spent producing food in the fields. (p. 51)
+[mc-busy-seasons] When did the amount of work required from serfs increase?
+   * During planting and harvesting seasons
+     Only on religious holidays
+     Whenever merchants visited cities
+     Only after a wedding
+   evidence: During certain times of the year, such as the planting and the harvesting seasons, the amount of work required would be increased.
+   explanation shown to the child: Planting and harvesting were times when more work was required. (p. 51)
+[mc-sharing] What did serfs have to give the lord from what they produced?
+     Only broken tools
+   * Part of everything they grew or produced
+     A written list instead of goods
+     Only things they could not use
+   evidence: Serfs also had to give part of everything they grew or produced to the lord of the manor.
+   explanation shown to the child: The serfs had to give the lord part of everything they grew or produced. (p. 51)
+[mc-guests] What extra work might serfs do when the lord had guests?
+     Print books for the guests
+     Choose a new king
+   * Care for extra horses or help prepare food
+     Teach children to sail
+   evidence: If the lord had guests, serfs might have to work in the stables taking care of the extra horses, or in the kitchen helping to prepare the food.
+   explanation shown to the child: Guests could mean extra work in the stables or kitchen. (p. 52)
+[mc-soil] What happened if a field was farmed year after year?
+     It became a forest at once.
+     Its crops always doubled.
+     It needed less care each year.
+   * It lost its ability to grow healthy crops.
+   evidence: People knew that if a field was farmed year after year, it lost its ability to grow healthy crops.
+   explanation shown to the child: The field lost its ability to grow healthy crops. (p. 53)
+[mc-three-fields] How were the three fields used in the same year?
+   * One was planted in spring, one in fall, and one left fallow.
+     All were planted in spring for a single harvest.
+     All were left fallow for grazing animals.
+     One held a castle, one a church, and one a mill.
+   evidence: Each year, one field was planted in the spring, one field was planted in the fall, and one field was left fallow, or unplanted.
+   explanation shown to the child: Each year, one field had spring planting, one had fall planting, and one was unplanted. (p. 53)
+[mc-fallow] What does fallow mean?
+     Ready for harvest
+   * Unplanted
+     Covered by a building
+     Filled with grain
+   evidence: Each year, one field was planted in the spring, one field was planted in the fall, and one field was left fallow, or unplanted.
+   explanation shown to the child: A fallow field was left unplanted. (p. 53)
+[mc-nutrients] Why did leaving a field unplanted help its soil?
+     It turned soil into stone.
+     It removed all rain from the field.
+   * Fields not planted could recover nutrients as old matter broke down.
+     It made planting unnecessary forever.
+   evidence: The fields that were not planted had a chance to recover nutrients as old matter broke down and replenished the soil.
+   explanation shown to the child: Old matter broke down and replenished the soil’s nutrients. (p. 54)
+[mc-pasture] What land did people on the manor have to share?
+     A royal hunting park
+     A city marketplace
+     A seaport
+   * Pastureland
+   evidence: They had to share pastureland.
+   explanation shown to the child: Sharing pastureland was one reason they had to cooperate. (p. 54)
+[mc-trade] What did people work together to create or produce?
+   * Goods for trade
+     Written laws for the king
+     Ocean ships for war
+     Printed books for schools
+   evidence: People had to work together to create or produce goods for trade.
+   explanation shown to the child: They worked together to produce goods for trade. (p. 55)
+[mc-holidays] Which holidays did the Reader name as shared celebrations?
+     Harvest Day and the king’s birthday
+   * Christmas and Easter
+     The first day of every month
+     A knight’s first tournament
+   evidence: Christmas and Easter and many other religious holidays were celebrated together.
+   explanation shown to the child: The manor community celebrated Christmas, Easter, and many other religious holidays. (p. 55)
+
+== FACT OR FIB ==
+[tf-nearly] Nearly everything people needed was grown or made on the estate.  -> True   evidence: Nearly everything that people needed was grown or made there.
+[tf-blacksmith] Blacksmiths made candles instead of metal tools.  -> False   evidence: There were also some skilled workers, such as blacksmiths who made metal tools, horseshoes, and even swords.
+[tf-ovens] The lord provided large community ovens for baking bread.  -> True   evidence: The lord provided a mill to grind the grain grown on the manor, and large community ovens for baking the grain into bread.
+[tf-leaving] Serfs could leave the estate whenever they wished.  -> False   evidence: In addition, a serf could not leave the estate he or she lived on, nor could he or she marry without the lord’s approval.
+[tf-repairs] Serfs had to help keep the manor’s walls repaired.  -> True   evidence: For example, the serfs had to keep the walls of the lord’s manor repaired.
+[tf-own-time] Serving the lord left serfs plenty of time for their own chores.  -> False   evidence: This meant that the serfs had little time to do chores for themselves.
+[tf-fallow] Every field was planted with crops every year in the three-field system.  -> False   evidence: Each year, one field was planted in the spring, one field was planted in the fall, and one field was left fallow, or unplanted.
+[tf-different-nutrients] Spring and fall crops used different nutrients.  -> True   evidence: The crops that were planted in the spring used different nutrients than those that were planted in the fall.
+[tf-pasture] People on the manor had to share pastureland.  -> True   evidence: They had to share pastureland.
+[tf-boss] Cooperation made serfs and the lord equal in power.  -> False   evidence: Yet the lord was always the boss. In the society of the Middle Ages, he was superior to the serfs—and few questioned that.
+
+== ORDER ==
+  One year: grow crops planted in spring, like wheat and rye.
+     evidence: One year it might be used to grow crops planted in the spring, like wheat and rye.
+  The next year: grow crops planted in fall, like oats, barley, and beans.
+     evidence: The next year, it would be used to grow crops planted in the fall, like oats, barley, and beans.
+  The third year: leave the field unplanted so the soil can recover.
+     evidence: The third year the field would be left unplanted. This gave the soil a chance to recover.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['Christmas', 'decisions', 'farmed', 'firewood', 'mill', 'oxen', 'trade', 'unplanted', 'village', 'war']
+[fill-village] (book, p. 50) The manor estate, as it was called, was a lot like a ____.
+   -> ['village']
+[fill-farmed] (book, p. 50) Most of the people who lived on the estate ____.
+   -> ['farmed']
+[fill-mill] (book, p. 51) The lord provided a ____ to grind the grain grown on the manor, and large community ovens for baking the grain into bread.
+   -> ['mill']
+[fill-oxen] (book, p. 51) The lord also provided farming equipment such as plows and wagons, and teams of ____ to pull the plows and wagons.
+   -> ['oxen']
+[fill-decisions] (book, p. 51) The lord had the authority to make important ____.
+   -> ['decisions']
+[fill-firewood] (book, p. 51) They gave him some of the ____ they collected in the forest.
+   -> ['firewood']
+[fill-war] (book, p. 52) If ____ broke out, serfs had to help defend the lord’s land.
+   -> ['war']
+[fill-unplanted] (book, p. 53) The third year the field would be left ____.
+   -> ['unplanted']
+[fill-christmas] (book, p. 55) ____ and Easter and many other religious holidays were celebrated together.
+   -> ['Christmas']
+[fill-trade] (book, p. 55) People had to work together to create or produce goods for ____.
+   -> ['trade']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-lord] CORE (tg) What responsibilities did the lord of the manor have toward his serfs?
+   model: The lord of the manor gave serfs access to the land. He also provided a mill and equipment to the serfs. In addition, he carried out law and order, made important decisions, and protected them from attack.
+   mention: Land, a mill, and equipment. (p. 50-51)
+   mention: Law and order, decisions, and protection. (p. 51)
+[qa-serfs] CORE (tg) What responsibilities did the serfs have toward the lord of the manor?
+   model: The serfs worked in the fields and did other necessary chores for the lord of the manor. They were responsible for providing the lord and his family with some of the food they grew and raised. In addition, they had to provide him with portions of their firewood and flour.
+   mention: Field work and other chores. (p. 51-52)
+   mention: Shares of food, firewood, and flour. (p. 51-52)
+[qa-fields] CORE (tg) What was the three-field system?
+   model: The three-field system involved dividing an area of land into three fields. One of the fields was planted in the fall, another was planted in the spring, and the third was left unplanted. Different crops were grown during different years on the same piece of land. This process allowed the soil to recover its nutrients.
+   mention: Spring planting, fall planting, and an unplanted field. (p. 53)
+   mention: The soil had time to recover. (p. 53-54)
+[qa-cooperation] CORE (tg) What would have happened if people in the Middle Ages had refused to cooperate?
+   model: It would have been very difficult to live during the Middle Ages in Europe without cooperation. Families depended on the aid of their community in order to use common land, such as pastures, in a way that benefited everybody. If people had refused to cooperate, many people would probably have gone hungry, and much less would have been accomplished.
+   mention: People had to share pastureland. (p. 54)
+   mention: Cooperation was essential to survival. (p. 55)
+
+== DEEP QUESTIONS ==
+[why] Why did the three-field system help the soil?
+   premise: A field farmed year after year lost its ability to grow healthy crops. (p. 53)
+   premise: Unplanted fields recovered nutrients as old matter broke down. (p. 54)
+   starter: The soil needed… The three-field system helped because…
+   checklist: Explain the problem with farming a field year after year. (p. 53)
+   checklist: Connect fallow land with recovering nutrients. (p. 54)
+   talk: How did changing a field’s use help people make the most of their land?
+[compare] How did the lord’s duties differ from the serfs’ duties?
+   premise: The lord provided land, equipment, law and order, and protection. (p. 50-51)
+   premise: Serfs worked, shared what they produced, and did other chores. (p. 51-52)
+   starter: The lord provided… The serfs had to…
+   checklist: Give examples of what the lord supplied. (p. 51)
+   checklist: Give examples of the work and goods serfs owed. (p. 51-52)
+   talk: Who held more power in this exchange? Use a fact from the Reader.
+[whatif] Imagine neighbors disagreed about when to plant and which field to leave fallow. What might happen?
+   premise: People shared pastureland and had to agree about planting and fallow fields. (p. 54-55)
+   premise: Cooperation was essential to survival. (p. 55)
+   starter: Without agreement, the neighbors might…
+   checklist: Maybe farming would be harder without a shared plan. (p. 54-55)
+   checklist: Explain how disagreement might affect their ability to live and work. (p. 55)
+   talk: What could the neighbors do to solve the disagreement?
+[judge] Which would you choose to show how manor life depended on cooperation: shared fields or shared celebrations?
+   premise: People shared pastureland and agreed when to plant crops. (p. 54-55)
+   premise: The lord, his family, and serfs celebrated religious holidays together. (p. 55)
+   starter: I would choose… because…
+   checklist: Use a fact about work or shared land. (p. 54-55)
+   checklist: Use a fact about celebrations. Either choice can be supported. (p. 55)
+   talk: How could someone support the other choice?
+
+== PANELS ==
+--- panel 1 (Reader p. 49-50)
+  caption: A typical manor estate included a manor house, a church, a mill, serfs’ houses, and fields.
+  alt text: A typical manor estate included a manor house, a church, a mill, serfs’ houses, and fields.
+  Guide: A manor estate was much like a village.
+--- panel 2 (Reader p. 50)
+  caption: In much of northern Europe, a lord lived in a castle or manor house. Fields and workers’ homes usually surrounded the manor house.
+  alt text: In much of northern Europe, a lord lived in a castle or manor house. Fields and workers’ homes usually surrounded the manor house.
+  Guide: Homes and farmland stood close together.
+--- panel 3 (Reader p. 48, 50)
+  caption: Nearly everything the people needed was grown or made on the estate. Most people farmed.
+  alt text: Nearly everything the people needed was grown or made on the estate. Most people farmed.
+  Guide: Self-sufficient means needing no help from others to live or survive.
+--- panel 4 (Reader p. 50)
+  caption: People on the manor made their own soap, candles, furniture, leather, tools, and cloth.
+  alt text: People on the manor made their own soap, candles, furniture, leather, tools, and cloth.
+  Guide: Food was only part of what the estate produced.
+--- panel 5 (Reader p. 50)
+  caption: Skilled workers also lived on the estate. A blacksmith made metal tools, horseshoes, and even swords.
+  alt text: Skilled workers also lived on the estate. A blacksmith made metal tools, horseshoes, and even swords.
+  Guide: The blacksmith’s skill helped supply the manor.
+--- panel 6 (Reader p. 50)
+  caption: There was usually a church for worship, baptisms, weddings, and funerals. A graveyard would probably be nearby.
+  alt text: There was usually a church for worship, baptisms, weddings, and funerals. A graveyard would probably be nearby.
+  Guide: Many important moments brought people to the church.
+--- panel 7 (Reader p. 50-51)
+  caption: The lord let serfs use his land. Serfs were bound to the estate and required to work for him.
+  alt text: The lord let serfs use his land. Serfs were bound to the estate and required to work for him.
+  Guide: Serfs could not simply choose to leave.
+--- panel 8 (Reader p. 51)
+  caption: Serfs grew food, kept grazing animals, and used wood from the forests.
+  alt text: Serfs grew food, kept grazing animals, and used wood from the forests.
+  Guide: The land supplied several things people needed.
+--- panel 9 (Reader p. 51)
+  caption: The lord provided a mill to grind the grain grown on the manor.
+  alt text: The lord provided a mill to grind the grain grown on the manor.
+  Guide: Grain could be ground at the lord’s mill.
+--- panel 10 (Reader p. 51)
+  caption: The lord also provided large community ovens for baking bread.
+  alt text: The lord also provided large community ovens for baking bread.
+  Guide: The ovens served people on the manor.
+--- panel 11 (Reader p. 51)
+  caption: The lord supplied plows, wagons, and teams of oxen to pull them.
+  alt text: The lord supplied plows, wagons, and teams of oxen to pull them.
+  Guide: Equipment and oxen helped people work the land.
+--- panel 12 (Reader p. 51)
+  caption: The lord provided law and order, made important decisions, and could punish a serf caught committing a crime.
+  alt text: The lord provided law and order, made important decisions, and could punish a serf caught committing a crime.
+  Guide: The lord held great power over the estate.
+--- panel 13 (Reader p. 51)
+  caption: A serf could not leave the estate or marry without the lord’s approval. Only the king and Church law could limit the lord’s power.
+  alt text: A serf could not leave the estate or marry without the lord’s approval. Only the king and Church law could limit the lord’s power.
+  Guide: Serfs had very little choice about their lives.
+--- panel 14 (Reader p. 51)
+  caption: The lord protected the people on the estate. His army would defend them if an enemy attacked.
+  alt text: The lord protected the people on the estate. His army would defend them if an enemy attacked.
+  Guide: Protection was one of the lord’s responsibilities.
+--- panel 15 (Reader p. 51)
+  caption: Serfs spent most of their time in the fields, producing food for the lord and his household.
+  alt text: Serfs spent most of their time in the fields, producing food for the lord and his household.
+  Guide: Much of their labor supported the lord’s household.
+--- panel 16 (Reader p. 51)
+  caption: Planting and harvesting seasons brought even more work for serfs.
+  alt text: Planting and harvesting seasons brought even more work for serfs.
+  Guide: Some seasons demanded more work than others.
+--- panel 17 (Reader p. 51)
+  caption: Serfs gave the lord part of everything they produced, including milk and eggs.
+  alt text: Serfs gave the lord part of everything they produced, including milk and eggs.
+  Guide: They owed a share of what they produced.
+--- panel 18 (Reader p. 51-52)
+  caption: Serfs gave some firewood to the lord. Using his mill meant giving him some of the flour too.
+  alt text: Serfs gave some firewood to the lord. Using his mill meant giving him some of the flour too.
+  Guide: The lord received more than food from the fields.
+--- panel 19 (Reader p. 52)
+  caption: Serfs repaired the manor’s walls and moved or stacked heavy barrels.
+  alt text: Serfs repaired the manor’s walls and moved or stacked heavy barrels.
+  Guide: Their duties reached beyond farming.
+--- panel 20 (Reader p. 52)
+  caption: If war broke out, serfs had to help defend the lord’s land.
+  alt text: If war broke out, serfs had to help defend the lord’s land.
+  Guide: Protection also brought duties for the serfs.
+--- panel 21 (Reader p. 52)
+  caption: When the lord had guests, serfs might care for extra horses in the stables or help prepare food in the kitchen.
+  alt text: When the lord had guests, serfs might care for extra horses in the stables or help prepare food in the kitchen.
+  Guide: The lord’s chores left little time for their own.
+--- panel 22 (Reader p. 52-53)
+  caption: Serfs had little choice. Lords held land, weapons, and authority, and families depended on their protection during unrest.
+  alt text: Serfs had little choice. Lords held land, weapons, and authority, and families depended on their protection during unrest.
+  Guide: This was a system people were born into.
+--- panel 23 (Reader p. 53)
+  caption: Rich soil did not always mean enough food. England and northern Europe had a short, rainy growing season.
+  alt text: Rich soil did not always mean enough food. England and northern Europe had a short, rainy growing season.
+  Guide: A failed crop could have terrible consequences.
+--- panel 24 (Reader p. 53)
+  caption: Farmers knew that planting a field year after year could weaken its ability to grow healthy crops.
+  alt text: Farmers knew that planting a field year after year could weaken its ability to grow healthy crops.
+  Guide: The three-field system helped deal with this problem.
+--- panel 25 (Reader p. 53)
+  caption: The cropland was divided into three fields. Each year, one was planted in spring, another in fall, and the third left unplanted.
+  alt text: The cropland was divided into three fields. Each year, one was planted in spring, another in fall, and the third left unplanted.
+  Guide: The fields had different uses in the same year.
+--- panel 26 (Reader p. 53)
+  caption: A field changed use each year. In the Reader’s example, spring crops came first, then fall crops the next year.
+  alt text: A field changed use each year. In the Reader’s example, spring crops came first, then fall crops the next year.
+  Guide: Follow one field as its use changes over time.
+--- panel 27 (Reader p. 53)
+  caption: In the third year, that field was left unplanted. This gave the soil a chance to recover.
+  alt text: In the third year, that field was left unplanted. This gave the soil a chance to recover.
+  Guide: Fallow means unplanted.
+--- panel 28 (Reader p. 54)
+  caption: Children learned skills so they could keep living and working on the estate.
+  alt text: Children learned skills so they could keep living and working on the estate.
+  Guide: Children learned skills for life and work on the estate.
+--- panel 29 (Reader p. 54)
+  caption: Spring and fall crops used different nutrients. Unplanted fields recovered nutrients as old matter broke down.
+  alt text: Spring and fall crops used different nutrients. Unplanted fields recovered nutrients as old matter broke down.
+  Guide: Nutrients provide what living things need to grow.
+--- panel 30 (Reader p. 54)
+  caption: People lived close together on the manor estate and had to cooperate.
+  alt text: People lived close together on the manor estate and had to cooperate.
+  Guide: Their work and lives were connected.
+--- panel 31 (Reader p. 54)
+  caption: The people on the manor had to share pastureland.
+  alt text: The people on the manor had to share pastureland.
+  Guide: Sharing land required cooperation.
+--- panel 32 (Reader p. 54-55)
+  caption: People had to agree when to plant wheat and oats and when to leave fields fallow.
+  alt text: People had to agree when to plant wheat and oats and when to leave fields fallow.
+  Guide: A shared farming plan needed agreement.
+--- panel 33 (Reader p. 55)
+  caption: People worked together to make goods for trade.
+  alt text: People worked together to make goods for trade.
+  Guide: Cooperation also helped them produce goods.
+--- panel 34 (Reader p. 55)
+  caption: Cooperation was essential, but the lord remained the boss. Few questioned his higher position in medieval society.
+  alt text: Cooperation was essential, but the lord remained the boss. Few questioned his higher position in medieval society.
+  Guide: Working together did not make their power equal.
+--- panel 35 (Reader p. 55)
+  caption: Christmas, Easter, and other religious holidays brought the community together at church.
+  alt text: Christmas, Easter, and other religious holidays brought the community together at church.
+  Guide: The lord’s family and the serfs shared celebrations.
+--- panel 36 (Reader p. 55)
+  caption: Feasts, games, and celebrations helped serfs and their lord form a community that lasted through the Middle Ages.
+  alt text: Feasts, games, and celebrations helped serfs and their lord form a community that lasted through the Middle Ages.
+  Guide: Shared duties and celebrations shaped manor life.
+--- vocabulary self-sufficient: needing no help from others to live or survive
+--- vocabulary manor: a large country house and its surrounding land
+--- vocabulary estate: an area of land or property
+--- vocabulary village: a group of houses and buildings, smaller than a town, in a rural area
+--- vocabulary serf: a person living on a feudal estate who was required to work for the lord of the manor; a serf could not choose to leave the estate but was required to stay and work the land as the lord demanded; a peasant who is not free
+--- vocabulary nutrient: something that provides what is needed to grow and live
+--- true/false 1: Nearly everything people needed was grown or made on the estate. True. The Reader says nearly everything was grown or made there. (p. 50)
+--- true/false 2: Blacksmiths made candles instead of metal tools. Fib. Blacksmiths made metal tools, horseshoes, and even swords. (p. 50)
+--- true/false 3: The lord provided large community ovens for baking bread. True. The lord provided the ovens as well as a mill. (p. 51)
+--- true/false 4: Serfs could leave the estate whenever they wished. Fib. A serf could not leave the estate or marry without the lord’s approval. (p. 51)
+--- true/false 5: Serfs had to help keep the manor’s walls repaired. True. Their work included keeping the lord’s manor walls repaired. (p. 52)
+--- true/false 6: Serving the lord left serfs plenty of time for their own chores. Fib. The Reader says they had little time for their own chores. (p. 52)
+--- true/false 7: Every field was planted with crops every year in the three-field system. Fib. Each year one field was left fallow, or unplanted. (p. 53)
+--- true/false 8: Spring and fall crops used different nutrients. True. Different crops used different nutrients from the soil. (p. 54)
+--- true/false 9: People on the manor had to share pastureland. True. They had to share pastureland and cooperate. (p. 54)
+--- true/false 10: Cooperation made serfs and the lord equal in power. Fib. The lord remained the boss in medieval society. (p. 55)
+--- big question: Serfs farmed, gave the lord shares of their goods, repaired the manor, moved heavy barrels, and helped defend the land. Guests could bring extra work in the stables and kitchen.
+--- big question reason: Work the fields Produce food for the lord and his household.
+--- big question reason: Share goods Give part of food, firewood, and flour to the lord.
+--- big question reason: Repair and carry Keep the manor walls repaired and move heavy barrels.
+--- big question reason: Defend the land Help defend the lord’s land if war broke out.
+--- big question reason: Care for guests Sometimes work in the stables or kitchen when guests came.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book thelordofthemanorallowed-45f716ca: Exact Reader sentence crosses printed pp50-51; vocabulary sidebar and printed page number interrupt raw extraction. PDF56-57 visually checked.
+  book andiftheyusedthelordsmil-0ab62184: Exact Reader sentence crosses printed pp51-52; the mill illustration caption and printed page number interrupt raw extraction. PDF57-58 visually checked.
+  book theyhadtoagreeonwhentopl-599ab0d3: Exact Reader sentence crosses printed pp54-55; nutrient vocabulary sidebar and printed page number interrupt raw extraction. PDF60-61 visually checked.

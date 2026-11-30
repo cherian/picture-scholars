@@ -1,0 +1,3 @@
+# Reader printed pp75–76, visually verified in reader-page-081.png and reader-page-082.png.
+book|theylivedmostlyonbreadve-548b3a61|The exact sentence spans printed pp75–76. The raw extract inserts the p75 Vocabulary sidebar, p76 illustration caption and page number between “and” and “ale or beer.” Both page renders were checked by eye; wording is unchanged.
+book|lordsweresupposedtoprote-ea45feea|The exact sentence spans printed pp74–75. The raw extract inserts the security Vocabulary sidebar and printed page number between “about” and “it.” Verified directly in reader-page-080.png and reader-page-081.png; wording is unchanged.

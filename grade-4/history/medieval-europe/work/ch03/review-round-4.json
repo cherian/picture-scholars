@@ -1,0 +1,30 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "8f56c725a4864a503d6a066636e3d7c290fcdd0b552807a6c57ab5acc1db37ac",
+ "reviewed_at": "2026-10-31T14:49:47",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "timeline:Gregory I",
+   "problem": "Likelihood 5/5; impact 2/5. The date '500s' comes from the Teacher’s Guide, not the book, exceeding the book-only facts rule.",
+   "quote": "Popes in the Middle Ages, such as Pope Gregory I, shown here, often had a lot of power.",
+   "page": "p. 17",
+   "fix": "Change the first timeline entry’s year from '500s' to 'Middle Ages'.",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "Official timeline cards come from the Teacher Guide under the lesson-comic runbook. Chapter 3 TG printed p. 48 explicitly instructs placement of Gregory under the 500s. keys.json records this source and the approved task preserves official TG study material. This is a supported official timeline period, not an invented Reader fact."
+  },
+  {
+   "severity": "low",
+   "item": "qa-impact",
+   "problem": "Likelihood 5/5; impact 1/5. Although present in the Teacher’s Guide, 'from northern Europe' adds a geographic origin that the book does not state.",
+   "quote": "Many Germanic groups conquered the Roman lands.",
+   "page": "p. 18",
+   "fix": "Replace the question with 'What was the impact of the conquest of Rome by Germanic groups?'",
+   "id": "R2",
+   "status": "rejected",
+   "reason": "The approved authoring brief explicitly requires genuine Teacher Guide guided-reading questions WORD FOR WORD. This exact question, including from northern Europe, appears on TG printed p. 46. It is correctly identified as a TG question; shortening it would violate the user instruction."
+  }
+ ]
+}

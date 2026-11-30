@@ -1,0 +1,53 @@
+{
+  "source": "CKHG Medieval Europe Teacher Guide, Chapter 2 guided reading and Check for Understanding; Unit Assessment p. 191 and official Answer Key p. 214. No chapter activity page or timeline card exists. All scored MC and Fact/Fib items on this page are Reader-supported practice.",
+  "answers": {},
+  "vocab": [
+    "aqueduct",
+    "trade",
+    "merchant",
+    "artisan",
+    "scholar"
+  ],
+  "bqPoints": 3,
+  "bqNote": "The Reader-aligned board has three themes. The TG model lists infrastructure, trade, and expansion of groups; the Reader does not explicitly make expansion a consequence of no central government, so the board uses the Reader’s directly stated loss of artisan funding and skills instead.",
+  "unscoredOfficial": [
+    {
+      "id": "unit-q1",
+      "source": "Teacher Guide, printed p. 191; official key printed p. 214",
+      "q": "What changes occurred as a result of the fall of the Western Roman Empire? Circle all correct answers.",
+      "o": [
+        "Outside invaders crossed over the boundaries of what was the Western Roman Empire.",
+        "A new central government ruled what was the Western Roman Empire.",
+        "Roman roads and aqueducts began to fall apart.",
+        "There was more trade."
+      ],
+      "officialLetters": [
+        "a",
+        "c"
+      ],
+      "officialIndexes": [
+        0,
+        2
+      ],
+      "reason": "This item crosses Chapters 1 and 2. Option a is keyed as a result of the fall, but Chapter 1 already describes invasions before 476. The Chapter 2 Reader supports option c and gradual change. Preserve the official item and key without scoring its compressed chronology."
+    },
+    {
+      "id": "unit-q2",
+      "source": "Teacher Guide, printed p. 191; official key printed p. 214",
+      "q": "The invasion of the former Western Roman Empire by Germanic people was caused by one main factor. What was it?",
+      "o": [
+        "Germanic people were interested in learning different skills from the artisans.",
+        "The merchants in Europe could no longer control their trade routes.",
+        "The destruction of Roman aqueducts and roads forced people to move.",
+        "There was no central government after the fall of the Roman Empire."
+      ],
+      "officialLetters": [
+        "d"
+      ],
+      "officialIndexes": [
+        3
+      ],
+      "reason": "The official key is d. The Chapter 2 Reader describes the end of central government and later movements, but does not state that all Germanic invasion was caused by this one factor. Chapter 1 describes earlier invasions. Preserve the item and key as unscored source material."
+    }
+  ]
+}

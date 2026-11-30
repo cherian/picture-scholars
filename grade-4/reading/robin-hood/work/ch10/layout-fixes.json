@@ -1,0 +1,115 @@
+{
+  "05-robin-guesses": {
+    "0": {
+      "x": 3,
+      "y": 0,
+      "w": 50
+    }
+  },
+  "06-blocking-path": {
+    "0": {
+      "sx": 33
+    }
+  },
+  "07-keeps-walking": {
+    "0": {
+      "sx": 31
+    }
+  },
+  "08-obey-no-man": {
+    "0": {
+      "sx": 66,
+      "y": 0
+    }
+  },
+  "09-lend-money": {
+    "0": {
+      "sx": 36,
+      "y": 0
+    }
+  },
+  "20-unfair-capture": {
+    "0": {
+      "sx": 62,
+      "y": 0
+    }
+  },
+  "21-starts-bargaining": {
+    "0": {
+      "sx": 55
+    }
+  },
+  "22-hundred-pounds": {
+    "0": {
+      "sx": 64,
+      "y": 0
+    }
+  },
+  "24-facing-wind": {
+    "0": {
+      "sx": 42
+    }
+  },
+  "10-earn-supper": {
+    "0": {
+      "y": 0,
+      "sx": 61
+    }
+  },
+  "11-boast-for-boast": {
+    "0": {
+      "y": 0,
+      "sx": 69
+    }
+  },
+  "15-catching-breath": {
+    "0": {
+      "sx": 34
+    }
+  },
+  "16-serious-faces": {
+    "0": {
+      "x": 28,
+      "y": 0,
+      "sx": 50
+    }
+  },
+  "17-fetch-beggar": {
+    "0": {
+      "sx": 36
+    }
+  },
+  "19-surprise-plan": {
+    "0": {
+      "sx": 43
+    }
+  },
+  "25-cloak-on-ground": {
+    "0": {
+      "sx": 65
+    }
+  },
+  "26-watching-bag": {
+    "0": {
+      "y": 0
+    }
+  },
+  "31-beggar-departs": {
+    "0": {
+      "y": 0,
+      "sx": 64
+    }
+  },
+  "32-robin-smiles": {
+    "0": {
+      "sx": 20
+    }
+  },
+  "33-much-reports": {
+    "0": {
+      "x": 24,
+      "y": 0,
+      "sx": 44
+    }
+  }
+}

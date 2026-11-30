@@ -1,0 +1,27 @@
+{
+ "unitAssessment": "Unit Assessment: Investigating Waves, Teacher Guide printed pp. 148-155 (items) and 159-161 (Teacher Evaluation Guide). Source file: source/CKSci_G4_U2_Investigating-Waves.zip",
+ "items": [
+  {
+   "id": "ua-q12",
+   "ch": 4,
+   "ref": "Unit Assessment Q12 (TG p. 154; model response p. 161; 3 points)",
+   "kind": "explain",
+   "q": "Some light cannot be seen by human eyes. Using evidence from the unit, explain why some light is invisible to human eyes.",
+   "answer": "Official model response: some light waves have shorter or longer wavelengths than other light waves; most wavelengths of light cannot be detected, or seen, by human eyes.",
+   "note": "The Reader supports: visible light is all the wavelengths humans can see (p. 23); infrared is longer than red and ultraviolet shorter than violet, and we can't see infrared (p. 24). 'Most wavelengths' is the Teacher Guide's word, not the Reader's.",
+   "pg": 24,
+   "panel": 6
+  },
+  {
+   "id": "ap11.1-harms",
+   "ch": 4,
+   "ref": "Activity Page 11.1 (TG answer key p. 149): uses and harms",
+   "kind": "conflict",
+   "q": "For radio waves, microwaves, X-rays and gamma rays, name a use and a possible harm.",
+   "answer": "Official key: radio waves: communicate, burns at high doses; microwaves: cooking and radar, can damage cells; X-rays: medical, can damage cells; gamma rays: medical, cancer and gene damage.",
+   "note": "Her page scores only the uses the Reader states. Conflicts: the key says microwaves are used for radar, but the Reader says radar uses radio waves (p. 26); the Reader never says radio waves cause burns or that microwaves damage cells. Harms the Reader does state: too much exposure to X-rays can cause some types of cancer; gamma rays can be deadly and damage living tissue (p. 26). Accept those.",
+   "pg": 26,
+   "panel": 28
+  }
+ ]
+}

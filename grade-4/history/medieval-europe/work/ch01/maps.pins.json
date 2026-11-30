@@ -1,0 +1,21 @@
+{
+ "empire": {
+  "title": "Roman Empire at its height: shaded extent is approximate. Dashed country borders are modern reference lines. Numbers locate the two capitals named in the Reader.",
+  "pins": [
+   [
+    1,
+    74.5,
+    61,
+    "Rome: the center of the Western Roman Empire.",
+    true
+   ],
+   [
+    2,
+    97.9,
+    60.9,
+    "Constantinople: the center of the Eastern Roman Empire.",
+    true
+   ]
+  ]
+ }
+}

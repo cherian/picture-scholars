@@ -1,0 +1,80 @@
+name: Contribution checks
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate content before running chapter tools
+    runs-on: macos-latest
+    outputs:
+      skill-revision: ${{ steps.pin.outputs.revision }}
+    env:
+      PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check strict JSON, HTML fragments, and SVGs without executing data.js
+        run: python3 publish/ci_validate.py
+      - name: Test the static safety checks
+        run: python3 publish/test-ci-validate.py
+      - name: Check PR rights and new-unit source and license declarations
+        run: python3 publish/ci_checks.py rights --base "$PR_BASE_SHA" --event "$GITHUB_EVENT_PATH"
+      - name: Read the pinned public skill commit
+        id: pin
+        shell: bash
+        run: |
+          revision="$(python3 publish/ci_checks.py pin)"
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+
+  content:
+    name: Check touched units against the base baseline
+    needs: validate
+    runs-on: macos-latest
+    env:
+      PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+      LESSON_COMIC_ROOT: ${{ github.workspace }}
+      LESSON_COMIC_SKILL: ${{ github.workspace }}/.ci-lesson-comic
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: ./.github/actions/setup-lesson-comic
+        with:
+          revision: ${{ needs.validate.outputs.skill-revision }}
+      - name: Test the baseline and rights policy
+        run: python3 publish/test-ci-checks.py
+      - name: Check every chapter in touched units, generated pages, and science teacher pages
+        run: python3 publish/ci_checks.py check --base "$PR_BASE_SHA" --skill "$LESSON_COMIC_SKILL"
+
+  web:
+    name: Build and check the public site
+    needs: [validate, content]
+    runs-on: macos-latest
+    env:
+      LESSON_COMIC_ROOT: ${{ github.workspace }}
+      LESSON_COMIC_SKILL: ${{ github.workspace }}/.ci-lesson-comic
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: ./.github/actions/setup-lesson-comic
+        with:
+          revision: ${{ needs.validate.outputs.skill-revision }}
+      - name: Build the website
+        run: python3 publish/build-web.py
+      - name: Check the built website
+        run: python3 publish/check-web.py
+      - name: Run public-site browser checks
+        run: node publish/test-web-browser.js

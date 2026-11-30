@@ -1,0 +1,13 @@
+# Authored child-level definitions, checked in Reader context.
+vocab|portly|Meaning written for this comic; used in Reader p194; no definition is supplied there.
+vocab|dress|Meaning written for this comic; used in Reader p193; no definition is supplied there.
+vocab|civil|Meaning written for this comic; used in Reader p195; no definition is supplied there.
+vocab|calling|Meaning written for this comic; used in Reader p195; no definition is supplied there.
+vocab|venison|Meaning written for this comic; used in Reader p196; no definition is supplied there.
+vocab|grace|Meaning written for this comic; used in Reader p197; no definition is supplied there.
+vocab|chaplain|Meaning written for this comic; used in Reader p197; no definition is supplied there.
+vocab|soberly|Meaning written for this comic; used in Reader p197; no definition is supplied there.
+vocab|identical|Meaning written for this comic; used in Reader p198; no definition is supplied there.
+vocab|oppress|Meaning written for this comic; used in Reader p199; no definition is supplied there.
+neg|mc-1|Not many days describes elapsed time; it does not negate that the expected visitor is the Bishop.
+neg|mc-13|Did not hesitate describes his response to dinner; the same sentence explicitly says the ride made him hungry.

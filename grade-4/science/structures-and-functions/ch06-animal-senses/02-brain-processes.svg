@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.lab{font:700 44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:10px;stroke-linejoin:round}.labs{font-size:36px;font-weight:600}.labr{fill:#d1432f}.labg{fill:#2e7d3a}.labb{fill:#2f6f9a}.ln{stroke:#1f2f3d;stroke-width:4;fill:none;stroke-linecap:round}.arw{stroke:#d1432f;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}.arwb{stroke:#2f84b8;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-60}}@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.2s ease-in-out infinite}.flow{stroke-dasharray:24 36;animation:flow 1.2s linear infinite}.blink{animation:blink 1.6s ease-in-out infinite}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<path d="M780.2,540.9Q806.8,600 781.7,660Q756.7,720 698.9,764.8Q641.1,809.6 563.4,800.8Q485.7,792.1 421.6,757.8Q357.4,723.6 329.2,661.8Q301,600 334.4,541.4Q367.8,482.7 424.1,438.5Q480.4,394.2 559.2,396.3Q638,398.4 695.8,440.1Q753.6,481.9 780.2,540.9Z" fill="#e6a15a" stroke="#1f2f3d" stroke-width="6"/>
+<ellipse cx="800" cy="680" rx="110" ry="80" fill="#e6a15a" stroke="#1f2f3d" stroke-width="6"/><circle cx="895" cy="650" r="22" fill="#1f2f3d"/>
+<path d="M380,470 C300,520 300,700 360,760 C420,720 430,560 430,480Z" fill="#b8742f" stroke="#1f2f3d" stroke-width="6"/>
+<path d="M608.8,546.3Q620.6,560 614.8,575.8Q608.9,591.5 590.8,600.1Q572.7,608.7 558.1,622.2Q543.4,635.7 521.5,630.8Q499.6,625.9 482,618.6Q464.5,611.3 444.4,602.6Q424.3,594 429.1,577Q434,560 433.9,544.7Q433.7,529.4 444.8,515Q455.8,500.7 478.6,500.3Q501.4,499.9 522.1,493.3Q542.7,486.6 561.5,495.4Q580.3,504.2 588.7,518.5Q597,532.7 608.8,546.3Z" fill="#f6c6d4" stroke="#c0607a" stroke-width="6"/>
+<circle cx="700" cy="560" r="26" fill="#fff" stroke="#1f2f3d" stroke-width="5"/><circle cx="706" cy="562" r="13" fill="#1f2f3d"/>
+<path d="M680,560 L600,560" stroke="#f1b52f" stroke-width="12" fill="none" stroke-linecap="round" class="flow"/>
+<path d="M420,620 Q460,600 480,610" stroke="#f1b52f" stroke-width="12" fill="none" stroke-linecap="round" class="flow"/>
+<text x="520" y="430" class="lab labr mid" style="font-size:52px">brain</text>
+<text x="760" y="470" class="lab mid" style="font-size:44px">eyes</text>
+<path class="arw" d="M760,485L712,535"/><path class="arw" d="M721.3,506.5L712,535L740.1,524.5"/>
+<text x="250" y="840" class="lab mid" style="font-size:44px">ears</text>
+<path class="arw" d="M280,805L340,720"/><path class="arw" d="M335.1,749.6L340,720L313.8,734.5"/>
+<path class="arw" d="M1010,600L1150,600"/><path class="arw" d="M1117.6,615.7L1150,600L1117.6,584.3"/>
+<text x="1350" y="560" class="lab labb mid" style="font-size:46px">decide how</text>
+<text x="1350" y="620" class="lab labb mid" style="font-size:46px">to respond</text>
+</svg>

@@ -1,0 +1,121 @@
+{
+  "main_generation": null,
+  "authors": [
+    "/root/author_ch02",
+    "/root/author_ch03",
+    "/root/author_ch04"
+  ],
+  "ch1_review_round": 3,
+  "ch1_review_status": "REVIEW OK (final round 3, zero findings)",
+  "pilots_accepted": [
+    "01-roads-to-rome",
+    "13-skilled-metal-workers"
+  ],
+  "stop_new_work": "2026-10-31T23:45:22-0700",
+  "image_retry_cutoff": "2026-10-31T22:45:22-0700",
+  "commits": [
+    {
+      "chapter": 1,
+      "commit": "e3040a7",
+      "message": "feat: Medieval Europe Ch1 Changing Times",
+      "pre_rebase_commit": "46d5020"
+    },
+    {
+      "chapter": 2,
+      "commit": "e5ad519",
+      "message": "feat: Medieval Europe Ch2 The Not-So-Dark Ages",
+      "pre_rebase_commit": "9ea394c"
+    },
+    {
+      "chapter": 4,
+      "commit": "93b157d",
+      "message": "feat: Medieval Europe Ch4 Prayer and Work",
+      "pre_rebase_commit": "0a8e587"
+    }
+  ],
+  "authoring_ready": [
+    2,
+    3,
+    4
+  ],
+  "pending_final_credit_note": [],
+  "ch1_review_session": null,
+  "ch1_ready_session": null,
+  "ch1_ready_status": "READY: ready.py exit 0",
+  "deferred_findings": [
+    {
+      "chapter": 1,
+      "item": "Mediterranean Sea label over coastline detail",
+      "likelihood": 2,
+      "impact": 1,
+      "reason": "Readable; defer under user rule"
+    },
+    {
+      "chapter": 4,
+      "item": "Tiny vertical roof silhouettes in distant Rome in panel02",
+      "likelihood": 2,
+      "impact": 1,
+      "reason": "Prominent unwanted bridge/tower removed; residual tiny silhouettes uncertain; defer under user rule"
+    }
+  ],
+  "unit_review_session": null,
+  "unit_review_status": "Final merged README/unit review pending coordinator step10; owned README helper/draft preserved in work; tracked README restored",
+  "ch2_art": "FINAL:33 accepted PNG +1 SVG;12 first redos resolved",
+  "ch2_layout": "PASS desktop/tablet;3 coordinate corrections resolved",
+  "ch2_review_status": "FINAL round4 REVIEW OK; no open findings",
+  "ch2_ready_session": null,
+  "ch2_ready_status": "READY:ready.py exit0",
+  "ch3_art": "FINAL:33accepted PNG+2SVG;9 first redos resolved",
+  "ch3_layout": "PASS desktop/tablet all35 panels;2 coordinate fixes resolved; responsive QA passed",
+  "ch3_review_status": "FINAL round4 REVIEW OK, zero open findings",
+  "ch3_ready_status": "NOT READY: original ready.py rolled back after reproducible study.js 200% zoom overflow (414px/390px). Shared .qa ul.qlook label wrapping requires coordinator-owned template fix; no gate waived.",
+  "ch3_ready_session": null,
+  "ch3_blocker": {
+    "likelihood": 5,
+    "impact": 3,
+    "cause": "Anonymous flex text in Q&A checklist labels does not wrap within the remaining width beside the checkbox at CSS zoom 2.",
+    "demonstrated_css": ".qa ul.qlook label { overflow-wrap: anywhere; }",
+    "fix_owner": "coordinator (shared lesson-comic template outside lane)",
+    "diagnosis": "work/ch03/zoom-overflow-diagnosis.md"
+  },
+  "ch1_final_verification": "PASS: align.py, qa.js, study.js all exit0; work/ch01/final-verification.log",
+  "ch2_final_verification": "PASS after Ch4 navigation rebuild:align.py,qa.js,study.js all exit0",
+  "ch4_art": "FINAL:36 accepted PNGs;all16 first redos resolved;no second/third redos or provider failures",
+  "ch4_layout": "PASS all36desktop and independent740 panels;one panel31 bubble-width correction resolved;report work/ch04/layout-740-review.md",
+  "ch4_pre_gate_tests": "qa.js and study.js exit0 including zoom200%; Ch3 template overflow not reproduced",
+  "ch4_review_status": "FINAL round4 REVIEW OK, no new/open findings",
+  "ch4_review_fingerprint": "2353b3ca53dad614b7a7f6b0b935637ec08611c285024b815833046fa09a5ba6",
+  "ch4_ready_session": null,
+  "ch4_ready_status": "READY:original ready.py exit0, including previous Ch2 QA/study and generated indexes",
+  "ch4_final_verification": "PASS:align.py,qa.js,study.js all exit0",
+  "status": "partial",
+  "final_ready_chapters": [
+    1,
+    2,
+    4
+  ],
+  "not_ready_chapters": [
+    3
+  ],
+  "final_worktree_status": "Tracked files clean; only untracked ch03-two-churches/ remains for coordinator preservation/resume",
+  "followup_rebase": {
+    "status": "done",
+    "base_main": "0dc087f53e13562fc5faa7419da959a8fadba8a5",
+    "head": "93b157d19fd5d50833fe2be7fd72d3936d72086c",
+    "verified_chapters": [
+      1,
+      2,
+      4
+    ],
+    "checks": [
+      "align.py",
+      "qa.js",
+      "study.js",
+      "codex-review.py check"
+    ],
+    "all_exit_codes": 0,
+    "ch5_identical_to_main": true,
+    "ch3_unchanged_files": 37,
+    "tracked_worktree_clean": true
+  }
+}

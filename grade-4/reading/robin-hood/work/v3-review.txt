@@ -1,0 +1,5 @@
+ch01-became-an-outlaw: 2 finding(s), 1 open high/medium
+ch02-met-little-john: 0 finding(s), 0 open high/medium
+ch03-turned-butcher: 3 finding(s), 0 open high/medium
+ch04-little-john-sheriffs-service: 2 finding(s), 1 open high/medium
+ch05-three-servants: 2 finding(s), 0 open high/medium

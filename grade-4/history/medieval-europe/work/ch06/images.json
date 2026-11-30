@@ -1,0 +1,195 @@
+{
+ "01-land-and-power": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:00:49"
+ },
+ "02-king-lord-and-knight": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:01:56"
+ },
+ "03-close-to-the-king": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:01:56"
+ },
+ "04-a-feudal-society": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:01:56"
+ },
+ "05-loyalty-in-the-kingdom": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:03:22"
+ },
+ "06-warriors-needed": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:03:22"
+ },
+ "07-deals-with-lords": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:03:22"
+ },
+ "08-receiving-a-fief": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:04:47"
+ },
+ "09-vassals-promise": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:04:47"
+ },
+ "10-kings-promise": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:04:47"
+ },
+ "11-lords-and-vassals": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:06:22"
+ },
+ "12-promises-hold-together": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:06:22"
+ },
+ "13-a-larger-whole": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:06:22"
+ },
+ "14-public-promises": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:08:07"
+ },
+ "15-candlelit-cathedral": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:08:07"
+ },
+ "16-glass-and-art": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:08:07"
+ },
+ "17-carved-wooden-altar": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:09:18"
+ },
+ "18-families-in-fine-robes": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:09:18"
+ },
+ "19-king-waits": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:09:18"
+ },
+ "20-down-the-aisle": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:09:18"
+ },
+ "21-kneeling-oath": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:10:42"
+ },
+ "22-raised-to-his-feet": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:10:42"
+ },
+ "23-land-for-service": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:12:22"
+ },
+ "24-kiss-of-peace": {
+  "note": "Make the kiss unmistakably on the SIDE OF THE VASSALS CHEEK, not near his nose or lips. The uncrowned blue-clad vassal turns his head toward the viewer and slightly toward image right, exposing his left cheek. The crowned red-mantled king stands at image left and gently presses his lips to that exposed cheek below the eye and in front of the ear. The vassals mouth and nose are visibly separate from the kings mouth. Both men stand upright; king initiates the cheek kiss; exactly two people; no other live figures or text.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T16:17:52"
+ },
+ "25-vassals-of-their-own": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:12:22"
+ },
+ "26-lesser-lords": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:12:22"
+ },
+ "27-fiefs-for-knights": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:13:44"
+ },
+ "28-laws-in-a-fief": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:13:44"
+ },
+ "29-shared-oath": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:13:44"
+ },
+ "30-broken-loyalty": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:13:44"
+ },
+ "31-titles-inherited": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:15:04"
+ },
+ "32-noble-families": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:15:04"
+ }
+}

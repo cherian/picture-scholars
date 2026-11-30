@@ -1,0 +1,34 @@
+# kind|key|reason   (every line read by eye in sr.txt / read.txt, 2026-10-12)
+book|aftermanyattemptsatlasti-293d1792|p. 104: "After many / attempts, at last I made butter and / cheese and never lacked for them / again." is interleaved line by line with the book's own STOIC glossary sidebar.
+evidence|aftermanyattemptsatlasti-293d1792|same sentence as above (mc-13 evidence), interleaved with the p. 104 STOIC sidebar.
+book|itwouldmakeastoicsmileto-7579e62e|p. 104-105: "It would make a stoic / smile to see me and my little family / sit down to dinner." is interleaved with the STOIC sidebar on p. 104 and runs over the page break to p. 105.
+neg|mc-1|the evidence's "never" is in "never more joyful for anything than": a superlative, not a negation of the pipe.
+neg|mc-4|the evidence's "never" is in "I could never find it in my heart to kill her"; the answer is the second clause, "at last she died of old age".
+neg|mc-7|the evidence's "not" is in "I knew not what to do with the old one"; what he did ("I let him out and he ran away") is stated positively.
+neg|mc-22|the evidence's "no one" is the effect ("no one could have seen my home"); the answer is the cause, stated positively ("My wall had grown into trees spread so big").
+vocab|idle|first sentence is a kid-level restatement of the book's sense ("This shows I was not idle", p. 106 = he was busy); the second quotes the TG List 2 definition (I).
+vocab|stoic|the book's own glossary sidebar (p. 104), word for word; it is interleaved line by line with the story text in sr.txt.
+vocab|carpenter|kid-level meaning; book p. 101 uses it without a definition.
+vocab|perfection|kid-level meaning; book p. 101 uses it without a definition.
+vocab|considerably|kid-level meaning; book p. 102 uses it without a definition.
+vocab|snares|kid-level meaning; book p. 102 uses it without a definition.
+vocab|pitfall|kid-level meaning; the book p. 102 shows what it is ("dug several large pits ... and covered them with twigs").
+vocab|discouraging|kid-level meaning; book p. 102 uses it without a definition.
+vocab|enclose|kid-level meaning; book p. 104 uses it without a definition.
+vocab|tethered|kid-level meaning; book p. 104 uses it without a definition.
+vocab|bleating|kid-level meaning; book p. 104 uses it without a definition.
+vocab|flock|kid-level meaning; book p. 104 uses it without a definition.
+vocab|dairy|kid-level meaning; book p. 104 uses it without a definition.
+vocab|liberty|kid-level meaning; book p. 105 uses it without a definition.
+vocab|subjects|kid-level meaning; book p. 105 uses it without a definition (his "subjects" are his animals).
+vocab|tidbits|kid-level meaning; book p. 105 uses it without a definition.
+vocab|uneasiness|kid-level meaning; book p. 105 uses it without a definition.
+vocab|tide|kid-level meaning; book p. 105 uses it without a definition.
+vocab|plantations|kid-level meaning; the second sentence restates how the book uses it ("two plantations, as I called them", p. 106).
+vocab|fort|kid-level meaning; book p. 106 uses it without a definition.
+vocab|cropland|kid-level meaning; book p. 106 uses it without a definition.
+vocab|pastures|kid-level meaning; book p. 106 uses it without a definition.
+neg|mc-13|the evidence's "never" is in "never lacked for them again"; that he made butter and cheese is stated positively.
+num|20|deliberate quiz distractor (mc-10 "About 20 yards long and 10 yards wide"; mc-12 "20" goats); the book's numbers are 150, 100 and 43 (p. 104).
+num|40|deliberate quiz distractor (mc-10 "About 50 yards long and 40 yards wide"); the book says 150 by 100 yards (p. 104).
+num|50|deliberate quiz distractor (mc-10, two wrong sizes); the book says 150 by 100 yards (p. 104).

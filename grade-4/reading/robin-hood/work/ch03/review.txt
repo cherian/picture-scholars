@@ -1,0 +1,482 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] How many of the Sheriff's men appeared at the end of the glade?
+   * Twenty
+     Five
+     Eighty
+     Three hundred
+   evidence: As he and others had stepped from cover to seize it, twenty of the Sheriff’s men appeared at the end of the glade.
+   explanation shown to the child: Twenty of the Sheriff's men appeared at the end of the glade (p. 31).
+[mc-2] What did Will's men do when the arrows came?
+   * They dropped down on all fours
+     They ran away into the forest
+     They climbed up into the trees
+     They hid in the cave
+   evidence: Will’s men dropped down on all fours, barely in time to hear a shower of arrows whistle above their heads.
+   explanation shown to the child: Will's men dropped down on all fours, barely in time (p. 31).
+[mc-3] What did the Sheriff wish for?
+   * To get Robin Hood within his reach once
+     To make friends with Robin Hood
+     To become the King's Forester
+     To leave Nottingham forever
+   evidence: If only I could get him within my reach once.
+   explanation shown to the child: The Sheriff said, "If only I could get him within my reach once" (p. 32).
+[mc-4] What did Robin fear had happened to Little John?
+   * The King's Foresters had captured him
+     He had gone home to his family
+     He had joined the Sheriff's guard
+     He was lost in the forest
+   evidence: He feared the King’s Foresters had captured Little John.
+   explanation shown to the child: He feared the King's Foresters had captured Little John (p. 32).
+[mc-5] Where did Robin tell his men to tarry?
+   * At the edge of the wood opposite the west gate
+     Inside the Sheriff's mansion
+     At the footbridge over the brook
+     In the marketplace of Nottingham
+   evidence: “Nay,” he said, “but tarry in the edge of the wood opposite the west gate of the town, and you may be of service tomorrow night.”
+   explanation shown to the child: He told them to tarry in the edge of the wood opposite the west gate of the town (p. 33).
+[mc-6] Why did the butcher's horse walk slowly?
+   * The cart was heavy with meat
+     The horse was old and lame
+     The road was deep in mud
+     The butcher was asleep
+   evidence: Back at a bend in the road he heard a rumbling, when up drove a stout butcher, whistling gaily and driving a horse that walked slowly because of the weight of meat loaded in the cart.
+   explanation shown to the child: The horse walked slowly because of the weight of meat loaded in the cart (p. 33).
+[mc-7] How did the butcher feel when he heard the name Robin Hood?
+   * He was in terror
+     He was very pleased
+     He was bored
+     He was angry
+   evidence: “The saints protect me!” said the butcher in terror.
+   explanation shown to the child: The saints protect me! said the butcher in terror (p. 34).
+[mc-8] What did Robin pay for the meat, the cart, the horse and the goodwill?
+   * Five gold pieces
+     Twenty silver pennies
+     Two hundred pounds
+     A golden arrow
+   evidence: Could you sell me your meat, your cart, your horse, and your goodwill for five gold pieces?”
+   explanation shown to the child: He asked, "Could you sell me your meat, your cart, your horse, and your goodwill for five gold pieces?" (p. 34).
+[mc-9] What did Robin wear to drive into town?
+   * The butcher's shirt and apron
+     His suit of Lincoln green
+     A beggar's rags and hood
+     A monk's long robe
+   evidence: So he donned the butcher’s shirt and apron and drove to the town.
+   explanation shown to the child: He donned the butcher's shirt and apron and drove to the town (p. 34).
+[mc-10] Why did people crowd around Robin's cart?
+   * He sold three times as much for one penny
+     He gave the meat away for free
+     He was a famous singer
+     He was handing out gold
+   evidence: People crowded round his cart, for he really did sell three times as much for one penny as was sold by the other butchers.
+   explanation shown to the child: He really did sell three times as much for one penny as the other butchers (p. 35).
+[mc-11] Why were the other butchers angry?
+   * He was taking their trade
+     He sang too loudly
+     He would not pay his rent
+     He knocked over their stalls
+   evidence: But the other butchers were angry when they found how he was taking their trade, and so they put their heads together.
+   explanation shown to the child: The other butchers were angry when they found how he was taking their trade (p. 35).
+[mc-12] What did the butchers say Robin must do to sell meat with them?
+   * Join their guild
+     Pay the Sheriff a pound
+     Leave the market at once
+     Sell his horse to them
+   evidence: “Come, brother butcher, if you would sell meat with us you must join our guild and go by the rules of our trade.”
+   explanation shown to the child: They said he must join their guild and go by the rules of their trade (p. 37).
+[mc-13] Why did the Sheriff like to host the guilds on Fair days?
+   * He got a profit from their fees
+     He liked to hear them sing
+     The King told him to
+     He wanted to buy cheap meat
+   evidence: It was the Sheriff’s custom to host guilds of the trades from time to time on Fair days, for he got a pretty profit out of the fees they paid him for the right to trade in the marketplace.
+   explanation shown to the child: He got a pretty profit out of the fees they paid him for the right to trade (p. 37).
+[mc-14] Who came in last of all to say grace?
+   * The lord Bishop of Hereford
+     The Sheriff's wife
+     Little John
+     The friendly innkeeper
+   evidence: Then the lord Bishop of Hereford came in, last of all, to say grace and take his seat on the other side of the Sheriff.
+   explanation shown to the child: The lord Bishop of Hereford came in, last of all, to say grace (p. 38).
+[mc-15] How many head of cattle did Robin say he would sell?
+   * Five hundred and ten
+     Fifty
+     Two hundred
+     A thousand
+   evidence: “Five hundred and ten, by actual count, that I would sell for twenty pieces of gold.
+   explanation shown to the child: Robin said, "Five hundred and ten, by actual count" (p. 39).
+[mc-16] How much did Robin ask for the whole herd?
+   * Twenty pieces of gold
+     Fifty pieces of gold
+     Two silver pennies
+     A hundred pounds
+   evidence: “Five hundred and ten, by actual count, that I would sell for twenty pieces of gold.
+   explanation shown to the child: He would sell them for twenty pieces of gold (p. 39).
+[mc-17] Where did Robin say his cattle were grazing?
+   * Over near Gamewell
+     In the Sheriff's own fields
+     By the footbridge in Sherwood
+     Inside the town walls
+   evidence: I cannot easily do that, for they are grazing in scattered fashion, over near Gamewell.
+   explanation shown to the child: They were grazing in scattered fashion, over near Gamewell (p. 39).
+[mc-18] Who was the servingman with the tray of spiced wine?
+   * Little John
+     Will Stutely
+     The butcher
+     The innkeeper
+   evidence: It was Little John.
+   explanation shown to the child: It was Little John (p. 40).
+[mc-19] What did Little John softly say to Robin?
+   * "Meet me in the pantry tonight."
+     "Run, the Sheriff knows you!"
+     "Give me the golden arrow."
+     "Sing us another song."
+   evidence: He came up to Robin and, as if asking him if he would have more wine, said softly: “Meet me in the pantry tonight.”
+   explanation shown to the child: He said softly: "Meet me in the pantry tonight" (p. 41).
+
+== FACT OR FIB ==
+[tf-1] After the outlaws shot back, the Sheriff's men came closer and closer.  -> False   evidence: Then from behind the trees they sent back such an answer that the Sheriff’s men would come no closer.
+[tf-2] One of the men saw Little John talking with a beggar.  -> True   evidence: One of the men said that he saw him talking with a beggar, but did not know where they had gone.
+[tf-3] Robin let his men come with him to Nottingham.  -> False   evidence: Others asked to go with him, but he would not let them.
+[tf-4] Robin took the butcher's money from him.  -> False   evidence: I would not take as much as a penny from you, for I love an honest face and a good name with my neighbors.
+[tf-5] Robin knew just what price to ask for his meat.  -> False   evidence: He had no notion of the price to ask for his meat, but thus he called aloud:
+[tf-6] The book says the Sheriff was willing to cheat any man.  -> True   evidence: The Sheriff was willing to cheat any man, and he was glad to have a guest who promised to enliven the feast.
+[tf-7] Robin said he would pay for all, though it cost five pounds and more.  -> True   evidence: Now, my fine fellows, be merry and drink deep, for I’ll pay for all before I go my way, though it cost me five pounds and more.
+[tf-8] The Sheriff nudged the Bishop in his fat ribs.  -> True   evidence: Was there ever such an idiot butcher, thought the Sheriff, as he nudged the Bishop in his fat ribs.
+[tf-9] Robin liked the idea of staying overnight at the Sheriff's house.  -> False   evidence: Robin did not like the idea of staying overnight at the Sheriff’s house.
+[tf-10] Robin believed that Little John would betray him.  -> False   evidence: He knew that Little John was faithful and true.
+
+== ORDER ==
+  The Sheriff's men shoot at Will's men in the glade.
+     evidence: Will’s men dropped down on all fours, barely in time to hear a shower of arrows whistle above their heads.
+  Little John goes missing.
+     evidence: The next day and the one following, Little John was missing.
+  Robin buys the butcher's meat, cart and horse.
+     evidence: And he leaped down from the cart and handed Robin the reins in exchange for the purse.
+  Robin sells all his meat in the marketplace.
+     evidence: Then, having sold all his meat, he left his horse and cart in the care of a friendly innkeeper and followed the butchers to the mansion.
+  The Sheriff agrees to buy Robin's herd.
+     evidence: And since you cannot find a buyer at this price, I will buy them myself.”
+  Little John whispers, "Meet me in the pantry tonight."
+     evidence: He came up to Robin and, as if asking him if he would have more wine, said softly: “Meet me in the pantry tonight.”
+
+== CAUSE -> EFFECT ==
+  He sold three times as much for one penny.  =>  People crowded round his cart.
+     evidence: People crowded round his cart, for he really did sell three times as much for one penny as was sold by the other butchers.
+  He was taking their trade.  =>  The other butchers were angry.
+     evidence: But the other butchers were angry when they found how he was taking their trade, and so they put their heads together.
+  He got a pretty profit from the fees the guilds paid him.  =>  The Sheriff hosted the guilds on Fair days.
+     evidence: It was the Sheriff’s custom to host guilds of the trades from time to time on Fair days, for he got a pretty profit out of the fees they paid him for the right to trade in the marketplace.
+  Robin said he would gladly sell the whole herd.  =>  The Sheriff's greed began to rise.
+     evidence: But I do not know the trade and would gladly sell the whole herd, if I could find a buyer.” At this the Sheriff’s greed began to rise.
+
+== BOOK QUOTES ("real words") ==
+[quote-simple] "I am but a simple butcher on my way to Nottingham." said by the butcher (p. 33)
+   attribution sentence: “Good day to you,” returned the butcher.
+[quote-trade] "it’s nothing but a trade" said by the Sheriff (p. 39)
+   attribution sentence: “Tut, tut,” said the Sheriff, “it’s nothing but a trade.
+[quote-pantry] "Meet me in the pantry tonight." said by Little John (p. 41)
+   attribution sentence: While the song was at its height, Little John reappeared with other servants.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['apron', 'cart', 'grace', 'greed', 'guild', 'jests', 'market', 'pantry', 'pomp', 'rage', 'stag', 'true', 'uneasy']
+[fill-stag] (book, p. 31) Three days later one of Will Stutely’s fellows struck down a fine ___.
+   -> ['stag']
+[fill-rage] (book, p. 32) When they returned to town the Sheriff turned red with ___.
+   -> ['rage']
+[fill-uneasy] (book, p. 32) Robin grew ___.
+   -> ['uneasy']
+[fill-apron] (book, p. 34) So he donned the butcher’s shirt and ___ and drove to the town.
+   -> ['apron']
+[fill-cart] (book, p. 35) People crowded round his ___, for he really did sell three times as much for one penny as was sold by the other butchers.
+   -> ['cart']
+[fill-guild] (book, p. 37) “Come, brother butcher, if you would sell meat with us you must join our ___ and go by the rules of our trade.”
+   -> ['guild']
+[fill-grace] (book, p. 38) Then the lord Bishop of Hereford came in, last of all, to say ___ and take his seat on the other side of the Sheriff.
+   -> ['grace']
+[fill-greed] (book, p. 39) At this the Sheriff’s ___ began to rise.
+   -> ['greed']
+[fill-true] (book, p. 40-41) He knew that Little John was faithful and ___.
+   -> ['true']
+[fill-pantry] (book, p. 41) He came up to Robin and, as if asking him if he would have more wine, said softly: “Meet me in the ___ tonight.”
+   -> ['pantry']
+[fill-pomp] (book, p. 37) The Sheriff had already come into the banqueting room with great ___ when Robin Hood and three or four butchers entered.
+   -> ['pomp']
+[fill-jests] (book, p. 38) So he made much of Robin and laughed loudly at his ___, though, to tell the truth, the laugh came easily, for Robin had never been in a merrier mood, and his jests soon put the whole table in a roar.
+   -> ['jests']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (sample) Why does the Sheriff decide he must capture Robin Hood? What enrages him?
+   model: Twenty of the Sheriff’s men sent a shower of arrows at Will Stutely’s fellows in a glade. The outlaws sent back such an answer from behind the trees that the Sheriff’s men would come no closer. Two of them took wounds in their shoulders. The Sheriff turned red with rage: did his men fear to fight Robin Hood face to face? He wished he could get Robin within his reach.
+   mention: His men would come no closer to the outlaws (p. 31-32)
+   mention: He was angry that his men feared to fight Robin face to face (p. 32)
+   mention: He wished to get Robin within his reach (p. 32)
+   TEACHER GUIDE ORIGINAL: 1. Why does the Sheriff decide he must capture Robin Hood? What enrages him?
+[qa-2] CORE (sample) Why does Robin decide to go to Nottingham?
+   model: Little John was missing for days, and Robin grew uneasy. He feared the King’s Foresters had captured Little John. He thought the Sheriff might tell him news of "the best quarterstaff in the shire," meaning Little John.
+   mention: Little John was missing (p. 32)
+   mention: Robin feared the Foresters had captured him (p. 32)
+   TEACHER GUIDE ORIGINAL: 2. Why does Robin decide to go to Nottingham?
+[qa-3] (sample) Why is the butcher afraid of Robin Hood? Why shouldn’t he have been afraid?
+   model: The butcher had heard how Robin lightened the purses of the fat priests and knights, and he was only a poor butcher. But Robin said he would not take as much as a penny from him, for he loved an honest face.
+   mention: He had heard that Robin took money from fat priests and knights (p. 34)
+   mention: Robin would not take a penny from an honest, poor man (p. 34)
+   TEACHER GUIDE ORIGINAL: 3. Why is the butcher afraid of Robin Hood? Why shouldn’t he have been afraid?
+[qa-4] CORE (sample) What bargain does Robin make with the butcher?
+   model: Robin paid five gold pieces for the butcher’s meat, cart, horse and goodwill, because he wanted to be a butcher for a day and sell meat at Nottingham. They also changed garments, and Robin put on the butcher’s shirt and apron.
+   mention: Five gold pieces for the meat, cart, horse and goodwill (p. 34)
+   mention: They changed garments (p. 34)
+   TEACHER GUIDE ORIGINAL: 4. What bargain does Robin make with the butcher?
+[qa-5] CORE (sample) Why do the townspeople flock to Robin’s cart? Why do the other butchers grow angry?
+   model: Robin had no notion of the price to ask, and he really did sell three times as much meat for one penny as the other butchers. The other butchers grew angry because he was taking their trade.
+   mention: He sold three times as much for one penny (p. 35)
+   mention: The other butchers were angry he was taking their trade (p. 35)
+   TEACHER GUIDE ORIGINAL: 5. Why do the townspeople flock to Robin’s cart? Why do the other butchers grow angry?
+[qa-6] (sample) How does Robin come to dine at the Sheriff’s house?
+   model: The butchers told him that if he would sell meat with them, he must join their guild. They said they dined at the Sheriff’s mansion that day and he must be one of them. The Sheriff hosted the guilds on Fair days because he got a profit from their fees.
+   mention: The butchers said he must join their guild (p. 37)
+   mention: The guild dined at the Sheriff’s mansion that day (p. 37)
+   TEACHER GUIDE ORIGINAL: 6. How does Robin come to dine at the Sheriff’s house?
+[qa-7] CORE (sample) Explain why the Sheriff wants Robin to sit next to him at the feast.
+   model: Some butchers whispered to the Sheriff that the fellow was mad, because he sold more meat for one penny than they could sell for three. Others said he did not know the value of goods and might be cheated by a shrewd man. The Sheriff was willing to cheat any man, and he was glad to have a guest who would enliven the feast.
+   mention: The butchers said he did not know the value of goods (p. 37-38)
+   mention: The Sheriff was willing to cheat any man (p. 38)
+   TEACHER GUIDE ORIGINAL: 7. Explain why the Sheriff wants Robin to sit next to him at the feast.
+[qa-8] (sample) When Robin describes his herd of “five hundred head,” what do you think he means?
+   model: Robin said he and his brothers had five hundred head that they could not sell, grazing near Gamewell. The book does not say what they are yet. My guess is that he does not mean real cattle at all, but perhaps the stags of the forest.
+   mention: Robin said his brothers and he had five hundred head they could not sell (p. 38-39)
+   mention: He said they were grazing near Gamewell (p. 39)
+   mention: You gave your own idea of what he meant (p. 39)
+   TEACHER GUIDE ORIGINAL: 8. When Robin describes his herd of “five hundred head,” what do you think he means?
+[qa-9] (sample) Describe Robin’s reaction when he sees Little John. What does he fear? Why do you think he decides to trust him still?
+   model: Robin gave a start of surprise, but he checked it at once. A dozen questions flashed across his mind: what was Little John doing there, was he true to them, and would he betray him? But Robin knew that Little John was faithful and true.
+   mention: He gave a start of surprise and hid it (p. 40)
+   mention: He feared Little John might betray him (p. 40)
+   mention: He knew Little John was faithful and true (p. 40-41)
+   TEACHER GUIDE ORIGINAL: 9. Describe Robin’s reaction when he sees Little John. What does he fear? Why do you think he decides to trust him still? QUESTIONS FOR FURTHER DISCUSSION 1. In this story, Robin Hood deals generously with the butcher and with the people to whom he sells meat, but he is willing to trick and cheat the Sheriff if he can. Why do you think this is so? 2. Before you read further, try to imagine how Little John came to be in the Sheriff’s service. Write a story telling what happened.
+
+== DEEP QUESTIONS ==
+[why] Why did the Sheriff agree to buy Robin's herd?
+   premise: The Sheriff was willing to cheat any man. (p. 38)
+   premise: Robin would sell five hundred and ten head for twenty pieces of gold, and the Sheriff's greed began to rise. (p. 39)
+   starter: The Sheriff agreed because...
+   checklist: The Sheriff was greedy: his greed began to rise. (p. 39)
+   checklist: He thought Robin was an idiot butcher he could cheat. (p. 38-39)
+   checklist: I think the Sheriff saw twenty pieces of gold as a very low price, because he thought Robin was an idiot butcher. (p. 39)
+   talk: Why is a deal that seems "too good to be true" sometimes a trick?
+[compare] Compare how Robin treated the butcher with how the Sheriff wanted to treat Robin.
+   premise: Robin would not take as much as a penny from the butcher and paid him five gold pieces. (p. 34)
+   premise: The Sheriff was willing to cheat any man and thought Robin was an idiot butcher. (p. 38-39)
+   starter: Robin treated the butcher... but the Sheriff...
+   checklist: You explained whether you think Robin treated the butcher fairly, using his promise not to take a penny and his payment of five gold pieces. (p. 34)
+   checklist: The Sheriff wanted to cheat the "butcher" for his own profit. (p. 38-39)
+   checklist: You said what this shows about each man. (p. 34-39)
+   talk: Who would you rather do business with: Robin or the Sheriff? Why?
+[whatif] What if the Sheriff had found out at the feast that the jolly butcher was Robin Hood?
+   premise: The Sheriff had wished to get Robin Hood within his reach once. (p. 32)
+   premise: Robin sat by the Sheriff's right hand at the head of the table. (p. 37)
+   starter: If the Sheriff had found out, maybe...
+   checklist: You remembered the Sheriff wanted Robin within his reach. (p. 32)
+   checklist: You thought about how close Robin sat to the Sheriff. (p. 37)
+   checklist: You said what Robin might have done to escape. (p. 33-41)
+   talk: Robin was brave, or maybe a little reckless. Which do you think?
+[judge] Robin tricked the Sheriff, who was willing to cheat any man. Was it fair to trick him? Use two facts from the book.
+   premise: The Sheriff was willing to cheat any man. (p. 38)
+   premise: Robin would sell his herd for twenty pieces of gold, and the Sheriff thought he was an idiot butcher. (p. 39)
+   starter: I think it was / was not fair, because...
+   checklist: You said what you think. (p. 39)
+   checklist: You used one fact, such as the Sheriff being willing to cheat any man. (p. 38)
+   checklist: You used a second fact, such as the Sheriff's greed rising when Robin said he would sell the whole herd. (p. 39)
+   checklist: You explained how your facts support what you think. Either side can be a good answer. (p. 31-42)
+   talk: Is it ever all right to trick someone who is trying to cheat you?
+
+== PANELS ==
+--- panel 1 (Reader p. 31)
+  caption: Three days later, one of Will Stutely's men shot a fine  stag . As they stepped out to get it,  twenty of the Sheriff's men  appeared at the end of the glade!
+  alt text: Outlaws in a glade turn in alarm as the Sheriff's men appear.
+  An outlaw: The Sheriff's men!
+--- panel 2 (Reader p. 31)
+  caption: Will's men dropped down on  all fours , just in time! A shower of arrows whistled over their heads.
+  alt text: The outlaws drop flat to the ground as arrows fly over their heads.
+  An outlaw: Down!
+--- panel 3 (Reader p. 31-32)
+  caption: Then the outlaws shot back from behind the trees. After that, the Sheriff's men would come  no closer .
+  alt text: Outlaws shoot back from behind trees; the Sheriff's men stay back.
+  An outlaw: They will not come closer now.
+--- panel 4 (Reader p. 32)
+  caption: Back in town, the Sheriff turned  red with rage . Were his men afraid to fight Robin Hood face to face? If only he could get Robin within his reach!
+  alt text: The Sheriff, red with rage, shouts at his men.
+  The Sheriff: If only I could get him within my reach once!
+--- panel 5 (Reader p. 32)
+  caption: Then  Little John was missing . One man had seen him talking with a beggar. Days passed, and Robin grew  uneasy . Had the King's Foresters captured him?
+  alt text: Robin paces uneasily at the outlaws' camp.
+  Robin Hood: Where is Little John?
+--- panel 6 (Reader p. 32)
+  caption: At last Robin could not keep still. He took his bow, arrows and a short sword. He would go to Nottingham! Perhaps the Sheriff knew news of “the best  quarterstaff  in the  shire ”: Little John.
+  alt text: Robin springs up with his bow and a short sword.
+  Robin Hood: I must go to Nottingham!
+--- panel 7 (Reader p. 33)
+  caption: His men wanted to come, but Robin said no. They must  tarry  at the edge of the wood across from the town's  west gate . They might be needed tomorrow night.
+  alt text: Robin points toward the edge of the wood, giving orders.
+  Robin Hood: Wait opposite the west gate.
+--- panel 8 (Reader p. 33)
+  caption: On the road, Robin heard a rumbling. Up came a stout  butcher , whistling. His horse walked slowly because the cart was so heavy with meat.
+  alt text: A stout butcher drives a horse and a heavy cart of meat along the road.
+  Robin Hood: A butcher on his way to market...
+--- panel 9 (Reader p. 34)
+  caption: When Robin told his name, the butcher was in  terror . He had heard how Robin took money from fat priests and knights. But he was only a poor butcher who needed to pay his  rent !
+  alt text: The butcher throws up his hands in fright.
+  The butcher: The saints protect me!
+--- panel 10 (Reader p. 34)
+  caption: Robin told him not to worry. He would not take even a penny from an  honest  man. But he wanted to strike a  bargain .
+  alt text: Robin smiles kindly at the butcher.
+  Robin Hood: I would not take as much as a penny from you.
+--- panel 11 (Reader p. 34)
+  caption: Robin wanted to be a butcher for a day! He bought the meat, the cart, the horse, and the butcher's  goodwill  for  five gold pieces . The butcher was overjoyed.
+  alt text: Robin hands the butcher a full purse and takes the reins.
+  The butcher: Heaven bless ye, good Robin!
+--- panel 12 (Reader p. 34)
+  caption: They swapped  garments  (clothes). Robin told the butcher to hurry home, because the Foresters might shoot at him in Lincoln green. Robin put on the butcher's shirt and  apron  and drove to town.
+  alt text: Robin, now in a butcher's apron, drives the cart toward town.
+  Robin Hood: Now I am a butcher!
+--- panel 13 (Reader p. 34-35)
+  caption: In Nottingham, Robin boldly led his horse to the butchers'  stalls  in the marketplace. He had  no idea  what price to ask for his meat!
+  alt text: Robin leads his horse into the busy butchers' market.
+  Robin Hood: What price should I ask?
+--- panel 14 (Reader p. 35)
+  caption: So he sang out a silly song: three pennies' worth of meat for  one penny !
+  alt text: Robin stands on his cart and sings to the crowd.
+  Robin Hood: Good meat, come buy, come buy!
+--- panel 15 (Reader p. 35)
+  caption: People  crowded  around his cart. He really did sell three times as much meat for one penny as the other butchers!
+  alt text: A crowd of townspeople pushes around Robin's cart to buy meat.
+  A townswoman: Three pennies' worth for one!
+--- panel 16 (Reader p. 35)
+  caption: The other butchers were  angry , because he was taking their trade. They put their heads together. Had he sold his father's land? Had he stolen the meat?
+  alt text: The other butchers frown and whisper together at their stalls.
+  A butcher: Who is this fellow?
+--- panel 17 (Reader p. 35)
+  caption: Robin heard what they said, but he only  laughed  and sang his song louder. The people laughed too.
+  alt text: Robin laughs and sings even louder.
+  Robin Hood: Let them grumble!
+--- panel 18 (Reader p. 37)
+  caption: Then the butchers said that if he wanted to sell meat with them, he must join their  guild  and follow its rules. Today the guild would dine at the  Sheriff's mansion !
+  alt text: The butchers invite Robin to join them.
+  A butcher: Come, brother butcher!
+  Robin Hood: I'll go with you!
+--- panel 19 (Reader p. 37)
+  caption: He had sold all his meat. He left his horse and cart with a friendly  innkeeper  and followed the butchers to the mansion.
+  alt text: Robin leaves his horse and cart with a friendly innkeeper.
+  Robin Hood: Keep them safe for me!
+--- panel 20 (Reader p. 37)
+  caption: The Sheriff often  hosted  the guilds on Fair days. Why? He made a pretty  profit  from the fees they paid him to trade in the market. He had already come in with great  pomp  when Robin and the butchers entered.
+  alt text: The Sheriff enters his banqueting room with great pomp.
+  The Sheriff: Their fees fill my purse.
+--- panel 21 (Reader p. 37)
+  caption: The butchers whispered to the Sheriff that this fellow was  mad : he sold more meat for one penny than they could sell for three. So the Sheriff seated Robin at his  right hand .
+  alt text: The Sheriff waves Robin to the seat at his right hand.
+  The Sheriff: Sit here, by me!
+--- panel 22 (Reader p. 38)
+  caption: The book says the Sheriff was  willing to cheat  any man. He thought this foolish butcher might be cheated! He laughed loudly at Robin's  jests , and soon the whole table roared.
+  alt text: The Sheriff laughs loudly at Robin's jokes.
+  The Sheriff: A fool I can cheat!
+--- panel 23 (Reader p. 38)
+  caption: Last of all came the  Bishop of Hereford , to say  grace  (a prayer before eating). He sat on the Sheriff's other side.
+  alt text: The fat Bishop comes in last to say grace.
+  The Bishop: A fine feast tonight.
+--- panel 24 (Reader p. 38)
+  caption: Robin stood up. Be merry, he said: he would pay for all, even if it cost  five pounds  and more! The butchers cheered.
+  alt text: Robin stands at the feast with his cup raised.
+  Robin Hood: I'll pay for all!
+  The butchers: Hear! Hear!
+--- panel 25 (Reader p. 38-39)
+  caption: The Sheriff said Robin must have many  cattle  and much land to spend so freely. Robin said he and his brothers had  five hundred head  of cattle that they could not sell.
+  alt text: Robin leans toward the Sheriff, talking about cattle.
+  Robin Hood: Five hundred head, and none sold.
+--- panel 26 (Reader p. 39)
+  caption: At this, the Sheriff's  greed  began to rise.
+  alt text: The Sheriff's eyes gleam with greed.
+  The Sheriff: Five hundred head!
+--- panel 27 (Reader p. 39)
+  caption: Robin said he would sell  five hundred and ten  cattle for just  twenty pieces of gold . Was that too much to ask?
+  alt text: Robin holds up his fingers as if counting.
+  Robin Hood: Five hundred and ten, for twenty pieces of gold!
+--- panel 28 (Reader p. 39)
+  caption: Was there ever such an  idiot butcher ? thought the Sheriff. He nudged the Bishop in his fat ribs. He said he would buy the cattle himself, to “help” Robin.
+  alt text: The Sheriff nudges the fat Bishop in the ribs and chuckles.
+  The Sheriff: I will buy them myself.
+--- panel 29 (Reader p. 39)
+  caption: The Sheriff told him to bring the herd to market. But Robin said the cattle were grazing all over, near  Gamewell . Would the Sheriff come and choose them himself tomorrow?
+  alt text: Robin shakes his head and points far away.
+  Robin Hood: Will you not come and choose your own beasts?
+--- panel 30 (Reader p. 40)
+  caption: The Sheriff told Robin to stay the night. Robin did  not like  that idea, but he did not want the Sheriff to  doubt  him. The butchers were drunk, and the Bishop was almost asleep. “Agreed,” said Robin.
+  alt text: Robin looks around the table at the sleepy guests.
+  Robin Hood: Stay the night here? Hmm...
+--- panel 31 (Reader p. 40)
+  caption: Then the door opened, and a  servingman  came in with a tray of spiced wine. Robin gave a start of surprise! The servingman stood still, then turned and left. It was  Little John !
+  alt text: A giant servingman with a tray stops, surprised, at the door.
+  Robin Hood: Little John!
+--- panel 32 (Reader p. 40-41)
+  caption: A dozen questions flashed through Robin's mind. Why was Little John here? Would he  betray  him? But Robin pushed the questions away. He knew Little John was  faithful and true .
+  alt text: Robin sits thinking hard at the feast.
+  Robin Hood: Little John is faithful and true.
+--- panel 33 (Reader p. 41)
+  caption: The guests wanted a song! Robin stood on his chair and sang about a butcher of Nottingham. Everyone joined the chorus, pounding their cups on the tables.
+  alt text: Robin stands on his chair and sings while the guests pound their cups.
+  Robin Hood: With a hey and a ho!
+--- panel 34 (Reader p. 41)
+  caption: Little John came back with other servants. He bent close to Robin, as if asking if he wanted more wine, and said softly: “Meet me in the  pantry  tonight.”
+  alt text: Little John bends close to Robin as if offering more wine.
+  Little John: Meet me in the pantry tonight.
+--- vocabulary quarterstaff: A long, strong wooden stick used as a weapon.
+--- vocabulary shire: An English county.
+--- vocabulary guild: An association formed by merchants or craftsmen to control trade in a product or service.
+--- vocabulary cups: Drunk.
+--- vocabulary stag: A male deer.
+--- vocabulary uneasy: Worried.
+--- vocabulary bargain: A deal to buy or trade something.
+--- vocabulary goodwill: Friendly feelings toward someone.
+--- vocabulary garments: Clothes.
+--- vocabulary don: To put on clothes. Robin donned the butcher's apron.
+--- vocabulary pomp: A grand, showy way of doing things, to look important.
+--- vocabulary profit: Money you gain.
+--- vocabulary jest: A joke.
+--- vocabulary grace: A short prayer of thanks before a meal.
+--- vocabulary cattle: Cows and oxen; "five hundred head" means five hundred animals.
+--- vocabulary greed: Wanting much more money or things than you need.
+--- vocabulary betray: To turn against a friend who trusts you.
+--- vocabulary pantry: A small room where food is kept.
+--- true/false 1: After the outlaws shot back, the Sheriff's men came closer and closer. Fib. The Sheriff's men would come no closer (pp. 31-32).
+--- true/false 2: One of the men saw Little John talking with a beggar. True. One of the men said that he saw him talking with a beggar (p. 32).
+--- true/false 3: Robin let his men come with him to Nottingham. Fib. Others asked to go with him, but he would not let them (p. 32).
+--- true/false 4: Robin took the butcher's money from him. Fib. Robin said he would not take as much as a penny from him (p. 34).
+--- true/false 5: Robin knew just what price to ask for his meat. Fib. He had no notion of the price to ask (pp. 34-35).
+--- true/false 6: The book says the Sheriff was willing to cheat any man. True. The Sheriff was willing to cheat any man (p. 38).
+--- true/false 7: Robin said he would pay for all, though it cost five pounds and more. True. He said, "I'll pay for all before I go my way, though it cost me five pounds and more" (p. 38).
+--- true/false 8: The Sheriff nudged the Bishop in his fat ribs. True. He nudged the Bishop in his fat ribs (p. 39).
+--- true/false 9: Robin liked the idea of staying overnight at the Sheriff's house. Fib. Robin did not like the idea (p. 40).
+--- true/false 10: Robin believed that Little John would betray him. Fib. He knew that Little John was faithful and true (pp. 40-41).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab stag: kid-level meaning (not a Teacher's Guide word); book p. 31 ("a fine stag") uses it without a definition.
+  vocab uneasy: kid-level meaning; book p. 32 ("Robin grew uneasy. He feared...") uses it without a definition.
+  vocab bargain: kid-level meaning; book p. 34 ("I would strike a bargain") uses it without a definition.
+  vocab goodwill: kid-level meaning; book p. 34 ("your goodwill") uses it without a definition.
+  vocab garments: kid-level meaning; book p. 34 ("We must change garments") uses it without a definition.
+  vocab don: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 34 "he donned the butcher's shirt and apron".
+  vocab don: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 34 "he donned the butcher's shirt and apron".
+  vocab pomp: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 37 "come into the banqueting room with great pomp".
+  vocab profit: kid-level meaning; book p. 37 ("a pretty profit out of the fees") uses it without a definition.
+  vocab jest: Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 38 "laughed loudly at his jests".
+  vocab grace: kid-level meaning; book p. 38 ("to say grace", then "After grace was said") uses it without a definition.
+  vocab cattle: kid-level meaning; book pp. 38-39 ("many head of cattle", "five hundred head") uses it without a definition.
+  vocab greed: kid-level meaning; book p. 39 ("the Sheriff's greed began to rise") uses it without a definition.
+  vocab betray: kid-level meaning; book p. 40 ("Would he betray him?") uses it without a definition.
+  vocab pantry: kid-level meaning; book p. 41 ("Meet me in the pantry tonight") uses it without a definition.
+  neg mc-17: the evidence's "I cannot easily do that" is about driving the herd to market; "grazing ... over near Gamewell" is stated positively.
+  neg tf-2: the evidence's "did not know where they had gone" is the second clause; "he saw him talking with a beggar" is stated positively.

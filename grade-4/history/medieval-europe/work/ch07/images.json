@@ -1,0 +1,221 @@
+{
+ "01-a-manor-estate": {
+  "note": "The church is a LOW single-story stone building with a plain pitched roof and NO tower, bell tower, steeple, spire or turret. Keep exactly one connected manor house, one low church, one mill and two cottages. Exactly zero people and zero animals. CRITICAL: remove the bridge or raised wooden walkway beside the mill. No bridge, footbridge, crossing, walkway over water, timber deck or railings over water anywhere. Show the mill next to a short narrow stream with only uninterrupted natural grassy banks; both banks remain clearly visible and unconnected. Ground fences may border fields but must not reach over or across water. No additional buildings. Natural continuous landscape, not a map or diagram.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-10-31T16:43:38"
+ },
+ "02-around-the-manor": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:21:53"
+ },
+ "03-nearly-everything": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:21:53"
+ },
+ "04-making-everyday-things": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:21:53"
+ },
+ "05-the-blacksmith": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:22:57"
+ },
+ "06-the-manor-church": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:22:57"
+ },
+ "07-land-and-serfs": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:22:57"
+ },
+ "08-food-animals-and-wood": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:25:16"
+ },
+ "09-the-lords-mill": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:25:16"
+ },
+ "10-community-ovens": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:25:16"
+ },
+ "11-plows-wagons-and-oxen": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:27:08"
+ },
+ "12-decisions-and-law": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:27:08"
+ },
+ "13-limits-on-freedom": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:27:08"
+ },
+ "14-protection-from-attack": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:28:52"
+ },
+ "15-work-in-the-fields": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:28:52"
+ },
+ "16-busy-seasons": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:28:52"
+ },
+ "17-milk-and-eggs": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:28:52"
+ },
+ "18-firewood-and-flour": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:28:52"
+ },
+ "19-repairs-and-heavy-work": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:30:39"
+ },
+ "20-helping-defend-the-land": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:30:39"
+ },
+ "21-when-guests-arrived": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:30:39"
+ },
+ "22-little-choice": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:32:42"
+ },
+ "23-a-hard-growing-season": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:32:42"
+ },
+ "24-soil-needs-a-rest": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:32:42"
+ },
+ "25-spring-planting": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:32:42"
+ },
+ "26-a-different-use-next-year": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:33:50"
+ },
+ "27-the-fallow-year": {
+  "note": "This must be an EMPTY unplanted field: exactly ZERO people and ZERO animals anywhere. Remove the farmer completely, including every body part, shadow, hoe and other tool. Show only uneven soil, scattered old plant matter and a few random low wild plants, with natural countryside beyond. No ordered planted crop rows, buildings, diagrams or text. The fallow soil is the only subject.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T16:41:43"
+ },
+ "28-learning-to-work": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:33:50"
+ },
+ "29-renewing-nutrients": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:35:08"
+ },
+ "30-close-neighbors": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:35:08"
+ },
+ "31-shared-pasture": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:35:08"
+ },
+ "32-agreeing-on-the-fields": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:35:08"
+ },
+ "33-goods-for-trade": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:36:59"
+ },
+ "34-the-lord-was-still-boss": {
+  "note": "Show only the single manor-house doorway/wall on the left and the exactly three named adults: one lord speaking and two serfs listening. REMOVE the separate shed/outbuilding on the right. No barn, stable, cottage, lean-to, hut, distant building or roof anywhere else. Background beyond the three people is only open fields, trees and sky. No extra people or animals.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T16:41:43"
+ },
+ "35-holidays-together": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:36:59"
+ },
+ "36-a-lasting-community": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T16:39:00"
+ }
+}

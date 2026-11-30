@@ -1,0 +1,19 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "bcd11211906ac2922f183286778f9580f968030ba420f6caba97726463ec0f94",
+ "reviewed_at": "2026-11-15T14:34:48",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "mc-unit-q25",
+   "problem": "The item is labelled “Unit test,” but the supplied tg.txt contains neither this assessment question nor its official answer. The provenance statement in keys.json does not establish that attribution in the supplied guide.",
+   "quote": "Because so many people had died, there was a labor shortage. Now serfs could bargain for better working conditions.",
+   "page": "p. 158",
+   "fix": "Change mc-unit-q25.src from \"Unit test\" to \"Practice\".",
+   "id": "F1",
+   "status": "rejected",
+   "reason": "Official: Unit Assessment Q25 (printed p194 / PDF p200) and official answer a (answer key PDF p220) are in work/ch21/assessment.txt from the native extract.py CKHG Teacher Guide extraction; keys.json records it and study.js tests the item against that key. tg.txt holds only the chapter section, so the reviewer did not see the assessment page."
+  }
+ ]
+}

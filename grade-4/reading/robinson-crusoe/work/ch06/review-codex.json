@@ -1,0 +1,19 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "b6a9ea6bda142246bb3530e3675663cf20c64cd0dad70ec985c90e87944ec829",
+ "reviewed_at": "2026-11-15T22:15:50",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "qa-7",
+   "problem": "The sample answer introduces specific past deeds that the supplied book chapter does not state. Calling them possible interpretations does not establish that these events occurred.",
+   "quote": "I found my heart was deeply affected by my past wickedness.",
+   "page": "p. 68",
+   "fix": "Replace the model with: \"He might mean actions in his past that he now regrets. This chapter does not identify those actions, so we cannot name particular deeds from this passage.\" Replace the first checklist point with: \"You explained that he regrets past wrongdoing without naming deeds this chapter does not identify.\"",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "The user requires the TG study questions with its answers. TG Ch6 A7 explicitly offers rebellion against parents, participation in slavery, selling Xury, selfishness. Those events are Reader facts in earlier assigned chapters: Ch1 p5 he left without telling parents; Ch2 p20 captain offered gold for Xury and Crusoe let him have him; Ch3 p22 I bought a slave and a bond servant also, and p24 he agreed to the slave-trading voyage. Model carefully marks the link to past wickedness as possible interpretation, not an explicit list of his repentance. Removing all deeds would erase the approved TG answer."
+  }
+ ]
+}

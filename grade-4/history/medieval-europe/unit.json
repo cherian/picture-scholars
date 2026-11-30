@@ -1,0 +1,379 @@
+{
+ "grade": 4,
+ "subject": "history",
+ "unit": "Medieval Europe",
+ "unitNumber": 3,
+ "series": "Core Knowledge History and Geography (CKHG)",
+ "publisher": "Core Knowledge Foundation",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "noticeHtml": "This work is based on an original work of the Core Knowledge&reg; Foundation (<a href=\"https://www.coreknowledge.org\">www.coreknowledge.org</a>) made available through licensing under a <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. <b>This does not in any way imply that the Core Knowledge Foundation endorses this work.</b>"
+ },
+ "zip": "source/ckhg_g4_u3_medieval-europe.zip",
+ "pdfs": {
+  "reader": "Medieval Europe/G4_U3_MedievalEurope_SR.pdf",
+  "teacher": "Medieval Europe/G4_U3_MedievalEurope_TG.pdf",
+  "timeline": "Medieval Europe/G4_U3_MedievalEurope_TL.pdf",
+  "terms": "Medieval Europe/Terms-of-Use.pdf"
+ },
+ "sectionWord": "Chapter",
+ "readerName": "Student Reader",
+ "readingLevel": "Grade 4: short sentences (about 20 words or fewer), define every new word, warm teacher voice.",
+ "style": {
+  "look": "Serious graphic-novel illustration for a children's history book, rich muted earth tones, ink linework, dignified and not cartoonish",
+  "era": "the European Middle Ages (about 500 to 1450)",
+  "bans": [
+   "plate armor before 1300",
+   "gunpowder",
+   "any text, letters, numbers, labels, captions or signs",
+   "modern objects, clothing or buildings; guns; architecture or equipment from a later period than the scene",
+   "gore, blood, wounds, bones, skulls or dead bodies on screen",
+   "a frame, border, inset box or blank band around or above the picture (the scene itself fills the whole image edge to edge; only a split scene may have one thin divider)",
+   "people, animals or buildings other than the ones the scene describes",
+   "white margins, paper edges, torn edges or a vignette around the scene"
+  ],
+  "imageProvider": "codex",
+  "composition": "COMPOSITION: one natural, continuous scene, like a single photograph, painted to every edge of the image. Keep faces and the main action below the upper quarter of the picture; the upper part simply shows more of the same place (sky, tree canopy, timbered ceiling or town wall) flowing into the scene with no line, edge, frame, margin, strip or band separating it. Never draw a border, a second panel or a box inside the picture. STYLE REFERENCES: The attached reference pictures supply ONLY the color palette, ink linework, and painted texture. Do not copy their people, animals, objects, architecture, actions, or arrangement. The scene description controls every subject and its exact count. An empty scene must contain zero people and zero animals, even tiny figures in the distance.",
+  "refs": [
+   "ch05-charlemagne/01-monks-and-the-franks.webp",
+   "ch05-charlemagne/16-the-palace-school.webp"
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Changing Times",
+   "slug": "ch01-changing-times",
+   "status": "ready",
+   "readerPages": [
+    8,
+    16
+   ],
+   "tgPages": [
+    29,
+    42
+   ],
+   "style": {
+    "era": "the later Roman Empire, about 200 to 476 CE; Roman stone roads, round arches, simple wool clothing; no medieval castles, Gothic arches, bishop mitres or plate armor"
+   },
+   "cover": "01-roads-to-rome.webp"
+  },
+  {
+   "n": 2,
+   "title": "The Not-So-Dark Ages",
+   "slug": "ch02-the-not-so-dark-ages",
+   "status": "ready",
+   "readerPages": [
+    16,
+    22
+   ],
+   "tgPages": [
+    42,
+    48
+   ],
+   "style": {
+    "era": "Europe after the Western Roman Empire, about 476 to 800 CE, except an explicitly named later historian scene; no medieval castles, Gothic arches, bishop mitres or plate armor in early medieval scenes"
+   },
+   "cover": "01-a-date-in-history.webp"
+  },
+  {
+   "n": 3,
+   "title": "Two Churches",
+   "slug": "ch03-two-churches",
+   "status": "ready",
+   "readerPages": [
+    22,
+    30
+   ],
+   "tgPages": [
+    48,
+    59
+   ],
+   "cover": "01-rome-still-a-city.webp"
+  },
+  {
+   "n": 4,
+   "title": "Prayer and Work",
+   "slug": "ch04-prayer-and-work",
+   "status": "ready",
+   "readerPages": [
+    30,
+    40
+   ],
+   "tgPages": [
+    59,
+    69
+   ],
+   "cover": "01-bennet-of-nursia.webp"
+  },
+  {
+   "n": 5,
+   "title": "Charlemagne",
+   "slug": "ch05-charlemagne",
+   "status": "ready",
+   "readerPages": [
+    40,
+    48
+   ],
+   "tgPages": [
+    69,
+    78
+   ],
+   "cover": "13-the-crowning.webp",
+   "style": {
+    "era": "about 800 AD Frankish Europe (Charlemagne's time)",
+    "bans": [
+     "Gothic architecture or pointed arches",
+     "bishop mitres or pointed hats",
+     "plate armor",
+     "towered castles",
+     "half-timbered houses",
+     "gunpowder"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "title": "A Feudal Society",
+   "slug": "ch06-a-feudal-society",
+   "status": "ready",
+   "readerPages": [
+    48,
+    54
+   ],
+   "tgPages": [
+    78,
+    83
+   ],
+   "cover": "01-land-and-power.webp"
+  },
+  {
+   "n": 7,
+   "title": "To the Manor Born",
+   "slug": "ch07-to-the-manor-born",
+   "status": "ready",
+   "readerPages": [
+    54,
+    62
+   ],
+   "tgPages": [
+    83,
+    91
+   ],
+   "cover": "01-a-manor-estate.webp"
+  },
+  {
+   "n": 8,
+   "title": "Life in a Castle",
+   "slug": "ch08-life-in-a-castle",
+   "status": "ready",
+   "readerPages": [
+    62,
+    70
+   ],
+   "tgPages": [
+    91,
+    102
+   ],
+   "cover": "01-real-castles.webp"
+  },
+  {
+   "n": 9,
+   "title": "Days of a Knight",
+   "slug": "ch09-days-of-a-knight",
+   "status": "ready",
+   "readerPages": [
+    70,
+    78
+   ],
+   "tgPages": [
+    102,
+    109
+   ],
+   "cover": "01-across-the-drawbridge.webp"
+  },
+  {
+   "n": 10,
+   "title": "A Serf and His Turf",
+   "slug": "ch10-a-serf-and-his-turf",
+   "status": "ready",
+   "readerPages": [
+    78,
+    84
+   ],
+   "tgPages": [
+    109,
+    114
+   ],
+   "cover": "01-the-medieval-majority.webp"
+  },
+  {
+   "n": 11,
+   "title": "City Life",
+   "slug": "ch11-city-life",
+   "status": "ready",
+   "readerPages": [
+    84,
+    92
+   ],
+   "tgPages": [
+    114,
+    121
+   ],
+   "cover": "01-imagine-peter.webp"
+  },
+  {
+   "n": 12,
+   "title": "Women in the Middle Ages",
+   "slug": "ch12-women-in-the-middle-ages",
+   "status": "ready",
+   "readerPages": [
+    92,
+    98
+   ],
+   "tgPages": [
+    121,
+    127
+   ],
+   "cover": "01-hard-working-lives.webp"
+  },
+  {
+   "n": 13,
+   "title": "William the Conqueror",
+   "slug": "ch13-william-the-conqueror",
+   "status": "ready",
+   "readerPages": [
+    98,
+    108
+   ],
+   "tgPages": [
+    127,
+    136
+   ],
+   "cover": "01-young-william.webp"
+  },
+  {
+   "n": 14,
+   "title": "Henry II",
+   "slug": "ch14-henry-ii",
+   "status": "ready",
+   "readerPages": [
+    108,
+    114
+   ],
+   "tgPages": [
+    136,
+    143
+   ],
+   "cover": "01-after-william.webp"
+  },
+  {
+   "n": 15,
+   "title": "Thomas Becket",
+   "slug": "ch15-thomas-becket",
+   "status": "ready",
+   "readerPages": [
+    114,
+    122
+   ],
+   "tgPages": [
+    143,
+    151
+   ],
+   "cover": "01-a-trusted-advisor.webp"
+  },
+  {
+   "n": 16,
+   "title": "Eleanor of Aquitaine",
+   "slug": "ch16-eleanor-of-aquitaine",
+   "status": "ready",
+   "readerPages": [
+    122,
+    130
+   ],
+   "tgPages": [
+    151,
+    158
+   ],
+   "cover": "01-an-extraordinary-woman.webp"
+  },
+  {
+   "n": 17,
+   "title": "Magna Carta",
+   "slug": "ch17-magna-carta",
+   "status": "ready",
+   "readerPages": [
+    130,
+    136
+   ],
+   "tgPages": [
+    158,
+    165
+   ],
+   "cover": "01-the-youngest-son.webp"
+  },
+  {
+   "n": 18,
+   "title": "A New Kind of Government",
+   "slug": "ch18-a-new-kind-of-government",
+   "status": "ready",
+   "readerPages": [
+    136,
+    142
+   ],
+   "tgPages": [
+    165,
+    172
+   ],
+   "cover": "01-young-henry.webp"
+  },
+  {
+   "n": 19,
+   "title": "The Hundred Years' War",
+   "slug": "ch19-the-hundred-years-war",
+   "status": "ready",
+   "readerPages": [
+    142,
+    150
+   ],
+   "tgPages": [
+    172,
+    181
+   ],
+   "cover": "01-two-languages.webp"
+  },
+  {
+   "n": 20,
+   "title": "Joan of Arc",
+   "slug": "ch20-joan-of-arc",
+   "status": "ready",
+   "readerPages": [
+    150,
+    160
+   ],
+   "tgPages": [
+    181,
+    190
+   ],
+   "cover": "01-a-teenage-hero.webp"
+  },
+  {
+   "n": 21,
+   "title": "The Black Death",
+   "slug": "ch21-the-black-death",
+   "status": "ready",
+   "readerPages": [
+    160,
+    165
+   ],
+   "tgPages": [
+    190,
+    196
+   ],
+   "cover": "01-a-market-in-florence.webp"
+  }
+ ],
+ "qaEvidence": "required",
+ "alignCommonWords": true
+}

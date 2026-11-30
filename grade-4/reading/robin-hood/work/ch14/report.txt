@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 14: How Robin Hood Met Sir Richard of the Lea ==
+Reader text: 303 lines (pdf p191-205); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

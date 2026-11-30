@@ -1,0 +1,380 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-practice-1] What turned the tide of battle?
+   * Joan’s leadership
+     A new English king
+     A merchant guild
+     A Roman emperor
+   evidence: Her leadership turned the tide of battle in the Hundred Years’ War.
+   explanation shown to the child: Joan’s leadership helped change the war. (p. 144)
+[mc-practice-2] What was Joan’s background?
+     A noble scholar
+   * A simple peasant girl
+     A royal courtier
+     An English princess
+   evidence: She was a simple peasant girl, not a well-educated woman of noble birth.
+   explanation shown to the child: Joan was a simple peasant girl. (p. 144)
+[mc-practice-3] How had years of fighting left the French feeling?
+     Certain of victory
+     Eager for more looting
+   * Hopeless and dispirited
+     Unaffected by war
+   evidence: All the years of fighting and looting had left the French feeling hopeless and dispirited.
+   explanation shown to the child: Years of fighting had left them hopeless and dispirited. (p. 146)
+[mc-practice-4] Where did Joan grow up?
+     Calais
+     Reims
+     London
+   * Domrémy
+   evidence: Joan grew up in a small village called Domrémy (dohm REH mee).
+   explanation shown to the child: Joan grew up in Domrémy. (p. 147)
+[mc-practice-5] About how old was Joan when her visions and voices began?
+   * Thirteen
+     Seven
+     Thirty
+     Fifty
+   evidence: When she was about thirteen years old, she began having visions and hearing voices.
+   explanation shown to the child: She was about thirteen. (p. 147)
+[mc-practice-6] What were the two goals of Joan’s mission?
+     Free London and crown the English king
+   * Free Orléans and see the dauphin crowned
+     Capture Calais and become queen
+     End all Church trials and leave France
+   evidence: The voices told Joan that her mission was to free the city of Orléans (or-lay AHN), which was under siege by the English, and to see the dauphin crowned king of France.
+   explanation shown to the child: Her mission was to free Orléans and see the dauphin crowned. (p. 148)
+[mc-practice-7] How far did Joan and her band travel?
+     Twelve miles
+     Seven miles
+   * 350 miles
+     Three thousand miles
+   evidence: Joan and her little band traveled through 350 miles of cold, flooded rivers and war-torn countryside.
+   explanation shown to the child: They traveled 350 miles through cold, flooded rivers and war-torn countryside. (p. 148)
+[mc-practice-8] About how many soldiers set off with Joan?
+     Thirty
+     Three hundred
+     Thirty thousand
+   * Three thousand to four thousand
+   evidence: With an army of some three thousand to four thousand soldiers, Joan set off to Orléans.
+   explanation shown to the child: Some three thousand to four thousand soldiers set off with Joan. (p. 149)
+[mc-practice-9] After how many days of fighting were the English driven out of Orléans?
+   * Three days
+     Seven months
+     Twenty years
+     One year
+   evidence: After three days of fighting, the English were finally driven out of Orléans.
+   explanation shown to the child: The English were driven out after three days of fighting. (p. 150)
+[mc-practice-10] What had happened at Reims for hundreds of years?
+     English archery contests
+   * French kings had been crowned
+     Parliaments met
+     Joan had lived there
+   evidence: This was the city where French kings had been crowned for hundreds of years.
+   explanation shown to the child: French kings had been crowned at Reims. (p. 150)
+[mc-practice-11] Whom did the residents cheer for?
+     The English king
+     The Burgundian army
+   * The dauphin
+     The governor
+   evidence: They cheered for the dauphin.
+   explanation shown to the child: The residents cheered for the dauphin. (p. 150)
+[mc-practice-12] What name did the crowned dauphin take?
+     Henry II
+     Edward III
+     Richard
+   * Charles VII
+   evidence: The Burgundian army quietly slipped out of town, and the dauphin was crowned Charles VII, king of France.
+   explanation shown to the child: The dauphin was crowned Charles VII. (p. 150)
+[mc-practice-13] With whom did the king make deals without telling Joan?
+   * The Burgundians and the English
+     The Romans and Greeks
+     The Vikings and Franks
+     The guilds and serfs
+   evidence: But the king made deals with the Burgundians and the English without telling Joan.
+   explanation shown to the child: He made deals with the Burgundians and the English. (p. 151)
+[mc-practice-14] Who captured Joan in 1430?
+     French townspeople
+   * Burgundian soldiers
+     Roman soldiers
+     English merchants
+   evidence: In 1430, Joan was captured by Burgundian soldiers, who then handed her over to the English.
+   explanation shown to the child: Burgundian soldiers captured Joan and handed her to the English. (p. 151)
+[mc-practice-15] For what did Joan stand trial?
+     Theft
+     Tax refusal
+   * Heresy
+     Being a courtier
+   evidence: Because she claimed to hear the voice of God and the voices of saints, Joan had to stand trial for heresy.
+   explanation shown to the child: She stood trial for heresy because she claimed to hear God and saints. (p. 151)
+[mc-practice-16] Which city remained an English territory?
+     Reims
+     Domrémy
+     Orléans
+   * Calais
+   evidence: The French succeeded in driving the English out of all their territories except the city of Calais.
+   explanation shown to the child: The English were driven out of all their territories except Calais. (p. 152)
+[mc-practice-17] What did the later review decide about Joan’s trial?
+   * It had been unfair
+     It needed no investigation
+     It had never taken place
+     It was only a legend
+   evidence: After a complete review of the evidence, it was decided that the trial had been unfair.
+   explanation shown to the child: The review found that the trial had been unfair. (p. 152)
+[mc-practice-18] What did the Church declare Joan in 1920?
+     A queen
+   * A saint
+     A courtier
+     A governor
+   evidence: In 1920, the Church declared the simple peasant girl a saint.
+   explanation shown to the child: The Church declared Joan a saint in 1920. (p. 152)
+[mc-unit-q24] Given what we know about Joan of Arc, we can say that she
+   * was a very religious person.
+     was very impressed with the future king of France.
+     had trained for battle from a very young age.
+     gave up easily.
+   evidence: Joan believed that God had given her the mission of driving the English out of France and restoring the French king to the throne.
+   explanation shown to the child: Joan believed that God had given her a mission. (p. 146)
+
+== FACT OR FIB ==
+[tf-1] Joan came from a noble family.  -> False   evidence: She was a simple peasant girl, not a well-educated woman of noble birth.
+[tf-2] Joan began having visions at about thirteen.  -> True   evidence: When she was about thirteen years old, she began having visions and hearing voices.
+[tf-3] Joan’s mission included freeing Orléans.  -> True   evidence: The voices told Joan that her mission was to free the city of Orléans (or-lay AHN), which was under siege by the English, and to see the dauphin crowned king of France.
+[tf-4] The English were driven out of Orléans after thirty days of fighting.  -> False   evidence: After three days of fighting, the English were finally driven out of Orléans.
+[tf-5] Burgundian soldiers captured Joan in 1430.  -> True   evidence: In 1430, Joan was captured by Burgundian soldiers, who then handed her over to the English.
+[tf-6] The later review decided Joan’s trial had been fair.  -> False   evidence: After a complete review of the evidence, it was decided that the trial had been unfair.
+[tf-7] Joan was declared a saint in 1920.  -> True   evidence: In 1920, the Church declared the simple peasant girl a saint.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank words: words = ['girl', 'night', 'old', 'saint', 'three', 'unfair', 'white', 'years']
+[fill-1] (book, p. 144) She was a simple peasant ____, not a well-educated woman of noble birth.
+   -> ['girl']
+[fill-7] (book, p. 147) When she was about thirteen ____ old, she began having visions and hearing voices.
+   -> ['years']
+[fill-9] (book, p. 147) Joan was seventeen years ____.
+   -> ['old']
+[fill-20] (book, p. 149) As Joan rode through Orléans on the ____ of her arrival, townspeople carrying torches pressed around her.
+   -> ['night']
+[fill-21] (book, p. 149) When the French soldiers saw Joan on her horse, waving her ____ banner, they were revived.
+   -> ['white']
+[fill-23] (book, p. 150) After ____ days of fighting, the English were finally driven out of Orléans.
+   -> ['three']
+[fill-32] (book, p. 152) After a complete review of the evidence, it was decided that the trial had been ____.
+   -> ['unfair']
+[fill-34] (book, p. 152) In 1920, the Church declared the simple peasant girl a ____.
+   -> ['saint']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-voices] CORE (sample) What changed about the voices that Joan of Arc heard?
+   model: At first, the voices Joan believed came from God and the saints told her to live a good life. Later, she understood that she was being told God had chosen her to rescue France.
+   mention: Describe the first message. (p. 147)
+   mention: Describe the later mission Joan understood. (p. 147)
+[qa-governor] CORE (sample) Why did the governor finally change his mind about seeing Joan?
+   model: Joan stood outside his castle praying and explaining why she had come. She gained supporters. The governor first laughed at her, then changed his mind for reasons no one really understands.
+   mention: Describe Joan’s actions and supporters. (p. 148)
+   mention: Explain that no one really understands why he changed his mind. (p. 148)
+[qa-prepare] CORE (sample) How did Joan prepare herself for battle?
+   model: Joan practiced her fighting skills at the castle. Knights gathered around her. The Reader says we can only assume that her faith and leadership inspired them to follow her.
+   mention: Describe her practice. (p. 149)
+   mention: Explain how she inspired knights to follow her. (p. 149)
+[qa-reims] CORE (sample) Why was Joan’s journey to Reims a triumph?
+   model: Joan convinced the dauphin to travel to Reims, where French kings had been crowned for hundreds of years. The residents changed their minds and cheered for the dauphin. The Burgundian army left, and he was crowned Charles VII.
+   mention: Explain the residents’ change of heart. (p. 150)
+   mention: Explain who was crowned king. (p. 150)
+
+== DEEP QUESTIONS ==
+[why] Why might Joan’s leadership have mattered to the French?
+   premise: All the years of fighting and looting had left the French feeling hopeless and dispirited. (p. 146)
+   premise: When the French soldiers saw Joan on her horse, waving her white banner, they were revived. (p. 149)
+   starter: Her leadership mattered because…
+   checklist: Explain the French soldiers’ earlier feelings. (p. 146)
+   checklist: Use the example of the white banner and renewed strength. (p. 149)
+   talk: How can a leader change a group’s confidence?
+[compare] Compare Joan’s goal with the king’s actions after his coronation.
+   premise: But the king made deals with the Burgundians and the English without telling Joan. (p. 151)
+   premise: Joan simply wanted to keep fighting until the English were driven out of France. (p. 151)
+   starter: Joan wanted… The king…
+   checklist: Describe Joan’s wish to keep fighting. (p. 151)
+   checklist: Describe the king’s deals without telling Joan. (p. 151)
+   talk: Why might people on the same side choose different actions?
+[whatif] What might have changed if nobody had supported Joan outside the governor’s castle?
+   premise: So Joan simply stood outside his castle, praying and explaining to people why she had come. (p. 148)
+   premise: One of them, a young soldier, gave her a young man’s clothes to put on. Someone else gave her a horse. Yet another person cut her hair for her. (p. 148)
+   starter: Without supporters, Joan might…
+   checklist: Maybe she would have found travel harder. (p. 148)
+   checklist: Maybe she would not have had clothes, a horse, or help getting ready. (p. 148)
+   talk: This is your reasoning. What fact supports it?
+[judge] Which better explains why Joan is remembered: her leadership or the unfair trial?
+   premise: When the French soldiers saw Joan on her horse, waving her white banner, they were revived. (p. 149)
+   premise: After a complete review of the evidence, it was decided that the trial had been unfair. (p. 152)
+   starter: I think… because…
+   checklist: Use a fact about Joan inspiring soldiers. (p. 149)
+   checklist: Use a fact about the later review. Either opinion can work. (p. 152)
+   talk: What is a strong reason for the other view?
+
+== PANELS ==
+--- panel 1 (Reader p. 144)
+  caption: Joan’s leadership helped change the war.
+  alt text: Joan’s leadership helped change the war.
+  Guide: A teenage hero.
+--- panel 2 (Reader p. 144)
+  caption: Joan came from a peasant family.
+  alt text: Joan came from a peasant family.
+  Guide: A peasant girl.
+--- panel 3 (Reader p. 146)
+  caption: Years of fighting had left the French without hope.
+  alt text: Years of fighting had left the French without hope.
+  Guide: France loses hope.
+--- panel 4 (Reader p. 146)
+  caption: The French waited while English archers prepared.
+  alt text: The French waited while English archers prepared.
+  Guide: A traditional battle.
+--- panel 5 (Reader p. 146)
+  caption: The French began looking for another way to fight.
+  alt text: The French began looking for another way to fight.
+  Guide: A new determination.
+--- panel 6 (Reader p. 146)
+  caption: Joan believed God had given her a mission.
+  alt text: Joan believed God had given her a mission.
+  Guide: Joan’s belief.
+--- panel 7 (Reader p. 147)
+  caption: Joan grew up in the village of Domrémy.
+  alt text: Joan grew up in the village of Domrémy.
+  Guide: Domrémy.
+--- panel 8 (Reader p. 147)
+  caption: At about thirteen, Joan began hearing voices and having visions.
+  alt text: At about thirteen, Joan began hearing voices and having visions.
+  Guide: Voices and visions.
+--- panel 9 (Reader p. 147)
+  caption: Joan believed the voices came from God and the saints.
+  alt text: Joan believed the voices came from God and the saints.
+  Guide: Live a good life.
+--- panel 10 (Reader p. 147)
+  caption: At seventeen, Joan understood she was being told to rescue France.
+  alt text: At seventeen, Joan understood she was being told to rescue France.
+  Guide: Seventeen.
+--- panel 11 (Reader p. 147)
+  caption: After her village was burned, Joan’s voices became more urgent.
+  alt text: After her village was burned, Joan’s voices became more urgent.
+  Guide: An urgent mission.
+--- panel 12 (Reader p. 148)
+  caption: Joan’s mission had two goals: free Orléans and crown the dauphin.
+  alt text: Joan’s mission had two goals: free Orléans and crown the dauphin.
+  Guide: Two goals.
+--- panel 13 (Reader p. 148)
+  caption: Joan stood outside the governor’s castle and explained her purpose.
+  alt text: Joan stood outside the governor’s castle and explained her purpose.
+  Guide: Outside the castle.
+--- panel 14 (Reader p. 148)
+  caption: Supporters gave Joan clothes and a horse, and cut her hair.
+  alt text: Supporters gave Joan clothes and a horse, and cut her hair.
+  Guide: Supporters help.
+--- panel 15 (Reader p. 148)
+  caption: The governor gave Joan permission and companions for the journey.
+  alt text: The governor gave Joan permission and companions for the journey.
+  Guide: Permission to travel.
+--- panel 16 (Reader p. 148)
+  caption: Joan’s group traveled 350 difficult miles.
+  alt text: Joan’s group traveled 350 difficult miles.
+  Guide: A difficult journey.
+--- panel 17 (Reader p. 148)
+  caption: The dauphin stood among knights and courtiers in a grand hall.
+  alt text: The dauphin stood among knights and courtiers in a grand hall.
+  Guide: A crowded hall.
+--- panel 18 (Reader p. 148)
+  caption: Legend says Joan picked out the dauphin and knelt before him.
+  alt text: Legend says Joan picked out the dauphin and knelt before him.
+  Guide: A story called legend.
+--- panel 19 (Reader p. 149)
+  caption: Joan practiced fighting skills at the castle.
+  alt text: Joan practiced fighting skills at the castle.
+  Guide: Practice and leadership.
+--- panel 20 (Reader p. 149)
+  caption: Joan set off with some three thousand to four thousand soldiers.
+  alt text: Joan set off with some three thousand to four thousand soldiers.
+  Guide: An army follows.
+--- panel 21 (Reader p. 149)
+  caption: Townspeople carrying torches gathered around Joan that night.
+  alt text: Townspeople carrying torches gathered around Joan that night.
+  Guide: Night of arrival.
+--- panel 22 (Reader p. 149)
+  caption: Joan’s white banner helped revive the French soldiers.
+  alt text: Joan’s white banner helped revive the French soldiers.
+  Guide: The white banner.
+--- panel 23 (Reader p. 150)
+  caption: An arrow wounded Joan. A few hours later, she returned to the fight.
+  alt text: An arrow wounded Joan. A few hours later, she returned to the fight.
+  Guide: Back after injury.
+--- panel 24 (Reader p. 150)
+  caption: After three days, the English were driven out of Orléans.
+  alt text: After three days, the English were driven out of Orléans.
+  Guide: Victory at Orléans.
+--- panel 25 (Reader p. 150)
+  caption: Joan convinced the dauphin to travel to Reims, the traditional coronation city.
+  alt text: Joan convinced the dauphin to travel to Reims, the traditional coronation city.
+  Guide: Reims.
+--- panel 26 (Reader p. 150)
+  caption: The people of Reims changed their minds and cheered for the dauphin.
+  alt text: The people of Reims changed their minds and cheered for the dauphin.
+  Guide: A change of heart.
+--- panel 27 (Reader p. 150)
+  caption: The Burgundian army left. The dauphin was crowned Charles VII.
+  alt text: The Burgundian army left. The dauphin was crowned Charles VII.
+  Guide: Charles VII.
+--- panel 28 (Reader p. 151)
+  caption: Charles made deals without telling Joan, who wanted to keep fighting.
+  alt text: Charles made deals without telling Joan, who wanted to keep fighting.
+  Guide: Secret deals.
+--- panel 29 (Reader p. 151)
+  caption: Burgundian soldiers captured Joan in 1430 and handed her to the English.
+  alt text: Burgundian soldiers captured Joan in 1430 and handed her to the English.
+  Guide: Captured.
+--- panel 30 (Reader p. 151)
+  caption: Joan had to stand trial for heresy because of her claims about the voices.
+  alt text: Joan had to stand trial for heresy because of her claims about the voices.
+  Guide: A trial for heresy.
+--- panel 31 (Reader p. 152)
+  caption: Joan answered simply and truthfully, but the court sentenced her to death.
+  alt text: Joan answered simply and truthfully, but the court sentenced her to death.
+  Guide: Her answers.
+--- panel 32 (Reader p. 152)
+  caption: Joan was executed in 1431. Later, the French drove the English out of all their territories except Calais.
+  alt text: Joan was executed in 1431. Later, the French drove the English out of all their territories except Calais.
+  Guide: France succeeds.
+--- panel 33 (Reader p. 152)
+  caption: Twenty years after Joan’s death, the Church investigated and found her trial unfair.
+  alt text: Twenty years after Joan’s death, the Church investigated and found her trial unfair.
+  Guide: An unfair trial.
+--- panel 34 (Reader p. 152)
+  caption: Writers and artists kept telling Joan’s story.
+  alt text: Writers and artists kept telling Joan’s story.
+  Guide: Remembered.
+--- panel 35 (Reader p. 152)
+  caption: In 1920, the Church declared Joan a saint.
+  alt text: In 1920, the Church declared Joan a saint.
+  Guide: Declared a saint.
+--- vocabulary turn-tide: reverse the trend of events or the way things are going
+--- vocabulary stand-trial: be judged guilty or innocent in a court of law
+--- vocabulary restore: to return to the way things used to be
+--- vocabulary dauphin: the oldest son of the king of France; the male heir to the throne
+--- vocabulary courtier: a noble who was part of the royal court and advised the ruler (king, queen, or dauphin)
+--- vocabulary revive: to return to strength; to “bring back to life”
+--- true/false 1: Joan came from a noble family. She was a simple peasant girl, not a well-educated woman of noble birth. (p. 144)
+--- true/false 2: Joan began having visions at about thirteen. When she was about thirteen years old, she began having visions and hearing voices. (p. 147)
+--- true/false 3: Joan’s mission included freeing Orléans. The voices told Joan that her mission was to free the city of Orléans (or-lay AHN), which was under siege by the English, and to see the dauphin crowned king of France. (p. 148)
+--- true/false 4: The English were driven out of Orléans after thirty days of fighting. After three days of fighting, the English were finally driven out of Orléans. (p. 150)
+--- true/false 5: Burgundian soldiers captured Joan in 1430. In 1430, Joan was captured by Burgundian soldiers, who then handed her over to the English. (p. 151)
+--- true/false 6: The later review decided Joan’s trial had been fair. After a complete review of the evidence, it was decided that the trial had been unfair. (p. 152)
+--- true/false 7: Joan was declared a saint in 1920. In 1920, the Church declared the simple peasant girl a saint. (p. 152)
+--- big question: Joan was a teenage peasant girl whose leadership inspired French soldiers. She helped free Orléans and see the dauphin crowned Charles VII. She was executed, but her trial was later judged unfair. Writers and artists kept telling her story, and the Church declared her a saint in 1920.
+--- big question reason: Leadership She helped revive French soldiers and turn the tide.
+--- big question reason: Unexpected hero She was a teenage peasant girl.
+--- big question reason: Lasting memory Her trial was later judged unfair; artists kept telling her story.
+--- timeline: 1429 Joan of Arc and her soldiers defeated the English in the French city of Orléans.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  neg mc-practice-2: The evidence says Joan was a simple peasant girl and negates only being a well-educated noblewoman; the marked answer preserves the positive clause.
+  neg mc-practice-13: The evidence negates telling Joan, not making deals with the Burgundians and English; the marked answer preserves the named groups.
+  num 1429: The native extract.py Chapter20 report explicitly gives 1429 in the official Timeline Image Card; the compressed TG timeline line is not found by the number checker.

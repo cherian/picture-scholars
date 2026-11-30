@@ -1,0 +1,50 @@
+{
+  "qa-work": [
+    [
+      44,
+      "A lord would become a king’s vassal. The king would give him a large amount of land, called a fief."
+    ],
+    [
+      44,
+      "The vassal would swear to fight loyally for the king. In return, the king promised to protect and support the vassal."
+    ]
+  ],
+  "qa-loyal": [
+    [
+      44,
+      "The ceremony in which a man became a vassal was called an act of homage (/oh*mij/)."
+    ],
+    [
+      45,
+      "When he reaches the king, he falls to his knees and swears an oath. He promises to love and serve the king forever."
+    ],
+    [
+      46,
+      "The king kisses his new vassal on the cheek in a “kiss of peace.”"
+    ]
+  ],
+  "qa-both": [
+    [
+      44,
+      "A lord would become a king’s vassal. The king would give him a large amount of land, called a fief."
+    ],
+    [
+      46,
+      "The king’s lords would also divide up part of their land and grant fiefs to vassals of their own."
+    ],
+    [
+      46,
+      "For example, the king’s lords would grant portions of their land to lesser lords and to other soldiers called knights."
+    ]
+  ],
+  "qa-promises": [
+    [
+      44,
+      "And, the promises, or oaths, that vassals swore were what held these networks together."
+    ],
+    [
+      44,
+      "The vassal would swear to fight loyally for the king. In return, the king promised to protect and support the vassal."
+    ]
+  ]
+}

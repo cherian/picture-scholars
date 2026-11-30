@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 9: How Robin Hood Fought Guy of Gisborne ==
+Reader text: 218 lines (pdf p119-129); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

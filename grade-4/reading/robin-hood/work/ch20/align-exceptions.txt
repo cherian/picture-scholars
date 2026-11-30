@@ -1,0 +1,6 @@
+vocab|forsake|Child-level definition authored for the word in Reader context.
+vocab|contentment|Child-level definition authored for the word in Reader context.
+vocab|jointly|Child-level definition authored for the word in Reader context.
+neg|mc-8|No more qualifies the amount Tuck asks, not the meal, ale and health.
+neg|mc-9|Question asks what Richard cannot give; evidence expressly names contentment.
+neg|mc-15|Could not help feeling sadness affirms sadness at the last night.

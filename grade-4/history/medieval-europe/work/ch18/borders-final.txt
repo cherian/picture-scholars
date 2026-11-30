@@ -1,0 +1,33 @@
+FRAME 01-young-henry.png top:line@6
+ok    02-council-rules.png 
+FRAME 03-discussion.png top:line@6 bottom:line@22
+ok    04-peace.png 
+ok    05-local-sheriff.png 
+FRAME 06-three-judges.png top:line@6
+FRAME 07-same-laws.png top:line@13 bottom:line@28
+ok    08-henry-rules.png 
+ok    09-jobs-for-relatives.png 
+ok    10-barons-rebel.png 
+ok    11-changes-his-mind.png 
+FRAME 12-captured-king.png top:line@8
+ok    13-another-way.png 
+FRAME 14-groups-meet.png top:line@17
+ok    15-representatives.png 
+FRAME 16-serfs-excluded.png top:line@6
+ok    17-two-months.png 
+FRAME 18-new-idea.png top:line@6
+FRAME 19-parliament-ends.png top:line@6
+ok    20-next-king.png 
+FRAME 21-money-needed.png bottom:line@6 left:line@18
+ok    22-costly-projects.png 
+ok    23-cooperation.png 
+ok    25-two-knights.png 
+FRAME 26-two-citizens.png top:line@6
+ok    27-elected.png 
+ok    28-other-members.png 
+FRAME 29-model.png top:line@40
+ok    30-money-agreed.png 
+ok    31-approval.png 
+ok    33-commons-and-lords.png 
+ok    35-parliament-today.png 
+ok    36-monarchy.png 

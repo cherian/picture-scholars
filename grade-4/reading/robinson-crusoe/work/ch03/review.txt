@@ -1,0 +1,419 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Where did Crusoe learn to make sugar?
+   * In Brazil
+     In Guinea
+     In Barbados
+     In England
+   evidence: In Brazil I lived in the house of a good, honest man who had a plantation. There I learned the manner of making sugar.
+   explanation shown to the child: In Brazil (p. 21).
+[mc-2] What did he mainly plant for during his first two years?
+   * Food
+     Sale
+     Ship repairs
+     Making clothes
+   evidence: I planted for food more than anything else for two years.
+   explanation shown to the child: Food (p. 21).
+[mc-3] What did he raise successfully?
+   * Fifty rolls of tobacco, well cured
+     Fifty rolls of silk
+     Six rolls of wool
+     Twelve barrels of sugar
+   evidence: I raised fifty rolls of tobacco, well cured.
+   explanation shown to the child: Fifty rolls of tobacco, well cured (p. 22).
+[mc-4] What filled his head as his wealth increased?
+   * Projects beyond his reach
+     Plans to go home immediately
+     Fear of planting
+     Plans to give up trading
+   evidence: And now increasing in wealth, my head began to be full of projects beyond my reach.
+   explanation shown to the child: Projects beyond his reach (p. 22).
+[mc-5] What did three planters propose?
+   * A voyage to Guinea to bring slaves back
+     A voyage to England to buy land
+     A voyage to Barbados to plant corn
+     A voyage to rescue Xury
+   evidence: One morning three of them came to me and made a secret proposal to fit out a ship to make one voyage to Guinea and bring slaves back to divide among their plantations.
+   explanation shown to the child: A voyage to Guinea to bring slaves back (p. 24).
+[mc-6] What did Crusoe ask the planters to do while he went?
+   * Look after his plantation
+     Sell his plantation
+     Close his plantation
+     Build another ship
+   evidence: I told them I would go with all my heart, if they would look after my plantation.
+   explanation shown to the child: Look after his plantation (p. 24).
+[mc-7] How long after leaving his parents did he sail?
+   * Eight years to the day
+     Two years to the day
+     Four years to the day
+     One year to the day
+   evidence: All things being prepared as my partners and I agreed, I went on board at an evil hour, eight years to the day since I left my mother and father, in order to act as a rebel and a fool.
+   explanation shown to the child: Eight years to the day (p. 24).
+[mc-8] What cargo did the ship carry?
+   * No cargo except toys meant to trade
+     A cargo of cured tobacco
+     A cargo of sugar cane
+     A cargo of gold coins
+   evidence: We had no cargo except such toys as we meant to trade.
+   explanation shown to the child: No cargo except toys meant to trade (p. 24).
+[mc-9] How long did the hurricane blow them about?
+   * Twelve days
+     Two days
+     Eight days
+     Four days
+   evidence: We passed the equator in about twelve days, when a violent hurricane blew us terribly for twelve days.
+   explanation shown to the child: Twelve days (p. 24).
+[mc-10] Where did the leaking ship try to go?
+   * Barbados, in the Caribbean islands
+     Brazil
+     England
+     Guinea
+   evidence: The ship being very leaky, we steered toward Barbados, in the Caribbean islands, hoping to find relief.
+   explanation shown to the child: Barbados, in the Caribbean islands (p. 25).
+[mc-11] Which way did the second storm carry them?
+   * Westward
+     Eastward
+     Northward
+     Southward
+   evidence: But shortly a second storm came upon us and carried us away again, westward, out of the way of all commerce and into the danger of being devoured by savages.
+   explanation shown to the child: Westward (p. 25).
+[mc-12] What happened just after a sailor cried land?
+   * The ship struck sand and stopped
+     The ship sailed into a harbor
+     The men repaired the ship
+     The wind stopped
+   evidence: We had no sooner looked out in hope of seeing it than the ship struck sand and stopped.
+   explanation shown to the child: The ship struck sand and stopped (p. 25).
+[mc-13] How many men got into the boat?
+   * All eleven
+     All fourteen
+     All six
+     All twelve
+   evidence: Getting in her and letting go, all eleven of us committed ourselves to the sea.
+   explanation shown to the child: All eleven (p. 25).
+[mc-14] What overturned the boat?
+   * A wave struck the boat with fury
+     The men all stood up
+     The boat struck a dock
+     A ship hit the boat
+   evidence: After we had rowed for a league, a raging wave, mountain-high, came rolling up from behind us. It took us with such fury that it overturned the boat and separated us from each other.
+   explanation shown to the child: A wave struck the boat with fury (p. 27).
+[mc-15] What did Crusoe hold to until the wave washed back?
+   * The rock
+     The boat
+     A rope
+     A chest
+   evidence: I held to the rock until the wave washed back.
+   explanation shown to the child: The rock (p. 27).
+[mc-16] Where did Crusoe finally sit free from danger?
+   * In the grass
+     In a house
+     On the ship
+     In the boat
+   evidence: Then I fetched another run and clambered up the cliffs of the shore and sat down in the grass, free from danger.
+   explanation shown to the child: In the grass (p. 27-28).
+
+== FACT OR FIB ==
+[tf-1] Crusoe learned to make sugar in Brazil.  -> True   evidence: In Brazil I lived in the house of a good, honest man who had a plantation. There I learned the manner of making sugar.
+[tf-2] Crusoe bought more land than his money allowed.  -> False   evidence: I purchased as much land as my money would allow.
+[tf-3] Crusoe was content to be a rich man on his plantation.  -> False   evidence: But I could not be content with the view I had of being a rich man on my plantation, but pursued my rash desires of rising fast and so cast myself down into the deepest gulf of misery that ever a man fell into.
+[tf-4] Three planters made the proposal.  -> True   evidence: One morning three of them came to me and made a secret proposal to fit out a ship to make one voyage to Guinea and bring slaves back to divide among their plantations.
+[tf-5] The ship carried tobacco as its trade cargo.  -> False   evidence: We had no cargo except such toys as we meant to trade.
+[tf-6] The leaking ship steered toward Barbados.  -> True   evidence: The ship being very leaky, we steered toward Barbados, in the Caribbean islands, hoping to find relief.
+[tf-7] A great wave overturned the boat.  -> True   evidence: It took us with such fury that it overturned the boat and separated us from each other.
+[tf-8] Crusoe sat in the grass, free from danger.  -> True   evidence: Then I fetched another run and clambered up the cliffs of the shore and sat down in the grass, free from danger.
+
+== ORDER ==
+  He planted mainly for food for two years.
+     evidence: I planted for food more than anything else for two years.
+  In the third year he planted tobacco.
+     evidence: So in the third year, I planted some tobacco and made ready to plant sugar cane in the year to come.
+  Three planters came with their proposal.
+     evidence: One morning three of them came to me and made a secret proposal to fit out a ship to make one voyage to Guinea and bring slaves back to divide among their plantations.
+  They passed the equator and met a hurricane.
+     evidence: We passed the equator in about twelve days, when a violent hurricane blew us terribly for twelve days.
+  He held to a rock until the wave washed back.
+     evidence: I held to the rock until the wave washed back.
+  He climbed up and sat in the grass.
+     evidence: Then I fetched another run and clambered up the cliffs of the shore and sat down in the grass, free from danger.
+
+== CAUSE -> EFFECT ==
+  He saw how well planters lived and grew rich suddenly.  =>  He resolved to become one.
+     evidence: And seeing how well planters lived and how they grew rich suddenly, I resolved to become one.
+  The ship was very leaky.  =>  They steered toward Barbados, hoping to find relief.
+     evidence: The ship being very leaky, we steered toward Barbados, in the Caribbean islands, hoping to find relief.
+  The wave took them with such fury.  =>  It overturned the boat and separated them.
+     evidence: It took us with such fury that it overturned the boat and separated us from each other.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book-thought: words = ['cargo', 'clambered', 'dismal', 'reason']
+bank book-sugar: words = ['clambered', 'dismal', 'sugar']
+bank book-sea: words = ['breath', 'dismal', 'hurricane', 'rock', 'tobacco']
+bank today: words = ['cargo', 'clambered', 'dismal', 'hurricane']
+[fill-l1e3-11] (book, TG List 1, Exercise 3, item 11, p. 24) We had no ___ except such toys as we meant to trade.
+   -> ['cargo']
+[fill-l1e3-12] (book, TG List 1, Exercise 3, item 12, p. 25) Now our case was very ___.
+   -> ['dismal']
+[fill-b-reason] (book, p. 24) And so I hurried on, blindly obeying my fancy rather than my ___.
+   -> ['reason']
+[fill-b-sugar] (book, p. 21) There I learned the manner of making ___.
+   -> ['sugar']
+[fill-b-tobacco] (book, p. 22) I raised fifty rolls of ___, well cured.
+   -> ['tobacco']
+[fill-b-hurricane] (book, p. 24) We passed the equator in about twelve days, when a violent ___ blew us terribly for twelve days.
+   -> ['hurricane']
+[fill-b-rock] (book, p. 27) I held to the ___ until the wave washed back.
+   -> ['rock']
+[fill-b-breath] (book, p. 27) Though it was only two seconds’ time, it gave me ___ and new courage.
+   -> ['breath']
+[fill-l1e2-6] (tg, TG List 1, Exercise 2, item 6, p. 24) When the ship's deck began to leak, some of the ___ stored beneath that level was ruined.
+   -> ['cargo']
+[fill-l1e2-7] (tg, TG List 1, Exercise 2, item 7, p. 25) Even though his chances of beating the disease were ___, Leon never gave up hope and remained brave.
+   -> ['dismal']
+
+== ASIDES (our framing, not the book: is it fair, short, attributed to Crusoe, and recorded in tg-edits.md?) ==
+[slavery] after panel 12: What Crusoe thinks, and what we know:  Crusoe tells this as a business plan. In his time, many Europeans bought and sold African people as slaves, and Crusoe sees nothing wrong in it. Today we know that buying and selling people is always wrong. 
+[savages] after panel 22: What Crusoe thinks, and what we know:  This story is told by Crusoe himself, in a book written long ago. He calls the people he fears “savages.” People used that word then to look down on others, and we do not use it today. The book tells only Crusoe’s side of the story. As you read, ask: what does Crusoe think, and how might the other people see it? 
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) Summarize Crusoe’s successes in Brazil.
+   model: He learned how to make sugar, bought land, and planted food for two years. In the third year he planted tobacco and prepared to plant sugar cane the next year. He raised fifty rolls of cured tobacco.
+   mention: He bought land and planted food. (p. 21)
+   mention: He raised fifty rolls of tobacco. (p. 22)
+   TEACHER GUIDE ORIGINAL: 1. Summarize Crusoe's successes in Brazil. He learns how to make sugar so resolves to plant sugar cane. He buys as much land as he can afford and first plants food crops on it. He moves on to tobacco and harvests fifty rolls of it in addition to starting his sugar cane crop. All this takes only four years.
+[qa-2] (tg) Why is Crusoe not content with these successes?
+   model: He wanted to succeed faster instead of being content with a successful plantation. Looking back, he saw that this settled life could have given him the happy things his father recommended.
+   mention: His wealth increased. (p. 22)
+   mention: He wanted to succeed faster. (p. 22)
+   TEACHER GUIDE ORIGINAL: 2. Why is Crusoe not content with these successes? He is on the verge of achieving the kind of life his father had originally offered him, so his dissatisfaction is an echo of his earlier "rambling spirit." By saying he doesn't want to be "a rich man on my plantation," he implies he is again rejecting a settled, secure life. He is looking to succeed faster instead of through steady work.
+[qa-3] CORE (tg) What is the purpose of Crusoe’s voyage back to Guinea?
+   model: Three planters proposed a voyage to Guinea to buy slaves to divide among their plantations. Crusoe would manage the trading and get an equal share.
+   mention: The plan was to buy slaves in Guinea. (p. 24)
+   mention: He would manage the trading for an equal share. (p. 24)
+   TEACHER GUIDE ORIGINAL: 3. What is the purpose of Crusoe's voyage back to Guinea? He has told his neighbors how easy and cheap it is to buy slaves there so three of them ask him to head up a slaving expedition. They agree to fit out the ship if Crusoe will take charge of it and the trading in Africa. In return he will get an equal share of the slaves they will divide among themselves.
+[qa-4] (tg) What is important about the date on which Crusoe sets out on this voyage?
+   model: It was eight years to the day after he left his mother and father.
+   mention: He had left his mother and father. (p. 24)
+   mention: It was eight years to the day. (p. 24)
+   TEACHER GUIDE ORIGINAL: 4. What is important about the date on which Crusoe sets out on this voyage? It is eight years to the day after he ran away from home.
+[qa-5] (tg) Why does he call the date “an evil hour”?
+   model: Looking back, Crusoe knew this voyage led to disaster. He called boarding this voyage an act of a rebel and a fool, on the day eight years after he left his mother and father.
+   mention: He was looking back after the disaster. (p. 24)
+   mention: He had left his mother and father eight years before. (p. 24)
+   TEACHER GUIDE ORIGINAL: 5. Why does he call the date "an evil hour"? Not only did the original act cause him great hardship, but the narrator Crusoe knows that this voyage is headed for disaster as well. (This is one of several times Crusoe foreshadows impending disaster in the early stages of the novel. Students might be asked if they can remember similar examples of this device.)
+[qa-6] CORE (tg) Why do the men have very little chance of reaching shore, even in the small boat?
+   model: The sea was so high that they thought the boat could not live. They expected the surf near shore to dash it into pieces.
+   mention: The sea was very high. (p. 25)
+   mention: They expected the boat to break near shore. (p. 25-27)
+   TEACHER GUIDE ORIGINAL: 6. Why do the men have very little chance of reaching shore, even in the small boat? 37 The waves are very high and the surf will be so strong near the shore that they feel sure the boat will break up.
+[qa-7] CORE (tg) What details does Defoe use to make us realize how desperate Crusoe’s situation is once he is in the sea alone?
+   model: The sea buried him deeply, and he had only moments to breathe before another wave covered him. Waves threw him against a rock and knocked the breath out of him.
+   mention: He had little time to breathe. (p. 27)
+   mention: He was dashed against a rock. (p. 27)
+   TEACHER GUIDE ORIGINAL: 7. What details does Defoe use to make us realize how desperate Crusoe's situation is once he is in the sea alone? He emphasizes how deep Crusoe is buried in the sea and for what short amounts of time he comes up for air. He is almost "dashed" on a rock and has his breath knocked out of him. 7. Write an alternate title for this chapter and explain your choice. Answers will vary. 38
+[qa-8] (sample) Write an alternate title for this chapter and explain your choice.
+   model: One possible title is From Success to Disaster. Crusoe began with a successful plantation, but his new voyage left him alone on the shore.
+   mention: You offered another title. (p. 21-28)
+   mention: You explained it with the plantation and the disaster at sea. (p. 21-28)
+   TEACHER GUIDE ORIGINAL: 8. moderation (noun) 64
+
+== DEEP QUESTIONS ==
+[why] Why did Crusoe choose to become a planter?
+   premise: And seeing how well planters lived and how they grew rich suddenly, I resolved to become one. (p. 21)
+   starter: He chose this because...
+   checklist: He saw that planters lived well. (p. 21)
+   checklist: He saw that they grew rich suddenly. (p. 21)
+   talk: How can other people influence a choice?
+[compare] Compare his success in Brazil with his hopes for the next voyage.
+   premise: And now increasing in wealth, my head began to be full of projects beyond my reach. (p. 22)
+   starter: In Brazil he already had..., but he hoped...
+   checklist: His tobacco crop succeeded. (p. 22)
+   checklist: He still wanted to succeed faster. (p. 22)
+   talk: What can make success feel like too little?
+[whatif] What might have happened if the men had found smooth water near shore?
+   premise: We hoped we might happen into some smooth water, like the mouth of a river, but as we came nearer and nearer to shore, the land looked more frightful than the sea. (p. 27)
+   starter: If they had found smooth water, perhaps...
+   checklist: You used their hope of finding smooth water. (p. 27)
+   checklist: You explained what might have happened to the boat. (p. 27)
+   talk: Can a small change alter a dangerous journey?
+[judge] Was leaving his successful plantation a wise choice? Use two book facts. Either view is welcome.
+   premise: I told them I would go with all my heart, if they would look after my plantation. (p. 24)
+   starter: I think the choice was / was not wise because...
+   checklist: You said what you think. (p. 24)
+   checklist: You used one fact about his success. (p. 22)
+   checklist: You used a second fact about his choice or the voyage. (p. 24)
+   checklist: You explained how both facts support your view. (p. 24)
+   talk: How can we judge a choice without knowing its outcome?
+
+== PANELS ==
+--- panel 1 (Reader p. 21)
+  caption: In  Brazil , Crusoe lives with a good, honest man who owns a plantation.
+  alt text: In Brazil, Crusoe lives with a good, honest man who owns a plantation.
+  Crusoe: I can learn here.
+--- panel 2 (Reader p. 21)
+  caption: He learns how to make  sugar .
+  alt text: He learns how to make sugar.
+  Crusoe: So this is how sugar is made.
+--- panel 3 (Reader p. 21)
+  caption: Seeing the planters grow rich quickly, he decides to become a  planter  too.
+  alt text: Seeing the planters grow rich quickly, he decides to become a planter too.
+  Crusoe: I will become a planter.
+--- panel 4 (Reader p. 21)
+  caption: He buys as much  land  as he can afford.
+  alt text: He buys as much land as he can afford.
+  Crusoe: This is what my money can buy.
+--- panel 5 (Reader p. 21)
+  caption: For two years, he mainly plants crops for  food .
+  alt text: For two years, he mainly plants crops for food.
+  Crusoe: Food comes first.
+--- panel 6 (Reader p. 21-22)
+  caption: In the third year, he plants  tobacco  and prepares to plant sugar cane the next year.
+  alt text: In the third year, he plants tobacco and prepares to plant sugar cane the next year.
+  Crusoe: Now tobacco, and sugar cane next.
+--- panel 7 (Reader p. 22)
+  caption: He needs help and regrets parting with  Xury . He buys an enslaved person and a bond servant.
+  alt text: He needs help and regrets parting with Xury. He buys an enslaved person and a bond servant.
+  Crusoe: I should not have parted with Xury.
+--- panel 8 (Reader p. 22)
+  caption: His farm succeeds. He harvests  fifty rolls of tobacco , well cured.
+  alt text: His farm succeeds. He harvests fifty rolls of tobacco, well cured.
+  Crusoe: My plantation is doing well.
+--- panel 9 (Reader p. 22)
+  caption: As his wealth grows, his head fills with plans  beyond his reach .
+  alt text: As his wealth grows, his head fills with plans beyond his reach.
+  Crusoe: Could I rise still faster?
+--- panel 10 (Reader p. 22)
+  caption: Looking back, he sees that this life could have given him the happiness his  father  recommended.
+  alt text: Looking back, he sees that this life could have given him the happiness his father recommended.
+  Crusoe: Why could I not be content?
+--- panel 11 (Reader p. 22)
+  caption: He tells his fellow planters about trading on the coast of  Guinea , including buying enslaved people. They listen closely.
+  alt text: He tells his fellow planters about trading on the coast of Guinea, including buying enslaved people. They listen closely.
+  Crusoe: They listen closely to my account.
+--- panel 12 (Reader p. 24)
+  caption: Three planters make a secret proposal: send a ship to  Guinea  to bring enslaved people back for their plantations.
+  alt text: Three planters make a secret proposal: send a ship to Guinea to bring enslaved people back for their plantations.
+  Crusoe: They want me to manage the trading.
+--- panel 13 (Reader p. 24)
+  caption: Crusoe would get an  equal share  if he managed the trading.
+  alt text: Crusoe would get an equal share if he managed the trading.
+  Crusoe: They offer me an equal share.
+--- panel 14 (Reader p. 24)
+  caption: He agrees to go if the planters look after his plantation. Later he calls this obeying his fancy instead of his  reason .
+  alt text: He agrees to go if the planters look after his plantation. Later he calls this obeying his fancy instead of his reason.
+  Crusoe: Will you look after my plantation?
+--- panel 15 (Reader p. 24)
+  caption: He leaves  eight years to the day  after leaving his parents. Looking back, he calls it an evil hour.
+  alt text: He leaves eight years to the day after leaving his parents. Looking back, he calls it an evil hour.
+  Crusoe: Eight years since I left home.
+--- panel 16 (Reader p. 24)
+  caption: The ship carries six guns and fourteen men, besides the captain, his boy and Crusoe.
+  alt text: The ship carries six guns and fourteen men, besides the captain, his boy and Crusoe.
+  Crusoe: Our voyage has begun.
+--- panel 17 (Reader p. 24)
+  caption: Its only  cargo  is the small trade goods the men mean to exchange.
+  alt text: Its only cargo is the small trade goods the men mean to exchange.
+  Crusoe: These are the things we mean to trade.
+--- panel 18 (Reader p. 24)
+  caption: After crossing the equator, a violent  hurricane  blows the ship about for twelve days.
+  alt text: After crossing the equator, a violent hurricane blows the ship about for twelve days.
+  Crusoe: The wind carries us where it will.
+--- panel 19 (Reader p. 24)
+  caption: Crusoe expects the sea to swallow him. None of the men expects to survive.
+  alt text: Crusoe expects the sea to swallow him. None of the men expects to survive.
+  Crusoe: Will any of us survive?
+--- panel 20 (Reader p. 24-25)
+  caption: One man dies of fever; another man and the boy are washed overboard. When the crew can check their position, they are near the  River Orinoco .
+  alt text: One man dies of fever; another man and the boy are washed overboard. When the crew can check their position, they are near the River Orinoco.
+  Crusoe: Where has the storm carried us?
+--- panel 21 (Reader p. 25)
+  caption: The leaking ship heads toward  Barbados , hoping to find help.
+  alt text: The leaking ship heads toward Barbados, hoping to find help.
+  Crusoe: We need relief.
+--- panel 22 (Reader p. 25)
+  caption: A second storm drives them westward, away from trading routes. Crusoe fears the people he calls “savages.”
+  alt text: A second storm drives them westward, away from trading routes. Crusoe fears the people he calls “savages.”
+  Crusoe: We are being carried away again.
+--- panel 23 (Reader p. 25)
+  caption: One morning a sailor cries “land.” Almost at once, the ship  strikes sand  and stops.
+  alt text: One morning a sailor cries “land.” Almost at once, the ship strikes sand and stops.
+  Crusoe: Land—and now we are stuck!
+--- panel 24 (Reader p. 25)
+  caption: The men put the ship’s  boat  over the side. All eleven get into it.
+  alt text: The men put the ship’s boat over the side. All eleven get into it.
+  Crusoe: We must leave the ship.
+--- panel 25 (Reader p. 25)
+  caption: Their case looks  dismal : the waves are too high for the little boat.
+  alt text: Their case looks dismal: the waves are too high for the little boat.
+  Crusoe: The sea is so high.
+--- panel 26 (Reader p. 25-27)
+  caption: They row toward land, hoping for smooth water. The closer they get, the more frightening the shore looks.
+  alt text: They row toward land, hoping for smooth water. The closer they get, the more frightening the shore looks.
+  Crusoe: Is there a smooth place to land?
+--- panel 27 (Reader p. 27)
+  caption: A mountain-high wave overturns the boat and separates the men.
+  alt text: A mountain-high wave overturns the boat and separates the men.
+  Crusoe: A great wave is coming!
+--- panel 28 (Reader p. 27)
+  caption: Crusoe swims with all his strength. For a moment his head rises above water, giving him  breath and courage .
+  alt text: Crusoe swims with all his strength. For a moment his head rises above water, giving him breath and courage.
+  Crusoe: A breath—and new courage.
+--- panel 29 (Reader p. 27)
+  caption: Waves throw him against a  rock . He holds on until the water washes back.
+  alt text: Waves throw him against a rock. He holds on until the water washes back.
+  Crusoe: Hold on until the wave goes back.
+--- panel 30 (Reader p. 27-28)
+  caption: At last he climbs the cliffs and sits in the  grass , free from danger.
+  alt text: At last he climbs the cliffs and sits in the grass, free from danger.
+  Crusoe: At last, I am safe.
+--- vocabulary cargo: goods being transported for sale
+--- vocabulary dismal: hopeless, depressing
+--- vocabulary plantation: A large farm where crops are grown.
+--- vocabulary planter: A person who owns or runs a plantation.
+--- vocabulary cured: Dried and prepared so it will keep.
+--- vocabulary proposal: A plan offered for others to consider.
+--- vocabulary reason: Careful thought used to make a choice.
+--- vocabulary hurricane: A violent storm with very strong winds.
+--- vocabulary equator: An imaginary line around the middle of the earth.
+--- vocabulary surf: Waves that break near the shore.
+--- vocabulary league: An old measure of distance.
+--- vocabulary clambered: Climbed with difficulty, using hands and feet.
+--- true/false 1: Crusoe learned to make sugar in Brazil. He lived with a man who had a plantation (p. 21).
+--- true/false 2: Crusoe bought more land than his money allowed. He purchased as much land as his money would allow (p. 21).
+--- true/false 3: Crusoe was content to be a rich man on his plantation. He pursued his rash desires of rising fast (p. 22).
+--- true/false 4: Three planters made the proposal. Three of them came one morning (p. 24).
+--- true/false 5: The ship carried tobacco as its trade cargo. It had no cargo except toys meant to trade (p. 24).
+--- true/false 6: The leaking ship steered toward Barbados. They hoped to find relief there (p. 25).
+--- true/false 7: A great wave overturned the boat. The wave overturned it and separated the men (p. 27).
+--- true/false 8: Crusoe sat in the grass, free from danger. He clambered up the cliffs of the shore (p. 27-28).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book hadicontinuedasiwasihadr-ff9885e8: p.22 BOND SERVANT sidebar interrupts this sentence and splits earnestly as ear/nestly; continuous main text copied.
+  book theshipbeingveryleakywes-170b96c4: p.25 Orinoco map labels interrupt between find and relief; continuous main text copied.
+  book butshortlyasecondstormca-75585e83: p.25 Orinoco map labels interrupt the main-text sentence; labels and map dot omitted.
+  book wehadnosoonerlookedoutin-476bedf2: p.25 ORINOCO RIVER sidebar interrupts We had no / sooner; main text verified.
+  book thenifetchedanotherrunan-285c1bdc: pp.27-28: Then I fetched / another run is interrupted by the full-page illustration caption I HELD TO THE ROCK UNTIL THE WAVE WASHED BACK; continuous main-text sentence verified.
+  vocab plantation: Grade-4 dictionary meaning for a book word, not a quotation.
+  vocab planter: Grade-4 dictionary meaning for a book word, not a quotation.
+  vocab cured: Grade-4 dictionary meaning for a book word, not a quotation.
+  vocab proposal: Grade-4 dictionary meaning for a book word, not a quotation.
+  vocab reason: Grade-4 dictionary meaning for a book word, not a quotation.
+  vocab hurricane: Grade-4 dictionary meaning for a book word, not a quotation.
+  vocab equator: Grade-4 dictionary meaning for a book word, not a quotation.
+  vocab surf: Grade-4 dictionary meaning for a book word, not a quotation.
+  vocab league: Grade-4 dictionary meaning for a book word; conventional old distance gloss, about three miles.
+  vocab clambered: Grade-4 dictionary meaning for a book word, not a quotation.
+  evidence theshipbeingveryleakywes-170b96c4: Same p.25 map interruption; verified the main text.
+  evidence butshortlyasecondstormca-75585e83: Same p.25 map interruption, main text verified.
+  evidence wehadnosoonerlookedoutin-476bedf2: Same p.25 sidebar interruption, main text verified.
+  neg mc-12: The evidence says We had no sooner ... than the ship struck sand; no sooner expresses immediate sequence, not negation of striking sand.
+  evidence thenifetchedanotherrunan-285c1bdc: Same pp.27-28 illustration-caption interruption; complete main-text sentence verified.
+  evidence buticouldnotbecontentwit-954f075b: p.22 BOND SERVANT sidebar interrupts content and rash desires; continuous main text verified.
+  evidence theshipbeingveryleakywes-170b96c4: Same p.25 map interruption; verified the main text.
+  evidence thenifetchedanotherrunan-285c1bdc: Same pp.27-28 illustration-caption interruption; complete main-text sentence verified.
+  evidence thenifetchedanotherrunan-285c1bdc: Same pp.27-28 illustration-caption interruption; complete main-text sentence verified.
+  evidence theshipbeingveryleakywes-170b96c4: Same p.25 map interruption; verified the main text.

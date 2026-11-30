@@ -1,0 +1,10 @@
+# Chapter 20 source decisions
+
+- Reader printed pp.144–153; native heading-trimmed `extract.py` output is the source for read.txt, with physical Reader PDF page boundaries annotated as [p.N] for provenance checks. No tg-text.py.
+- Joan's voices are described as her belief, not externally verified supernatural appearances. Identifying the dauphin remains a legend; the Reader's possible explanation is not asserted as certain.
+- Official TG Timeline Image Card dates the Orléans victory1429 (native report). This official study fact is retained in timeline/keys; the Reader gives three days of fighting but no year. Semantic align exception documents provenance.
+- AP20.1 has eight cross-chapter matching items; its official f,b,g,a,d,h,c,e key is retained in keys.json as an unscored record. Word matching here uses this chapter's six Reader vocabulary definitions. Unit AssessmentQ24 is included verbatim with official answera.
+- Joan's injury, execution, and the unfair death sentence remain in restrained factual text; images show neither wounds nor death. White-banner soldiers have clean bandages without visible injuries, avoiding the false implication that all were unhurt. No stake or burning image.
+- Battle preparation and marching are shown without active combat. Visual subsets of armies/crowds are illustrative, not asserted exact historical group counts. The traveling band panel explicitly requests the Reader's seven people total.
+- Four exact TG study questions have sample Reader-based answers with15evidence sentences. Four TG parsed vocabulary words plus the two Reader idioms are included (native report warns four parsed versus six example lines).
+- TG court-recognition sample says Joan had likely never seen the dauphin; the Reader explicitly allows that she might have seen his picture on coins or banners. The comic preserves the legend label and does not assert she had never seen him. The TG governor explanation is not made a certain cause: QA retains the Reader's “for reasons no one really understands.”

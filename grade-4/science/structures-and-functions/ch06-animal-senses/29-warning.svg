@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.lab{font:700 44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:10px;stroke-linejoin:round}.labs{font-size:36px;font-weight:600}.labr{fill:#d1432f}.labg{fill:#2e7d3a}.labb{fill:#2f6f9a}.ln{stroke:#1f2f3d;stroke-width:4;fill:none;stroke-linecap:round}.arw{stroke:#d1432f;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}.arwb{stroke:#2f84b8;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-60}}@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.2s ease-in-out infinite}.flow{stroke-dasharray:24 36;animation:flow 1.2s linear infinite}.blink{animation:blink 1.6s ease-in-out infinite}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<path d="M1060,900 L1060,330" stroke="#4f9a3f" stroke-width="22" stroke-linecap="round"/>
+<path d="M1050,380 L990,400 L1050,414Z M1070,425 L1130,445 L1070,459Z" fill="#6f8f3a" stroke="#1f2f3d" stroke-width="3"/>
+<path d="M1050,470 L990,490 L1050,504Z M1070,515 L1130,535 L1070,549Z" fill="#6f8f3a" stroke="#1f2f3d" stroke-width="3"/>
+<path d="M1050,560 L990,580 L1050,594Z M1070,605 L1130,625 L1070,639Z" fill="#6f8f3a" stroke="#1f2f3d" stroke-width="3"/>
+<path d="M1050,650 L990,670 L1050,684Z M1070,695 L1130,715 L1070,729Z" fill="#6f8f3a" stroke="#1f2f3d" stroke-width="3"/>
+<path d="M1050,740 L990,760 L1050,774Z M1070,785 L1130,805 L1070,819Z" fill="#6f8f3a" stroke="#1f2f3d" stroke-width="3"/>
+<path d="M1050,830 L990,850 L1050,864Z M1070,875 L1130,895 L1070,909Z" fill="#6f8f3a" stroke="#1f2f3d" stroke-width="3"/>
+<path d="M420,640 L760,600 Q820,595 820,625 Q820,650 760,655 L700,660 Q900,650 900,690 Q900,720 820,715 L700,720 Q860,720 850,750 Q840,780 760,770 L620,770 Q520,800 420,780Z" fill="#f2c9a0" stroke="#1f2f3d" stroke-width="6"/>
+<path d="M930,560 l20,-20 l10,25 l20,-20" stroke="#d1432f" stroke-width="7" fill="none" stroke-linecap="round" class="blink" style="animation-delay:-0.0s"/>
+<path d="M940,630 l20,-20 l10,25 l20,-20" stroke="#d1432f" stroke-width="7" fill="none" stroke-linecap="round" class="blink" style="animation-delay:-0.4s"/>
+<path d="M950,700 l20,-20 l10,25 l20,-20" stroke="#d1432f" stroke-width="7" fill="none" stroke-linecap="round" class="blink" style="animation-delay:-0.8s"/>
+<text x="1350" y="560" class="lab labr mid" style="font-size:60px">pain</text>
+<text x="430" y="400" class="lab labr mid" style="font-size:50px">a warning signal</text>
+<text x="430" y="460" class="lab mid" style="font-size:40px">from the environment</text>
+<text x="560" y="860" class="lab labb mid" style="font-size:44px">the sense of touch</text>
+</svg>

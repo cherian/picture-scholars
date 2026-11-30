@@ -1,0 +1,8 @@
+{
+ "source": "Teacher Guide answer key (pdf p220): AP 5.1 = 1T 2F 3T 4T 5F 6T 7T 8T 9T; Unit Assessment Q6 = c. Vocabulary and Big Question points from TG pp. 63-69.",
+ "tf": [true, false, true, true, false, true, true, true, true],
+ "mc": { "0": 2 },
+ "vocab": ["manage", "Mass", "cathedral", "crown", "blessing", "alliance"],
+ "bqPoints": 8,
+ "timelineYears": ["800"]
+}

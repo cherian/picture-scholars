@@ -1,0 +1,25 @@
+# kind|key|reason   (every line read by eye in sr.txt / read.txt, 2026-10-12)
+book|iintendedtocomeagainandb-dd58b77e|p. 72-74: "I / intended to come again and bring a sack." is split by the p. 73 illustration caption (I GATHERED A HEAP OF GRAPES ... IN ANOTHER).
+book|wheniwasaboyiusedtodelig-9bc5fbf3|p. 77-78: "When I was a boy, I / used to delight..." is split by the p. 78 illustration caption (DURING THE NEXT SEASON I MADE BASKETS.).
+evidence|wheniwasaboyiusedtodelig-9bc5fbf3|same sentence as above (mc-20 evidence), split by the p. 78 caption.
+neg|mc-4|the evidence's "no" is in "when no grapes were to be had" (the purpose of raisins), not a negation of drying them.
+neg|mc-7|the evidence's "not" is in "not only pleasant to eat, but wholesome": an addition, not a negation.
+neg|mc-17|the evidence says it occurred to him "not to sow it all at first, so I saved a handful of each": the answer is the positive half.
+neg|mc-18|the evidence's "not" is in "not only firm, but the stakes ... were all shot out with long branches": an addition.
+vocab|brook|kid-level meaning; the book uses "brook" (p. 70) without defining it.
+vocab|cassava|kid-level meaning; the second sentence restates the book's own clause (p. 71) in plain words.
+vocab|sparingly|kid-level meaning; the book uses the word (p. 71) without defining it.
+vocab|flourishing|kid-level meaning; book p. 72 uses it without a definition.
+vocab|vale|kid-level meaning; book p. 72 uses it without a definition.
+vocab|wholesome|kid-level meaning; book p. 72 uses it without a definition.
+vocab|wretches|kid-level meaning; book p. 74 uses it without a definition.
+vocab|astonishment|kid-level meaning; book p. 75 uses it without a definition.
+vocab|pestered|kid-level meaning; book p. 76 uses it without a definition.
+vocab|anniversary|kid-level meaning; book p. 76 uses it without a definition.
+vocab|remarkable|kid-level meaning; book p. 76 uses it without a definition.
+vocab|stakes|kid-level meaning; book p. 77 uses it without a definition.
+vocab|pruned|kid-level meaning; book p. 77 uses it without a definition.
+vocab|brittle|kid-level meaning; book p. 77 uses it without a definition.
+vocab|wicker|kid-level meaning; book p. 78 ("wicker ware") uses it without a definition.
+vocab|vessels|kid-level meaning; book p. 79 uses it without a definition.
+vocab|bower|first sentence is a kid-level restatement; the second quotes the TG List 2 definition (C) word for word.

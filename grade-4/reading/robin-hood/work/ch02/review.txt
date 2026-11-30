@@ -1,0 +1,455 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] By the end of the summer, how many men had sworn loyalty to Robin?
+   * Eighty men
+     Forty men
+     Twenty men
+     Two hundred men
+   evidence: The band increased, till by the end of the summer eighty men had sworn loyalty.
+   explanation shown to the child: By the end of the summer eighty men had sworn loyalty (p. 23).
+[mc-2] Why did the poor people begin to like Robin Hood's men?
+   * They took from the rich and gave to the poor
+     They paid the poor to keep them hidden
+     They chased the Sheriff away from the town
+     They gave the poor free lessons in archery
+   evidence: The poor people first feared them, but when they found that Robin Hood’s men meant them no harm, but took from the rich and gave to the poor, they began to have a great liking for them.
+   explanation shown to the child: The outlaws meant them no harm, but took from the rich and gave to the poor (p. 23).
+[mc-3] What did Robin tell his men to do while he went toward Nottingham?
+   * Tarry within earshot of his bugle call
+     Follow close behind him on the road
+     Go hunting deep in the forest
+     Wait for him in Nottingham town
+   evidence: “But you tarry behind in the borders of the forest, within earshot of my bugle call.”
+   explanation shown to the child: He told them to tarry behind, within earshot of his bugle call (p. 23).
+[mc-4] What had turned the brook into a torrent?
+   * Recent rains
+     Melting snow
+     A broken dam
+     The sea tide
+   evidence: As he approached the stream, he saw that it had become swollen by recent rains into quite a torrent.
+   explanation shown to the child: It had become swollen by recent rains into quite a torrent (p. 23).
+[mc-5] Where did Robin and the stranger meet?
+   * At the middle of the log
+     At the edge of the wood
+     Inside the Sheriff's hall
+     At the door of the cave
+   evidence: They met at the middle of the log, and neither would yield an inch.
+   explanation shown to the child: They met at the middle of the log, and neither would yield an inch (p. 24).
+[mc-6] How much taller than Robin was the stranger?
+   * Almost a head taller
+     Twice as tall
+     An inch taller
+     Just as tall
+   evidence: He was almost a head taller than Robin.
+   explanation shown to the child: He was almost a head taller than Robin (p. 24).
+[mc-7] To whom did the stranger say he would give way?
+   * Only to a better man than himself
+     Only to the King himself
+     To anyone who asked him kindly
+     Only to the Sheriff of Nottingham
+   evidence: “Nay!” he retorted, “I give way only to a better man than myself.”
+   explanation shown to the child: He said, "I give way only to a better man than myself" (p. 24).
+[mc-8] What did Robin cut to fight with?
+   * A stout staff of oak
+     A long branch of ash
+     A thin willow switch
+     A sword from the camp
+   evidence: So saying, he leapt to his own bank again, laid aside his longbow and arrows, and cut a stout staff of oak, a good six feet in length.
+   explanation shown to the child: He cut a stout staff of oak, a good six feet in length (p. 24).
+[mc-9] How does the book describe the fight?
+   * Strength pitted against skill
+     A friendly game of tag
+     A quick fight that ended at once
+     A fight that Robin won easily
+   evidence: It was strength pitted against skill.
+   explanation shown to the child: It was strength pitted against skill (p. 25).
+[mc-10] For how long did each man stand firm without moving a foot?
+   * A good half hour
+     Two whole hours
+     Just a minute or two
+     All day long
+   evidence: Yet each stood firmly in his place, not moving backward or forward a foot for a good half hour.
+   explanation shown to the child: Each stood firmly in his place for a good half hour (p. 25).
+[mc-11] Why was Robin caught off his guard by the lucky blow?
+   * He looked to see the giant topple into the water
+     He slipped on the wet log
+     He turned to call his men
+     His staff broke in two
+   evidence: His stick had rested a moment while he looked to see the giant topple into the water, when down came a whack on his head that dropped Robin neatly into the stream.
+   explanation shown to the child: His stick had rested a moment while he looked to see the giant topple into the water (p. 27).
+[mc-12] What did the stranger do when Robin was in the stream?
+   * Thrust down his long staff to Robin
+     Walked away across the bridge
+     Jumped into the water after him
+     Called for the Sheriff's men
+   evidence: His opponent could not help laughing heartily, but he also thrust down his long staff to Robin, crying: “Lay hold of that!”
+   explanation shown to the child: He thrust down his long staff to Robin, crying, "Lay hold of that!" (p. 27).
+[mc-13] How did Robin call his men?
+   * He blew three shrill notes on his horn
+     He shouted their names loudly
+     He shot an arrow into the sky
+     He lit a fire for a signal
+   evidence: Then he picked up his horn, which lay near, and blew three shrill notes that echoed among the trees.
+   explanation shown to the child: He picked up his horn and blew three shrill notes (p. 27).
+[mc-14] How many yeomen burst out of the glade?
+   * Two dozen
+     Ten
+     A hundred
+     Eighty
+   evidence: from the glade two dozen yeomen burst, all clad in Lincoln green like Robin, with Will Stutely and the widow’s three sons at their head.
+   explanation shown to the child: From the glade two dozen yeomen burst, all clad in Lincoln green (pp. 27-28).
+[mc-15] Why did Robin tell his men to let the stranger go free?
+   * The fight was a fair one
+     The stranger was too strong for them
+     The stranger paid him gold
+     The Sheriff was coming
+   evidence: “Nay, let him go free,” said Robin. “The fight was a fair one.
+   explanation shown to the child: Robin said, "Let him go free. The fight was a fair one" (p. 28).
+[mc-16] Where had the stranger been going when he met Robin?
+   * To join Robin's company
+     To the Fair at Nottingham
+     To the Sheriff's house to work
+     Home to his family
+   evidence: “Then I am right sorry that I beat you,” exclaimed the man, “for I was on my way to join your company.
+   explanation shown to the child: He said he was on his way to join Robin's company (p. 28).
+[mc-17] What did men call the stranger where he came from?
+   * John Little
+     Will Scarlet
+     John the Giant
+     Much the Miller
+   evidence: “Where I came from, men call me John Little.”
+   explanation shown to the child: He said, "Where I came from, men call me John Little" (p. 29).
+[mc-18] Who christened the stranger "Little John"?
+   * Will Stutely
+     Robin Hood
+     The widow's eldest son
+     The Sheriff
+   evidence: Then Will Stutely, who loved a good joke, spoke up and said: “The infant in our household must be christened, and I’ll be his godfather.
+   explanation shown to the child: Will Stutely, who loved a good joke, said he would be his godfather and christened him (p. 29).
+[mc-19] What did Little John say he had hit at forty yards?
+   * An ash twig
+     A golden ring
+     A running deer
+     A crow in flight
+   evidence: “I have hit an ash twig at forty yards,” said Little John.
+   explanation shown to the child: He said, "I have hit an ash twig at forty yards" (p. 29).
+[mc-20] Where did the secret path to the hideaway lead?
+   * To a cave that was safe and a stronghold
+     To a castle on a hill
+     To a tower in Nottingham
+     To a boat on the river
+   evidence: Thus chatting pleasantly the band turned back into the woodland and toward their hideaway, where the trees were the thickest, the moss was the softest, and a secret path led to a cave that was both safe and a stronghold.
+   explanation shown to the child: A secret path led to a cave that was both safe and a stronghold (p. 30).
+
+== FACT OR FIB ==
+[tf-1] The Sheriff's traps caught many of the outlaws.  -> False   evidence: The Sheriff of Nottingham raged over the outlaws, but all his traps and searches failed to catch them.
+[tf-2] Robin had brown hair and brown eyes.  -> True   evidence: Thus saying, he strode merrily forward to the edge of the wood and paused there a moment, his agile body erect, his brown locks flowing, and his brown eyes watching the road.
+[tf-3] The rains had washed the log footbridge away.  -> False   evidence: The log footbridge was still there, but he had no sooner started across than he saw a tall stranger coming from the other side.
+[tf-4] Robin's staff was a full foot shorter than the stranger's.  -> True   evidence: Still, it was a full foot shorter than his opponent’s.
+[tf-5] The stranger shouted "Three!" and struck at once.  -> True   evidence: “Three!” roared the giant, striking at him instantly.
+[tf-6] Robin knocked the stranger into the stream.  -> False   evidence: His stick had rested a moment while he looked to see the giant topple into the water, when down came a whack on his head that dropped Robin neatly into the stream.
+[tf-7] Will Stutely wanted the lads to seize the stranger.  -> True   evidence: “Then shall he taste some of his own porridge,” said Will. “Seize him, lads!”
+[tf-8] The stranger was on his way to fight Robin Hood.  -> False   evidence: “Then I am right sorry that I beat you,” exclaimed the man, “for I was on my way to join your company.
+[tf-9] Will Stutely joked that the stranger was small of bone and muscle.  -> True   evidence: This stranger is so small of bone and muscle that his old name does not suit the purpose.”
+[tf-10] Under a mighty oak, the band found the rest of the band with two fat does.  -> True   evidence: Here under a mighty oak they found the rest of the band with two fat does.
+
+== ORDER ==
+  Robin and a tall stranger meet in the middle of the log.
+     evidence: They met at the middle of the log, and neither would yield an inch.
+  Robin cuts a stout staff of oak.
+     evidence: So saying, he leapt to his own bank again, laid aside his longbow and arrows, and cut a stout staff of oak, a good six feet in length.
+  A whack on the head drops Robin into the stream.
+     evidence: His stick had rested a moment while he looked to see the giant topple into the water, when down came a whack on his head that dropped Robin neatly into the stream.
+  Robin blows three shrill notes on his horn.
+     evidence: Then he picked up his horn, which lay near, and blew three shrill notes that echoed among the trees.
+  Will Stutely christens the stranger Little John.
+     evidence: Here Will paused long enough to fill a horn in the stream, and then he stood on tiptoe to splash the water on the giant: “I christen you Little John.”
+  The band feasts under a mighty oak.
+     evidence: And here they built a fire and sat down to the meat and ale, Robin Hood in the center, with Will Stutely on the one hand and Little John on the other.
+
+== CAUSE -> EFFECT ==
+  Robin Hood's men took from the rich and gave to the poor.  =>  They began to have a great liking for them.
+     evidence: The poor people first feared them, but when they found that Robin Hood’s men meant them no harm, but took from the rich and gave to the poor, they began to have a great liking for them.
+  Robin's stick rested while he looked to see the giant topple.  =>  A whack on his head dropped him into the stream.
+     evidence: His stick had rested a moment while he looked to see the giant topple into the water, when down came a whack on his head that dropped Robin neatly into the stream.
+  Robin blew three shrill notes on his horn.  =>  Two dozen yeomen burst from the glade.
+     evidence: Then he picked up his horn, which lay near, and blew three shrill notes that echoed among the trees. A moment of silence followed, then the rustling of leaves and crackling of twigs could be heard, and from the glade two dozen yeomen burst, all clad in Lincoln green like Robin, with Will Stutely and the widow’s three sons at their head.
+  The fight was a fair one.  =>  Robin said to let the stranger go free.
+     evidence: “Nay, let him go free,” said Robin. “The fight was a fair one.
+
+== BOOK QUOTES ("real words") ==
+[quote-better] "I give way only to a better man than myself." said by the stranger (p. 24)
+   attribution sentence: The stranger smiled.
+[quote-footbridge] "This fellow would not let me pass the footbridge" said by Robin (p. 28)
+   attribution sentence: “This fellow would not let me pass the footbridge,” replied Robin, “and when I tickled him in the ribs he answered with a pat on my head that sent me in the stream.”
+[quote-christen] "I christen you Little John." said by Will Stutely (p. 29)
+   attribution sentence: Then Will Stutely, who loved a good joke, spoke up and said: “The infant in our household must be christened, and I’ll be his godfather.
+[quote-ash] "I have hit an ash twig at forty yards" said by Little John (p. 29)
+   attribution sentence: “I have hit an ash twig at forty yards,” said Little John.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['agile', 'drubbing', 'friendship', 'horn', 'loyalty', 'nimble', 'porridge', 'skill', 'staff', 'stronghold', 'tarry', 'torrent', 'yield']
+bank tg: words = ['ruddy', 'tarry']
+[fill-loyalty] (book, p. 23) The band increased, till by the end of the summer eighty men had sworn ___.
+   -> ['loyalty']
+[fill-torrent] (book, p. 23) As he approached the stream, he saw that it had become swollen by recent rains into quite a ___.
+   -> ['torrent']
+[fill-yield] (book, p. 24) They met at the middle of the log, and neither would ___ an inch.
+   -> ['yield']
+[fill-staff] (book, p. 24) So saying, he leapt to his own bank again, laid aside his longbow and arrows, and cut a stout ___ of oak, a good six feet in length.
+   -> ['staff']
+[fill-nimble] (book, p. 25) Fortunately for Robin he was quick and ___, for the blow that grazed his shoulder would have felled an ox.
+   -> ['nimble']
+[fill-skill] (book, p. 25) It was strength pitted against ___.
+   -> ['skill']
+[fill-horn] (book, p. 27) Then he picked up his ___, which lay near, and blew three shrill notes that echoed among the trees.
+   -> ['horn']
+[fill-friendship] (book, p. 29) As the others laughed, the two men clasped hands, and the strong ___ of a lifetime began.
+   -> ['friendship']
+[fill-stronghold] (book, p. 30) Thus chatting pleasantly the band turned back into the woodland and toward their hideaway, where the trees were the thickest, the moss was the softest, and a secret path led to a cave that was both safe and a ___.
+   -> ['stronghold']
+[fill-drubbing] (book, p. 30) Robin was happy with the day’s adventure, even though he had got a ___; for sore ribs and heads will heal, and it’s not every day that one can find a friend as true as Little John.
+   -> ['drubbing']
+[fill-tarry] (book, p. 23) “But you ___ behind in the borders of the forest, within earshot of my bugle call.”
+   -> ['tarry']
+[fill-agile] (book, p. 23) Thus saying, he strode merrily forward to the edge of the wood and paused there a moment, his ___ body erect, his brown locks flowing, and his brown eyes watching the road.
+   -> ['agile']
+[fill-l1p1-8] (tg, TG List 1, Part I, item 8, p. 23) Robin and his followers knew better than to ___ in Nottingham after the tournament; if they lingered, they might find themselves in prison.
+   -> ['tarry']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (sample) How do the poor people of Nottingham feel about Robin and his men? Why?
+   model: At first the poor people feared them. But when they found that Robin Hood’s men meant them no harm, and took from the rich and gave to the poor, they began to have a great liking for them.
+   mention: At first they feared them (p. 23)
+   mention: Then they liked them, because the outlaws took from the rich and gave to the poor (p. 23)
+   TEACHER GUIDE ORIGINAL: 1. How do the poor people of Nottingham feel about Robin and his men? Why?
+[qa-2] CORE (sample) Describe the meeting between Robin and the man on the bridge. What advantage does the stranger have in the fight? What is Robin’s advantage? Who wins?
+   model: They met at the middle of the log footbridge, and neither would yield an inch, so they had a fight with staffs. The stranger was almost a head taller, his staff was a foot longer, and he had great strength. Robin was quick and nimble. It was strength pitted against skill. The stranger won: a whack on the head dropped Robin into the stream.
+   mention: They met in the middle of the log, and neither would yield (p. 24)
+   mention: The stranger was taller and stronger, with a longer staff (p. 24-25)
+   mention: Robin was quick and nimble (p. 25)
+   mention: The stranger won: Robin fell into the stream (p. 27)
+   TEACHER GUIDE ORIGINAL: 2. Describe the meeting between Robin and the man on the bridge. What advantage does the stranger have in the fight? What is Robin’s advantage? Who wins?
+[qa-3] CORE (sample) Why doesn’t Robin allow his men to throw the stranger into the stream for revenge?
+   model: Will Stutely wanted the stranger to "taste some of his own porridge." But Robin said, "Nay, let him go free," because "the fight was a fair one."
+   mention: Will Stutely wanted to pay the stranger back (p. 28)
+   mention: Robin said the fight was a fair one (p. 28)
+   TEACHER GUIDE ORIGINAL: 3. Why doesn’t Robin allow his men to throw the stranger into the stream for revenge?
+[qa-4] CORE (sample) How does Little John get his name?
+   model: His name was John Little. Will Stutely, who loved a good joke, said the stranger was so small of bone and muscle that his old name did not suit him, but he was a giant. Will splashed water from a horn on him and said, "I christen you Little John."
+   mention: His name was John Little (p. 29)
+   mention: Will Stutely made a joke about how small he was (p. 29)
+   mention: Will splashed water on him and christened him Little John (p. 29)
+   TEACHER GUIDE ORIGINAL: 4. How does Little John get his name? QUESTIONS FOR FURTHER DISCUSSION 1. Describe Robin’s reaction to being beaten by Little John. Were you surprised by it? Why do you think they become such fast friends? 2. The last paragraph of the story presents the setting of the Robin Hood tales, the greenwood. Describe it. 3. What details about Robin Hood’s appearance does this chapter reveal? About Little John’s? Draw a picture showing how you imagine each one.
+
+== DEEP QUESTIONS ==
+[why] Why did Robin tell his men to let the stranger go free?
+   premise: Will Stutely told the lads to seize the stranger. (p. 28)
+   premise: Robin said, "Let him go free. The fight was a fair one." (p. 28)
+   starter: Robin let the stranger go free because...
+   checklist: The fight was a fair one. (p. 28)
+   checklist: Will Stutely wanted the stranger to "taste some of his own porridge." (p. 28)
+   talk: What does it mean to lose a fair fight well?
+[compare] Compare how Robin and the stranger fought. How were they different?
+   premise: It was strength pitted against skill. (p. 25)
+   premise: The stranger's mighty blows went whistling around Robin's ducking head, while Robin dodged his blows lightly. (p. 25)
+   starter: The stranger fought with... but Robin fought with...
+   checklist: The stranger was strong: one blow would have felled an ox. (p. 25)
+   checklist: Robin was quick and nimble and dodged lightly. (p. 25)
+   checklist: Robin's staff was a foot shorter than the stranger's. (p. 24)
+   talk: Which would you rather have in a contest: strength or skill? Why?
+[whatif] What if Robin had given way and let the stranger cross the log first?
+   premise: Neither would yield an inch. (p. 24)
+   premise: The stranger was on his way to join Robin's company. (p. 28)
+   starter: If Robin had given way, maybe...
+   checklist: You said what might have happened on the bridge. (p. 24)
+   checklist: You remembered the stranger was on his way to join the band anyway. (p. 28)
+   checklist: You thought about how the two men might have met another way. (p. 29)
+   talk: Can a quarrel ever end in a friendship? Has that happened to you?
+[judge] Robin and the stranger fought because neither would give way on the bridge. Was the fight a good idea? Use two facts from the book.
+   premise: Robin fell into the stream and said, "My head hums like a beehive." (p. 27)
+   premise: After the fight the two men clasped hands, and the strong friendship of a lifetime began. (p. 29)
+   starter: I think the fight was / was not a good idea, because...
+   checklist: You said what you think. (p. 29)
+   checklist: You used one fact, such as Robin falling into the stream. (p. 27)
+   checklist: You used a second fact, such as the friendship that began. (p. 29)
+   checklist: You explained how your facts support what you think. Either side can be a good answer. (p. 22-30)
+   talk: The book says sore ribs and heads will heal. Do you agree that the friend was worth it?
+
+== PANELS ==
+--- panel 1 (Reader p. 22)
+  caption: All that summer Robin Hood and his  merry men  roamed Sherwood Forest. Stories of their deeds spread across the land.
+  alt text: Robin Hood and his men in green walk together through Sherwood Forest.
+  Robin Hood: What a summer, lads!
+--- panel 2 (Reader p. 22-23)
+  caption: The  Sheriff of Nottingham  raged about the outlaws. But all his traps and searches  failed  to catch them.
+  alt text: The lean Sheriff shouts angrily at his guards.
+  The Sheriff: Find those outlaws!
+--- panel 3 (Reader p. 23)
+  caption: At first the poor people were afraid of the outlaws. But the outlaws meant them no harm: they  took from the rich and gave to the poor . Soon the poor people liked them very much.
+  alt text: An outlaw in green hands food to a poor family at their cottage door.
+  A poor woman: Bless you, good outlaw!
+--- panel 4 (Reader p. 23)
+  caption: The band grew and grew. By the end of the summer,  eighty men  had sworn loyalty to Robin.
+  alt text: A large band of outlaws in green gathers under a huge oak.
+  Will Stutely: Eighty men, all loyal!
+--- panel 5 (Reader p. 23)
+  caption: But quiet days seemed  dull  to Robin. One morning he slung his  quiver  over his shoulder. He wanted to see the road to Nottingham. His men had to  tarry  (wait) near the edge of the forest, close enough to hear his bugle.
+  alt text: Robin slings his quiver over his shoulder, ready for adventure.
+  Robin Hood: Stay within earshot of my bugle call.
+--- panel 6 (Reader p. 23)
+  caption: At the edge of the wood Robin paused. He stood straight and  agile , his brown hair flowing, his brown eyes watching the road.
+  alt text: Robin stands at the edge of the forest, watching the road.
+  Robin Hood: The road to Nottingham is clear.
+--- panel 7 (Reader p. 23)
+  caption: He took a shortcut path across a  brook . Recent rains had made the stream swell into a  torrent : a fast, rushing flood.
+  alt text: A brook rushes high and fast under a single log bridge.
+  Robin Hood: The rain has made it a torrent!
+--- panel 8 (Reader p. 23-24)
+  caption: The log footbridge was still there. But as soon as Robin started across, he saw a  tall stranger  coming from the other side.
+  alt text: Robin steps onto the log as a tall stranger steps on from the other side.
+  Robin Hood: Who is that?
+--- panel 9 (Reader p. 24)
+  caption: Each hurried to cross first. They met in the  middle  of the log, and neither would  yield  (give way) an inch!
+  alt text: Robin and the stranger stand nose to nose in the middle of the log.
+  Robin Hood: Give way, fellow!
+--- panel 10 (Reader p. 24)
+  caption: The stranger smiled. He was almost a  head taller  than Robin. He said he would give way only to a  better man  than himself.
+  alt text: The tall stranger smiles down at Robin.
+  The stranger: I give way only to a better man than myself.
+--- panel 11 (Reader p. 24)
+  caption: Robin said he would show him a better man. The stranger only laughed. He said he had looked for this better man his whole life long: so show him!
+  alt text: The stranger laughs loudly, his hands on his staff.
+  The stranger: Therefore show him to me!
+--- panel 12 (Reader p. 24)
+  caption: Robin jumped back to his bank, laid down his longbow and arrows, and cut a stout  staff  of oak, six feet long. He called it a  cudgel .
+  alt text: On the bank, Robin cuts a staff from an oak tree.
+  Robin Hood: A good oak staff. Now we shall see!
+--- panel 13 (Reader p. 24)
+  caption: Even so, Robin's staff was a full  foot shorter  than the stranger's.
+  alt text: Two long staffs side by side: one is clearly shorter.
+  Robin Hood: His staff is longer than mine...
+--- panel 14 (Reader p. 24-25)
+  caption: Robin said an archery match would have been easier for him. But there are other tunes in England besides the one an arrow sings! He whirled his staff above his head.
+  alt text: Robin whirls his staff above his head on the log.
+  Robin Hood: Make ready! One! Two!
+--- panel 15 (Reader p. 25)
+  caption: “Three!” roared the giant, and he struck at once!
+  alt text: The giant strikes at Robin with his long staff.
+  The stranger: Three!
+--- panel 16 (Reader p. 25)
+  caption: Luckily Robin was quick and  nimble . The blow that grazed his shoulder would have knocked down an ox!
+  alt text: Robin swerves quickly as the staff grazes his shoulder.
+  Robin Hood: That would have felled an ox!
+--- panel 17 (Reader p. 25)
+  caption: Whack! Whack! Whack! The fight was fast and furious. It was  strength  against  skill .
+  alt text: The two men fight with staffs on the log, blows flying.
+  The staffs: Whack!
+  The staffs: Whack!
+--- panel 18 (Reader p. 25)
+  caption: Neither moved backward or forward a foot for a good  half hour ! The giant's face grew red, and he snorted like a  bull .
+  alt text: The red-faced giant snorts like a bull while Robin keeps dodging.
+  Robin Hood: He snorts like a bull!
+--- panel 19 (Reader p. 25-27)
+  caption: Robin dodged his blows lightly. Then he sprang in quickly and gave the stranger a hard blow on the  ribs . The giant reeled and nearly fell.
+  alt text: Robin darts in and strikes the giant on the ribs.
+  The stranger: By my life, you can hit hard!
+--- panel 20 (Reader p. 27)
+  caption: Robin's stick rested for a moment while he looked to see the giant topple into the water. That was a mistake! A  lucky blow  came down on his head, and Robin fell neatly into the  stream .
+  alt text: Robin tumbles off the log into the rushing water with a big splash.
+  The stream: Splash!
+--- panel 21 (Reader p. 27)
+  caption: Dazed, Robin grabbed at the reeds. The stranger could not help laughing, but he held down his long staff to help.
+  alt text: The giant laughs and holds his staff down to Robin in the water.
+  The stranger: Lay hold of that!
+--- panel 22 (Reader p. 27)
+  caption: Robin was hauled to dry land like a  fish . He lay on the warm bank, then sat up and rubbed his head.
+  alt text: Robin sits on the bank, dripping wet, rubbing his head.
+  Robin Hood: My head hums like a beehive!
+--- panel 23 (Reader p. 27)
+  caption: Robin picked up his  horn  and blew  three shrill notes  that echoed among the trees.
+  alt text: Robin blows his horn on the bank of the stream.
+  The horn: Toot! Toot! Toot!
+--- panel 24 (Reader p. 27-28)
+  caption: Out of the glade burst  two dozen  yeomen, all dressed in Lincoln green like Robin. Will Stutely and the widow's three sons led them.
+  alt text: A crowd of outlaws in green bursts out of the trees.
+  Will Stutely: Good master, how is this?
+--- panel 25 (Reader p. 28)
+  caption: There was not a dry thread on Robin! When Will heard what happened, he wanted the stranger to taste some of his own  porridge  (to get what he gave).
+  alt text: Will Stutely points at the stranger, and the outlaws move toward him.
+  Will Stutely: Seize him, lads!
+--- panel 26 (Reader p. 28)
+  caption: But Robin said, let him go free. The fight had been a  fair  one. The stranger said he liked Robin and wanted to know his name.
+  alt text: Robin holds up his hand to stop his men.
+  Robin Hood: Let him go free. The fight was a fair one.
+--- panel 27 (Reader p. 28)
+  caption: When he heard the name  Robin Hood , the stranger was sorry. He had been on his way to  join  Robin's band! Now he feared Robin would not have him.
+  alt text: The giant puts his hand on his heart, looking sorry.
+  The stranger: I was on my way to join your company!
+--- panel 28 (Reader p. 29)
+  caption: Robin was glad, “though I did all the falling!” The others laughed, and the two men clasped hands. A  friendship  for life began.
+  alt text: Robin and the giant clasp hands as the outlaws laugh.
+  Robin Hood: I did all the falling!
+--- panel 29 (Reader p. 29)
+  caption: The stranger said, “Men call me  John Little .” Robin asked for his whole mind, body and heart. John gave his  bond  (his promise), on his life.
+  alt text: The giant gives Robin his word, hand on heart.
+  John Little: I give the bond, on my life.
+--- panel 30 (Reader p. 29)
+  caption: Will Stutely made a joke. He said the stranger was so  small  that his old name did not suit him. (He was a giant!) Will stood on tiptoe, splashed water on him, and said, “I christen you  Little John .”
+  alt text: Will Stutely stands on tiptoe and splashes water on the giant.
+  Will Stutely: I christen you Little John!
+--- panel 31 (Reader p. 29)
+  caption: Robin gave Little John a bow and a full sheath of arrows. Could he shoot as well as he fought? Little John said he had hit an  ash twig  at forty yards.
+  alt text: Robin hands Little John a bow and a sheath of arrows.
+  Little John: I have hit an ash twig at forty yards.
+--- panel 32 (Reader p. 30)
+  caption: The band went to their  hideaway , where the trees were thickest and the moss softest. A secret path led to a  cave  that was safe and a  stronghold .
+  alt text: A secret path leads to a cave under thick trees and soft moss.
+  Robin Hood: Our secret stronghold.
+--- panel 33 (Reader p. 30)
+  caption: Under a mighty oak they built a fire and feasted. Robin sat in the center, with Will Stutely on one side and Little John on the other. Sore ribs and heads will heal, but a friend as  true  as Little John is rare!
+  alt text: Robin sits by the fire between Will Stutely and Little John.
+  Robin Hood: A drubbing, but a true friend!
+--- vocabulary mettle: An attitude of courage and endurance.
+--- vocabulary stronghold: A fort.
+--- vocabulary quiver: A case for carrying arrows.
+--- vocabulary tarry: To stay and wait.
+--- vocabulary agile: Able to move quickly and easily.
+--- vocabulary torrent: A fast, rushing flood of water.
+--- vocabulary yield: To give way and let someone else go first.
+--- vocabulary cudgel: A stout wooden stick used for fighting.
+--- vocabulary nimble: Quick and light in moving.
+--- vocabulary bond: A promise that you must keep.
+--- vocabulary christen: To give someone a name, often by splashing water on them.
+--- vocabulary drubbing: A beating; losing a fight badly.
+--- true/false 1: The Sheriff's traps caught many of the outlaws. Fib. All his traps and searches failed to catch them (pp. 22-23).
+--- true/false 2: Robin had brown hair and brown eyes. True. The book tells of his brown locks and his brown eyes (p. 23).
+--- true/false 3: The rains had washed the log footbridge away. Fib. The log footbridge was still there (pp. 23-24).
+--- true/false 4: Robin's staff was a full foot shorter than the stranger's. True. It was a full foot shorter than his opponent's (p. 24).
+--- true/false 5: The stranger shouted "Three!" and struck at once. True. "Three!" roared the giant, striking at him instantly (p. 25).
+--- true/false 6: Robin knocked the stranger into the stream. Fib. A whack on his head dropped Robin into the stream (p. 27).
+--- true/false 7: Will Stutely wanted the lads to seize the stranger. True. Will said, "Seize him, lads!" (p. 28).
+--- true/false 8: The stranger was on his way to fight Robin Hood. Fib. He was on his way to join Robin's company (p. 28).
+--- true/false 9: Will Stutely joked that the stranger was small of bone and muscle. True. Will loved a good joke: the stranger was a giant (p. 29).
+--- true/false 10: Under a mighty oak, the band found the rest of the band with two fat does. True. Here under a mighty oak they found the rest of the band with two fat does (p. 30).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab quiver: kid-level meaning (not a Teacher's Guide word); book p. 23 ("slung his quiver over his shoulder") uses it without a definition.
+  vocab tarry: kid-level meaning; book p. 23 ("you tarry behind") uses it without a definition.
+  vocab agile: kid-level meaning; book p. 23 ("his agile body erect") uses it without a definition.
+  vocab torrent: kid-level meaning; book p. 23 ("swollen by recent rains into quite a torrent") uses it without a definition.
+  vocab yield: kid-level meaning; book p. 24 ("neither would yield an inch", followed by "Give way") uses it without a definition.
+  vocab cudgel: kid-level meaning; book p. 24 ("cut a cudgel") uses it without a definition.
+  vocab nimble: kid-level meaning; book p. 25 ("quick and nimble") uses it without a definition.
+  vocab bond: kid-level meaning; book p. 29 ("I give the bond, on my life") uses it without a definition.
+  vocab christen: kid-level meaning drawn from the book: Will splashes water on the giant and names him (p. 29).
+  vocab drubbing: kid-level meaning; book p. 30 ("even though he had got a drubbing") uses it without a definition.
+  neg mc-2: the evidence's "no" is in "meant them no harm"; the answer (took from the rich and gave to the poor) is stated positively in the same sentence.
+  neg mc-5: the evidence's "neither would yield" is the second clause; "They met at the middle of the log" is stated positively.
+  neg mc-10: the evidence's "not moving backward or forward a foot" is what the question asks about; the time (a good half hour) is stated positively.
+  neg mc-12: the evidence's "could not help laughing" is about laughing; "he also thrust down his long staff to Robin" is stated positively.
+  neg tf-9: the evidence's "does not suit the purpose" is about his old name; "so small of bone and muscle" (Will's joke) is stated positively.

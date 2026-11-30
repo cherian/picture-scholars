@@ -1,0 +1,6 @@
+# Require maintainer review by default, including unit manifests and index pages.
+* @cherian
+
+# Chapter content and supporting evidence are covered by CI validation.
+/grade-*/*/*/ch*/
+/grade-*/*/*/work/

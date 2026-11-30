@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 11: How Robin Hood Came Before Queen Eleanor ==
+Reader text: 282 lines (pdf p141-153); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

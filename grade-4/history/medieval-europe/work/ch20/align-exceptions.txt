@@ -1,0 +1,3 @@
+neg|mc-practice-2|The evidence says Joan was a simple peasant girl and negates only being a well-educated noblewoman; the marked answer preserves the positive clause.
+neg|mc-practice-13|The evidence negates telling Joan, not making deals with the Burgundians and English; the marked answer preserves the named groups.
+num|1429|The native extract.py Chapter20 report explicitly gives 1429 in the official Timeline Image Card; the compressed TG timeline line is not found by the number checker.

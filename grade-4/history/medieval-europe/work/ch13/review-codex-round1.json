@@ -1,0 +1,18 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "48767750b94200e4ed07ecbb0706654f03b08321841483d2fb45fa4a0463528c",
+ "reviewed_at": "2026-10-31T18:00:00",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "tf-book",
+   "problem": "Likelihood 4/5; impact 2/5. The explanation claims the book recorded rent and taxes owed. The Reader says the survey helped William track these payments, without stating that the debts themselves were recorded.",
+   "quote": "It allowed him to keep track of all the rent and taxes that were due to him.",
+   "page": "p. 99",
+   "fix": "Replace the explanation with: \"True. The book helped William keep track of rent and taxes due to him. (p. 99)\"",
+   "id": "F1",
+   "status": "open"
+  }
+ ]
+}

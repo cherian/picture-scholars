@@ -1,0 +1,176 @@
+{
+  "02-grace-and-mass": {
+    "0": {
+      "x": 3,
+      "w": 28,
+      "sx": 16
+    }
+  },
+  "04-scarlet-minstrel": {
+    "0": {
+      "sx": 41
+    }
+  },
+  "06-bring-him-to-me": {
+    "0": {
+      "sx": 32
+    }
+  },
+  "07-changed-singer": {
+    "0": {
+      "x": 54,
+      "w": 44
+    }
+  },
+  "08-stand-off": {
+    "0": {
+      "sx": 32
+    }
+  },
+  "10-sad-tale": {
+    "0": {
+      "sx": 36
+    },
+    "1": {
+      "sx": 55
+    }
+  },
+  "11-land-and-title": {
+    "0": {
+      "x": 3,
+      "w": 47,
+      "sx": 37
+    }
+  },
+  "12-could-not-reach-him": {
+    "0": {
+      "sx": 41
+    }
+  },
+  "13-seven-year-ring": {
+    "0": {
+      "sx": 47
+    }
+  },
+  "14-allan-pledges-service": {
+    "0": {
+      "sx": 64
+    }
+  },
+  "15-plympton-orders": {
+    "0": {
+      "x": 27,
+      "w": 46,
+      "sx": 45
+    }
+  },
+  "16-porridge-order": {
+    "0": {
+      "sx": 25
+    }
+  },
+  "17-wedding-clothes": {
+    "0": {
+      "sx": 34
+    }
+  },
+  "18-friars-order": {
+    "0": {
+      "sx": 40
+    }
+  },
+  "21-three-tunes": {
+    "0": {
+      "sx": 38
+    }
+  },
+  "22-old-knight-arrives": {
+    "0": {
+      "x": 54,
+      "w": 44
+    }
+  },
+  "26-walk-to-altar": {
+    "0": {
+      "sx": 39
+    }
+  },
+  "27-three-bugle-notes": {
+    "0": {
+      "sx": 32
+    }
+  },
+  "29-altar-rail": {
+    "0": {
+      "sx": 24
+    }
+  },
+  "30-stutely-enters": {
+    "0": {
+      "sx": 52,
+      "x": 16,
+      "w": 44
+    }
+  },
+  "32-her-choice": {
+    "0": {
+      "sx": 22
+    }
+  },
+  "33-banns-objection": {
+    "0": {
+      "x": 53,
+      "w": 44,
+      "sx": 78
+    }
+  },
+  "35-john-cries-banns": {
+    "0": {
+      "sx": 64,
+      "x": 43,
+      "y": 0,
+      "w": 53
+    }
+  },
+  "36-tuck-steps-forward": {
+    "0": {
+      "x": 47,
+      "w": 49,
+      "sx": 62
+    }
+  },
+  "37-before-the-friar": {
+    "0": {
+      "x": 53,
+      "y": 0,
+      "w": 26,
+      "sx": 63
+    },
+    "1": {
+      "x": 3,
+      "y": 0,
+      "w": 39,
+      "sx": 18
+    }
+  },
+  "09-put-down-your-bow": {
+    "0": {
+      "sx": 61,
+      "x": 8,
+      "w": 55
+    }
+  },
+  "25-courage-lady": {
+    "0": {
+      "sx": 37,
+      "y": 0
+    }
+  },
+  "34-borrowed-frock": {
+    "0": {
+      "sx": 32,
+      "x": 3,
+      "w": 34
+    }
+  }
+}

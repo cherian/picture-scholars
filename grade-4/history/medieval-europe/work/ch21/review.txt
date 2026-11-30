@@ -1,0 +1,369 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-florence] Where does the Reader ask you to imagine living?
+   * Florence, Italy
+     London, England
+     Paris, France
+     Rome, Italy
+   evidence: Imagine that you are a ten-year-old child living in Florence, Italy, in the year 1348.
+   explanation shown to the child: Imagine living in Florence, Italy. (p. 154)
+[mc-errand] Where have the parents sent the child?
+     A university
+   * A nearby market
+     A royal court
+     A monastery
+   evidence: You have been sent by your parents to a nearby market.
+   explanation shown to the child: The child has been sent to a nearby market. (p. 154)
+[mc-sleep] What happened to some people with the illness?
+     They grew wings.
+     They became kings.
+   * They fell into a deep sleep.
+     They learned to sail.
+   evidence: Some would fall into a deep sleep.
+   explanation shown to the child: Some fell into a deep sleep. (p. 156)
+[mc-origin] Where does the plague seem to have started?
+     England
+     Norway
+     France
+   * Asia
+   evidence: This plague seems to have started in Asia in the 1320s.
+   explanation shown to the child: It seems to have started in Asia. (p. 156)
+[mc-fleas] What is thought to have carried the plague?
+   * Fleas nesting in the fur of rodents
+     Books carried by scholars
+     Seeds carried by farmers
+     Coins carried by lords
+   evidence: It is thought to have been carried by fleas nesting in the fur of rodents.
+   explanation shown to the child: It is thought to have been carried by fleas nesting in rodents’ fur. (p. 156)
+[mc-ships] How did the rodents reach cities in southern Europe?
+     They flew over the mountains.
+   * They crawled onto ships.
+     They rode in royal carriages.
+     They walked from Greenland.
+   evidence: These rodents crawled onto ships and brought the infected fleas with them to cities in southern Europe, especially to Sicily, in 1347.
+   explanation shown to the child: Rodents crawled onto ships and brought infected fleas. (p. 156)
+[mc-years] How long did the worst outbreak last?
+     One year
+     Ten years
+   * Four years
+     A hundred years
+   evidence: The worst outbreak of the Black Death lasted for four years, between 1347 and 1350.
+   explanation shown to the child: The worst outbreak lasted four years. (p. 157)
+[mc-estimate] What share of Europe’s population is estimated to have died?
+     One-tenth
+     All of it
+     Two-thirds everywhere
+   * One-third
+   evidence: It is estimated that about 25 million people, or one-third of the population, died of the plague.
+   explanation shown to the child: The Reader estimates about one-third of the population. (p. 157)
+[mc-move] Where did survivors move?
+   * Larger towns
+     Only Greenland
+     Royal bedrooms
+     Empty ships
+   evidence: People who survived moved to larger towns.
+   explanation shown to the child: Survivors moved to larger towns. (p. 157)
+[mc-rebuild] What did people do once the Black Death had passed?
+     Stopped all farming
+   * Rebuilt and restored their communities
+     Closed every town
+     Abandoned all mills
+   evidence: Once the Black Death had passed, people started to rebuild and restore their communities.
+   explanation shown to the child: People rebuilt and restored their communities. (p. 158)
+[mc-buy] What could serfs buy over time?
+     Crowns and armies
+     Only books
+   * Their own land and freedom
+     Ships and cannons
+   evidence: Over time, serfs were able to buy their own land as well as their freedom.
+   explanation shown to the child: Serfs could buy their own land and freedom. (p. 158)
+[mc-unit-q25] How did the Black Death help improve working conditions for serfs?
+   * The death of so many people meant that serf labor was now more valuable, so serfs could demand better treatment.
+     Many lords gave their manors to serfs because they were afraid of getting sick.
+     The manor lords became more religious and kinder to their serfs.
+     The monks who helped the poor became the most powerful people.
+   evidence: Because so many people had died, there was a labor shortage. Now serfs could bargain for better working conditions.
+   explanation shown to the child: A labor shortage allowed serfs to bargain for better working conditions. (p. 158)
+[mc-order] Who helped keep law and order instead of feudal lords?
+   * Kings and their administrators
+     Only village children
+     Only foreign traders
+     Only university students
+   evidence: Instead of feudal lords, kings and their administrators helped keep law and order.
+   explanation shown to the child: Kings and their administrators helped keep law and order. (p. 159)
+[mc-influence] Which governments had gained more influence?
+     Only manor governments
+   * City and town governments
+     Only ancient Roman governments
+     Only monastery governments
+   evidence: City and town governments had gained more influence.
+   explanation shown to the child: City and town governments gained more influence. (p. 159)
+[mc-study] Why were universities being established?
+     To replace fields
+     To train only knights
+   * So more people could study law, medicine, and other subjects
+     To stop trade
+   evidence: Universities were being established so that more people could study law, medicine, and other subjects.
+   explanation shown to the child: Universities allowed more people to study law, medicine, and other subjects. (p. 159)
+[mc-mills] What new types of devices were invented?
+     Steam trains
+     Electric pumps
+     Motor cars
+   * Water mills and windmills
+   evidence: New types of water mills and windmills were invented.
+   explanation shown to the child: New types of water mills and windmills were invented. (p. 159)
+[mc-recovery] About how long did Europe’s population take to recover?
+   * 250 years
+     Four years
+     Ten years
+     One year
+   evidence: It took about 250 years for the population of Europe to recover.
+   explanation shown to the child: It took about 250 years to recover. (p. 157)
+[mc-trade] What increased with these new times?
+     Only castles
+   * Cities and trade
+     Only feudal ties
+     Only serfdom
+   evidence: There were more cities and more trade.
+   explanation shown to the child: There were more cities and more trade. (p. 159)
+
+== FACT OR FIB ==
+[tf-1] The child in the opening scene lives in Florence.  -> True   evidence: Imagine that you are a ten-year-old child living in Florence, Italy, in the year 1348.
+[tf-2] The child was sent to a nearby university.  -> False   evidence: You have been sent by your parents to a nearby market.
+[tf-3] Rodents crawled onto ships.  -> True   evidence: These rodents crawled onto ships and brought the infected fleas with them to cities in southern Europe, especially to Sicily, in 1347.
+[tf-4] The plague seems to have started in Norway.  -> False   evidence: This plague seems to have started in Asia in the 1320s.
+[tf-5] Some areas were hit harder than others.  -> True   evidence: Some areas were hit harder than others.
+[tf-6] Survivors moved to smaller villages.  -> False   evidence: People who survived moved to larger towns.
+[tf-7] Serfs could bargain for better working conditions.  -> True   evidence: Now serfs could bargain for better working conditions.
+[tf-8] Governments took less responsibility for founding hospitals.  -> False   evidence: Governments took more responsibility for founding hospitals.
+[tf-9] Town governments gained more influence.  -> True   evidence: City and town governments had gained more influence.
+[tf-10] The Black Death helped strengthen feudal ties.  -> False   evidence: The Black Death also helped weaken feudal ties.
+
+== CAUSE -> EFFECT ==
+  So many people had died.  =>  There was a labor shortage.
+     evidence: Because so many people had died, there was a labor shortage.
+  There was a labor shortage.  =>  Serfs could bargain for better working conditions.
+     evidence: Because so many people had died, there was a labor shortage. Now serfs could bargain for better working conditions.
+  Efforts to understand the horrors of the Black Death and to prevent it from happening.  =>  An interest in science and medicine.
+     evidence: Efforts to understand the horrors of the Black Death and to prevent it from happening encouraged an interest in science and medicine.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank words: words = ['Asia', 'freedom', 'labor', 'market', 'more', 'ships', 'towns', 'trade']
+[fill-1] (book, p. 154) You have been sent by your parents to a nearby ____.
+   -> ['market']
+[fill-7] (book, p. 156) This plague seems to have started in ____ in the 1320s.
+   -> ['Asia']
+[fill-9] (book, p. 156) These rodents crawled onto ____ and brought the infected fleas with them to cities in southern Europe, especially to Sicily, in 1347.
+   -> ['ships']
+[fill-16] (book, p. 157) People who survived moved to larger ____.
+   -> ['towns']
+[fill-19] (book, p. 158) Because so many people had died, there was a ____ shortage.
+   -> ['labor']
+[fill-21] (book, p. 158) Over time, serfs were able to buy their own land as well as their ____.
+   -> ['freedom']
+[fill-25] (book, p. 159) Governments took ____ responsibility for founding hospitals.
+   -> ['more']
+[fill-31] (book, p. 159) Some traders began to look for more ways to ____ with people outside of Europe.
+   -> ['trade']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-bq] CORE (sample) Why do you think having a smaller population in Europe helped improve working conditions for serfs, as well as weaken the feudal system?
+   model: Because so many people had died, there was a labor shortage. Serfs could bargain for better working conditions. Over time, serfs were able to buy their own land and freedom. Serfdom almost entirely disappeared from western Europe within a hundred years.
+   mention: Explain the labor shortage. (p. 158)
+   mention: Connect bargaining, land, and freedom. (p. 158)
+[qa-spread] CORE (sample) What was the Black Death, and when did It occur?
+   model: The Black Death was a plague. It seems to have started in Asia in the 1320s. The worst outbreak lasted four years, between 1347 and 1350.
+   mention: Use the Reader’s facts to explain your answer. (p. 156)
+   mention: Use words from the Reader. (p. 157)
+[qa-portion] CORE (sample) What portion of the European population died from the Black Death?
+   model: It is estimated that about 25 million people, or one-third of the population, died of the plague.
+   mention: Use the Reader’s facts to explain your answer. (p. 157)
+   mention: Use words from the Reader. (p. 157)
+[qa-feudalism] CORE (sample) How did the Black Death affect feudalism?
+   model: There was a labor shortage. Serfs could bargain for better working conditions and buy land and freedom. Within a hundred years, serfdom had almost entirely disappeared from western Europe.
+   mention: Use the Reader’s facts to explain your answer. (p. 158)
+   mention: Use words from the Reader. (p. 158)
+
+== DEEP QUESTIONS ==
+[why] Why could serfs bargain for better conditions after the plague?
+   premise: Because so many people had died, there was a labor shortage. (p. 158)
+   premise: Now serfs could bargain for better working conditions. (p. 158)
+   starter: Serfs could bargain because…
+   checklist: Explain how a shortage of workers changed conditions. (p. 158)
+   checklist: Use the other fact too. (p. 158)
+   talk: How did this help weaken serfdom?
+[compare] Compare the effects on villages and the effects on serfs who survived.
+   premise: In England alone, about a thousand villages disappeared as a result of the plague. (p. 157)
+   premise: Over time, serfs were able to buy their own land as well as their freedom. (p. 158)
+   starter: Villages… Surviving serfs…
+   checklist: Use a fact about villages and a fact about serfs. (p. 157)
+   checklist: Use the other fact too. (p. 158)
+   talk: How could the same event have such different effects?
+[whatif] What might have happened if there had been enough workers after the plague?
+   premise: Because so many people had died, there was a labor shortage. (p. 158)
+   premise: Now serfs could bargain for better working conditions. (p. 158)
+   starter: If there had been enough workers, serfs might…
+   checklist: Maybe bargaining for better conditions would have been harder. (p. 158)
+   checklist: Use the other fact too. (p. 158)
+   talk: Explain why that might change the outcome.
+[judge] Which change seems more helpful to rebuilding communities: better working conditions or more hospitals?
+   premise: Now serfs could bargain for better working conditions. (p. 158)
+   premise: Governments took more responsibility for founding hospitals. (p. 159)
+   starter: I think… because…
+   checklist: Support either choice with both facts. (p. 158)
+   checklist: Use the other fact too. (p. 159)
+   talk: What is a good reason for the other choice?
+
+== PANELS ==
+--- panel 1 (Reader p. 154)
+  caption: Imagine being a ten-year-old child in Florence, Italy, in 1348.
+  alt text: Imagine being a ten-year-old child in Florence, Italy, in 1348.
+  Guide: A Market in Florence.
+--- panel 2 (Reader p. 154)
+  caption: Your parents have sent you to a nearby market.
+  alt text: Your parents have sent you to a nearby market.
+  Guide: An Errand.
+--- panel 3 (Reader p. 154)
+  caption: You overhear worried people talking. Their guesses are rumors, not the Reader’s explanation of the plague’s origin.
+  alt text: You overhear worried people talking. Their guesses are rumors, not the Reader’s explanation of the plague’s origin.
+  Guide: Worried Voices.
+--- panel 4 (Reader p. 154)
+  caption: You ask the men what they are talking about.
+  alt text: You ask the men what they are talking about.
+  Guide: A Question.
+--- panel 5 (Reader p. 154)
+  caption: One man warns that the Black Death is coming and tells you to take the warning home.
+  alt text: One man warns that the Black Death is coming and tells you to take the warning home.
+  Guide: A Warning.
+--- panel 6 (Reader p. 156)
+  caption: People became terribly ill. Some died quickly; others lingered for days, developed growths and red and black spots, or fell into a deep sleep.
+  alt text: People became terribly ill. Some died quickly; others lingered for days, developed growths and red and black spots, or fell into a deep sleep.
+  Guide: Serious Illness.
+--- panel 7 (Reader p. 156)
+  caption: The Black Death reached Florence and killed more than half the city’s people.
+  alt text: The Black Death reached Florence and killed more than half the city’s people.
+  Guide: Florence Was Struck.
+--- panel 8 (Reader p. 156)
+  caption: This plague seems to have started in Asia in the 1320s. Notice the Reader’s word “seems.”
+  alt text: This plague seems to have started in Asia in the 1320s. Notice the Reader’s word “seems.”
+  Guide: An Uncertain Beginning.
+--- panel 9 (Reader p. 156)
+  caption: It is thought to have been carried by fleas nesting in rodents’ fur. The Reader does not say people knew this then.
+  alt text: It is thought to have been carried by fleas nesting in rodents’ fur. The Reader does not say people knew this then.
+  Guide: Fleas and Rodents.
+--- panel 10 (Reader p. 156)
+  caption: Rodents crawled onto ships. They brought infected fleas to southern European cities, especially Sicily, in 1347.
+  alt text: Rodents crawled onto ships. They brought infected fleas to southern European cities, especially Sicily, in 1347.
+  Guide: Aboard Ships.
+--- panel 11 (Reader p. 156)
+  caption: The next year the plague spread inland and around the Mediterranean, reaching southern England, France, Italy, Spain, northern Africa, and Greece.
+  alt text: The next year the plague spread inland and around the Mediterranean, reaching southern England, France, Italy, Spain, northern Africa, and Greece.
+  Guide: Farther Inland.
+--- panel 12 (Reader p. 156)
+  caption: It eventually reached northern Germany, northern England, Scotland, Norway, Sweden, Iceland, and Greenland.
+  alt text: It eventually reached northern Germany, northern England, Scotland, Norway, Sweden, Iceland, and Greenland.
+  Guide: Beyond the South.
+--- panel 13 (Reader p. 157)
+  caption: The worst outbreak lasted four years, between 1347 and 1350.
+  alt text: The worst outbreak lasted four years, between 1347 and 1350.
+  Guide: Four Terrible Years.
+--- panel 14 (Reader p. 157)
+  caption: It is estimated that about 25 million people—one-third of Europe’s population—died. This is an estimate.
+  alt text: It is estimated that about 25 million people—one-third of Europe’s population—died. This is an estimate.
+  Guide: A Changed Europe.
+--- panel 15 (Reader p. 157)
+  caption: Some regions lost as many as two-thirds of their people. Losses were not the same everywhere.
+  alt text: Some regions lost as many as two-thirds of their people. Losses were not the same everywhere.
+  Guide: Uneven Losses.
+--- panel 16 (Reader p. 157)
+  caption: In England alone, about a thousand villages disappeared because of the plague.
+  alt text: In England alone, about a thousand villages disappeared because of the plague.
+  Guide: Villages Disappeared.
+--- panel 17 (Reader p. 157)
+  caption: Survivors moved to larger towns. Some places had too few people to bury the dead or conduct funeral services.
+  alt text: Survivors moved to larger towns. Some places had too few people to bury the dead or conduct funeral services.
+  Guide: Survivors Move.
+--- panel 18 (Reader p. 157)
+  caption: It took about 250 years for Europe’s population to recover.
+  alt text: It took about 250 years for Europe’s population to recover.
+  Guide: A Long Recovery.
+--- panel 19 (Reader p. 158)
+  caption: After the Black Death passed, people began rebuilding and restoring their communities.
+  alt text: After the Black Death passed, people began rebuilding and restoring their communities.
+  Guide: Rebuilding Communities.
+--- panel 20 (Reader p. 158)
+  caption: So many people had died that there was a shortage of workers.
+  alt text: So many people had died that there was a shortage of workers.
+  Guide: Too Few Workers.
+--- panel 21 (Reader p. 158)
+  caption: With fewer workers available, serfs could bargain for better working conditions.
+  alt text: With fewer workers available, serfs could bargain for better working conditions.
+  Guide: Bargaining for Better Conditions.
+--- panel 22 (Reader p. 158)
+  caption: Over time, serfs could buy their own land and freedom.
+  alt text: Over time, serfs could buy their own land and freedom.
+  Guide: Land and Freedom.
+--- panel 23 (Reader p. 158)
+  caption: Within a hundred years, serfdom had almost entirely disappeared from western Europe.
+  alt text: Within a hundred years, serfdom had almost entirely disappeared from western Europe.
+  Guide: Serfdom Fades.
+--- panel 24 (Reader p. 158-159)
+  caption: The shortage of workers inspired efforts to invent labor-saving devices, including new water mills and windmills.
+  alt text: The shortage of workers inspired efforts to invent labor-saving devices, including new water mills and windmills.
+  Guide: New Mills.
+--- panel 25 (Reader p. 159)
+  caption: Efforts to understand and prevent the plague encouraged interest in science and medicine. Cities developed more organized public-health systems.
+  alt text: Efforts to understand and prevent the plague encouraged interest in science and medicine. Cities developed more organized public-health systems.
+  Guide: Science and Medicine.
+--- panel 26 (Reader p. 159)
+  caption: Governments took more responsibility for founding hospitals.
+  alt text: Governments took more responsibility for founding hospitals.
+  Guide: Care and Hospitals.
+--- panel 27 (Reader p. 159)
+  caption: The Hundred Years’ War and the Black Death both helped weaken feudal ties.
+  alt text: The Hundred Years’ War and the Black Death both helped weaken feudal ties.
+  Guide: Weaker Feudal Ties.
+--- panel 28 (Reader p. 159)
+  caption: Instead of feudal lords, kings and their administrators helped keep law and order.
+  alt text: Instead of feudal lords, kings and their administrators helped keep law and order.
+  Guide: Keeping Order.
+--- panel 29 (Reader p. 159)
+  caption: By 1500, city and town governments had more influence. Knights and armor were fading as cannons and cannonballs became more important.
+  alt text: By 1500, city and town governments had more influence. Knights and armor were fading as cannons and cannonballs became more important.
+  Guide: Town Governments.
+--- panel 30 (Reader p. 159)
+  caption: New universities allowed more people to study law, medicine, and other subjects.
+  alt text: New universities allowed more people to study law, medicine, and other subjects.
+  Guide: More Places to Study.
+--- panel 31 (Reader p. 159)
+  caption: In Italy, educated people looked back to ancient Greek and Roman writing and art. The Renaissance had begun.
+  alt text: In Italy, educated people looked back to ancient Greek and Roman writing and art. The Renaissance had begun.
+  Guide: The Renaissance Begins.
+--- panel 32 (Reader p. 159)
+  caption: Cities and trade grew. Some traders looked beyond Europe, venturing to Africa and then the Americas. The feudal world slowly faded away.
+  alt text: Cities and trade grew. Some traders looked beyond Europe, venturing to Africa and then the Americas. The feudal world slowly faded away.
+  Guide: New Times.
+--- vocabulary plague: a highly contagious, usually fatal disease that affects large numbers of people
+--- vocabulary rodent: a gnawing mammal, such as a rat, mouse, gerbil, or hamster
+--- vocabulary labor-saving: requiring a smaller amount of work or effort to get the same job done
+--- vocabulary Renaissance: a trend in reviving classical art and literature in Europe, beginning in the 1300s
+--- true/false 1: The child in the opening scene lives in Florence. True. Imagine living in Florence, Italy. (p. 154)
+--- true/false 2: The child was sent to a nearby university. Fib. The child was sent to a nearby market. (p. 154)
+--- true/false 3: Rodents crawled onto ships. True. Rodents crawled onto ships and brought infected fleas. (p. 156)
+--- true/false 4: The plague seems to have started in Norway. Fib. It seems to have started in Asia. (p. 156)
+--- true/false 5: Some areas were hit harder than others. True. Some areas were hit harder than others. (p. 157)
+--- true/false 6: Survivors moved to smaller villages. Fib. Survivors moved to larger towns. (p. 157)
+--- true/false 7: Serfs could bargain for better working conditions. True. Serfs could bargain for better working conditions. (p. 158)
+--- true/false 8: Governments took less responsibility for founding hospitals. Fib. Governments took more responsibility for founding hospitals. (p. 159)
+--- true/false 9: Town governments gained more influence. True. City and town governments gained more influence. (p. 159)
+--- true/false 10: The Black Death helped strengthen feudal ties. Fib. The Black Death helped weaken feudal ties. (p. 159)
+--- big question: Because so many people had died, there was a labor shortage. Serfs could bargain for better working conditions. Over time, serfs were able to buy their own land and freedom. Serfdom almost entirely disappeared from western Europe within a hundred years.
+--- big question reason: Fewer workers So many people had died that there was a labor shortage.
+--- big question reason: Better conditions Serfs could bargain for better working conditions.
+--- big question reason: Land and freedom Serfs could buy their own land and freedom.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  Begins, Errand, Fades, Greek, Illness, Losses, Move, Recovery, Roman, South, Uncertain, Voices, Warning
+
+Exceptions applied / notes:

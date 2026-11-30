@@ -1,0 +1,203 @@
+{
+ "01-the-medieval-majority": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T17:59:45"
+ },
+ "02-serfs-on-the-manor": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:01:33"
+ },
+ "03-some-peasants-worked-freely": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:01:33"
+ },
+ "04-a-new-lord-the-same-land": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:01:33"
+ },
+ "05-many-people-were-freed": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:02:52"
+ },
+ "06-freedom-and-poverty": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:03:56"
+ },
+ "07-land-without-safety": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:03:03"
+ },
+ "08-trading-freedom-for-security": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:04:12"
+ },
+ "09-rights-tied-to-the-land": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:04:29"
+ },
+ "10-keeping-what-was-left": {
+  "note": "FINAL COMPOSITION OVERRIDE for this panel: move the entire illustrative scene OUTDOORS into an open grassy field beneath a continuous empty sky. Exactly ONE adult serf stands holding exactly ONE small plain basket of leftover vegetables against his body. This illustrates his right to keep what was left after his lord received what he was entitled to; do not show any payment or added event. No room, walls, cottage, house, castle, town, buildings, furniture, stool, bed, platform, mattress, blanket, hearth, fireplace, chimney, cauldron, fire, other person or animal anywhere. The background contains ONLY open grass and sky, reaching all four edges. Keep the face below the upper quarter. Absolutely no text, signature, letters, watermark, numbers, frame or border. This explicit outdoor composition overrides all earlier indoor-room instructions for this panel.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 4,
+  "ts": "2026-10-31T18:28:51"
+ },
+ "11-property-for-children": {
+  "note": "The Reader explicitly says serf homes had no fireplace. Remove the wall fireplace, chimney hood, cauldron, flames, fire tools and all masonry fireplace structure. Replace the right side with plain mud-and-straw wall; show no fire or hearth in this scene. Keep exactly two standing people, an older father gesturing toward one plain wooden stool and his young adult son listening. Dirt floor and only a few plain furnishings. Keep both faces below the upper quarter. No other people, animals, documents, lettering, frame or added buildings.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T18:19:40"
+ },
+ "12-hard-work-little-to-keep": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:06:00"
+ },
+ "13-a-simple-house": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:07:20"
+ },
+ "14-straw-roof-dirt-floor": {
+  "note": "EMPTY COTTAGE INTERIOR: exactly zero people and zero animals. Remove the woman completely, including every face, hand, body and garment. Remove the laundry tub, wash water, basket of clothes and washing activity. Show only the muddy earthen floor inside a low cottage doorway during wet weather, plain mud-and-straw walls and the underside of the straw roof. No fireplace, chimney, fire, stone floor, neighboring building or furniture display. The frame must be an empty architectural view; do not import any person or activity from reference images. No text or border.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T18:20:03"
+ },
+ "15-sleeping-on-the-floor": {
+  "note": "Serf homes in this Reader had no fireplace. Remove the wall fireplace, chimney, hanging cauldron, fire, firewood basket and fire apparatus completely; replace that area with plain mud-and-straw wall. Keep exactly one fully clothed adult serf man resting on a modest layer of straw directly on the dirt floor. No bedstead, mattress, other person or animal. Light the room only with quiet evening light through the window; no flames or fire needed in this scene. No text, border, extra room or building.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T18:19:40"
+ },
+ "16-sharing-a-home-with-animals": {
+  "note": "This serf home must have NO WALL FIREPLACE and NO CHIMNEY. Remove the large fireplace, chimney breast, cauldron, flames and masonry on the right. Replace them with uninterrupted plain mud-and-straw wall; no fire or hearth is needed here. Keep exactly one adult woman and exactly three animals: one chicken, one sheep and one small pig, clearly separate on the dirt floor. Keep the room open, with no livestock pen. No extra person or animal, text, border or added building.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T18:20:47"
+ },
+ "17-hearth-and-smoke": {
+  "note": "Keep the correctly centered small stone-edged hearth and thin smoke rising through the roof hole. Remove the raised wooden bedstead, bed platform, pillow and all mattress-like bedding visible at the back left: the Reader says serfs slept on the floor. Replace that entire back-left area with plain earthen wall and empty dirt floor. Exactly zero people and zero animals. No bed of any kind, wall fireplace, chimney, stove or extra building. Use only a few plain furnishings, no text, frame or border.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T18:21:12"
+ },
+ "18-making-what-they-needed": {
+  "note": "The Reader says serf homes had no fireplace. Remove the large wall fireplace, chimney, hanging cauldron, fire, fire tools, firewood basket and masonry fireplace structure. Replace the right side with plain uninterrupted mud-and-straw wall; no hearth or fire is needed in this scene. Keep exactly one adult woman sewing a plain garment on one homemade wooden stool and one small basket of vegetables beside her. Dirt floor, modest plain furnishings, no bedstead or mattress. No extra people, animals, books, modern equipment, text or border.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T18:21:58"
+ },
+ "19-plowing-the-lords-fields": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:10:41"
+ },
+ "20-planting-and-harvesting": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:11:17"
+ },
+ "21-grapes-for-the-lords-wine": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:11:00"
+ },
+ "22-wool-and-small-livestock": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:11:17"
+ },
+ "23-garden-and-children": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:12:44"
+ },
+ "24-a-simple-diet": {
+  "note": "The Reader says serf houses had no fireplace. Remove the entire masonry wall fireplace on the left, chimney breast, hanging cauldron, flames, fire tools and fireplace masonry. Replace the left side with a plain mud-and-straw wall. No fire or hearth is needed in this picture. Keep exactly one adult man and one adult woman seated at one plain wooden table with one loaf of bread and two bowls of vegetables. Dirt floor, no bedstead, cups, alcohol drinking, children, meat, extra people/animals, text or border.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T18:22:57"
+ },
+ "25-womens-diets-improved": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:12:44"
+ },
+ "26-village-healers": {
+  "note": "Remove the entire masonry wall fireplace, chimney hood, hanging cauldron, fire, fire tools and hearth surround from the left. Replace them with a plain continuous timber-and-mud earthen cottage wall; no fire or fireplace anywhere. Remove the raised bedstead, mattress and pillow on the right; seat the same upright adult serf on a simple low wooden stool with an empty dirt floor behind him. Retain exactly one older gray-robed village healer with herbs and plain bowl and exactly one mildly ill adult serf, without wounds, magical effects, modern equipment, extra people or animals. Keep faces below the upper quarter. No text or border.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T18:22:57"
+ },
+ "27-health-mattered-to-lords": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:13:59"
+ },
+ "28-holy-days-and-rest": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:16:01"
+ },
+ "29-holiday-tournaments": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:16:01"
+ },
+ "30-music-and-dancing": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:16:01"
+ },
+ "31-sports-on-holy-days": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:16:01"
+ },
+ "32-entertainment-to-look-forward-to": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T18:16:29"
+ }
+}

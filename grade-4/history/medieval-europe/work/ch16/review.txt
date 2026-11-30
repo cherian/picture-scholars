@@ -1,0 +1,429 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-duchess] Of which region was Eleanor the duchess?
+   * Aquitaine
+     Paris
+     Anjou
+     England
+   evidence: She was the duchess of Aquitaine, one of the largest and richest regions of what is now France.
+   explanation shown to the child: Eleanor was the duchess of Aquitaine. (p. 116)
+[mc-skills] Which instrument could Eleanor play?
+     A flute
+     A drum
+   * The harp
+     A bell
+   evidence: She could read and write (unusual for a woman in the 1100s), play the harp, and ride a horse as well as any man.
+   explanation shown to the child: Eleanor could play the harp. (p. 116)
+[mc-first-husband] Whom did Eleanor marry when she was fifteen?
+     Henry
+     Richard
+     John
+   * Louis
+   evidence: Eleanor of Aquitaine married Louis, the son of the king of France, when she was fifteen.
+   explanation shown to the child: She married Louis, the king of France’s son. (p. 117)
+[mc-missing-home] Which place did Eleanor miss while she lived in Paris?
+   * Sunny Aquitaine
+     Northern England
+     The Channel
+     Jerusalem
+   evidence: She missed sunny Aquitaine.
+   explanation shown to the child: Eleanor missed sunny Aquitaine. (p. 118)
+[mc-henrys-land] Which lands did Henry of Anjou control when Eleanor first met him?
+     Lands in North Africa
+   * Lands north of Aquitaine
+     Lands east of Jerusalem
+     Lands in Scotland
+   evidence: He was Henry of Anjou (/on*joo/), and he controlled the lands north of Aquitaine.
+   explanation shown to the child: Henry controlled the lands north of Aquitaine. (p. 118)
+[mc-annul] What does it mean to annul something?
+     To make it richer
+     To give it a title
+   * To cancel; to make no longer legal or true
+     To send it overseas
+   evidence: annul, v. to cancel; to make no longer legal or true
+   explanation shown to the child: Annul means to cancel or make no longer legal or true. (p. 119)
+[mc-marriage-years] How long had Eleanor and Louis been married when their marriage was annulled?
+     Five years
+     Eight years
+     Two years
+   * Fifteen years
+   evidence: After fifteen years of marriage, the marriage was annulled, and Louis and Eleanor went their separate ways.
+   explanation shown to the child: The marriage was annulled after fifteen years. (p. 119)
+[mc-proposal] What is a proposal in this chapter?
+   * An offer of marriage
+     A payment for a prisoner
+     A system of coins
+     A noble’s territory
+   evidence: proposal, n. an offer of marriage
+   explanation shown to the child: Proposal means an offer of marriage. (p. 119)
+[mc-children] How many children did Henry and Eleanor have in their first thirteen years of marriage?
+     Two children
+   * Eight children, including five sons
+     Four children, including one son
+     Five children, all daughters
+   evidence: In the first thirteen years of their marriage, Henry and Eleanor had eight children, including five sons.
+   explanation shown to the child: They had eight children, including five sons. (p. 119)
+[mc-sons-power] What did Henry give his young sons?
+     Ships and the whole kingdom
+     All the nobles’ lands
+   * Titles but no power
+     The throne of France
+   evidence: Henry gave them titles but no power.
+   explanation shown to the child: He gave them titles but no power. (p. 120)
+[mc-unit-q20] Why was Eleanor’s court in Aquitaine called the most civilized place in Europe?
+     Eleanor controlled Europe’s most powerful army.
+   * Eleanor hired poets and encouraged interesting conversation.
+     Eleanor was the most beautiful woman in Europe.
+     Eleanor ruled land stretching from Scotland to Spain.
+   evidence: (official item)
+   explanation shown to the child: She hired poets and troubadours and encouraged interesting and witty conversation. (p. 120)
+[mc-court-stories] What kinds of stories did Eleanor favor at her court?
+     Stories of merchants counting coins
+     Stories of castle repairs
+     Stories of legal trials
+   * Stories of courtly love and brave knights
+   evidence: She favored stories of courtly love in which brave young knights performed feats of courage for their ladies.
+   explanation shown to the child: She favored stories of courtly love and brave young knights. (p. 120)
+[mc-blame] Whom did many powerful nobles blame for Becket’s murder?
+   * Henry
+     Richard
+     Louis
+     John
+   evidence: Many powerful nobles in England blamed Henry for Becket’s murder.
+   explanation shown to the child: Many nobles blamed Henry. (p. 121)
+[mc-rebellion-help] Who helped Henry’s sons in their rebellion?
+     All the merchants of Paris
+   * Certain nobles
+     The poets of France
+     Every ruler in Europe
+   evidence: The sons, with the help of certain nobles, did lead a rebellion against their father.
+   explanation shown to the child: Certain nobles helped the sons rebel. (p. 121)
+[mc-house-arrest] What did Henry do to Eleanor after putting down the rebellion?
+     Made her queen of France
+     Sent her overseas on a crusade
+   * Placed her under house arrest
+     Gave her the English throne
+   evidence: Henry put down the rebellion and placed Eleanor under house arrest, making her a prisoner in one of his castles.
+   explanation shown to the child: Henry made Eleanor a prisoner in one of his castles. (p. 121)
+[mc-freedom] Who had Eleanor freed after Henry died?
+     Louis
+     John
+     A poet
+   * Richard
+   evidence: Richard immediately had his mother freed.
+   explanation shown to the child: Richard immediately freed his mother. (p. 121)
+[mc-ransom] What did Eleanor raise to get Richard released?
+   * Money
+     A new army
+     A fleet of ships
+     A group of poets
+   evidence: Eleanor raised the money to get him released.
+   explanation shown to the child: Eleanor raised money for Richard’s release. (p. 122)
+[mc-reforms] What did Eleanor introduce to make business easier?
+     More unfair laws
+   * Standard coins and a system of weights and measures
+     A new court of poets
+     Titles for all merchants
+   evidence: She introduced standard coins, and a system of weights and measures, making it easier to conduct business.
+   explanation shown to the child: Standard coins and weights and measures made business easier. (p. 123)
+[mc-rulers] Who ruled England while Richard was away?
+     Louis and Henry
+     The poets and troubadours
+   * John and Queen Eleanor
+     Only the king of France
+   evidence: His younger brother, John, and his mother, Queen Eleanor, that’s who!
+   explanation shown to the child: John and Queen Eleanor ruled while Richard was away. (p. 123)
+[mc-statue] What does the statue on Eleanor’s tomb show her holding?
+     A sword
+     A coin
+     A harp
+   * A book
+   evidence: The statue of Queen Eleanor on her tomb shows her holding a book.
+   explanation shown to the child: The statue shows Eleanor holding a book. (p. 123)
+
+== FACT OR FIB ==
+[tf-duchess] Eleanor was the duchess of Aquitaine.  -> True   evidence: She was the duchess of Aquitaine, one of the largest and richest regions of what is now France.
+[tf-marriage-age] Eleanor married Louis when she was sixteen.  -> False   evidence: Eleanor of Aquitaine married Louis, the son of the king of France, when she was fifteen.
+[tf-daughters] Eleanor and Louis had two daughters.  -> True   evidence: Eleanor gave birth to two girls instead of the son the king needed to follow him on the throne.
+[tf-annulment] Eleanor and Louis’s marriage was annulled after five years.  -> False   evidence: After fifteen years of marriage, the marriage was annulled, and Louis and Eleanor went their separate ways.
+[tf-shared-interests] Henry and Eleanor admired learning, literature, and power.  -> True   evidence: Henry and Eleanor were both intelligent, bold, and spirited people who admired learning, literature, and power.
+[tf-sons] Henry and Eleanor had five sons among their eight children.  -> True   evidence: In the first thirteen years of their marriage, Henry and Eleanor had eight children, including five sons.
+[tf-court] Eleanor held court in Paris after leaving Henry.  -> False   evidence: Meanwhile, Eleanor held court in Aquitaine.
+[tf-rebellion] Henry’s sons led a rebellion against him.  -> True   evidence: The sons, with the help of certain nobles, did lead a rebellion against their father.
+[tf-prisoner] Henry made Eleanor a prisoner in one of his castles.  -> True   evidence: Henry put down the rebellion and placed Eleanor under house arrest, making her a prisoner in one of his castles.
+[tf-ransom] A ransom is payment for the release of a prisoner.  -> True   evidence: ransom, n. payment for the release of a prisoner
+[tf-laws] Eleanor did away with a number of unfair laws.  -> True   evidence: She also did away with a number of unfair laws. These reforms made her popular with her subjects.
+[tf-tomb] Eleanor’s tomb statue shows her holding a sword.  -> False   evidence: The statue of Queen Eleanor on her tomb shows her holding a book.
+
+== CAUSE -> EFFECT ==
+  Their lands and wealth.  =>  The support of powerful nobles.
+     evidence: Their lands and wealth ensured the support of powerful nobles.
+  She introduced standard coins, and a system of weights and measures.  =>  It was easier to conduct business.
+     evidence: She introduced standard coins, and a system of weights and measures, making it easier to conduct business.
+  She did away with a number of unfair laws.  =>  These reforms made her popular with her subjects.
+     evidence: She also did away with a number of unfair laws. These reforms made her popular with her subjects.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader-words: words = ['France', 'book', 'eight', 'freed', 'laws', 'poets', 'queen', 'ransom', 'son', 'titles']
+[fill-france] (book, p. 116) She was the duchess of Aquitaine, one of the largest and richest regions of what is now ____.
+   -> ['France']
+[fill-queen] (book, p. 118) Eleanor became the ____.
+   -> ['queen']
+[fill-son] (book, p. 119) Although King Louis was sad that she wanted to end the marriage, their failure to produce a ____ was a serious issue.
+   -> ['son']
+[fill-eight] (book, p. 119) In the first thirteen years of their marriage, Henry and Eleanor had ____ children, including five sons.
+   -> ['eight']
+[fill-titles] (book, p. 120) Henry gave them ____ but no power.
+   -> ['titles']
+[fill-poets] (book, p. 120) She hired the best ____ and troubadours to entertain her and her children.
+   -> ['poets']
+[fill-freed] (book, p. 121) Richard immediately had his mother ____.
+   -> ['freed']
+[fill-ransom] (book, p. 122) At one point he was taken prisoner and held for ____.
+   -> ['ransom']
+[fill-laws] (book, p. 123) She also did away with a number of unfair ____.
+   -> ['laws']
+[fill-book] (book, p. 123) The statue of Queen Eleanor on her tomb shows her holding a ____.
+   -> ['book']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-who] (sample) Who was Eleanor? Why was she called Eleanor of Aquitaine?
+   model: Eleanor was the duchess of Aquitaine, one of the largest and richest regions of what is now France. She came from a powerful family and could read and write.
+   mention: Name her title and the region she ruled. (p. 116)
+   mention: Mention her reading or her powerful family. (p. 116)
+[qa-france] CORE (sample) After she was duchess of Aquitaine, Eleanor became queen of France. How did this happen?
+   model: The king of France told Eleanor to marry his son Louis. Shortly after the marriage, the old king died. Louis became king, and Eleanor became queen.
+   mention: Explain whom Eleanor married. (p. 118)
+   mention: Explain what happened when the old king died. (p. 118)
+[qa-end] CORE (sample) How did this marriage come to an end?
+   model: Eleanor asked for an annulment shortly after she met Henry. Eleanor and Louis had two girls, and their failure to have a son was a serious issue. After fifteen years, the marriage was annulled.
+   mention: Explain what Eleanor asked for. (p. 119)
+   mention: Explain why the lack of a son was a serious issue. (p. 119)
+[qa-henrys-role] (sample) How much of a role do you think Henry played in the ending of the marriage between Eleanor and Louis?
+   model: Henry might have played a role because Eleanor asked for an annulment shortly after she met him. But the Reader says no one knows for sure whether she had been looking for a new husband.
+   mention: Explain when she asked for the annulment. (p. 119)
+   mention: Say that no one knows for sure what she wanted. (p. 118)
+[qa-england] (sample) How did Eleanor go from being queen of France to being queen of England?
+   model: The annulment ended her marriage to Louis. Two months later, she married Henry. Their lands and wealth ensured support from powerful nobles. Henry had the knights, ships, and power needed to claim the English throne. When Henry became king of England, Eleanor became queen.
+   mention: Describe the annulment and the marriage to Henry. (p. 119)
+   mention: Explain how the couple’s land and wealth helped Henry. (p. 119)
+   mention: Explain that Henry became king of England and Eleanor became queen. (p. 119-120)
+[qa-court] CORE (sample) What adjectives would you use to describe Eleanor’s court at Aquitaine?
+   model: I would call her court interesting and intelligent. She hired poets and troubadours, enjoyed stories of courtly love, and encouraged witty conversation. The Reader says it was considered the most civilized place in Europe.
+   mention: Choose words that describe her court. (p. 120)
+   mention: Describe the poetry, stories, or conversation. (p. 120)
+[qa-richard] CORE (sample) Describe the rule of King Richard the Lionhearted and the role Eleanor played in it.
+   model: Richard hardly set foot in England during his ten years as king because he led crusades overseas. Eleanor raised money when he was held for ransom. John and Eleanor ruled while he was away. Eleanor introduced standard coins and weights and measures, and ended some unfair laws.
+   mention: Describe Richard’s time away and Eleanor’s help with the ransom. (p. 122)
+   mention: Name John and Eleanor and explain her reforms. (p. 123)
+[qa-rivals] (sample) Explain the heading “Royal Rivals.”
+   model: Henry’s sons rebelled against him with support from Eleanor and certain nobles. Henry put down the rebellion and made Eleanor a prisoner in one of his castles.
+   mention: Identify the father and sons who opposed each other. (p. 121)
+   mention: Explain Eleanor’s role and what happened. (p. 121)
+
+== DEEP QUESTIONS ==
+[why] Why did Eleanor’s reforms make her popular?
+   premise: Standard coins and a system of weights and measures made it easier to conduct business. (p. 123)
+   premise: Eleanor did away with a number of unfair laws. (p. 123)
+   starter: Her reforms helped because…
+   checklist: Explain how the coins and measures helped business. (p. 123)
+   checklist: Explain why ending unfair laws might please her subjects. (p. 123)
+   talk: Which change do you think people would notice most?
+[compare] How was Eleanor’s life in the Paris castle different from her court in Aquitaine?
+   premise: Eleanor hated the cold and dreary royal castle in Paris and missed sunny Aquitaine. (p. 118)
+   premise: In Aquitaine, she hired poets and troubadours and encouraged interesting conversation. (p. 120)
+   starter: In Paris… In Aquitaine…
+   checklist: Use a fact about the castle in Paris. (p. 118)
+   checklist: Use a fact about entertainment or conversation in Aquitaine. (p. 120)
+   talk: What do these differences tell you about Eleanor’s interests?
+[whatif] Suppose Eleanor had been unable to raise Richard’s ransom. What might have happened?
+   premise: Richard was taken prisoner and held for ransom. (p. 122)
+   premise: Eleanor raised the money to get him released. (p. 122)
+   starter: Without the money, Richard might…
+   checklist: Maybe Richard would have stayed a prisoner longer. (p. 122)
+   checklist: Explain why a payment might matter when someone is held for ransom. (p. 122)
+   talk: What does this show about Eleanor’s help for Richard?
+[judge] Which best shows that Eleanor was extraordinary: her learning or her work as a ruler?
+   premise: Eleanor could read, write, play the harp, and ride a horse as well as any man. (p. 116)
+   premise: Eleanor introduced standard coins and weights and measures, and did away with unfair laws. (p. 123)
+   starter: I think… shows this best because…
+   checklist: Use a fact about her learning or skills. (p. 116)
+   checklist: Use a fact about her reforms. Either choice can be supported. (p. 123)
+   talk: How could someone make a strong case for the other choice?
+
+== PANELS ==
+--- panel 1 (Reader p. 116)
+  caption: Eleanor lived when women had little power. She came from a powerful family and could read and write.
+  alt text: Eleanor lived when women had little power. She came from a powerful family and could read and write.
+  Guide: Reading and writing were unusual skills for a woman then.
+--- panel 2 (Reader p. 116)
+  caption: Eleanor could play the harp.
+  alt text: Eleanor could play the harp.
+  Guide: Eleanor’s skills included music.
+--- panel 3 (Reader p. 116)
+  caption: Eleanor could ride a horse as well as any man.
+  alt text: Eleanor could ride a horse as well as any man.
+  Guide: She was a skilled rider, too.
+--- panel 4 (Reader p. 116)
+  caption: Eleanor was duchess of Aquitaine, a rich region with rivers, olive groves, vineyards, wheat fields, orchards, and forests.
+  alt text: Eleanor was duchess of Aquitaine, a rich region with rivers, olive groves, vineyards, wheat fields, orchards, and forests.
+  Guide: Land was Eleanor’s greatest source of power.
+--- panel 5 (Reader p. 118)
+  caption: Eleanor was a vassal of the king of France. She controlled more land than he did, but had to obey him.
+  alt text: Eleanor was a vassal of the king of France. She controlled more land than he did, but had to obey him.
+  Guide: Her land did not free her from the king’s commands.
+--- panel 6 (Reader p. 117-118)
+  caption: Eleanor married Louis, the king of France’s son, when she was fifteen.
+  alt text: Eleanor married Louis, the king of France’s son, when she was fifteen.
+  Guide: The marriage was based on land rather than love.
+--- panel 7 (Reader p. 118)
+  caption: Shortly after the marriage, the old king died. Louis became king of France, and Eleanor became queen.
+  alt text: Shortly after the marriage, the old king died. Louis became king of France, and Eleanor became queen.
+  Guide: Eleanor became queen through her marriage.
+--- panel 8 (Reader p. 118)
+  caption: Eleanor and Louis had two daughters. Louis needed a son to follow him on the throne.
+  alt text: Eleanor and Louis had two daughters. Louis needed a son to follow him on the throne.
+  Guide: The lack of a son became a serious issue.
+--- panel 9 (Reader p. 118)
+  caption: Eleanor disliked the cold castle in Paris and missed sunny Aquitaine. Louis became more interested in religion.
+  alt text: Eleanor disliked the cold castle in Paris and missed sunny Aquitaine. Louis became more interested in religion.
+  Guide: The marriage became unhappy.
+--- panel 10 (Reader p. 118)
+  caption: Eleanor met Henry of Anjou, who controlled land north of Aquitaine. He was not yet king of England.
+  alt text: Eleanor met Henry of Anjou, who controlled land north of Aquitaine. He was not yet king of England.
+  Guide: Louis saw Henry as his chief rival for power.
+--- panel 11 (Reader p. 119)
+  caption: Shortly after meeting Henry, Eleanor asked to have her marriage to Louis canceled.
+  alt text: Shortly after meeting Henry, Eleanor asked to have her marriage to Louis canceled.
+  Guide: An annulment would end the marriage.
+--- panel 12 (Reader p. 119)
+  caption: Louis was sad. He wondered whether their lack of a son was a sign of God’s displeasure, as Eleanor claimed.
+  alt text: Louis was sad. He wondered whether their lack of a son was a sign of God’s displeasure, as Eleanor claimed.
+  Guide: After fifteen years, their marriage was annulled.
+--- panel 13 (Reader p. 119)
+  caption: Eleanor returned to Aquitaine. The Reader says she needed the protection of a husband.
+  alt text: Eleanor returned to Aquitaine. The Reader says she needed the protection of a husband.
+  Guide: Returning home did not settle everything.
+--- panel 14 (Reader p. 119)
+  caption: Two months after the annulment, Eleanor married Henry. No one knows who made the first proposal.
+  alt text: Two months after the annulment, Eleanor married Henry. No one knows who made the first proposal.
+  Guide: The Reader leaves the proposal uncertain.
+--- panel 15 (Reader p. 119)
+  caption: Eleanor and Henry were intelligent, bold, and spirited. They shared an interest in learning, literature, and power.
+  alt text: Eleanor and Henry were intelligent, bold, and spirited. They shared an interest in learning, literature, and power.
+  Guide: They shared many interests.
+--- panel 16 (Reader p. 119)
+  caption: In their first thirteen years of marriage, Eleanor and Henry had eight children, including five sons.
+  alt text: In their first thirteen years of marriage, Eleanor and Henry had eight children, including five sons.
+  Guide: Their family included five sons.
+--- panel 17 (Reader p. 119)
+  caption: Eleanor and Henry became Europe’s most powerful couple. Their lands and wealth won support from powerful nobles.
+  alt text: Eleanor and Henry became Europe’s most powerful couple. Their lands and wealth won support from powerful nobles.
+  Guide: Their land and wealth brought powerful supporters.
+--- panel 18 (Reader p. 119)
+  caption: Henry had the knights, ships, and power needed to cross the Channel and claim England’s throne.
+  alt text: Henry had the knights, ships, and power needed to cross the Channel and claim England’s throne.
+  Guide: Henry could now claim the English throne.
+--- panel 19 (Reader p. 120)
+  caption: Henry and Eleanor ruled together for fourteen years. Their kingdom stretched from Scotland to Spain.
+  alt text: Henry and Eleanor ruled together for fourteen years. Their kingdom stretched from Scotland to Spain.
+  Guide: Their lands covered a vast area.
+--- panel 20 (Reader p. 120)
+  caption: This marriage began to fail, too. Eleanor returned to Aquitaine with her children.
+  alt text: This marriage began to fail, too. Eleanor returned to Aquitaine with her children.
+  Guide: Eleanor went back to Aquitaine.
+--- panel 21 (Reader p. 120)
+  caption: Eleanor’s sons wanted power. Henry gave them titles, but no power. Eleanor encouraged them to think about opposing him.
+  alt text: Eleanor’s sons wanted power. Henry gave them titles, but no power. Eleanor encouraged them to think about opposing him.
+  Guide: The sons wanted more than titles.
+--- panel 22 (Reader p. 120)
+  caption: Eleanor held court in Aquitaine. She hired poets and troubadours and favored stories of courtly love.
+  alt text: Eleanor held court in Aquitaine. She hired poets and troubadours and favored stories of courtly love.
+  Guide: Stories and music filled her court.
+--- panel 23 (Reader p. 120)
+  caption: Eleanor encouraged interesting, witty conversation. Her court was considered the most civilized place in Europe.
+  alt text: Eleanor encouraged interesting, witty conversation. Her court was considered the most civilized place in Europe.
+  Guide: Good conversation helped make her court famous.
+--- panel 24 (Reader p. 121)
+  caption: Many nobles blamed Henry for Becket’s murder. Eleanor encouraged her sons to rebel during this weakness.
+  alt text: Many nobles blamed Henry for Becket’s murder. Eleanor encouraged her sons to rebel during this weakness.
+  Guide: Eleanor saw a chance for her sons.
+--- panel 25 (Reader p. 121)
+  caption: With Eleanor’s help, the sons gained support from powerful nobles. They rebelled against their father.
+  alt text: With Eleanor’s help, the sons gained support from powerful nobles. They rebelled against their father.
+  Guide: Some nobles joined the sons against Henry.
+--- panel 26 (Reader p. 121)
+  caption: Henry was still a skilled warrior. He put down the rebellion.
+  alt text: Henry was still a skilled warrior. He put down the rebellion.
+  Guide: The rebellion failed.
+--- panel 27 (Reader p. 121)
+  caption: Henry held Eleanor under house arrest in a castle. She remained there until his death, some fifteen years later.
+  alt text: Henry held Eleanor under house arrest in a castle. She remained there until his death, some fifteen years later.
+  Guide: House arrest made Eleanor a prisoner.
+--- panel 28 (Reader p. 121)
+  caption: After Henry died, Richard became king. He immediately freed his mother.
+  alt text: After Henry died, Richard became king. He immediately freed his mother.
+  Guide: Richard’s first actions included freeing Eleanor.
+--- panel 29 (Reader p. 121-122)
+  caption: Richard was adventurous and energetic, like Henry. But he lacked his father’s gift for governing.
+  alt text: Richard was adventurous and energetic, like Henry. But he lacked his father’s gift for governing.
+  Guide: Being adventurous was different from governing well.
+--- panel 30 (Reader p. 122)
+  caption: Richard the Lionhearted hardly visited England during his ten years as king. He was busy leading crusades overseas.
+  alt text: Richard the Lionhearted hardly visited England during his ten years as king. He was busy leading crusades overseas.
+  Guide: Crusades were religious wars in the Middle Ages.
+--- panel 31 (Reader p. 122)
+  caption: Richard was taken prisoner and held for ransom. Eleanor raised money for his release.
+  alt text: Richard was taken prisoner and held for ransom. Eleanor raised money for his release.
+  Guide: A ransom is payment to release a prisoner.
+--- panel 32 (Reader p. 123)
+  caption: While Richard was away, his brother John and Queen Eleanor ruled England. Eleanor worked on solving problems.
+  alt text: While Richard was away, his brother John and Queen Eleanor ruled England. Eleanor worked on solving problems.
+  Guide: Eleanor helped govern England.
+--- panel 33 (Reader p. 123)
+  caption: Eleanor introduced standard coins and a system of weights and measures. These changes made business easier.
+  alt text: Eleanor introduced standard coins and a system of weights and measures. These changes made business easier.
+  Guide: Common coins and measures helped trade.
+--- panel 34 (Reader p. 123)
+  caption: Eleanor also ended a number of unfair laws. Her reforms made her popular with her subjects.
+  alt text: Eleanor also ended a number of unfair laws. Her reforms made her popular with her subjects.
+  Guide: A reform is an improvement.
+--- panel 35 (Reader p. 123)
+  caption: Richard was killed during an adventure, and Eleanor was heartbroken. John became king of England.
+  alt text: Richard was killed during an adventure, and Eleanor was heartbroken. John became king of England.
+  Guide: Eleanor lived to see another son become king.
+--- panel 36 (Reader p. 123)
+  caption: Eleanor retired to a convent and died at eighty-two. Her tomb’s statue shows her holding a book.
+  alt text: Eleanor retired to a convent and died at eighty-two. Her tomb’s statue shows her holding a book.
+  Guide: The book reminds us of her unusual learning.
+--- vocabulary duchess: a female noble who is the wife or widow of a duke or who rules a small territory herself
+--- vocabulary annul: to cancel; to make no longer legal or true
+--- vocabulary proposal: an offer of marriage
+--- vocabulary hold-court: be the center of attention, be surrounded by people who want to talk, listen, and entertain
+--- vocabulary crusade: religious wars during the Middle Ages in which Christians from Europe attempted to recover territory from Muslims in the Middle East
+--- vocabulary ransom: payment for the release of a prisoner
+--- vocabulary reform: an improvement
+--- true/false 1: Eleanor was the duchess of Aquitaine. True. Aquitaine was one of the largest and richest regions of what is now France. (p. 116)
+--- true/false 2: Eleanor married Louis when she was sixteen. Fib. Eleanor was fifteen when she married Louis. (p. 117)
+--- true/false 3: Eleanor and Louis had two daughters. True. Eleanor gave birth to two girls. (p. 118)
+--- true/false 4: Eleanor and Louis’s marriage was annulled after five years. Fib. Their marriage was annulled after fifteen years. (p. 119)
+--- true/false 5: Henry and Eleanor admired learning, literature, and power. True. They were intelligent, bold, and spirited people. (p. 119)
+--- true/false 6: Henry and Eleanor had five sons among their eight children. True. They had eight children, including five sons. (p. 119)
+--- true/false 7: Eleanor held court in Paris after leaving Henry. Fib. Eleanor held court in Aquitaine. (p. 120)
+--- true/false 8: Henry’s sons led a rebellion against him. True. Certain nobles helped them. (p. 121)
+--- true/false 9: Henry made Eleanor a prisoner in one of his castles. True. He placed her under house arrest. (p. 121)
+--- true/false 10: A ransom is payment for the release of a prisoner. True. Eleanor raised money to have Richard released. (p. 122)
+--- true/false 11: Eleanor did away with a number of unfair laws. True. These reforms made her popular with her subjects. (p. 123)
+--- true/false 12: Eleanor’s tomb statue shows her holding a sword. Fib. The statue shows her holding a book. (p. 123)
+--- big question: Eleanor had unusual learning and power for a woman of her time. She could read, write, play the harp, and ride well. She controlled Aquitaine and helped rule England. Her coins, weights and measures, and changes to unfair laws helped her subjects.
+--- big question reason: Learning and skills She could read, write, play the harp, and ride a horse.
+--- big question reason: A woman with power She controlled the rich region of Aquitaine.
+--- big question reason: Ruling England She helped rule while Richard was away.
+--- big question reason: Useful reforms She made business easier and ended unfair laws.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book richardwouldhavebeenagre-8b2638e6: Exact Reader sentence checked across printed pp. 121–122 (PDF 127–128). Raw extraction inserts the illustration caption and page number between “one” and “problem.” No wording is changed.

@@ -1,0 +1,40 @@
+# kind|key|reason   (every line read by eye in sr.txt / read.txt, 2026-10-12)
+book|pollwasthefirstwordiever-258a5cb6|p. 86-88: "“Poll” was the first word / I ever heard on the island by any mouth but my own." is split by the p. 87 illustration caption (WHEN IT RAINED AND I COULD NOT GO OUT, I TAUGHT MY PARROT TO SPEAK.).
+evidence|pollwasthefirstwordiever-258a5cb6|same sentence as above (tf-5 evidence), split by the p. 87 caption.
+book|ificouldfindsomeclayimig-b31500ff|p. 88: "...dried in the sun, / would be hard enough to hold things that were dry, such as flour." is interrupted by the book's own glossary sidebar (BOTCH UP Make clumsily.).
+book|thefirstthingimadewasaca-b522ab7b|p. 93-95: "The first thing I made was a cap for my head, with / the fur on the outside to shed rain." is split by the p. 94 illustration caption (AFTER THIS I SPENT A GREAT DEAL OF TIME AND PAINS TO MAKE AN UMBRELLA.).
+evidence|thefirstthingimadewasaca-b522ab7b|same sentence as above (mc-21 and order step o1 evidence), split by the p. 94 caption.
+neg|mc-6|the evidence's "no" is in "no more prospect of being rescued"; the answer (two years) is the time stated in the same clause, not a negated fact.
+neg|mc-10|the evidence "I saw no remedy but to make a hedge around it" means the hedge was the one remedy: the answer is the positive half.
+neg|mc-12|the evidence's "nothing" is in "cutting off nothing but the ears of grain"; the sword is stated plainly.
+neg|mc-13|the evidence says he resolved "not to taste this crop but to save it for seed": the answer is the positive half.
+neg|mc-14|the evidence's "none" is about the smaller pots ("none of these would answer my aim"); the aim itself (hold liquid, bear the fire) is stated positively.
+neg|mc-19|the question asks what he forgot to think about; the evidence "I did not consider the difficulty ... of moving it to the water" names it.
+neg|mc-20|the evidence's "no" is in "no benefit from the parcel of money"; the answer (it grew moldy) is the second clause, stated positively.
+neg|mc-23|the evidence's "not" is in "the island was not large"; the ledge of rocks is stated positively.
+neg|mc-24|the evidence's "no sooner ... not even my boat's length" is about timing; "a current like a millrace" is stated positively.
+vocab|infinite|first sentence is a kid-level restatement; the second quotes the TG List 2 definition (L) word for word.
+vocab|idle|first sentence is a kid-level restatement of the book's sense ("very seldom idle", p. 84 = always busy); the second quotes the TG List 2 definition (I).
+vocab|covet|first sentence is a kid-level restatement; the second quotes the TG List 2 definition (F) word for word.
+vocab|ingratitude|first sentence is a kid-level restatement; the second quotes the TG List 2 definition (G) word for word.
+vocab|venture|first sentence is a kid-level restatement; the second quotes the TG List 3 definition (J) word for word.
+vocab|bemoan|first sentence is a kid-level restatement; the second quotes the TG List 3 definition (H) word for word.
+vocab|millrace|the book's own glossary sidebar (p. 97), word for word: headword MILLRACE, definition "The fast-moving stream of water that turns a mill wheel." (the "The" is printed before the headword in sr.txt: "TheMILLRACEfast-moving"); interleaved with the story text.
+vocab|folly|kid-level meaning; book p. 92 uses it without a definition.
+vocab|kid|kid-level meaning; book p. 82 uses "kid" (a young goat) without a definition.
+vocab|hutch|kid-level meaning; book p. 82 ("my old hutch") uses it without a definition.
+vocab|sawyers|kid-level meaning; book p. 84 uses it without a definition.
+vocab|hares|kid-level meaning; book p. 85 uses it without a definition.
+vocab|scarecrows|kid-level meaning; book p. 86 uses it without a definition.
+vocab|bushels|kid-level meaning; book p. 86 uses it without a definition.
+vocab|perplexed|kid-level meaning; book p. 86 uses it without a definition.
+vocab|earthen|kid-level meaning; book p. 88 uses it without a definition.
+vocab|embers|kid-level meaning; book p. 88 uses it without a definition.
+vocab|levers|kid-level meaning; book p. 90 uses it without a definition.
+vocab|canoe|kid-level meaning; the second half restates the book's own clause ("by hollowing out the trunk of a tree", p. 91).
+vocab|canal|kid-level meaning; book p. 92 uses it without a definition.
+vocab|britches|kid-level meaning; book p. 95 ("britches that came to the knee") uses it without a definition.
+vocab|stern|kid-level meaning; book p. 96 uses it without a definition.
+vocab|leagues|kid-level meaning; book p. 96 uses it without a definition (a league is about three miles).
+vocab|cove|kid-level meaning; book p. 98 uses it without a definition.
+vocab|inlet|kid-level meaning; book p. 99 uses it without a definition.

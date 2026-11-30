@@ -1,0 +1,62 @@
+[
+  {
+    "chapter": 16,
+    "slug": "ch16-another-shooting-match",
+    "panels": 33,
+    "accepted": 33,
+    "generations": 54,
+    "boss": 18,
+    "fill": 8,
+    "qa": 10
+  },
+  {
+    "chapter": 17,
+    "slug": "ch17-will-stutely",
+    "panels": 36,
+    "accepted": 36,
+    "generations": 66,
+    "boss": 20,
+    "fill": 8,
+    "qa": 11
+  },
+  {
+    "chapter": 18,
+    "slug": "ch18-repaid-debt",
+    "panels": 31,
+    "accepted": 31,
+    "generations": 43,
+    "boss": 18,
+    "fill": 8,
+    "qa": 4
+  },
+  {
+    "chapter": 19,
+    "slug": "ch19-king-richard",
+    "panels": 42,
+    "accepted": 42,
+    "generations": 57,
+    "boss": 20,
+    "fill": 8,
+    "qa": 9
+  },
+  {
+    "chapter": 20,
+    "slug": "ch20-maid-marian",
+    "panels": 36,
+    "accepted": 36,
+    "generations": 49,
+    "boss": 20,
+    "fill": 8,
+    "qa": 6
+  },
+  {
+    "chapter": 21,
+    "slug": "ch21-met-his-death",
+    "panels": 36,
+    "accepted": 36,
+    "generations": 52,
+    "boss": 18,
+    "fill": 8,
+    "qa": 9
+  }
+]

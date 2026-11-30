@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.lab{font:700 44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:10px;stroke-linejoin:round}.labs{font-size:36px;font-weight:600}.labr{fill:#d1432f}.labg{fill:#2e7d3a}.labb{fill:#2f6f9a}.ln{stroke:#1f2f3d;stroke-width:4;fill:none;stroke-linecap:round}.arw{stroke:#d1432f;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}.arwb{stroke:#2f84b8;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-60}}@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.2s ease-in-out infinite}.flow{stroke-dasharray:24 36;animation:flow 1.2s linear infinite}.blink{animation:blink 1.6s ease-in-out infinite}.cone{animation:blink 2.4s ease-in-out infinite}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<path class="cone" d="M720,620 L1300,450 L1300,790Z" fill="#fde8a6" opacity=".8"/>
+<path class="cone" d="M640,560 L380,330 L860,330Z" fill="#cfe7f7" opacity=".85" style="animation-delay:-.8s"/>
+<path class="cone" d="M640,680 L380,890 L860,890Z" fill="#cfe7f7" opacity=".85" style="animation-delay:-1.6s"/>
+<ellipse cx="620" cy="620" rx="150" ry="110" fill="#8a5a36" stroke="#1f2f3d" stroke-width="6"/>
+<path d="M760,590 Q860,620 760,650Z" fill="#f1b52f" stroke="#1f2f3d" stroke-width="5"/>
+<circle cx="660" cy="530" r="22" fill="#f7d36b" stroke="#1f2f3d" stroke-width="4"/><circle cx="660" cy="710" r="22" fill="#f7d36b" stroke="#1f2f3d" stroke-width="4"/>
+<text x="1300" y="420" class="lab labr mid" style="font-size:52px">forward</text>
+<text x="250" y="470" class="lab labb mid" style="font-size:48px">sideways</text>
+<text x="250" y="790" class="lab labb mid" style="font-size:48px">sideways</text>
+<text x="1180" y="860" class="lab mid" style="font-size:42px">at the same time</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.ring{fill:none;stroke:#fff;stroke-width:12;transform-origin:800px 620px;animation:ring 4.8s linear infinite}@keyframes ring{0%{transform:scale(.04);opacity:1}100%{transform:scale(1);opacity:0}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<ellipse cx="800" cy="620" rx="660" ry="240" fill="#bfe3f5" stroke="#4fa8dc" stroke-width="10"/>
+<ellipse class="ring" cx="800" cy="620" rx="644" ry="228" style="animation-delay:-0.0s"/>
+<ellipse class="ring" cx="800" cy="620" rx="644" ry="228" style="animation-delay:-1.2s"/>
+<ellipse class="ring" cx="800" cy="620" rx="644" ry="228" style="animation-delay:-2.4s"/>
+<ellipse class="ring" cx="800" cy="620" rx="644" ry="228" style="animation-delay:-3.5999999999999996s"/>
+<line class="dim" x1="971.6" y1="620" x2="1247.2" y2="620"/><path class="dimh" d="M1275.2,620L1247.2,636.8L1247.2,603.2z"/>
+<line class="dim" x1="921.3" y1="664.1" x2="1109.7" y2="732.6"/><path class="dimh" d="M1136,742.2L1104,748.4L1115.4,716.8z"/>
+<line class="dim" x1="800" y1="682.4" x2="800" y2="764.8"/><path class="dimh" d="M800,792.8L783.2,764.8L816.8,764.8z"/>
+<line class="dim" x1="678.7" y1="664.1" x2="490.3" y2="732.6"/><path class="dimh" d="M464,742.2L484.6,716.8L496,748.4z"/>
+<line class="dim" x1="628.4" y1="620" x2="352.8" y2="620"/><path class="dimh" d="M324.8,620L352.8,603.2L352.8,636.8z"/>
+<line class="dim" x1="678.7" y1="575.9" x2="490.3" y2="507.4"/><path class="dimh" d="M464,497.8L496,491.6L484.6,523.2z"/>
+<line class="dim" x1="800" y1="557.6" x2="800" y2="475.2"/><path class="dimh" d="M800,447.2L816.8,475.2L783.2,475.2z"/>
+<line class="dim" x1="921.3" y1="575.9" x2="1109.7" y2="507.4"/><path class="dimh" d="M1136,497.8L1115.4,523.2L1104,491.6z"/>
+<circle cx="800" cy="620" r="26" fill="#d1432f" stroke="#fff" stroke-width="8"/>
+<text x="888" y="724" class="t tm mid">start</text>
+<text x="800" y="345" class="t tr mid" style="font-size:64px">all directions</text>
+</svg>

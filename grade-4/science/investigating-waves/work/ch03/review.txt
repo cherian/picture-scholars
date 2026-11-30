@@ -1,0 +1,701 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What is light?
+   * A form of energy
+     A kind of matter
+     A type of sound
+     A liquid
+   evidence: Light is a form of energy.
+   explanation shown to the child: Light is a form of energy.
+[mc-2] How is light different from sound?
+   * Light does not have to transfer through a medium
+     Light always needs air to travel
+     Light cannot move at all
+     Light only travels through water
+   evidence: However, unlike sound, light does not have to transfer through a medium.
+   explanation shown to the child: Unlike sound, light does not have to transfer through a medium. It can transfer through empty space.
+[mc-3] In the forest picture, what do the darker green parts show?
+   * Some of the light from the sun is blocked by the trees
+     The ground is wet there
+     Those plants are a different kind
+     The sun is shining brightest there
+   evidence: The darker parts provide evidence that some of the light from the sun is blocked by the trees.
+   explanation shown to the child: The darker parts provide evidence that some of the light from the sun is blocked by the trees.
+[mc-4] About how far does sunlight travel through empty space to reach Earth?
+   * About 93 million miles
+     About one mile
+     About across a small room
+     About the length of a bridge
+   evidence: Sunlight travels about 93 million miles (150 million kilometers) through empty space as it transfers energy from the sun to Earth.
+   explanation shown to the child: Sunlight travels about 93 million miles (150 million kilometers) through empty space.
+[mc-5] What is a light source?
+   * An object that gives off its own light
+     An object that only reflects light
+     A place where light is stored
+     A shadow
+   evidence: light source, n. an object that gives off its own light
+   explanation shown to the child: A light source is an object that gives off its own light.
+[mc-6] What does a light bulb change into light?
+   * Electrical energy
+     Water
+     Sound
+     Wind
+   evidence: Light bulbs transform electrical energy to light using a filament that glows brightly when electricity passes through it.
+   explanation shown to the child: Light bulbs transform electrical energy to light using a filament.
+[mc-7] How do glow sticks give off light?
+   * They combine chemicals
+     They burn wood
+     They use a filament
+     They reflect the moon
+   evidence: Glow sticks combine chemicals to give off light.
+   explanation shown to the child: Glow sticks combine chemicals to give off light.
+[mc-8] When a material burns, what does the chemical reaction give off?
+   * Light and heat
+     Only sound
+     Cold air
+     Water
+   evidence: When a material burns, a chemical reaction occurs that gives off light and heat.
+   explanation shown to the child: When a material burns, a chemical reaction occurs that gives off light and heat.
+[mc-9] In which directions do light waves travel from a light source?
+   * Outward in all directions
+     Only straight up
+     Only toward the ground
+     Only to the left
+   evidence: Light waves transfer outward in all directions from a light source.
+   explanation shown to the child: Light waves transfer outward in all directions from a light source.
+[mc-10] What is another name for light waves?
+   * Radiation
+     Vibration
+     Medium
+     Pitch
+   evidence: Light waves are also known as radiation.
+   explanation shown to the child: Light waves are also known as radiation.
+[mc-11] About how fast do light waves travel?
+   * About 186,000 miles per second
+     About as fast as a person walks
+     About one mile per minute
+     About as fast as a car
+   evidence: Light waves radiate (travel in waves) at a speed of about 186,000 miles per second, or about 300,000 kilometers per second.
+   explanation shown to the child: Light waves radiate at a speed of about 186,000 miles per second, or about 300,000 kilometers per second.
+[mc-12] In the five seconds a sound takes to cross a one-mile bridge, how far could light travel?
+   * Thirty-seven times the distance of Earth’s equator
+     Halfway across the bridge
+     Across the bridge and back
+     One mile
+   evidence: In that same five seconds, light could travel thirty-seven times the distance of Earth’s equator!
+   explanation shown to the child: In that same five seconds, light could travel thirty-seven times the distance of Earth’s equator!
+[mc-13] Why does the moon look bright to us?
+   * It reflects light from the sun
+     It makes its own light
+     It is on fire
+     It is a light bulb
+   evidence: For example, the moon does not emit its own light—it reflects light from the sun.
+   explanation shown to the child: The moon does not emit its own light. It reflects light from the sun.
+[mc-14] What do we call materials that allow light to fully pass through them?
+   * Transparent
+     Translucent
+     Opaque
+     Reflective
+   evidence: Materials such as glass that allow light to fully pass through them are called transparent.
+   explanation shown to the child: Materials such as glass that allow light to fully pass through them are called transparent.
+[mc-15] Which of these is a transparent liquid?
+   * Water
+     A wooden table
+     A tent
+     Stained glass
+   evidence: Water is a transparent liquid.
+   explanation shown to the child: Water is a transparent liquid. Light passes right through clear water.
+[mc-16] What do we call materials that allow some light through, but not enough to see clearly?
+   * Translucent
+     Transparent
+     Opaque
+     Light sources
+   evidence: These materials are called translucent.
+   explanation shown to the child: Materials that only allow some light to pass through them, but not enough to see clearly, are called translucent.
+[mc-17] Opaque materials, like wooden tables, do what?
+   * Block all light and cast sharper shadows
+     Let all light pass through
+     Make their own light
+     Make slight, blurry shadows only
+   evidence: Opaque materials, such as wooden tables, block all light and cast sharper shadows than translucent materials.
+   explanation shown to the child: Opaque materials, such as wooden tables, block all light and cast sharper shadows than translucent materials.
+[mc-18] Different colors are a result of what?
+   * The different frequencies of light
+     How loud the light is
+     How far away the sun is
+     The temperature of the air
+   evidence: Different colors are a result of the different frequencies of light.
+   explanation shown to the child: Different colors are a result of the different frequencies of light.
+[mc-19] What happens to the frequencies of light that a material absorbs?
+   * They do not reflect
+     They bounce back twice as bright
+     They turn into sound
+     They become a shadow on the moon
+   evidence: The frequencies of light that a material absorbs do not reflect.
+   explanation shown to the child: The frequencies of light that a material absorbs do not reflect.
+[mc-20] Why does a blue shirt look blue?
+   * It reflects blue light waves
+     It absorbs blue light waves
+     It makes its own blue light
+     It is transparent
+   evidence: It reflects blue light waves.
+   explanation shown to the child: The color of an object depends on the light that is reflected and enters our eyes. A blue shirt reflects blue light waves.
+[mc-21] The brightness of light is related to what part of its waves?
+   * The amplitude (height)
+     The color of the source
+     The number of shadows
+     The temperature
+   evidence: The brightness of light is related to the amplitude (height) of its waves.
+   explanation shown to the child: The brightness of light is related to the amplitude (height) of its waves.
+[mc-22] Light with lower amplitude is...
+   * Dimmer, or less intense
+     Brighter, or more intense
+     Louder
+     Faster
+   evidence: Light with lower amplitude is dimmer, or less intense.
+   explanation shown to the child: Light with lower amplitude is dimmer, or less intense.
+[mc-23] Which light waves have more energy?
+   * Light waves with greater amplitude
+     Shadows
+     Darkness
+     Sound from a whisper
+   evidence: Light waves with greater amplitude have more energy than light waves with less amplitude.
+   explanation shown to the child: Light waves with greater amplitude have more energy than light waves with less amplitude.
+[mc-24] What happens when light passes from one medium to another, like from air into water?
+   * It slows down and changes direction
+     It speeds up and disappears
+     It turns into sound
+     It stops completely
+   evidence: Passing through different kinds of matter, from one medium to another, slows light waves and causes them to change direction.
+   explanation shown to the child: Passing from one medium to another slows light waves and causes them to change direction.
+[mc-25] What can a prism do to light?
+   * Separate the wavelengths into different visible colors
+     Make the light louder
+     Stop all light
+     Turn light into heat only
+   evidence: Light passing through a prism at a certain angle separates the wavelengths of light into its different visible colors.
+   explanation shown to the child: A prism separates the wavelengths of light into its different visible colors.
+[mc-26] In solar panels, light transforms into which kind of energy?
+   * Electrical energy
+     Chemical energy
+     Sound energy
+     Wind energy
+   evidence: Light transforms to electrical energy in solar panels.
+   explanation shown to the child: Light transforms to electrical energy in solar panels.
+[mc-27] In plants, light transforms into which kind of energy?
+   * Chemical energy
+     Electrical energy
+     Sound energy
+     Light from the moon
+   evidence: It transforms to chemical energy in plants.
+   explanation shown to the child: Light transforms to chemical energy in plants.
+[mc-28] What do our eyes change light energy into?
+   * The electrical energy of nerves
+     Sound waves
+     Chemical energy for plants
+     Heat
+   evidence: Our eyes have special structures that transform light energy to the electrical energy of nerves.
+   explanation shown to the child: Our eyes have special structures that transform light energy to the electrical energy of nerves.
+[mc-29] Which animal can see much better than people in low light?
+   * Owls
+     Sunflowers
+     Glow sticks
+     Light bulbs
+   evidence: Owls can see much better than people can in low light.
+   explanation shown to the child: Owls can see much better than people can in low light.
+[mc-30] Why do plants change the direction their leaves face?
+   * To increase the amount of light they can absorb
+     To hide from the light
+     To make shadows
+     To reflect the moon
+   evidence: Plants can change the direction that their leaves face so they can increase the amount of light they are able to absorb.
+   explanation shown to the child: Plants can change the direction that their leaves face so they can increase the amount of light they are able to absorb.
+
+== TRAPS ("Wait, is that true?"; confirm every marked answer) ==
+[trap-1] myth: The moon makes its own light, just like the sun.
+   Sam says, “The moon makes its own light, just like the sun.” What does the book say?
+   * The moon reflects light from the sun
+     The moon makes its own light
+   evidence: For example, the moon does not emit its own light—it reflects light from the sun. (p. 16, panel 17)
+   explanation shown to the child: The moon does not emit its own light. It reflects light from the sun.
+[trap-2] myth: Light needs air to travel, just like sound.
+   Ana says, “Light needs air to travel, just like sound.” What does the book say?
+     Light needs air to travel
+   * Light can transfer through empty space that contains no matter at all
+   evidence: Light can transfer through empty space that contains no matter at all. (p. 13, panel 3)
+   explanation shown to the child: Unlike sound, light does not have to transfer through a medium.
+[trap-3] myth: All shadows look the same.
+   Max says, “All shadows look the same.” What does the book say?
+   * Opaque materials cast sharper shadows than translucent materials
+     Every shadow is exactly the same
+   evidence: Opaque materials, such as wooden tables, block all light and cast sharper shadows than translucent materials. (p. 17, panel 24)
+   explanation shown to the child: Translucent materials make slight shadows. Opaque materials block all light and cast sharper shadows.
+[trap-4] myth: When you look at a lemon in water, the lemon itself changes shape.
+   Zoe says, “When you look at a lemon in water, the lemon itself changes shape.” What does the book say?
+     The lemon really bends in the water
+   * The lemon does not change; the light reflecting off of it does
+   evidence: The lemon doesn’t change. (p. 20, panel 37)
+   explanation shown to the child: Light slows down passing from air into water. That changes where the lemon is seen. The lemon does not change.
+[trap-5] myth: A blue shirt looks blue because it soaks up blue light.
+   Leo says, “A blue shirt looks blue because it soaks up blue light.” What does the book say?
+   * It reflects blue light waves
+     It absorbs blue light waves
+   evidence: It reflects blue light waves. (p. 18, panel 30)
+   explanation shown to the child: A material reflects some frequencies and absorbs others. A blue shirt reflects blue light waves into our eyes.
+[trap-6] myth: Brighter light has less energy.
+   Kim says, “Brighter light has less energy.” What does the book say?
+     Brighter light has less energy
+   * Light waves with greater amplitude have more energy and are brighter
+   evidence: Light waves with greater amplitude have more energy than light waves with less amplitude. (p. 19, panel 33)
+   explanation shown to the child: Light waves with greater amplitude have more energy, and light with higher amplitude is brighter.
+[trap-7] myth: Plants cannot tell where the light is coming from.
+   Raj says, “Plants cannot tell where the light is coming from.” What does the book say?
+   * Plants sense the direction of the source of light
+     Plants cannot sense light at all
+   evidence: Plants sense the direction of the source of light. (p. 22, panel 48)
+   explanation shown to the child: Plants sense the direction of the source of light and can turn their leaves toward it.
+
+== TRY IT YOURSELF (safe to do alone? does the result match the Reader sentence?) ==
+[try-1] Shadow test
+   1. In a dark room, shine a flashlight at a wall.
+   2. Hold up a clear plastic cup, then a sheet of wax paper, then a book, between the light and the wall.
+   3. Look at the light on the wall each time. Which one lets the light through? Which makes the sharpest shadow?
+   notice: Opaque materials, such as wooden tables, block all light and cast sharper shadows than translucent materials.
+   evidence: Opaque materials, such as wooden tables, block all light and cast sharper shadows than translucent materials. (p. 17)
+[try-2] The spoon in the glass
+   1. Fill a clear glass with water.
+   2. Stand a spoon or a pencil in it.
+   3. Look at it from the side. Does it look broken where it enters the water? Move the glass and look again.
+   notice: Passing through the air and then water slows light down very slightly.
+   evidence: Passing through the air and then water slows light down very slightly. (p. 20)
+[try-3] The leaning plant
+   1. Put a small houseplant near a sunny window.
+   2. Look at which way its leaves face. Take a photo or draw it.
+   3. After a few days, look again. Have the leaves turned?
+   notice: Plants can change the direction that their leaves face so they can increase the amount of light they are able to absorb.
+   evidence: Plants can change the direction that their leaves face so they can increase the amount of light they are able to absorb. (p. 22)
+[try-4] Light and shade outside
+   1. On a sunny day, look at the ground under a tree.
+   2. Find a bright patch and a darker patch.
+   3. What is blocking the light in the darker patch?
+   notice: The darker parts provide evidence that some of the light from the sun is blocked by the trees.
+   evidence: The darker parts provide evidence that some of the light from the sun is blocked by the trees. (p. 13)
+
+== LAB READOUTS (shown when a slider reaches the condition) ==
+  [transparent] Materials such as glass that allow light to fully pass through them are called transparent. (p. 16)
+     evidence: Materials such as glass that allow light to fully pass through them are called transparent.
+  [translucent] Translucent materials block some light and produce slight shadows. (p. 17)
+     evidence: Translucent materials block some light and produce slight shadows.
+  [opaque] Opaque materials, such as wooden tables, block all light and cast sharper shadows than translucent materials. (p. 17)
+     evidence: Opaque materials, such as wooden tables, block all light and cast sharper shadows than translucent materials.
+  [bright] Light with higher amplitude is brighter, or more intense. (p. 19)
+     evidence: Light with higher amplitude is brighter, or more intense.
+  [dim] Light with lower amplitude is dimmer, or less intense. (p. 19)
+     evidence: Light with lower amplitude is dimmer, or less intense.
+
+== PROBES (grown-up page) ==
+[probe-1] ask: How is light different from sound when it comes to empty space?
+   listen for: Sound needs a medium (matter). Light does not; it can travel through empty space.
+   common wrong: "Light needs air too."
+   fix: Show the empty-space panel.
+   evidence: However, unlike sound, light does not have to transfer through a medium. (p. 13, panel 3)
+[probe-2] ask: Is the moon a light source? How do you know?
+   listen for: No. It reflects light from the sun.
+   common wrong: "Yes, because it is bright."
+   fix: Show the two moon panels.
+   evidence: For example, the moon does not emit its own light—it reflects light from the sun. (p. 16, panel 17)
+[probe-3] ask: Name something transparent, something translucent, and something opaque, and say what each does to light.
+   listen for: Transparent lets light fully pass (glass, water, air). Translucent lets some through with slight shadows (stained glass, tents). Opaque blocks all light with sharper shadows (wooden table).
+   common wrong: Mixing up translucent and transparent.
+   fix: Use the Light lab, then the shadow test.
+   evidence: Translucent materials block some light and produce slight shadows. (p. 17, panel 24)
+[probe-4] ask: Why does a blue shirt look blue?
+   listen for: It reflects blue light waves into our eyes and absorbs other frequencies.
+   common wrong: "Because it is painted blue" with no mention of light.
+   fix: Show the blue shirt panel.
+   evidence: It reflects blue light waves. (p. 18, panel 30)
+[probe-5] ask: Two light waves have the same wavelength but different heights. Which is brighter, and why?
+   listen for: The taller one (greater amplitude) has more energy and is brighter.
+   common wrong: Picking by wavelength, or "they are the same".
+   fix: Use the Light lab brightness slider.
+   evidence: Light with higher amplitude is brighter, or more intense. (p. 19, panel 33)
+[probe-6] ask: Name two ways light can be changed into other kinds of energy.
+   listen for: Solar panels change light into electrical energy; plants change it into chemical energy.
+   common wrong: Only one example.
+   fix: Show the solar panel and plant panels.
+   evidence: Light transforms to electrical energy in solar panels. (p. 20, panel 41)
+
+== FACT OR FIB ==
+[tf-ua-q8a] The sun is a light source.  -> True   evidence: Stars, such as the sun, and objects such as light bulbs and glow sticks are examples of things that emit their own light.
+[tf-ua-q8f] The moon is a light source.  -> False   evidence: For example, the moon does not emit its own light—it reflects light from the sun.
+[tf-1] Light can transfer through empty space that contains no matter at all.  -> True   evidence: Light can transfer through empty space that contains no matter at all.
+[tf-2] Light energy moves in patterns that we call waves.  -> True   evidence: Like sound, light energy moves in patterns that we call waves.
+[tf-3] Glow sticks combine chemicals to give off sound.  -> False   evidence: Glow sticks combine chemicals to give off light.
+[tf-4] For many thousands of years, people used only fire to shine light in dark spaces.  -> True   evidence: For many thousands of years, people used only fire to shine light in dark spaces.
+[tf-5] Light waves travel in a curved line, so they easily go around Earth.  -> False   evidence: However, light waves travel in a straight line, so you would need a lot of mirrors to bounce that light around Earth!
+[tf-6] Light travels about 300,000 kilometers per second.  -> True   evidence: Light waves radiate (travel in waves) at a speed of about 186,000 miles per second, or about 300,000 kilometers per second.
+[tf-7] Air is a transparent gas.  -> True   evidence: Air is a transparent gas.
+[tf-8] Light passes through a wooden table.  -> False   evidence: Light passes through clear glass, but it cannot pass through a wooden table.
+[tf-9] Translucent materials block some light and produce slight shadows.  -> True   evidence: Translucent materials block some light and produce slight shadows.
+[tf-10] Materials can reflect some frequencies of light but absorb other frequencies.  -> True   evidence: Materials can reflect some frequencies of light but absorb other frequencies.
+[tf-11] A blue shirt reflects yellow light waves.  -> False   evidence: It reflects blue light waves.
+[tf-12] Light with higher amplitude is brighter, or more intense.  -> True   evidence: Light with higher amplitude is brighter, or more intense.
+[tf-13] Sound waves with greater amplitude are quieter.  -> False   evidence: The sound waves with greater amplitude are louder.
+[tf-14] Light can cause changes in the materials that it contacts.  -> True   evidence: Like all forms of energy, light can cause changes in the materials that it contacts.
+[tf-15] Light also bends at the corners of barriers.  -> True   evidence: Light also bends at the corners of barriers.
+[tf-16] Many insects can sense light waves at wavelengths that humans cannot see.  -> True   evidence: Many insects can sense light waves at wavelengths that humans cannot see.
+[tf-17] Plants do not need light to survive.  -> False   evidence: They need light to survive.
+[tf-18] A fly’s eyes are made of many more parts than a human’s eyes.  -> True   evidence: Its eyes are made of many more parts than a human’s eyes, and it can see light at more wavelengths.
+
+== ORDER ==
+  Light waves enter the eye.
+     evidence: Light waves enter the eye and cause changes that help the brain sense light waves.
+  The eye changes light energy into the electrical energy of nerves.
+     evidence: Our eyes have special structures that transform light energy to the electrical energy of nerves.
+  The nerves send signals to the brain.
+     evidence: These nerves send signals to the brain.
+  The brain translates the messages into the images we see.
+     evidence: The brain decodes those messages and translates them into the images we perceive as sight.
+
+== CAUSE -> EFFECT ==
+  Electricity passes through the filament  =>  The filament glows brightly
+     evidence: Light bulbs transform electrical energy to light using a filament that glows brightly when electricity passes through it.
+  A material burns  =>  A chemical reaction gives off light and heat
+     evidence: When a material burns, a chemical reaction occurs that gives off light and heat.
+  Light passes from one medium to another  =>  Light waves slow and change direction
+     evidence: Passing through different kinds of matter, from one medium to another, slows light waves and causes them to change direction.
+  Sunlight shines on your bare skin  =>  It can cause a change, ouch!
+     evidence: Sunlight on your bare skin can cause a change—ouch!
+  Sunlight bounces off the surface of the moon  =>  The moon appears bright against a darker sky
+     evidence: Sunlight bounces off the surface of the moon, making the moon appear bright to us against a darker sky.
+
+== DEEP QUESTIONS ==
+[why] Why can we see the moon at night even though it does not make its own light?
+   premise: For example, the moon does not emit its own light—it reflects light from the sun. (p. 16)
+   premise: Sunlight bounces off the surface of the moon, making the moon appear bright to us against a darker sky. (p. 16)
+   starter: We can see the moon because...
+   checklist: The moon is not a light source. (p. 16)
+   checklist: Sunlight bounces off the moon. (p. 16)
+   checklist: That reflected light reaches our eyes. (p. 18)
+   talk: Tell a grown-up the path the light takes, from the sun to your eyes.
+[compare] How are transparent, translucent, and opaque materials different?
+   premise: Materials such as glass that allow light to fully pass through them are called transparent. (p. 16)
+   premise: Translucent materials block some light and produce slight shadows. (p. 17)
+   premise: These materials are called opaque. (p. 17)
+   starter: They are different because...
+   checklist: Transparent: light fully passes through. (p. 16)
+   checklist: Translucent: some light passes, with slight shadows. (p. 17)
+   checklist: Opaque: no light passes, with sharper shadows. (p. 17)
+   talk: Find one transparent, one translucent and one opaque thing at home.
+[whatif] What if a plant were put in a dark closet? What might happen?
+   premise: They need light to survive. (p. 22)
+   premise: Plants sense the direction of the source of light. (p. 22)
+   starter: In a dark closet, the plant might...
+   checklist: Plants need light to survive, so it might not do well. (p. 22)
+   checklist: It might lean toward any crack of light it can find. (p. 22)
+   checklist: Without light, there might be no light to change into chemical energy. (p. 20)
+   talk: Where in your home would a plant get the most light?
+[judge] Which is more amazing: how fast light travels, or how far it travels from the sun? Use facts from the book.
+   premise: Light waves radiate (travel in waves) at a speed of about 186,000 miles per second, or about 300,000 kilometers per second. (p. 15)
+   premise: Sunlight travels about 93 million miles (150 million kilometers) through empty space as it transfers energy from the sun to Earth. (p. 14)
+   starter: I think ... is more amazing because...
+   checklist: Light travels about 186,000 miles per second. (p. 15)
+   checklist: Sunlight travels about 93 million miles to reach Earth. (p. 14)
+   checklist: In five seconds light could go thirty-seven times around the equator. (p. 15)
+   talk: Which fact from the book is your best reason?
+
+== PANELS ==
+--- panel 1 (Reader p. 13)
+  caption: Look at this forest floor. The  bright  parts are well lit by sunlight. The  darker  parts show that the trees block some of the light.
+  alt text: A forest floor with bright green patches where sunlight shines through and darker green patches in the shade of the trees.
+  Mia: Why are some spots so bright?
+  Ms. Reyes: Sunlight reaches them. The trees block it from the darker spots.
+--- panel 2 (Reader p. 13)
+  caption:  Light is a form of energy.  It shows us that energy moves from one place to another, like from the sun to the ground.
+  alt text: The sun with an arrow to green plants. The words say light is a form of energy, transferred from one place to another.
+  Mia: Light is energy?
+  Ms. Reyes: Yes. It moves energy from place to place.
+--- panel 3 (Reader p. 13)
+  caption: Like sound, light moves in  waves . But unlike sound, light does  not  need a medium. It can cross  empty space  with no matter at all.
+  alt text: A dark box labeled empty space, no matter at all. An arrow for sound stops at it; an arrow for light goes straight through.
+  Mia: Sound needs matter. Light does not?
+  Ms. Reyes: Right. Light can transfer through empty space.
+  test note: Unlike sound, light does not have to transfer through a medium. It can transfer through empty space.
+--- panel 4 (Reader p. 14)
+  caption: Sunlight travels about  93 million miles  (150 million kilometers) through empty space to reach Earth.
+  alt text: The sun on the left and Earth on the right with a long arrow between them labeled about 93 million miles (150 million kilometers), through empty space.
+  Mia: That is so far!
+  Ms. Reyes: And it all travels through empty space.
+--- panel 5 (Reader p. 14)
+  caption: Stars, like the  sun , give off their  own  light. So do light bulbs and glow sticks. These are  light sources .
+  alt text: A night sky full of stars over a hill, with the last glow of the sunset on the horizon.
+  Mia: The stars make their own light?
+  Ms. Reyes: Yes. Stars, such as the sun, are light sources.
+--- panel 6 (Reader p. 14)
+  caption: A light source changes some other kind of energy into  light energy .
+  alt text: A girl reads in bed beside a lamp with a bright bulb that lights up the room.
+  Mia: My lamp is a light source.
+  Ms. Reyes: It changes another kind of energy into light.
+--- panel 7 (Reader p. 14)
+  caption: A light bulb changes  electrical energy  into light. Its  filament  glows brightly when electricity passes through it. The sun gives off light because of reactions inside the star.
+  alt text: A light bulb with wires. Labels say electricity passes through and the filament glows brightly.
+  Mia: The little wire inside glows!
+  Ms. Reyes: That is the filament. Electricity makes it glow.
+--- panel 8 (Reader p. 14)
+  caption: Glow sticks give off light by  combining chemicals .
+  alt text: At night in a backyard, a girl and a younger boy wave bright glowing sticks that light up their faces.
+  Mia: They glow in the dark!
+  Ms. Reyes: Glow sticks combine chemicals to give off light.
+--- panel 9 (Reader p. 14)
+  caption:  Fire  is another light source. When something burns, a chemical reaction gives off  light and heat .
+  alt text: A family sits around a campfire at dusk, warming their hands as the fire lights their faces.
+  Mia: The fire is bright and warm.
+  Ms. Reyes: Burning gives off light and heat.
+--- panel 10 (Reader p. 14)
+  caption: For thousands of years, people used  only fire  for light. Later, engineers designed reliable  light bulbs  that use electrical energy.
+  alt text: Long ago, a family sits close to a small hearth fire, the only light in a dark stone room.
+  Mia: No electric lamps back then?
+  Ms. Reyes: Only fire, for many thousands of years.
+--- panel 11 (Reader p. 15)
+  caption: Light travels in patterns called  light waves . They spread out from a light source  in all directions .
+  alt text: A light bulb with rings and arrows spreading out from it in every direction.
+  Mia: The light goes every way at once.
+  Ms. Reyes: Light waves transfer outward in all directions.
+--- panel 12 (Reader p. 15)
+  caption: Light waves are also called  radiation . To  radiate  means to travel in waves.
+  alt text: A light bulb sending out wavy lines. The words say light waves are also known as radiation; radiate means travel in waves.
+  Mia: Radiate means travel in waves?
+  Ms. Reyes: Yes. Light radiates from its source.
+--- panel 13 (Reader p. 15)
+  caption: Light is  remarkably fast : about  186,000 miles  (300,000 kilometers) every second!
+  alt text: A bulb and a dot of light zipping along a line. The words say about 186,000 miles per second, or about 300,000 kilometers per second.
+  Mia: 186,000 miles in one second?
+  Ms. Reyes: That is remarkably fast!
+--- panel 14 (Reader p. 15)
+  caption: Remember the bridge? Sound took about  five seconds  to cross it. In those same five seconds, light could travel  thirty-seven times  around Earth's equator!
+  alt text: A bridge with a sound arrow across it, and Earth with a dashed loop. The words say in the same five seconds, light goes thirty-seven times the distance of Earth's equator.
+  Mia: Light is way faster than sound.
+  Ms. Reyes: Thirty-seven times around the equator in five seconds.
+--- panel 15 (Reader p. 15)
+  caption: Light could go around Earth at the equator  7.5 times in one second . (Light travels in straight lines, so you would need lots of mirrors!)
+  alt text: Earth with a dot of light circling it. The words say around Earth at the equator, 7.5 times in one second.
+  Mia: Around the whole Earth seven times?
+  Ms. Reyes: And a half, in just one second.
+--- panel 16 (Reader p. 15)
+  caption: The sun is about 150 million kilometers away. Its light takes about  500 seconds  to reach Earth. That is  8 minutes and 20 seconds .
+  alt text: The sun and Earth with an arrow labeled about 150 million kilometers, about 500 seconds, 8 min 20 sec.
+  Mia: Sunlight is 8 minutes old when I see it?
+  Ms. Reyes: About 500 seconds, yes.
+--- panel 17 (Reader p. 16)
+  caption: The moon looks bright, but it does  not  make its own light. It  reflects  light from the sun.
+  alt text: A full moon shines in a dark sky above a still lake, making a bright path on the water.
+  Mia: The moon is so bright tonight.
+  Ms. Reyes: It is reflecting light from the sun.
+--- panel 18 (Reader p. 16)
+  caption: Sunlight  bounces off  the moon and reaches our eyes. That makes the moon look bright against the dark sky.
+  alt text: Sunlight goes from the sun to the moon and bounces off toward an eye. The words say the moon reflects light from the sun.
+  Mia: Sun, then moon, then my eyes.
+  Ms. Reyes: The light bounces off the moon.
+--- panel 19 (Reader p. 16)
+  caption: Light passes through  clear glass . It cannot pass through a  wooden table , so the table casts a  shadow .
+  alt text: Sunlight pours through a clear window onto the floor, and a wooden table casts a dark shadow behind it while a girl points at the shadow.
+  Mia: The window lets light in. The table makes a shadow.
+  Ms. Reyes: Light interacts with each material differently.
+--- panel 20 (Reader p. 16)
+  caption: Materials that let light  fully pass through  are  transparent . Air is a transparent gas, water a transparent liquid, and clear glass a transparent solid.
+  alt text: Three boxes, air, water and clear glass, with light arrows going straight through. Labels say a transparent gas, liquid and solid.
+  Mia: I can see right through all three.
+  Ms. Reyes: They are transparent.
+  test note: Transparent materials allow light to fully pass through them.
+--- panel 21 (Reader p. 16)
+  caption: The water and the vase are  transparent . The plant is  opaque . Scientists use transparency to describe how matter interacts with light.
+  alt text: A clear glass vase of water with a leafy plant on a sunny windowsill.
+  Mia: I can see the stems through the vase.
+  Ms. Reyes: The vase and water are transparent.
+--- panel 22 (Reader p. 17)
+  caption: Some materials let only  some  light through, not enough to see clearly. They are  translucent .
+  alt text: Sunlight shines through a tall stained-glass window, making colored patches on a stone floor.
+  Mia: Light comes through, but I cannot see outside.
+  Ms. Reyes: Stained glass is translucent.
+--- panel 23 (Reader p. 17)
+  caption: Translucent materials  block some light  and make only  slight shadows , like these glowing tents.
+  alt text: Tents at a campsite glow softly at night from lanterns inside, showing only blurry shadows.
+  Mia: I can only see blurry shadows inside.
+  Ms. Reyes: Translucent materials make slight shadows.
+--- panel 24 (Reader p. 17)
+  caption: Compare them:  transparent  lets all light through.  Translucent  lets some through.  Opaque  lets none through and casts the sharpest shadow.
+  alt text: Three flashlights shine at a transparent, a translucent and an opaque panel. Light passes fully, partly, or not at all, with no shadow, a slight shadow, or a sharper shadow.
+  Mia: All, some, or none of the light.
+  Ms. Reyes: Transparent, translucent, opaque.
+--- panel 25 (Reader p. 17)
+  caption: An  opaque  table blocks all the light. Its shadow is dark and sharp.
+  alt text: A wooden table lit from the side by a bright lamp casts a dark, sharp-edged shadow on the floor and wall.
+  Mia: That shadow has sharp edges.
+  Ms. Reyes: Opaque things block all light.
+--- panel 26 (Reader p. 17)
+  caption: Knowing about transparency helps scientists solve problems, like keeping  sunlight out  of a building while people can still  see outside .
+  alt text: Inside a bright office with tinted windows, a girl looks out at trees and the city while the light inside stays soft.
+  Mia: I can see out, but it is not too bright.
+  Ms. Reyes: Transparency helps solve problems like this.
+--- panel 27 (Reader p. 18)
+  caption: What makes a blue shirt different from a yellow one? It has to do with  light .
+  alt text: Two children in a sunny park, one in a plain blue shirt and one in a plain yellow shirt.
+  Mia: Blue shirt, yellow shirt.
+  Ms. Reyes: What makes them look different?
+--- panel 28 (Reader p. 18)
+  caption: Light waves come in  different frequencies . Different  colors  are a result of those different frequencies.
+  alt text: Three wave lines with different frequencies and some colored dots. The words say different colors are a result of the different frequencies of light.
+  Mia: Colors come from frequencies?
+  Ms. Reyes: Different frequencies of light.
+--- panel 29 (Reader p. 18)
+  caption: A material can  reflect  some frequencies of light and  absorb  others. Absorbed light is not reflected.
+  alt text: Colored arrows hit a surface. One bounces off, labeled reflects; the others stop in the surface, labeled absorbs the other frequencies.
+  Mia: Some light bounces off. Some goes in.
+  Ms. Reyes: Absorbed light does not reflect.
+--- panel 30 (Reader p. 18)
+  caption: The color you see depends on the light that is  reflected  into your eyes. A blue shirt  reflects blue light .
+  alt text: Sunlight hits a blue shirt and blue light bounces into an eye. The words say a blue shirt reflects blue light waves.
+  Mia: So my shirt bounces blue light to you.
+  Ms. Reyes: That is why it looks blue.
+  test note: The color of an object depends on the light that is reflected and enters our eyes.
+--- panel 31 (Reader p. 18)
+  caption: These two squares are the same in every way except one: their  color .
+  alt text: A blue square and a yellow square side by side. The words say color is the only way the two squares differ.
+  Mia: Same size, same shape.
+  Ms. Reyes: Color is the only difference.
+--- panel 32 (Reader p. 19)
+  caption: Some lights are  bright . Some are  dim . Brightness is about the light's waves.
+  alt text: A split picture: a very bright desk lamp on the left, and a dark bedroom lit by a small dim night light on the right.
+  Mia: This lamp is bright. The night light is dim.
+  Ms. Reyes: Let us look at their waves.
+--- panel 33 (Reader p. 19)
+  caption: Brightness is related to the  amplitude  (height) of the waves. Greater amplitude means  more energy  and  brighter  light.
+  alt text: A tall light wave and a brightly glowing bulb. The words say greater amplitude: more energy, brighter.
+  Mia: Taller waves, brighter light.
+  Ms. Reyes: Greater amplitude has more energy.
+  test note: Light with higher amplitude is brighter, or more intense.
+--- panel 34 (Reader p. 19)
+  caption: Light with  lower amplitude  is  dimmer , or less intense. It is like sound: sound waves with greater amplitude are louder.
+  alt text: A short light wave and a dim bulb. The words say lower amplitude: dimmer, less intense.
+  Mia: Lower waves, dim light.
+  Ms. Reyes: Like quieter sounds, with lower waves.
+--- panel 35 (Reader p. 19)
+  caption: Your turn. These two light waves have the  same wavelength  but  different heights . What can you conclude?
+  alt text: Two light waves with the same wavelength but different heights, labeled taller and lower.
+  Mia: The taller one has more energy.
+  Ms. Reyes: So which one is brighter?
+--- panel 36 (Reader p. 20)
+  caption: Matter can  slow light down . Going from one medium to another, like air into water, light slows and  changes direction .
+  alt text: A beam of light goes from air into water and bends at the surface. The words say it slows down and changes direction.
+  Mia: The light bent when it hit the water!
+  Ms. Reyes: It slowed down and changed direction.
+--- panel 37 (Reader p. 20)
+  caption: Light passing from air into water slows down a tiny bit. That changes  where the lemon seems to be . The lemon does not change. The light does!
+  alt text: A lemon in a glass of water. The part seen through the water looks shifted.
+  Mia: The lemon looks broken in two!
+  Ms. Reyes: The lemon is fine. The light changed.
+--- panel 38 (Reader p. 20)
+  caption: Light also  bends  at the corners of barriers.
+  alt text: Straight lines of light pass a barrier; behind its corner they curve around. The words say light also bends at the corners of barriers.
+  Mia: It curves around the edge.
+  Ms. Reyes: Light bends at the corners of barriers.
+--- panel 39 (Reader p. 20)
+  caption: A  prism  can split light into its different  visible colors .
+  alt text: A beam of white sunlight enters a glass prism and comes out as a band of rainbow colors on a white card.
+  Mia: A rainbow from a piece of glass!
+  Ms. Reyes: The prism separates the wavelengths of light.
+--- panel 40 (Reader p. 20)
+  caption: Light is energy, and energy causes change. Sunlight on bare skin can cause a change.  Ouch! 
+  alt text: At a sunny beach a girl puts on sunscreen under an umbrella while her mother points at her own pink, sunburned shoulder.
+  Mia: Mom got a sunburn!
+  Ms. Reyes: Light can cause change. Ouch!
+--- panel 41 (Reader p. 20)
+  caption: In  solar panels , light changes into  electrical energy .
+  alt text: A house with solar panels on its roof in bright sunshine.
+  Mia: Those panels catch the sunlight.
+  Ms. Reyes: They turn light into electrical energy.
+--- panel 42 (Reader p. 20)
+  caption: In  plants , light changes into  chemical energy .
+  alt text: A leafy green plant glowing in warm sunlight on a windowsill.
+  Mia: The plant is soaking up the sun.
+  Ms. Reyes: In plants, light becomes chemical energy.
+--- panel 43 (Reader p. 21)
+  caption: Eyes detect light. Light enters the eye and is changed into the  electrical energy of nerves . Nerves send signals to the  brain , which turns them into the images we see.
+  alt text: Light enters an eye; a dashed nerve carries an electrical signal to the brain. The words say the brain translates the signal into sight.
+  Mia: So I really see with my brain?
+  Ms. Reyes: Your eyes and brain work together.
+--- panel 44 (Reader p. 22)
+  caption: A fly has  compound eyes  with many more parts than ours. It can see light at more wavelengths.
+  alt text: A close-up of a fly on a leaf, with huge round compound eyes.
+  Mia: Its eyes are enormous!
+  Ms. Reyes: Compound eyes, with many parts.
+--- panel 45 (Reader p. 22)
+  caption: Owls' eyes are much larger for their heads than ours. Owls see much better than people in  low light .
+  alt text: An owl on a branch at dusk looks straight ahead with very large round eyes.
+  Mia: Look at those huge eyes.
+  Ms. Reyes: Owls see much better than we do in low light.
+--- panel 46 (Reader p. 22)
+  caption: Many birds and mammals can see in light so  dim  that people would think it was total darkness.
+  alt text: A cat walks through a dark garden at night; in the faint starlight everything is only dark shapes.
+  Mia: It is pitch dark to me.
+  Ms. Reyes: Many animals can still see in light this dim.
+--- panel 47 (Reader p. 22)
+  caption: Many  insects  can sense light at wavelengths that humans  cannot see .
+  alt text: A honeybee lands on a bright yellow and purple flower in a sunny garden.
+  Mia: Does the bee see the flower like I do?
+  Ms. Reyes: Many insects see wavelengths we cannot.
+--- panel 48 (Reader p. 22)
+  caption:  Plants  sense light too, and they need it to survive. They can turn their leaves toward the light to absorb more of it.
+  alt text: A potted plant on a table whose stems and leaves all bend toward the bright window beside it.
+  Mia: The plant is leaning toward the window!
+  Ms. Reyes: Plants sense the direction of the light.
+--- panel 49 (Reader p. 22)
+  caption: All the sunflowers in this field are  facing the sun .
+  alt text: A field of sunflowers seen from behind: every flower head is turned toward the low sun ahead.
+  Mia: Every flower faces the same way.
+  Ms. Reyes: They all face the sun.
+--- panel 50 (Reader p. 22)
+  caption: As the sun moves across the sky, the flower heads  turn  to keep following the source of light.
+  alt text: Three suns along an arc across the sky, with a sunflower under each turned toward it.
+  Mia: They follow the sun all day?
+  Ms. Reyes: The flower heads turn to keep following it.
+--- vocabulary light: A form of energy that can transfer through empty space and can make things visible.
+--- vocabulary lightsource: An object that gives off its own light.
+--- vocabulary lightwave: An energy disturbance that transfers, or radiates, light.
+--- vocabulary reflect: To bounce off of.
+--- vocabulary transparency: A property of matter that allows light to pass through it.
+--- vocabulary absorb: To take something in and contain it.
+--- vocabulary color: An aspect of light that enables otherwise identical objects to be distinguished from each other through the sense of sight (vision).
+--- true/false 1: The sun is a light source. Yes. Stars, such as the sun, emit their own light (p. 14).
+--- true/false 2: The moon is a light source. A fib. The moon does not emit its own light. It reflects light from the sun (p. 16).
+--- true/false 3: Light can transfer through empty space that contains no matter at all. Yes. Unlike sound, light does not need a medium (p. 13).
+--- true/false 4: Light energy moves in patterns that we call waves. Yes. Like sound, light energy moves in waves (p. 13).
+--- true/false 5: Glow sticks combine chemicals to give off sound. A fib. Glow sticks combine chemicals to give off light (p. 14).
+--- true/false 6: For many thousands of years, people used only fire to shine light in dark spaces. Yes. Later, engineers designed light bulbs (p. 14).
+--- true/false 7: Light waves travel in a curved line, so they easily go around Earth. A fib. Light waves travel in a straight line, so you would need a lot of mirrors (p. 15).
+--- true/false 8: Light travels about 300,000 kilometers per second. Yes. That is about 186,000 miles per second (p. 15).
+--- true/false 9: Air is a transparent gas. Yes. You can see right through it (p. 16).
+--- true/false 10: Light passes through a wooden table. A fib. Light passes through clear glass, but it cannot pass through a wooden table (p. 16).
+--- true/false 11: Translucent materials block some light and produce slight shadows. Yes. They let only some light through (p. 17).
+--- true/false 12: Materials can reflect some frequencies of light but absorb other frequencies. Yes. Absorbed light is not reflected (p. 18).
+--- true/false 13: A blue shirt reflects yellow light waves. A fib. A blue shirt reflects blue light waves (p. 18).
+--- true/false 14: Light with higher amplitude is brighter, or more intense. Yes. Higher amplitude means brighter light (p. 19).
+--- true/false 15: Sound waves with greater amplitude are quieter. A fib. Sound waves with greater amplitude are louder (p. 19).
+--- true/false 16: Light can cause changes in the materials that it contacts. Yes. Like all forms of energy, light can cause changes (p. 20).
+--- true/false 17: Light also bends at the corners of barriers. Yes. If you know what to look for, you can see evidence of this (p. 20).
+--- true/false 18: Many insects can sense light waves at wavelengths that humans cannot see. Yes (p. 22).
+--- true/false 19: Plants do not need light to survive. A fib. Plants need light to survive (p. 22).
+--- true/false 20: A fly’s eyes are made of many more parts than a human’s eyes. Yes. Its eyes are made of many more parts (p. 22).
+--- big question: Light is a form of energy that travels in waves, very fast, even through empty space. Matter can reflect it, let it pass, or block it. Its frequency gives its color and its amplitude its brightness, and it can change and cause change.
+--- big question reason: It travels as fast waves Light waves go out in all directions, about 186,000 miles per second, even through empty space.
+--- big question reason: It reflects, passes or is blocked The moon reflects sunlight; glass lets light through; a table blocks it and casts a shadow.
+--- big question reason: Its waves set color and brightness Different frequencies make different colors; greater amplitude is brighter.
+--- big question reason: It changes and causes change Light bends in water, and it becomes electrical energy in solar panels and chemical energy in plants.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  neg mc-13: the Reader sentence is "the moon does not emit its own light—it reflects light from the sun"; the marked answer is its positive half (it reflects light from the sun)
+  neg trap-1: same sentence as mc-13; the marked answer is the positive half

@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 15: How the Bishop Dined ==
+Reader text: 186 lines (pdf p206-214); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

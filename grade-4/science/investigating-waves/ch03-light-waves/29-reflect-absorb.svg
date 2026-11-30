@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<rect x="200" y="700" width="1200" height="110" fill="#2f84b8" stroke="#1f2f3d" stroke-width="6"/>
+<line class="dim" x1="260" y1="360" x2="620.4" y2="673" style="stroke:#d1432f"/><path class="dimh" d="M640,690L610.1,684.7L630.6,661.2z" style="fill:#d1432f"/>
+<circle cx="640" cy="730" r="14" fill="#d1432f"/>
+<line class="dim" x1="330" y1="360" x2="690.4" y2="673" style="stroke:#3f9a5b"/><path class="dimh" d="M710,690L680.1,684.7L700.6,661.2z" style="fill:#3f9a5b"/>
+<circle cx="710" cy="730" r="14" fill="#3f9a5b"/>
+<line class="dim" x1="400" y1="360" x2="760.4" y2="673" style="stroke:#2f84b8"/><path class="dimh" d="M780,690L750.1,684.7L770.6,661.2z" style="fill:#2f84b8"/>
+<line class="dim" x1="780" y1="690" x2="1159.4" y2="395.9" style="stroke:#2f84b8"/><path class="dimh" d="M1180,380L1169,408.3L1149.9,383.6z" style="fill:#2f84b8"/>
+<line class="dim" x1="470" y1="360" x2="830.4" y2="673" style="stroke:#f1b52f"/><path class="dimh" d="M850,690L820.1,684.7L840.6,661.2z" style="fill:#f1b52f"/>
+<circle cx="850" cy="730" r="14" fill="#f1b52f"/>
+<text x="1250" y="440" class="t tr mid" style="font-size:50px">reflects blue</text>
+<text x="800" y="860" class="t tm mid" style="font-size:44px">a blue material absorbs the other frequencies</text>
+<text x="800" y="300" class="t tm mid" style="font-size:44px">a material can reflect some light and absorb the rest</text>
+</svg>

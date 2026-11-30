@@ -1,0 +1,429 @@
+95 LESSON 12 | CODES AND SIGNALS
+LESSON 12
+Codes and Signals
+Big Question: What is a code?
+At a Glance
+Learning Objective
+✓ ✓ Describe an example of transforming a pattern
+into another form, still communicating the
+same information.
+Lesson Activities
+• demonstration
+• reading
+• discussion
+NGSS References
+Disciplinary Core Idea PS4.C: Information
+Technologies and Instrumentation
+Crosscutting Concept: Patterns
+Apatternisaregularorrepeatedwayinwhich
+somethingoccurs.Patternsarethebasisofhow
+mostinformationistransferredtoday,oftenbylight
+waves,soundwaves,orradiowaves.Broadcast
+stations,cellphones,andGPSdevicestransferdata,
+sound,andimagesusingcodes,whicharepatterns
+ofsymbolsunderstoodbythesenderandthe
+receiver.Inthislesson,studentswillexplorepatterns,
+codes,andsignalsusedforcommunication.They
+willunderstandtheroleofsoundwavesandlight
+wavesinsomekindsofcommunications.
+For detailed information about the NGSS
+References, follow the links in the Online
+Resources Guide for this unit:
+www.coreknowledge.org/cksci-online-resources
+CoreVocabulary
+CoreVocabularywordsareshowninbluebelow.Duringinstruction,exposestudentsrepeatedlytothese
+terms,whicharenotintendedforuseinisolateddrillormemorization.
+LanguageofInstruction:TheLanguageofInstructionconsistsofadditionalterms,notconsideredapart
+ofCoreVocabulary,thatyoushouldusewhentalkingaboutandexplaininganyconceptsinthislesson.
+Theintentisforyoutomodeltheuseofthesewordswithouttheexpectationthatstudentswilluseor
+explainthewordsthemselves.AGlossaryonpages162–163listsdefinitionsforbothCoreVocabularyand
+LanguageofInstructiontermsandthepagenumberswheretheCoreVocabularywordsareintroduced
+intheStudentReader.
+code pattern symbol
+gesture signal
+CKSci_G4Waves_TG.indb 95 6/25/19 12:35 PM
+96 INVESTIGATING WAVES
+The Core Lesson 45 min
+1. Focus student attention on the Big Question. 10 min
+What is a code? Open the lesson by presenting students with a series of symbols
+and asking them what each symbol represents. The symbols should be visual in
+nature and something most students can identify, such as a stop sign shape or
+other kinds of street signs (choose those without words, but do not use any that
+appear on the Activity Page), common emoji, the peace sign, or any other symbols
+you choose. Ask students to identify what each symbol represents.
+Distribute Decoding (AP 12.1). Decode each of the symbols together. Then make a
+list of other common symbols. Then give students a minute to identify the type of
+wave used to communicate each type of code listed in the table.
+Introducetheideaofasignalbytestingthesmokealarmsothatitmakesasound.
+Discusshowasmokealarmusesacodeandapattern.Besurestudentsunderstand
+thatsignalsactoveradistance.Somesignalscanactoverlongerdistancesthanothers,
+dependingonthetypeofwaveandthemedium(wires,air,orother)beingused.
+2. Read and discuss:“Codes and Signals.” 15 min
+Read together, or have students read independently, “Codes and Signals,”
+Chapter 5 in the Student Reader. The selection reinforces the idea that people can
+communicate by transferring a pattern into another form.
+Activity Page
+AP 12.1
+Student Reader
+Ch. 5
+Instructional Resources
+Student Reader, Chapter 5
+“Codes and Signals”
+Activity Page
+Decoding (AP 12.1)
+Materials and Equipment
+Collect or prepare the following items:
+• flashlight
+• smoke alarm
+• index cards for student vocabulary deck
+(4 per student)
+Student Reader
+Ch. 5
+Activity Page
+AP 12.1
+Core Vocabulary Deck: As a continuous vocabulary instruction strategy, have students develop a deck
+of vocabulary cards that will be used in various activities across this unit as a part of Word Work. The
+deck will include the Core Vocabulary term designated in blue on the previous page.
+CKSci_G4Waves_TG.indb 96 6/25/19 12:35 PM
+97 LESSON 12 | CODES AND SIGNALS
+Preview Core Vocabulary Terms
+Before students read, write these terms on the board or chart paper. Encourage
+students to pay special attention to these terms as they read.
+code   pattern   signal   symbol
+Discuss the difference between gestures, symbols, patterns, codes, and signals.
+Refer to the words on the board or chart paper, and have students describe what
+each word means. Ask them to include examples of each.
+Guided Reading Supports
+When reading aloud together as a class, always prompt students to follow along.
+Pause for discussion. Include suggested questions and prompts:
+Page 27 After students have read the page, have them each think of one gesture they can
+use to communicate a positive message, such as a smile, a thumbs-up, a head nod,
+or a high five. Then have them think of one gesture they can use to communicate a
+negative message. (Remind them that some negative gestures are not appropriate
+for the classroom and should be avoided.) If time allows, have each student or
+selected students perform the gesture and discuss what it communicates.
+Pages 28–29 After reading the pages, discuss the advantages of using symbols and codes for
+communication. Discuss how students can communicate with babies who can’t yet
+talk or with people who speak a different language.
+Pages 30–31 Make a class list of different signals that students have encountered and what
+they communicate; for example, railroad crossing, fire alarm, alarm clock, low
+battery alert.
+• Relate the sound and light signals to the previous lessons in which students
+learned about sound waves and light waves.
+SUPPORT—To reinforce the advantage of using gestures, symbols, signals, and
+codes to communicate with babies who can’t talk yet or with people who do
+not speak the same language, have students play a brief version of Password
+in pairs. Whisper to one student an animal name (giraffe, wolf, cat, or whale, for
+example). Have that student use gestures, signals, or symbols to communicate
+the name of the animal.
+CKSci_G4Waves_TG.indb 97 6/25/19 12:35 PM
+98 INVESTIGATING WAVES
+Page 32 Discuss students’ experiences with walkie-talkies, phones, and cell phones.
+• Discuss how these devices translate one energy pattern into another
+to communicate.
+• Explain that radio waves, like other types of waves, transfer energy from place
+to place. (See Know the Science.)
+3. Encourage discussion. 10 min
+• Review the different types of signals that students have discussed. Categorize
+them by energy type.
+sound signals
+light signals
+motion signals
+• With students, identify the pattern that each signal uses to communicate.
+• With students, identify the type of energy and wave that each signal employs
+to communicate.
+• Identify how each signal transforms a pattern of one form of energy to another
+to communicate.
+SUPPORT—Remind students of the different types of waves they have studied
+in this unit, including light, sound, and water waves. Review the concept that
+waves transfer energy from one place to another. Have students identify the
+types of wave energy that are being transferred in an alarm clock (electrical
+energy to sound energy). Have them identify the pattern that is communicated.
+(aringingalarm)
+4. Teach CoreVocabulary. 5 min
+Prepare Core Vocabulary Cards
+Direct student attention to the Core Vocabulary words (displayed on the board or
+chart paper earlier in the lesson). Have students write each term in the upper left
+corner of an index card and underline it (one term per card).
+symbol code pattern signal
+Know the Science
+How do baby sound monitors work? They transfer energy from one place to another. A baby
+monitor has a transmitter that receives sound waves a baby makes when it cries. The transmitter
+transforms the sound waves to radio waves. A receiver picks up the radio waves and transforms them
+back to sound so the parent can hear the baby cry.
+CKSci_G4Waves_TG.indb 98 6/25/19 12:35 PM
+99 LESSON 12 | CODES AND SIGNALS
+Word Work
+• symbol: (n. a visual object or mark that stands for something else) Remind
+students that they interact with a set of symbols every day, the alphabet. The
+alphabet is a series of characters that represent sounds that make up words.
+Have students recall additional symbols and describe what they stand for. (For
+example,studentsmightidentifynumeralsthatrepresentquantitiesorthecolorsred
+andgreenasstandingfor“stop”and“go.”)
+• code: (n. a pattern of symbols that can be used to communicate a message)
+Extend the example of the alphabet here. Letters are symbols that represent
+sounds. Combinations of letters are words and sentences, which are codes. In
+the present technological era, students are likely already familiar with the use of
+code to mean computer programming language.
+• pattern: (n. a regular or repeated way in which something occurs) Have
+students write a sentence or two explaining how patterns relate to symbols and
+codes. (Whatmakesasenderandreceiverbothunderstandamessageisthatthey
+bothrecognizethepatternofsymbolsthatmakeupacode.)
+• signal: (n. a symbol sent over a distance) Have students brainstorm other words
+in the signal word family, such as sign,signature,and signing. Discuss the related
+meaning in each word: a gesture, symbol, or action used to communicate
+a message.
+Have students safely store their deck of Core Vocabulary cards in alphabetical order.
+They will add to the deck in later lessons.
+5. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Key (AP 12.1) for correct answers and sample
+student responses.
+• Collect the completed Decoding (AP 12.1). Scan the responses to see if students
+understand that codes are patterns that translate one pattern into another form.
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 99 6/25/19 12:35 PM
+100 INVESTIGATING WAVES
+LESSON 13
+Investigating Transfer of Information
+Big Question: How can signals transfer information?
+At a Glance
+Learning Objectives
+✓ ✓ Describe an example of transforming a pattern
+into another form, still communicating the
+same information.
+✓ ✓ Make a presentation showing how information
+can be transferred with patterns of light and
+sound.
+✓ ✓ Analyze the merits of different solutions that
+use light or sound to transfer information.
+Lesson Activities (3 days)
+• student investigation
+• student observation
+• student presentation
+• writing, discussion
+NGSS References
+Disciplinary Core Idea PS4.C: Information
+Technologies and Instrumentation
+Disciplinary Core Idea ETS1.C: Optimizing the
+Design Solution
+Crosscutting Concept: Patterns
+ScienceandEngineeringPractices: Constructing
+Explanations and Designing Solutions
+Patternsareimportanttothisthree-daylesson
+becausestudentswillcreatecodesasawayof
+understandingsignalsthatusepatternstotransmit
+information,andthesesignalsmaybeencoded.
+For detailed information about the NGSS
+References, follow the links in the Online
+Resources Guide for this unit:
+www.coreknowledge.org/cksci-online-resources
+CoreVocabulary
+CoreVocabularywordsareshowninbluebelow.Duringinstruction,exposestudentsrepeatedlytothese
+terms,whicharenotintendedforuseinisolateddrillormemorization.
+Language of Instruction: The Language of Instruction consists of additional terms, not considered a
+part of Core Vocabulary, that you should use when talking about and explaining any concepts in this
+lesson. The intent is for you to model the use of these words without the expectation that students
+will use or explain the words themselves. A Glossary on pages 162–163 lists definitions for both Core
+Vocabulary and Language of Instruction terms and the page numbers where the Core Vocabulary
+words are introduced in the Student Reader.
+code information transfer
+digital pattern
+Core Vocabulary Deck: As a continuous vocabulary instruction strategy, have students develop a deck
+of vocabulary cards that will be used in various activities across this unit as a part of Word Work. The
+deck will include the Core Vocabulary terms designated in blue above.
+CKSci_G4Waves_TG.indb 100 6/25/19 12:35 PM
+101 LESSON 13 | INVESTIGATING TRANSFER OF INFORMATION
+The Core Lesson three days, 45 min each
+1. Day 1: Focus student attention on the Big Question. 5 min
+How can signals transfer information? Tell students that they will conduct a
+hands-on activity for the next three days in which they will work in pairs to develop
+their own codes using patterns and that they will transfer these codes to a partner
+using signals.
+Day 1:  Students will develop their codes with their partner. They will then use
+light waves or sound waves in patterns to transfer their codes.
+Day 2:  Studentswillswapcodeswithanotherteamandtesttheotherteam’s
+method.
+Day 3: Students will meet back up as a whole class for a discussion and analysis.
+Prompt students to think about the things that make up a good code as they go
+through this lesson. Remind them that they learned about certain types of codes in
+the previous lesson.
+Instructional Resources
+Activity Page
+Sending Coded Messages
+(AP 13.1)
+Make sufficient copies for your
+students prior to conducting
+the lesson.
+Materials and Equipment
+Collect or prepare the following items:
+• penlights
+• flashlights
+• hand mirrors
+• colored fabric
+• colored paper
+• colored films
+• plain paper
+• grid paper
+• string
+• cardboard tubes
+• pencils
+• scissors
+• tape
+• rubber bands
+• paper clips
+Make the materials available to each pair of
+students, but allow students to select the materials
+they wish to use.
+Activity Page
+AP 13.1
+CKSci_G4Waves_TG.indb 101 6/25/19 12:35 PM
+102 INVESTIGATING WAVES
+Preview Core Vocabulary
+Before students proceed, write these terms on the board or chart paper. Encourage
+students to think about these terms as they complete the activity. Students will do
+Word Work for these Core Vocabulary terms in Lesson 14.
+digital information transfer
+2. Preview the investigation. 5 min
+Place students into pairs. Assign one student to be the Message Sender and the
+other student to be the Message Receiver.
+Show students the materials that are available for them to use. Tell students
+that they may use as many materials as needed to make their signals work to
+communicate their codes in patterns.
+Distribute the Sending Coded Messages (AP 13.1), and review the various parts so
+that students understand what they must do for Days 1 and 2.
+SUPPORT—Model for students how to fill the pages out if necessary.
+Discuss criteria and constraints so that students understand their differences and
+why each is important in designing solutions. (See Know the Science.)
+3. Facilitate the investigation. 30 min
+Circulate throughout the room as students develop their codes with their partners.
+Remind students of the following:
+• They are not allowed to use written letters or spoken words.
+• They must use light or nonverbal sound (such as tapping) to transfer their codes
+over a distance.
+• They must distinguish between sound, sound waves, light, and light waves.
+• Theymustmakeinstructionsandakeytousefortransferofthesignalsandfor
+decodingthemessages.Remindstudentsthattheinstructionsandkeymustbe
+easilyunderstoodbecauseotherteamswillusethemwhentestingtheirmethod.
+Activity Page
+AP 13.1
+Know the Science
+What are criteria and constraints? Criteriaandconstraintsrefertodesignconceptsthataremostly
+usedinengineering. Criteria are the needs or wants of a design. In this investigation, the criteria
+are the materials and some of the rules available. Constraints are the limitations of a design. In this
+investigation, the constraints include not being allowed to use verbal sounds or letters of the alphabet.
+Engineers use criteria and constraints when coming up with different solutions to problems as well as
+when testing those solutions.
+CKSci_G4Waves_TG.indb 102 6/25/19 12:35 PM
+103 LESSON 13 | INVESTIGATING TRANSFER OF INFORMATION
+• Codes are based on patterns.
+• The signals used to transmit the codes must be sent over a distance. This
+distance can be from a few feet to the length of the classroom.
+If the room becomes too noisy with students sending their signals over a distance
+with nonverbal sounds, such as banging or tapping, place teams in different parts of
+the room, or try to control the volume of the signaling.
+TEACHER CHOICE: Assign each team a signal to develop using light or nonverbal
+sounds rather than letting students pick. This may help ensure that there is a good
+balance of both types of signals for variation.
+4. Summarize and discuss. 5 min
+Tell students to put away their materials and Activity Pages. Remind them that they
+will be using the Activity Pages again during the next class session, when it is time
+to test their new signaling methods.
+1. Day 2: Refocus student attention on the Big Question. 5 min
+How can signals transfer information? Tell students that they will have the same
+partners they had in the previous class session and that they will now test their
+code, signal, and information transfer to see if they work.
+2. Support the investigation. 5 min
+Placestudentsinthesamepairs,andhavethemretrievethematerialsneededfor
+theircodedsignals.TellstudentstotakeouttheirSendingCodedMessages(AP13.1).
+ReviewthesectionforDay2sothatstudentsareremindedofwhattheywillneed
+todo.Remindthemthatthereasontheyhaveusedacodeisthatsignalstransfer
+informationincode,eventhoughthereceiveroftheinformationusuallyonlyseesthe
+decodedversionofthemessage.
+If necessary, allow students to finish working on the first section from Day 1 (if they
+have not yet completed it).
+3. Coach student observations. 30 min
+Circulate throughout the room, and give the Message Sender in each team a
+secret message to write down on the Activity Pages. Tell the Message Sender that
+this message should not be shared with his or her partner, the Message Receiver.
+Make sure to use a different message for each team, and keep the messages short
+and simple.
+Activity Page
+AP 13.1
+CKSci_G4Waves_TG.indb 103 6/25/19 12:35 PM
+104 INVESTIGATING WAVES
+TEACHER CHOICE: You can also give the Message Senders the freedom to come
+up with their own messages to send. If so, guide students to keep them simple:
+• Come up with a short sentence.
+• Do not include any words that are hard to spell.
+Once the Message Sender has encoded the message, he or she will send the code
+to the Message Receiver via a signal using patterns of light waves or sound waves.
+The receiver will then decode the message.
+Give students time to record their results on the Activity Pages.
+After students have tested their own code methods, have them trade materials,
+instructions, and keyswithanotherteam.Now,eachteammusttestanotherteam’s
+codingmethod to seehowitworks.(Ideally,encourageteamsthatworkedonlight-
+based codes to tradewithteamsthatworkedonsound-based codesandvice versa.)
+• Give the Message Sender on each team a new message to send. (Or have the
+Message Sender come up with the message using the guidelines given earlier.)
+• Remind the Message Sender not to give away the message to the Message
+Receiver.
+• Make sure students use the instructions, materials, and keys for decoding the
+message.
+4. Summarize and discuss. 5 min
+Tell students to give the instructions, materials, and keys back to the original team
+and put away their materials and Activity Pages. Explain that in the next class session,
+students will discuss the effectiveness of all the code methods and argue which one
+was best and why.
+1. Day 3: Refocus student attention on the Big Question. 5 min
+How can signals transfer information? Tell students that today they will discuss
+the different types of signals they used to send their messages during the two
+previous class sessions.
+Have students take out their Sending Coded Messages (AP 13.1) to refer to during
+the whole-class discussion.
+2. Encourage student questions. 5 min
+Lead a discussion about the different ways that students used to send their signals.
+Use this opportunity to allow students to ask questions about the different ways
+messages can be sent. Use specific examples to help answer questions.
+Activity Page
+AP 13.1
+CKSci_G4Waves_TG.indb 104 6/25/19 12:35 PM
+105 LESSON 13 | INVESTIGATING TRANSFER OF INFORMATION
+3. Showcase and discuss solutions. 30 min
+Each team had to come up with a way to send a signal over a distance. Showcase
+three or four different examples that students came up with, and discuss them as a
+whole group. Ask students the following questions to prompt discussion:
+» » What do you think makes a coded system “good”? (Itshouldbecomplete
+enoughtosolveaproblemortomakesomethingusable.)
+» » How can we measure or tell whether a signal works or doesn’t work? (Ifacode
+works,thereceiverwillbeabletodecodethemessage.)
+» » Why is it important to follow the criteria and constraints? (Thecriteriaand
+constraintshelpmakesurethatthecodecanbeusedfortheusethatisintended.)
+After you have showcased the different signaling methods, have students consider
+and discuss the following:
+» » How are these signaling methods similar? (Theycommunicateamessage.)
+» » How are these signaling methods different? (Possibleanswer:Somemethodsuse
+light,someusecolor,andsomeusesound.)
+» » Which signaling method do you think is best? Why? (Studentsshouldexplain
+theirrationalesforstatedpreferences.)
+» » How do you think the other signaling methods could be improved? (Students
+maypointoutwaystomakethemessagesorinstructionsmoreclear.)
+4. Check for understanding. 5 min
+Formative Assessment Opportunity
+See the Activity Page Answer Key (AP 13.1) for correct answers and sample
+student responses.
+• CollectthecompletedSendingCodedMessages(AP13.1).Scanthequestionsthat
+studentsposedregardingmaking,transmitting,receiving,anddecodingcoded
+messages.Chooseoneortwoquestionstopresenttotheclassforabriefclosing
+discussion.Usethediscussionasanopportunitytoreinforcemainideasabout
+transmittinginformationandtocorrectmisconceptions.Misconceptionsmay
+includetheideathatthereisnodifferencebetweencodes,signals,andpatterns.
+Reinforcetostudentsthatsignalsarethewaysinformationistransmitted,codes
+arehowthesignalstransmittheinformation,andpatternsarewhatthesignals
+useforthecodes.Ifnecessary,explaintostudentsthattheywilllearnmoreabout
+thesedifferencesinthenextlesson,whichasks,“Howarewavesusedtosend
+signals?”
+Activity Page
+Answer Key
+CKSci_G4Waves_TG.indb 105 6/25/19 12:35 PM

@@ -1,0 +1,43 @@
+{
+  "source": "CKHG Medieval Europe Teacher Guide, Unit Assessment Q15/Q16 printed193/PDF199; official key printed214/PDF220; AP13.1 printed212/PDF218 and key printed214/PDF220, verified visually.",
+  "answers": {
+    "mc-unit-q16": 1
+  },
+  "vocab": [
+    "duke",
+    "politics",
+    "claim to the throne",
+    "conqueror",
+    "record",
+    "tax"
+  ],
+  "bqPoints": 4,
+  "timelineYears": [
+    "1066"
+  ],
+  "unscoredOfficial": {
+    "Q15": {
+      "q": "Why was the invasion by William the Conqueror in 1066 important?",
+      "options": [
+        "It led to the creation of the Bayeux Tapestry.",
+        "It changed French laws and customs.",
+        "It forced the signing of Magna Carta.",
+        "It changed who became the next king of England and the English language."
+      ],
+      "answer": 3,
+      "reason": "Official d captures the main significance, but a is another Reader-supported consequence; kept exact and unscored to avoid two defensible options."
+    },
+    "AP13.1": {
+      "answers": [
+        "Anglo-Saxons",
+        "Battle of Hastings",
+        "Bayeux Tapestry",
+        "William the Conqueror",
+        "English Channel",
+        "Domesday Book",
+        "Normans"
+      ],
+      "reason": "Official riddle activity preserved separately; Reader fill-ins provide the interactive word bank."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.lab{font:700 44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:10px;stroke-linejoin:round}.labs{font-size:36px;font-weight:600}.labr{fill:#d1432f}.labg{fill:#2e7d3a}.labb{fill:#2f6f9a}.ln{stroke:#1f2f3d;stroke-width:4;fill:none;stroke-linecap:round}.arw{stroke:#d1432f;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}.arwb{stroke:#2f84b8;stroke-width:9;fill:none;stroke-linecap:round;stroke-linejoin:round}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-60}}@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.2s ease-in-out infinite}.flow{stroke-dasharray:24 36;animation:flow 1.2s linear infinite}.blink{animation:blink 1.6s ease-in-out infinite}@keyframes ring{0%{opacity:0}30%{opacity:1}100%{opacity:0}}.ring{animation:ring 1.8s ease-out infinite}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="170" cy="430" r="44" fill="#e2493a" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="280" cy="430" r="44" fill="#f28c28" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="390" cy="430" r="44" fill="#f1b52f" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="170" cy="550" r="44" fill="#5bb35b" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="280" cy="550" r="44" fill="#4fa8dc" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="390" cy="550" r="44" fill="#8a5cc2" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="190" cy="690" r="6" fill="#1f2f3d"/>
+<circle cx="242" cy="690" r="8" fill="#1f2f3d"/>
+<circle cx="294" cy="690" r="10" fill="#1f2f3d"/>
+<circle cx="346" cy="690" r="12" fill="#1f2f3d"/>
+<circle cx="398" cy="690" r="14" fill="#1f2f3d"/>
+<text x="280" y="790" class="lab mid" style="font-size:40px">colors and</text>
+<text x="280" y="840" class="lab mid" style="font-size:40px">very small details</text>
+<path d="M870,530L925,560L870,590Z" fill="#c9a27a" stroke="#1f2f3d" stroke-width="5" stroke-linejoin="round"/><circle cx="800" cy="560" r="80" fill="#e2c39d" stroke="#1f2f3d" stroke-width="6"/><circle cx="858" cy="522" r="17" fill="#1f2f3d"/><circle cx="863" cy="517" r="5" fill="#fff"/><circle cx="858" cy="598" r="17" fill="#1f2f3d"/><circle cx="863" cy="593" r="5" fill="#fff"/>
+<circle cx="760" cy="350" r="20" fill="#d1432f" class="blink"/>
+<path class="arw" d="M690,350L840,350"/><path class="arw" d="M818.4,360.4L840,350L818.4,339.6"/>
+<circle cx="760" cy="770" r="20" fill="#d1432f" class="blink"/>
+<path class="arw" d="M690,770L840,770"/><path class="arw" d="M818.4,780.4L840,770L818.4,759.6"/>
+<text x="800" y="840" class="lab mid" style="font-size:40px">movement on either side</text>
+<rect x="1080" y="380" width="420" height="380" rx="30" fill="#24364a"/>
+<circle cx="1420" cy="450" r="40" fill="#f7e9a6"/><circle cx="1440" cy="436" r="36" fill="#24364a"/>
+<rect x="1150" y="600" width="140" height="110" rx="12" fill="#5c7894" stroke="#a9c3db" stroke-width="5"/>
+<circle cx="1380" cy="670" r="42" fill="#5c7894" stroke="#a9c3db" stroke-width="5"/>
+<text x="1290" y="840" class="lab mid" style="font-size:40px">when it is dark</text>
+</svg>

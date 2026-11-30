@@ -1,0 +1,2 @@
+# Reviewed 2026-10-11. sr.txt: lost spaces restored from pdftotext layout mode (characters verified identical; original kept as sr.raw.txt).
+neg|mc-18|"without wires" is part of what Bluetooth does, not a negation of the marked answer (radio waves)

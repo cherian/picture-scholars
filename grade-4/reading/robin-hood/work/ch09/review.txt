@@ -1,0 +1,479 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did the King order the Sheriff to do?
+   * Capture the outlaw, or lose his office
+     Invite the outlaw to a feast
+     Give the forest to the outlaws
+     Send a minstrel to London
+   evidence: Robin Hood’s name and deeds had reached the King’s ears in London, and he sent word to the Sheriff to capture the outlaw, or lose his office.
+   explanation shown to the child: The King told the Sheriff to capture the outlaw, or lose his office (p. 105).
+[mc-2] Where did Guy tell the Sheriff to keep his men ready?
+     London
+   * Barnesdale
+     Gamewell Lodge
+     Fountain’s Abbey
+   evidence: But you hold your men in readiness at Barnesdale, and when you hear a blast from this silver bugle, come quickly, for I shall have the sly Robin within my clutches.
+   explanation shown to the child: Guy told the Sheriff to hold his men in readiness at Barnesdale (p. 106).
+[mc-3] Why did Robin and Little John nearly quarrel?
+     They had lost their bows
+     They each wanted the greater reward
+   * Each wanted to challenge the curious fellow alone
+     Each wanted to go back to Nottingham
+   evidence: Now as it happened, Robin Hood and Little John had come near having a quarrel that morning because both had seen a curious-looking fellow, and each wanted to challenge him alone.
+   explanation shown to the child: Both had seen the curious-looking fellow, and each wanted to challenge him alone (p. 106).
+[mc-4] What gave the stranger his odd three-legged appearance?
+     A walking staff
+     A branch caught in his belt
+     An extra boot
+   * The horsehide’s tail
+   evidence: The skin of the head made a helmet, while the tail gave the odd three-legged appearance.
+   explanation shown to the child: The tail gave the odd three-legged appearance (p. 107).
+[mc-5] What did the men use as targets?
+   * Two willow branches
+     A pair of round shields
+     Apples on a wall
+     Painted boards
+   evidence: The other agreed, and they cut down two willow branches and set them up at a distance of sixty yards.
+   explanation shown to the child: They cut down two willow branches and set them sixty yards away (p. 108).
+[mc-6] How close was Robin’s first shot?
+     It split the branch
+   * It missed by just an inch
+     It hit the center of the garland
+     It fell halfway along the path
+   evidence: So Robin stepped forward and carelessly sent his shaft whizzing toward the wand, missing it by just an inch.
+   explanation shown to the child: Robin missed the wand by just an inch (p. 109).
+[mc-7] What did Robin do on the second round?
+     He broke his bowstring
+     He gave up the contest
+   * He split the branch clean down the middle
+     He shot into the grass
+   evidence: On the second round the stranger led off and landed neatly within the small garland at the top of the target, but Robin shot far better and split the branch itself clean down the middle.
+   explanation shown to the child: Robin split the branch itself clean down the middle (p. 109).
+[mc-8] What name did the stranger give?
+     Will Gamewell
+     Much the miller’s son
+     Friar Tuck
+   * Guy of Gisborne
+   evidence: I am Guy of Gisborne.
+   explanation shown to the child: He said, “I am Guy of Gisborne” (p. 109).
+[mc-9] How did Robin defend taking things from the rich?
+   * He gave them again to the poor
+     He bought fine horses
+     He kept all the money
+     He sent gifts to Guy
+   evidence: Has he ever taken anything from the rich that he did not give again to the poor?
+   explanation shown to the child: Robin asked whether he had taken anything from the rich that he did not give again to the poor (p. 110).
+[mc-10] What would a long blast on Guy’s silver bugle do?
+     Call the King’s deer
+   * Summon the Sheriff and all his men
+     Begin the wedding
+     Bring Little John with a quarterstaff
+   evidence: A long blast upon it will summon the Sheriff and all his men once I have Robin within my grasp.
+   explanation shown to the child: A long blast would summon the Sheriff and all his men (p. 110).
+[mc-11] What did Guy offer for being shown Robin Hood?
+     His horse and sword
+     A place in the King’s army
+   * Half of his forty-pound reward
+     All the arrows in his quiver
+   evidence: And if you show him to me I’ll give you half of my forty-pound reward.
+   explanation shown to the child: Guy offered half of his forty-pound reward (p. 110).
+[mc-12] What did Robin say about helping to hang a man?
+     He would do it for a horse
+     He would help Guy for the reward
+     He would ask the Sheriff for more money
+   * He would not help hang a man for ten times forty pounds
+   evidence: “I would not help hang a man for ten times forty pounds,” said the outlaw.
+   explanation shown to the child: Robin said he would not help hang a man for ten times forty pounds (p. 110).
+[mc-13] What made Guy’s first sword attack unfair?
+   * He slashed before Robin had a chance to guard himself
+     He used a wooden sword
+     He asked Robin to put his bow away
+     He waited until both men were ready
+   evidence: His sword came from beneath the horse’s hide with the speed that comes from long practice, and before Robin had chance to guard himself, Sir Guy slashed at him.
+   explanation shown to the child: Guy slashed before Robin had a chance to guard himself (pp. 110–111).
+[mc-14] What was Guy fighting for?
+     His family’s freedom
+   * A reward and the King’s favor
+     A place in Robin’s band
+     A garland from the contest
+   evidence: One was fighting for his life, the other for a reward and the King’s favor.
+   explanation shown to the child: Robin fought for his life; Guy fought for a reward and the King’s favor (p. 111).
+[mc-15] How did Robin look at Guy after Guy died?
+     Proudly
+     Carelessly
+   * Regretfully
+     Merrily
+   evidence: Robin looked at the slain man regretfully.
+   explanation shown to the child: Robin looked at the slain man regretfully (p. 112).
+[mc-16] What did Robin put on to disguise himself after the fight?
+     The Sheriff’s robes
+     A friar’s cloak
+     A scarlet hat
+   * The horse’s hide
+   evidence: Then he dragged the dead body into the bushes, took off the horse’s hide, and put it upon himself.
+   explanation shown to the child: Robin took off the horse’s hide and put it upon himself (p. 112).
+[mc-17] Who did the Sheriff think he was greeting?
+   * Sir Guy
+     Little John
+     Will Scarlet
+     The King
+   evidence: “What news, Sir Guy?” said the Sheriff.
+   explanation shown to the child: The Sheriff asked, “What news, Sir Guy?” (p. 114).
+[mc-18] How did Robin describe the man who lay nearby?
+     The man who guards the deer
+   * He that wears Robin’s cloak
+     The man who cooks for the outlaws
+     The man who sang at the wedding
+   evidence: “Robin Hood and Guy of Gisborne had a fight, and he that wears Robin’s cloak lies yonder.”
+   explanation shown to the child: Robin said that he who wore Robin’s cloak lay yonder (p. 114).
+[mc-19] What did Robin blow at the town gates?
+     A whistle for the dogs
+     One long blast on the silver bugle
+   * Three loud blasts on his own horn
+     A tune on a flute
+   evidence: Then he blew three loud blasts upon his own horn, drew out his own bow, and before the astonished Sheriff and his men could defend themselves, arrows were whistling in their midst.
+   explanation shown to the child: He blew three loud blasts upon his own horn (p. 115).
+[mc-20] Which two friends had been watching the ride toward Nottingham?
+     Little John and Much
+     Allan-a-Dale and Friar Tuck
+     The King and the Bishop
+   * Will Scarlet and Will Stutely
+   evidence: Will Scarlet and Will Stutely had been watching ever since the Sheriff and Robin rode back toward Nottingham.
+   explanation shown to the child: Will Scarlet and Will Stutely had been watching since the Sheriff and Robin rode toward Nottingham (p. 115).
+
+== FACT OR FIB ==
+[tf-1] The Sheriff hoped a greater reward would bring the best men to hunt Robin.  -> True   evidence: He also increased the price put on Robin’s head, in the hope that the best men of the kingdom would try to capture him.
+[tf-2] Guy wore a deer skin as his disguise.  -> False   evidence: He seemed to be a three-legged creature at first sight, but on coming nearer Robin saw that it was really nothing but a poorly-clad man, who had covered up his rags with the sun-dried skin of a horse, complete with the head, tail, and mane.
+[tf-3] Robin claimed to be one of the King’s Rangers.  -> True   evidence: “I am one of the King’s Rangers,” replied Robin, “set here to guard his deer.”
+[tf-4] Guy split the branch down the middle in the second round.  -> False   evidence: On the second round the stranger led off and landed neatly within the small garland at the top of the target, but Robin shot far better and split the branch itself clean down the middle.
+[tf-5] Guy called Robin a highway robber.  -> True   evidence: “He is a highway robber,” said Sir Guy, evading the question.
+[tf-6] Robin stumbled over a stone during the sword fight.  -> False   evidence: Neither had yet touched the other, until Robin unluckily stumbled over the root of a tree, and Sir Guy, instead of giving him the chance to recover himself, as any true knight would have done, struck Robin while he was down and wounded him in the left side.
+[tf-7] Robin looked at Guy regretfully after killing him.  -> True   evidence: Robin looked at the slain man regretfully.
+[tf-8] Robin used Guy’s silver bugle to call the Sheriff’s men.  -> True   evidence: Pulling the horsehide well over himself, so that the helmet hid most of his face, Robin seized the silver bugle and blew a long blast.
+[tf-9] The Sheriff offered to double the supposed Guy’s reward.  -> True   evidence: You can ask for double your reward, and it will be yours.
+[tf-10] Will Scarlet and Little John had been watching the ride toward Nottingham.  -> False   evidence: Will Scarlet and Will Stutely had been watching ever since the Sheriff and Robin rode back toward Nottingham.
+
+== ORDER ==
+  Guy tells the Sheriff to listen for his silver bugle.
+     evidence: But you hold your men in readiness at Barnesdale, and when you hear a blast from this silver bugle, come quickly, for I shall have the sly Robin within my clutches.
+  Robin and the stranger set up willow targets.
+     evidence: The other agreed, and they cut down two willow branches and set them up at a distance of sixty yards.
+  Robin reveals his true name.
+     evidence: I myself am Robin Hood.
+  Guy and Robin fight with swords.
+     evidence: Then neither spoke more but fell to work sternly—lunge and thrust and parry.
+  Robin wears the horsehide and blows the silver bugle.
+     evidence: Pulling the horsehide well over himself, so that the helmet hid most of his face, Robin seized the silver bugle and blew a long blast.
+  Robin rides toward Nottingham with the Sheriff.
+     evidence: So they put spurs to their horses, and as they rode, Robin forced himself to talk merrily.
+  Robin blows his own horn at the town gates.
+     evidence: Then he blew three loud blasts upon his own horn, drew out his own bow, and before the astonished Sheriff and his men could defend themselves, arrows were whistling in their midst.
+
+== BOOK QUOTES ("real words") ==
+[quote-ranger] "I am one of the King’s Rangers" said by Robin Hood (p. 108)
+   attribution sentence: “I am one of the King’s Rangers,” replied Robin, “set here to guard his deer.”
+[quote-robber] "He is a highway robber" said by Sir Guy (p. 110)
+   attribution sentence: “He is a highway robber,” said Sir Guy, evading the question.
+[quote-news] "What news, Sir Guy?" said by The Sheriff (p. 114)
+   attribution sentence: “What news, Sir Guy?” said the Sheriff.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['cloak', 'disguise', 'evading', 'helmet', 'merrily', 'parry', 'quarrel', 'regretfully', 'shaft', 'treacherous', 'willow']
+[fill-treacherous] (book, p. 106) Sir Guy was one of the best men with a bow or sword in all the King’s service, but his heart was black and ___.
+   -> ['treacherous']
+[fill-disguise] (book, p. 106) And he gave such orders, and Guy of Gisborne left Nottingham in ___.
+   -> ['disguise']
+[fill-helmet] (book, p. 107) The skin of the head made a ___, while the tail gave the odd three-legged appearance.
+   -> ['helmet']
+[fill-willow] (book, p. 108) The other agreed, and they cut down two ___ branches and set them up at a distance of sixty yards.
+   -> ['willow']
+[fill-shaft] (book, p. 109) So Robin stepped forward and carelessly sent his ___ whizzing toward the wand, missing it by just an inch.
+   -> ['shaft']
+[fill-evading] (book, p. 110) “He is a highway robber,” said Sir Guy, ___ the question.
+   -> ['evading']
+[fill-parry] (book, p. 111) Then neither spoke more but fell to work sternly—lunge and thrust and ___.
+   -> ['parry']
+[fill-regretfully] (book, p. 112) Robin looked at the slain man ___.
+   -> ['regretfully']
+[fill-cloak] (book, p. 114) “Robin Hood and Guy of Gisborne had a fight, and he that wears Robin’s ___ lies yonder.”
+   -> ['cloak']
+[fill-merrily] (book, p. 114) So they put spurs to their horses, and as they rode, Robin forced himself to talk ___.
+   -> ['merrily']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (sample) What kind of person is Guy of Gisborne? Why does he decide to hunt Robin Hood?
+   model: Guy is a hired knight, one of the best men with a bow or sword, but the book calls his heart black and treacherous. He hunts Robin for a reward and the King’s favor. The way he fights also shows that he does not fight fairly.
+   mention: One of the best with a bow or sword, but treacherous (p. 106)
+   mention: He seeks a reward and the King’s favor (p. 111)
+   mention: He does not fight fairly (p. 110-111)
+   TEACHER GUIDE ORIGINAL: 1. What kind of person is Guy of Gisborne? Why does he decide to hunt Robin Hood?
+[qa-2] (sample) Why do Robin Hood and Little John come near to having a quarrel?
+   model: Both men see the curious-looking stranger, and each wants to challenge him alone. Robin will not give way to Little John and approaches the stranger himself.
+   mention: Each wants to challenge the stranger alone (p. 106)
+   mention: Robin will not give way and approaches him himself (p. 106)
+   TEACHER GUIDE ORIGINAL: 2. Why do Robin Hood and Little John come near to having a quarrel?
+[qa-3] (sample) Describe the strange looking creature they encounter.
+   model: He has an odd three-legged appearance, but he is really a poorly dressed man covered in a sun-dried horse skin. It includes the head, mane and tail. The head serves as a helmet, and the tail gives the three-legged appearance.
+   mention: A man in rags covered by a horse skin (p. 107)
+   mention: The skin has the head, mane and tail (p. 107)
+   mention: The head is a helmet; the tail gives the three-legged appearance (p. 107)
+   TEACHER GUIDE ORIGINAL: 3. Describe the strange looking creature they encounter.
+[qa-4] CORE (sample) Describe their archery contest.
+   model: They set up two willow branches sixty yards away. Robin shoots first and misses by an inch; Guy takes more care but misses by more. In the second round Guy’s arrow lands within the small garland, but Robin splits the branch down the middle. Robin is the better archer.
+   mention: Two willow branches set sixty yards away (p. 108)
+   mention: Both miss in the first round; Robin misses by less (p. 109)
+   mention: Guy’s arrow lands within the garland, then Robin splits the branch (p. 109)
+   TEACHER GUIDE ORIGINAL: 4. Describe their archery contest.
+[qa-5] (sample) When Guy of Gisborne calls Robin a “highway robber,” how does Robin defend his reputation?
+   model: Robin says he gives to the poor what he takes from the rich. He also protects women and children and sides with the weak and helpless. He says his greatest crime is shooting a few of the King’s deer.
+   mention: Gives to the poor what he takes from the rich (p. 110)
+   mention: Protects women and children; sides with the weak and helpless (p. 110)
+   mention: Says his greatest crime is shooting some of the King’s deer (p. 110)
+   TEACHER GUIDE ORIGINAL: 5. When Guy of Gisborne calls Robin a “highway robber,” how does Robin defend his reputation?
+[qa-6] CORE (sample) How does Guy of Gisborne show at the start of the sword fight that he does not fight fairly? How does he prove this again in the course of the fight?
+   model: Guy strikes before Robin has a chance to guard himself. Later Robin stumbles over a tree root. Instead of letting him recover as a true knight would, Guy strikes him while he is down and wounds his left side.
+   mention: He strikes before Robin has a chance to guard himself (p. 110-111)
+   mention: He strikes Robin while Robin is down after stumbling (p. 111)
+   TEACHER GUIDE ORIGINAL: 6. How does Guy of Gisborne show at the start of the sword fight that he does not fight fairly? How does he prove this again in the course of the fight?
+[qa-7] (sample) How does Robin Hood feel after he kills his opponent?
+   model: Robin feels regret. He looks at the slain man regretfully and says, “I would not willingly have killed you.”
+   mention: He looks at Guy regretfully (p. 112)
+   mention: He says he would not willingly have killed him (p. 112)
+   TEACHER GUIDE ORIGINAL: 7. How does Robin Hood feel after he kills his opponent?
+[qa-8] CORE (sample) Look carefully at Robin Hood’s speech to the Sheriff as he reports the results of the fight. Does he tell the truth? Explain.
+   model: His words are true, but they lead the Sheriff to a false belief. Robin and Guy did fight, and the man wearing Robin’s cloak does lie nearby. That man is Guy, because Robin put his cloak on him. The Sheriff thinks Robin is dead.
+   mention: The fight really happened (p. 110-112)
+   mention: Guy is wearing Robin’s cloak (p. 112)
+   mention: The words let the Sheriff think that Robin is dead (p. 114)
+   TEACHER GUIDE ORIGINAL: 8. Look carefully at Robin Hood’s speech to the Sheriff as he reports the results of the fight. Does he tell the truth? Explain.
+[qa-9] (sample) Why do you think Robin does not have his men kill the Sheriff while he has the chance?
+   model: The book does not tell us why. I think Robin may have wanted the Sheriff to run away rather than be killed. Robin regretted killing Guy, and the Sheriff’s force turned tail and ran. The book’s words support my idea, but they do not prove it.
+   mention: Said that the book does not give Robin’s reason (p. 115)
+   mention: A reason that could fit, with may, might or perhaps (p. 115)
+   mention: A book sentence such as Robin’s regret or the Sheriff’s force running away (p. 112-115)
+   TEACHER GUIDE ORIGINAL: 9. Why do you think Robin does not have his men kill the Sheriff while he has the chance? QUESTIONS FOR FURTHER DISCUSSION 1. Although Robin Hood is a famous outlaw, Guy of Gisborne is the first man he has killed since he shot the archer in self-defense as a boy. Look carefully at how he behaves in this chapter. What details suggest that he is generally opposed to violence and killing? 2. Imagine you are Robin writing a letter to Maid Marian. How would you describe the fight with Guy of Gisborne?
+
+== DEEP QUESTIONS ==
+[why] Why did the Sheriff increase the reward for catching Robin?
+   premise: The King told the Sheriff to capture the outlaw or lose his office. (p. 105)
+   premise: The Sheriff tried to surprise Robin in the forest, but always without success. (p. 105)
+   premise: He hoped that the best men of the kingdom would try to capture Robin. (p. 105)
+   starter: The Sheriff increased the reward because he hoped...
+   checklist: You explained that the Sheriff wanted the best men to try. (p. 105)
+   checklist: You connected that hope with his failed attempts and the King’s order. (p. 105)
+   talk: Why might a bigger reward make someone try a difficult task?
+[compare] Compare the first and second rounds of the archery contest.
+   premise: Robin missed the wand by just an inch; the stranger missed by a wider margin. (p. 109)
+   premise: On the second round the stranger hit within the garland, but Robin split the branch. (p. 109)
+   starter: In the first round... In the second round...
+   checklist: You described both men missing in the first round. (p. 109)
+   checklist: You described Guy’s garland shot and Robin’s split branch in the second. (p. 109)
+   checklist: You used the results to compare their skill. (p. 109)
+   talk: How does the contest make Guy’s proud behavior seem foolish?
+[whatif] What if the Sheriff had asked who was inside the horsehide before trusting him?
+   premise: The horsehide helmet hid most of Robin’s face. (p. 112)
+   premise: The Sheriff greeted Robin as Sir Guy. (p. 114)
+   starter: If the Sheriff had asked to see his face, Robin might...
+   checklist: You used the hidden face as a fact to start from. (p. 112)
+   checklist: You suggested what Robin or the Sheriff might do, using “might” or “perhaps.” (p. 114)
+   checklist: You kept your imagined event separate from what the book says happened. (p. 114)
+   talk: When is it wise to check what you think you know?
+[judge] Robin told the Sheriff true words but let him believe something false. Was Robin right to do that? Use two facts.
+   premise: Robin put his own cloak upon Sir Guy. (p. 112)
+   premise: He told the Sheriff that he who wore Robin’s cloak lay yonder. (p. 114)
+   premise: The Sheriff called it the best news of his life and wished he could have saved Robin for hanging. (p. 114)
+   starter: I think Robin was / was not right to mislead the Sheriff because...
+   checklist: You gave your opinion and explained it. (p. 114)
+   checklist: You used the cloak and Robin’s careful words as evidence. (p. 112-114)
+   checklist: You considered the danger Robin faced; either opinion can be supported. (p. 114)
+   talk: Can words be true and still lead someone to a false belief?
+
+== PANELS ==
+--- panel 1 (Reader p. 105)
+  caption: The King had heard about Robin Hood. He ordered the Sheriff to capture Robin—or lose his job.
+  alt text: The Sheriff looks troubled by the King’s order.
+  The Sheriff: Capture Robin, or lose my office!
+--- panel 2 (Reader p. 105)
+  caption: The Sheriff tried to catch Robin by surprise in the forest. Every try failed.
+  alt text: The Sheriff searches the forest without finding Robin.
+  The Sheriff: Where is that outlaw?
+--- panel 3 (Reader p. 105)
+  caption: The Sheriff increased the reward for catching Robin. He hoped the best men in the kingdom would try.
+  alt text: The Sheriff hopes a larger reward will attract a skilled hunter.
+  The Sheriff: A greater reward may bring the best men.
+--- panel 4 (Reader p. 105-106)
+  caption: Guy of Gisborne was a hired knight in the King’s army. He was skilled with both bow and sword, but the book calls him  treacherous .
+  alt text: Guy of Gisborne carries his bow and sword.
+  Sir Guy: I will hunt Robin Hood.
+--- panel 5 (Reader p. 106)
+  caption: With the King’s permission, Guy came to Nottingham. He meant to capture Robin, dead or alive. The Sheriff offered men, but Guy said he must go alone.
+  alt text: Guy tells the Sheriff he will hunt Robin alone.
+  The Sheriff: How many men do you need?
+  Sir Guy: None. I must go alone.
+--- panel 6 (Reader p. 106)
+  caption: Guy told the Sheriff to keep his men ready at Barnesdale. A blast on Guy’s  silver bugle  would call them.
+  alt text: Guy shows the Sheriff his silver bugle.
+  Sir Guy: Listen for my silver bugle.
+--- panel 7 (Reader p. 106)
+  caption: That morning Robin and Little John nearly quarreled. Each wanted to challenge a curious stranger alone. Robin insisted on going himself.
+  alt text: Robin and Little John each want to approach the stranger.
+  Robin Hood: I will approach him myself.
+--- panel 8 (Reader p. 107)
+  caption: The stranger seemed to have  three legs ! Really, he wore a dried horse skin over his ragged clothes. Its head was his helmet; its tail looked like an extra leg.
+  alt text: The stranger wears a dried horsehide with a head, mane and tail.
+  Robin Hood: A horsehide! That explains the strange shape.
+--- panel 9 (Reader p. 107)
+  caption: Robin greeted the stranger and noticed his bow. The stranger said he was a fairly good archer—but had lost his way.
+  alt text: Robin greets the stranger, who says he is lost.
+  Robin Hood: You look like a good archer.
+  Sir Guy: I have lost my way.
+--- panel 10 (Reader p. 108)
+  caption: Robin hid who he was. He claimed to be one of the King’s Rangers, guarding the deer. The stranger said he was seeking Robin Hood on the King’s business.
+  alt text: Robin hides his name while talking with the stranger.
+  Robin Hood: I am one of the King’s Rangers.
+--- panel 11 (Reader p. 108)
+  caption: Robin understood what the stranger wanted. He offered to show Robin’s hideaways later, then suggested they test their archery.
+  alt text: Robin suggests an archery contest before showing any hideaways.
+  Robin Hood: First, let us try our shooting.
+--- panel 12 (Reader p. 108)
+  caption: They cut down two willow branches and set them up  sixty yards  away. The stranger asked Robin to shoot first.
+  alt text: Two willow branches have been set up as archery targets.
+  Sir Guy: I will follow you.
+--- panel 13 (Reader p. 109)
+  caption: Robin shot carelessly. His first arrow missed the branch by just an inch.
+  alt text: Robin’s first arrow misses the willow branch by an inch.
+  Robin Hood: Close—but I missed it.
+--- panel 14 (Reader p. 109)
+  caption: The stranger took more care with his first shot. Yet his arrow missed by more than Robin’s had.
+  alt text: Guy takes more care but misses by a wider margin.
+  Sir Guy: I must aim carefully.
+--- panel 15 (Reader p. 109)
+  caption: On the second round, Guy shot first. His arrow landed neatly inside the little  garland  at the top of the target.
+  alt text: Guy’s second arrow lands inside the garland.
+  Sir Guy: That shot is better.
+--- panel 16 (Reader p. 109)
+  caption: Robin did even better: he split the branch down the middle! The stranger praised him as perhaps better than Robin Hood himself.
+  alt text: Robin’s next arrow splits the willow branch down the middle.
+  Sir Guy: You may be better than Robin Hood!
+--- panel 17 (Reader p. 109)
+  caption: Robin kept his name secret until the stranger gave his own. Guy proudly named himself and called Robin a coward, forgetting that he had just lost the contest.
+  alt text: Guy proudly gives his name while Robin listens quietly.
+  Sir Guy: I am Guy of Gisborne.
+--- panel 18 (Reader p. 110)
+  caption: Robin asked what harm Robin Hood had done Guy. Guy avoided that question and called him a  highway robber .
+  alt text: Guy calls Robin a robber, and Robin questions him.
+  Robin Hood: What harm has Robin done you?
+  Sir Guy: He is a highway robber.
+--- panel 19 (Reader p. 110)
+  caption: Robin defended his name. He said he gave what he took from the rich to the poor, protected women and children, and sided with the weak and helpless.
+  alt text: Robin defends his treatment of poor and helpless people.
+  Robin Hood: Does he not side with the weak and helpless?
+--- panel 20 (Reader p. 110)
+  caption: Guy explained his plan: once he had Robin, a long blast would summon the Sheriff. He offered the supposed Ranger  half his forty-pound reward .
+  alt text: Guy offers part of his reward and explains the bugle signal.
+  Sir Guy: Show him to me, and share my reward.
+--- panel 21 (Reader p. 110)
+  caption: Robin said he would not help hang a man even for ten times that reward. Then he told Guy the truth:  “I myself am Robin Hood.” 
+  alt text: Robin reveals who he is.
+  Robin Hood: I myself am Robin Hood.
+--- panel 22 (Reader p. 110-111)
+  caption: Guy struck before Robin had time to guard himself. Robin dodged and drew his sword. He called the surprise attack a foul trick.
+  alt text: Guy draws his sword before Robin is ready.
+  Robin Hood: A foul trick!
+--- panel 23 (Reader p. 111)
+  caption: They fought for two full hours. Robin fought for his life. Guy fought for the reward and the King’s favor.
+  alt text: Robin and Guy face each other in a long sword fight.
+  Robin Hood: I am fighting for my life.
+--- panel 24 (Reader p. 111)
+  caption: Then Robin stumbled over a tree root. A fair knight would have let him recover, but Guy attacked him while he was down and wounded his left side.
+  alt text: Robin’s boot catches on a tree root.
+  Robin Hood: A tree root!
+--- panel 25 (Reader p. 111-112)
+  caption: Robin prayed for protection. Then he sprang up and fought back.
+  alt text: Robin looks upward as he asks for protection.
+  Robin Hood: Shield me now!
+--- panel 26 (Reader p. 112)
+  caption: Robin’s next stroke killed Guy. Robin looked at him regretfully and said he would not willingly have killed him.
+  alt text: Robin looks down with regret after the fight.
+  Robin Hood: I would not willingly have killed you.
+--- panel 27 (Reader p. 112)
+  caption: Robin bound his cut, which was not serious. He hid Guy in the bushes, disguised himself in Guy’s horsehide, and put his own cloak on Guy. He also made Guy’s face hard to recognize.
+  alt text: Robin puts on the horsehide, which hides most of his face.
+  Robin Hood: This horsehide will hide my face.
+--- panel 28 (Reader p. 112)
+  caption: Robin blew one long blast on Guy’s silver bugle. In twenty-five minutes, a  score —twenty—of the Sheriff’s best archers arrived.
+  alt text: Robin blows Guy’s silver bugle while wearing the horsehide.
+  Robin Hood: Now for Guy’s signal.
+--- panel 29 (Reader p. 114)
+  caption: The Sheriff called the horsehide-wearing man  Sir Guy . He had not recognized Robin.
+  alt text: The Sheriff mistakes the disguised Robin for Guy.
+  The Sheriff: What news, Sir Guy?
+--- panel 30 (Reader p. 114)
+  caption: Robin said that he and Guy had fought, and that the man wearing Robin’s cloak lay nearby. Those words were true—but he let the Sheriff think Robin was dead.
+  alt text: Robin carefully describes the fight to the Sheriff.
+  Robin Hood: He that wears Robin’s cloak lies yonder.
+--- panel 31 (Reader p. 114)
+  caption: The delighted Sheriff believed Robin had been killed. He ordered one man to give the supposed Guy a horse and told the others to bury the man in Robin’s cloak.
+  alt text: The Sheriff rubs his hands with delight.
+  The Sheriff: The best news I have heard!
+--- panel 32 (Reader p. 114)
+  caption: They rode back toward Nottingham. Robin made himself talk merrily as they went.
+  alt text: Robin rides beside the Sheriff toward Nottingham.
+  Robin Hood: I must keep talking merrily.
+--- panel 33 (Reader p. 114)
+  caption: At the town gates Robin asked a favor. The Sheriff offered double the reward. Robin replied that no man had taken Robin yesterday, and none would take him tomorrow.
+  alt text: At Nottingham’s gates, the Sheriff offers a greater reward.
+  The Sheriff: You may ask for double your reward.
+--- panel 34 (Reader p. 115)
+  caption: Robin suddenly blew  three loud blasts on his own horn , drew his bow, and sent arrows among the astonished Sheriff’s men.
+  alt text: Robin blows his own horn at the town gates.
+  Robin Hood: Now my own horn!
+--- panel 35 (Reader p. 115)
+  caption: Will Scarlet and Will Stutely had been watching. They arrived in time, and the Sheriff’s surprised force ran away. Robin and his men shot after them and laughed to see them go.
+  alt text: Will Scarlet and Will Stutely join Robin as the Sheriff’s force flees.
+  Robin Hood: They are running!
+--- vocabulary treacherous: Willing to betray or trick someone who trusts you.
+--- vocabulary bugle: A horn used to give a signal.
+--- vocabulary quarrel: An angry disagreement.
+--- vocabulary disguise: A change in appearance that hides who you are.
+--- vocabulary ranger: A person who guards the King’s deer.
+--- vocabulary mastery: Great skill at doing something.
+--- vocabulary shaft: An arrow.
+--- vocabulary wand: Here, a slender branch used as a target.
+--- vocabulary garland: A ring of leaves or flowers.
+--- vocabulary evading: Avoiding a direct answer.
+--- vocabulary summon: To call someone to come.
+--- vocabulary reward: Something offered for doing a particular task.
+--- vocabulary parry: To ward off a weapon or a blow.
+--- vocabulary score: Twenty.
+--- vocabulary boasting: Speaking too proudly about yourself.
+--- true/false 1: The Sheriff hoped a greater reward would bring the best men to hunt Robin. True. He hoped the best men of the kingdom would try to capture Robin (p. 105).
+--- true/false 2: Guy wore a deer skin as his disguise. Fib. He wore the sun-dried skin of a horse, complete with head, tail and mane (p. 107).
+--- true/false 3: Robin claimed to be one of the King’s Rangers. True. Robin said he was one of the King’s Rangers, set to guard the deer (p. 108).
+--- true/false 4: Guy split the branch down the middle in the second round. Fib. Guy hit within the garland, but Robin split the branch (p. 109).
+--- true/false 5: Guy called Robin a highway robber. True. Guy called him a highway robber while evading Robin’s question (p. 110).
+--- true/false 6: Robin stumbled over a stone during the sword fight. Fib. Robin stumbled over the root of a tree (p. 111).
+--- true/false 7: Robin looked at Guy regretfully after killing him. True. Robin looked at the slain man regretfully (p. 112).
+--- true/false 8: Robin used Guy’s silver bugle to call the Sheriff’s men. True. Wearing the horsehide, Robin seized the silver bugle and blew a long blast (p. 112).
+--- true/false 9: The Sheriff offered to double the supposed Guy’s reward. True. The Sheriff said he could ask for double the reward (p. 114).
+--- true/false 10: Will Scarlet and Little John had been watching the ride toward Nottingham. Fib. The two watchers were Will Scarlet and Will Stutely (p. 115).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab treacherous: Reader word on printed p. 106; child-level meaning written for this comic because the Reader does not supply a definition. In context: treacherous.
+  vocab bugle: Reader word on printed p. 106; child-level meaning written for this comic because the Reader does not supply a definition. In context: bugle.
+  vocab quarrel: Reader word on printed p. 106; child-level meaning written for this comic because the Reader does not supply a definition. In context: quarrel.
+  vocab disguise: Reader word on printed p. 106; child-level meaning written for this comic because the Reader does not supply a definition. In context: disguise.
+  vocab ranger: Reader word on printed p. 108; child-level meaning written for this comic because the Reader does not supply a definition. In context: Ranger.
+  vocab mastery: Reader word on printed p. 108; child-level meaning written for this comic because the Reader does not supply a definition. In context: mastery.
+  vocab shaft: Reader word on printed p. 109; child-level meaning written for this comic because the Reader does not supply a definition. In context: shaft.
+  vocab wand: Reader word on printed p. 109; child-level meaning written for this comic because the Reader does not supply a definition. In context: wand.
+  vocab garland: Reader word on printed p. 109; child-level meaning written for this comic because the Reader does not supply a definition. In context: garland.
+  vocab evading: Reader word on printed p. 110; child-level meaning written for this comic because the Reader does not supply a definition. In context: evading.
+  vocab summon: Reader word on printed p. 110; child-level meaning written for this comic because the Reader does not supply a definition. In context: summon.
+  vocab reward: Reader word on printed p. 110; child-level meaning written for this comic because the Reader does not supply a definition. In context: reward.
+  vocab boasting: Reader word on printed p. 114; child-level meaning written for this comic because the Reader does not supply a definition. In context: boasting.
+  neg mc-9: The Reader’s rhetorical question says that Robin gives what he takes from the rich to the poor. Its “did not give” is inside that question; the positive answer preserves Robin’s stated defense.

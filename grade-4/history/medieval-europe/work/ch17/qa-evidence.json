@@ -1,0 +1,62 @@
+{
+  "qa-lackland": [
+    [
+      124,
+      "The youngest child of Eleanor of Aquitaine and Henry II was a boy named John."
+    ],
+    [
+      124,
+      "Although John would become Henry’s favorite son, Henry had already given his most valuable fiefs to his other sons."
+    ],
+    [
+      124,
+      "As a young man, John was given the nickname “John Lackland” because he did not have any land of his own."
+    ],
+    [
+      124,
+      "No one expected John to become king because he had so many older brothers."
+    ]
+  ],
+  "qa-same-side": [
+    [
+      126,
+      "If it wasn’t bad enough that John lost important lands to the French king, now he had to ask his nobles to pay higher taxes to cover the costs of the war."
+    ],
+    [
+      126,
+      "John also demanded taxes from people who lived in cities, especially wealthy merchants."
+    ],
+    [
+      126,
+      "This put the merchants on the same side as the angry nobles."
+    ]
+  ],
+  "qa-charter": [
+    [
+      127,
+      "In 1215, they prepared a list of demands known as Magna Carta, which is Latin for “Great Charter.”"
+    ],
+    [
+      127,
+      "It laid out rules for what the king could and could not do to nobles, freemen, and the Church."
+    ],
+    [
+      129,
+      "In Magna Carta, a king agreed that he had to rule according to laws."
+    ]
+  ],
+  "qa-seal": [
+    [
+      127,
+      "The barons said they would go to war against John if he did not accept the document."
+    ],
+    [
+      127,
+      "When he saw he could not defeat the barons, John agreed to meet their demands."
+    ],
+    [
+      128,
+      "At a meeting in a meadow outside London, John placed his seal of approval on the document."
+    ]
+  ]
+}

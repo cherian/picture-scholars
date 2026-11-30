@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 19: How King Richard Came to Sherwood Forest ==
+Reader text: 398 lines (pdf p248-264); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

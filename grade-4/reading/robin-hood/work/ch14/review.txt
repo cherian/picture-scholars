@@ -1,0 +1,487 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Who was proclaimed king after Henry died?
+   * Richard the Lion Hearted
+     The Sheriff of Nottingham
+     Sir Richard of the Lea
+     The Bishop of Hereford
+   evidence: Henry passed away, as all kings will, like ordinary men, and Richard the Lion Hearted was proclaimed as his successor.
+   explanation shown to the child: Richard the Lion Hearted was proclaimed Henry’s successor (p. 178).
+[mc-2] What did Robin and his men ask to become?
+     Palace cooks
+   * Royal Foresters
+     Keepers of the Bishop’s horses
+     London merchants
+   evidence: Then Robin and his men, after earnest debate, resolved to throw themselves upon the mercy of the new King, swear allegiance, and ask to be accepted as Royal Foresters.
+   explanation shown to the child: They would swear allegiance and ask to be accepted as Royal Foresters (p. 178).
+[mc-3] Why did Robin dare not shoot when Marian first appeared?
+     His bowstring had broken
+     He had given his arrows to Much
+   * She was directly in line with the animal
+     The Sheriff was watching him
+   evidence: She was directly in line with the animal, so Robin dared not launch an arrow.
+   explanation shown to the child: She was directly in line with the animal, so Robin dared not launch an arrow (p. 180).
+[mc-4] Where did Robin spring when the stag first charged?
+     Inside Friar Tuck’s home
+     Across a stone bridge
+     Under a wagon
+   * Behind a tree
+   evidence: He sprang behind a tree while he fixed an arrow upon the string.
+   explanation shown to the child: He sprang behind a tree while he fixed an arrow upon the string (p. 180).
+[mc-5] What did Prince John promise Marian if she would listen to his proposal?
+   * To restore her father’s lands to her
+     To free the Sheriff’s prisoners
+     To teach her archery
+     To make Little John a knight
+   evidence: So she told him that the Prince had seized her father’s lands and promised to restore them to her if she would listen to his proposal, and how she knew that he meant her no good, for he was even then asking for a Princess’s hand.
+   explanation shown to the child: He promised to restore her father’s lands if she would listen to his proposal (pp. 182–183).
+[mc-6] What costume did Marian wear when she came to Robin?
+     The Bishop’s robes
+   * Her page’s costume
+     A cook’s apron
+     A knight’s helmet and armor
+   evidence: “That is all, Robin,” she ended simply, “and that is why I put on my page’s costume and came to you.”
+   explanation shown to the child: She put on her page’s costume and came to Robin (p. 183).
+[mc-7] Which road did Little John, Much and Will Scarlet watch?
+     The road through London market
+     The path inside Nottingham castle
+   * The high road leading to Barnesdale
+     The bridge beyond the Holy Land
+   evidence: While Robin and Marian were having their encounter with the stag, Little John, Much the miller’s son, and Will Scarlet had gone to watch the high road leading to Barnesdale, on the chance they might meet a knight or priest whose wallet was too full.
+   explanation shown to the child: They watched the high road leading to Barnesdale (p. 183).
+[mc-8] What did Marian do during dinner?
+     Watched the high road with Much
+     Carried the knight’s horse to London
+     Played a harp for the Bishop
+   * Stood behind Robin and filled his cup and the guest’s
+   evidence: Marian stood behind Robin and filled his cup and that of the guest.
+   explanation shown to the child: Marian stood behind Robin and filled his cup and the guest’s cup (p. 186).
+[mc-9] What did Little John empty onto his cloak?
+   * The contents of the knight’s pouch
+     A bag of flour
+     A basket of apples
+     A quiver of arrows
+   evidence: “It’s true enough, as the knight has said,” responded the big fellow, emptying the contents on his cloak.
+   explanation shown to the child: Little John emptied the pouch’s contents onto his cloak (p. 187).
+[mc-10] What happened to Sir Richard’s son in the open lists?
+     He won the Queen’s ring
+   * He accidentally killed a knight
+     He became the Sheriff’s cook
+     He joined Robin’s band
+   evidence: But he had the ill luck to accidentally kill a knight in the open lists.
+   explanation shown to the child: He had the ill luck to accidentally kill a knight in the open lists (p. 188).
+[mc-11] Who fetched the bag of gold from the cave?
+     The Sheriff and Much
+     Allan-a-Dale and Friar Tuck
+   * Little John and Will Scarlet
+     Prince John and the Bishop
+   evidence: Then Little John and Will Scarlet went into the cave near by and presently returned bearing a bag of gold.
+   explanation shown to the child: Little John and Will Scarlet went into the cave and returned with a bag of gold (p. 189).
+[mc-12] What did Robin tell the knight to do with the loan?
+     Buy the Sheriff a new horse
+     Enter another archery contest
+     Build a bridge across the brook
+   * Pay his debt to the Bishop
+   evidence: “Take this loan from us, Sir Knight, and pay your debt to the Bishop,” said Robin.
+   explanation shown to the child: Robin told the knight to take the loan and pay his debt to the Bishop (p. 191).
+[mc-13] Where did Friar Tuck live with his dogs?
+   * In a little hermitage not far away
+     In the Queen’s palace
+     In a tent at Finsbury Field
+     In the Sheriff’s kitchen
+   evidence: Friar Tuck had built a little hermitage not far away, where he lived comfortably with his numerous dogs.
+   explanation shown to the child: Friar Tuck lived in a little hermitage with his numerous dogs (p. 177).
+[mc-14] Who was the Earl of Huntingdon?
+     The keeper of Robin’s cave
+   * Marian’s father
+     Little John’s brother
+     The Sheriff’s cook
+   evidence: He was laying his hands upon all the property that could easily be seized, including the estates of the Earl of Huntingdon, Robin’s old enemy and Marian’s father, who had lately died.
+   explanation shown to the child: The Earl of Huntingdon was Marian’s father and had lately died (pp. 178–179).
+[mc-15] Who had given Robin the sword he named in his promise?
+     The Sheriff’s daughter
+     The tinker Middle
+   * Queen Eleanor
+     Sir Richard’s son
+   evidence: “By this sword that Queen Eleanor gave me!”
+   explanation shown to the child: Robin named the sword Queen Eleanor had given him (p. 183).
+[mc-16] How did the knight feel after eating heartily?
+     He hurried away in anger
+     He fell asleep in his saddle
+     He challenged Little John to fight
+   * He brightened up greatly
+   evidence: After eating heartily, the knight brightened up greatly and vowed that he had not enjoyed so good a dinner for nearly three weeks.
+   explanation shown to the child: After eating heartily, the knight brightened up greatly (p. 186).
+[mc-17] What did Sir Richard mortgage to help save his son?
+   * His family’s castle
+     Robin’s greenwood cave
+     The Queen’s jewels
+     Little John’s bow
+   evidence: To save the boy, I had to sell my lands and mortgage my family’s castle, and, this not being enough, in the end I have had to borrow money, at a very high interest, from my lord of Hereford.
+   explanation shown to the child: He had to sell his lands and mortgage his family’s castle to save the boy (p. 188).
+[mc-18] What did the Bishop threaten?
+     The Queen’s harp
+   * Take his castle if the debt was not paid promptly
+     Robin’s sword
+     The Sheriff’s office
+   evidence: “Four hundred pounds,” said Sir Richard, “and the Bishop swears he will take my castle if they are not paid promptly.”
+   explanation shown to the child: The Bishop swore he would take Sir Richard’s castle (p. 189).
+[mc-19] Where had Marian often seen Sir Richard before?
+     At Friar Tuck’s hermitage
+     At the Blue Boar Inn
+   * At court
+     At a mill with Much
+   evidence: She recognized their captive as Sir Richard of the Lea, whom she had often seen at court and, fearing he might recognize her, she turned to leave.
+   explanation shown to the child: Marian had often seen Sir Richard of the Lea at court (p. 184).
+[mc-20] What lasting promise did Sir Richard make?
+     To capture all the outlaws
+     To work as the Bishop’s cook
+     To give Prince John Robin’s sword
+   * To be a steadfast friend
+   evidence: And for all time, count on me as a steadfast friend.
+   explanation shown to the child: He said they could count on him as a steadfast friend (p. 191).
+
+== FACT OR FIB ==
+[tf-1] The new King Richard was away on a Crusade to the Holy Land.  -> True   evidence: The new King was still gone on a Crusade to the Holy Land, and Prince John, his brother, was impossible to deal with—being crafty, cruel, and treacherous.
+[tf-2] Robin hid behind a rock when the stag first charged.  -> False   evidence: He sprang behind a tree while he fixed an arrow upon the string.
+[tf-3] Marian came to Robin dressed in a princess’s gown.  -> False   evidence: “That is all, Robin,” she ended simply, “and that is why I put on my page’s costume and came to you.”
+[tf-4] Marian filled Robin’s cup and the guest’s cup at dinner.  -> True   evidence: Marian stood behind Robin and filled his cup and that of the guest.
+[tf-5] The Bishop threatened to take Sir Richard’s castle if the debt was not paid promptly.  -> True   evidence: “Four hundred pounds,” said Sir Richard, “and the Bishop swears he will take my castle if they are not paid promptly.”
+[tf-6] Robin described the money for Sir Richard as a gift.  -> False   evidence: “Take this loan from us, Sir Knight, and pay your debt to the Bishop,” said Robin.
+[tf-7] Friar Tuck lived with numerous dogs in a little hermitage not far away.  -> True   evidence: Friar Tuck had built a little hermitage not far away, where he lived comfortably with his numerous dogs.
+[tf-8] Prince John was King Richard’s brother.  -> True   evidence: The new King was still gone on a Crusade to the Holy Land, and Prince John, his brother, was impossible to deal with—being crafty, cruel, and treacherous.
+[tf-9] Allan-a-Dale’s wife made Marian feel at home in the greenwood.  -> True   evidence: So that is how Maid Marian came to live in the greenwood, where the whole band of yeomen welcomed her gladly and Allan-a-Dale’s wife made her fully at home.
+[tf-10] Little John emptied the knight’s pouch onto a cloak.  -> True   evidence: “It’s true enough, as the knight has said,” responded the big fellow, emptying the contents on his cloak.
+[tf-11] Robin asked Sir Richard to return the loan the next morning.  -> False   evidence: “We shall wait for you twelve months from today, here in this place,” said Robin, shaking him by the hand, “and then you will repay us the loan if you have prospered.”
+[tf-12] Sir Richard’s son killed the knight on purpose in the open lists.  -> False   evidence: But he had the ill luck to accidentally kill a knight in the open lists.
+
+== ORDER ==
+  Robin springs behind a tree and fixes an arrow to his bow.
+     evidence: He sprang behind a tree while he fixed an arrow upon the string.
+  Marian appears through the bushes in a page’s disguise.
+     evidence: These were parted by a delicate hand and through the opening appeared the slight figure of a page. It was Maid Marian, who had come back to Sherwood!
+  The stag knocks Marian to the ground.
+     evidence: She sprang to one side as it charged down upon her, but a glancing blow from its antlers stretched her upon the ground.
+  Robin calls to Marian to get down and shoots the stag.
+     evidence: “Down, Marian!” he cried, and the girl instinctively obeyed, just as the shaft from Robin’s bow went whizzing close above her head and struck with terrific force full in the center of the stag’s forehead.
+  Robin carries Marian to a brook.
+     evidence: Picking her up in his strong arms he carried her swiftly to the side of one of the brooks which watered the vale.
+  Marian opens her eyes and sits up.
+     evidence: She opened her eyes and sat up.
+  Marian recognizes Robin and smiles.
+     evidence: Then she recognized Robin for the first time and a radiant smile came over her face.
+
+== CAUSE -> EFFECT ==
+  The stag’s attack was sudden.  =>  Robin had no time to bend his bow.
+     evidence: So sudden was its attack that Robin had no time to bend his bow.
+  Marian was directly in line with the animal.  =>  Robin dared not launch an arrow.
+     evidence: She was directly in line with the animal, so Robin dared not launch an arrow.
+  The knight ate heartily.  =>  He brightened up greatly.
+     evidence: After eating heartily, the knight brightened up greatly and vowed that he had not enjoyed so good a dinner for nearly three weeks.
+
+== BOOK QUOTES ("real words") ==
+[quote-john] "Robin Hood" said by Little John (p. 184)
+   attribution sentence: “Robin Hood,” replied Little John, laying his hand upon the knight’s bridle.
+[quote-richard] "Four hundred pounds" said by Sir Richard (p. 189)
+   attribution sentence: “Four hundred pounds,” said Sir Richard, “and the Bishop swears he will take my castle if they are not paid promptly.”
+[quote-robin] "Take this loan from us, Sir Knight, and pay your debt to the Bishop" said by Robin Hood (p. 191)
+   attribution sentence: “Take this loan from us, Sir Knight, and pay your debt to the Bishop,” said Robin.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank rescue: words = ['castle', 'costume', 'cup', 'eyes', 'successor', 'tree']
+bank loan: words = ['gold', 'loan', 'pennies', 'pounds', 'silver', 'steadfast']
+[fill-successor] (book, p. 178) Henry passed away, as all kings will, like ordinary men, and Richard the Lion Hearted was proclaimed as his ___.
+   -> ['successor']
+[fill-tree] (book, p. 180) He sprang behind a ___ while he fixed an arrow upon the string.
+   -> ['tree']
+[fill-eyes] (book, p. 182) She opened her ___ and sat up.
+   -> ['eyes']
+[fill-costume] (book, p. 183) “That is all, Robin,” she ended simply, “and that is why I put on my page’s ___ and came to you.”
+   -> ['costume']
+[fill-cup] (book, p. 186) Marian stood behind Robin and filled his ___ and that of the guest.
+   -> ['cup']
+[fill-pennies] (book, p. 187) “I have ten silver ___,” said the knight.
+   -> ['pennies']
+[fill-pounds] (book, p. 189) “Four hundred ___,” said Sir Richard, “and the Bishop swears he will take my castle if they are not paid promptly.”
+   -> ['pounds']
+[fill-gold] (book, p. 189) Then they counted out four hundred ___ pieces before the astonished knight.
+   -> ['gold']
+[fill-loan] (book, p. 191) “Take this ___ from us, Sir Knight, and pay your debt to the Bishop,” said Robin.
+   -> ['loan']
+[fill-steadfast] (book, p. 191) And for all time, count on me as a ___ friend.
+   -> ['steadfast']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (sample) In this chapter, which noble dies?
+   model: King Henry dies, and Richard the Lion Hearted is proclaimed his successor. The chapter also tells us that the Earl of Huntingdon, Marian’s father, has lately died.
+   mention: King Henry dies and Richard is proclaimed his successor (p. 178)
+   mention: The Earl of Huntingdon, Marian’s father, has also died (p. 178-179)
+   TEACHER GUIDE ORIGINAL: 1. In this chapter, which noble dies?
+[qa-2] CORE (sample) After the noble dies, who is left in power? Who is really in power?
+   model: Richard the Lion Hearted is proclaimed king after Henry dies. But Richard is away on a Crusade to the Holy Land. Prince John, his brother, has power while Richard is gone and seizes property.
+   mention: Richard the Lion Hearted is the new king (p. 178)
+   mention: Richard is away, and Prince John takes property while his brother is gone (p. 178-179)
+   TEACHER GUIDE ORIGINAL: 2. After the noble dies, who is left in power? Who is really in power?
+[qa-3] CORE (sample) How do Robin and his men react to the new noble in power?
+   model: They discuss asking the new king for mercy. They want to swear allegiance and be accepted as Royal Foresters. Will Scarlet, Will Stutely and Little John are sent to London with this message, first to be given privately to Marian. The men return with bad news because Richard is away and Prince John is cruel and treacherous.
+   mention: They want mercy, allegiance to the new king, and work as Royal Foresters (p. 178)
+   mention: Will Scarlet, Will Stutely and Little John carry the message to London (p. 178)
+   mention: The three men return with bad news: Richard is away and Prince John is cruel (p. 178)
+   TEACHER GUIDE ORIGINAL: 3. How do Robin and his men react to the new noble in power?
+[qa-4] CORE (sample) In what ways is Prince John a menace to Maid Marian?
+   model: Prince John takes Marian’s estates and torments her with his attentions. She has lost the former Queen’s protection. John thinks he can carry her to one of his castles without anyone stopping him. He promises to return her lands if she will listen to his proposal, although he is also asking for a princess’s hand.
+   mention: He seizes her estates and thinks he can carry her away to a castle (p. 179)
+   mention: She has lost the former Queen’s protection (p. 179)
+   mention: He promises to return her lands if she will listen to his proposal, while he is asking for a princess’s hand (p. 182-183)
+   TEACHER GUIDE ORIGINAL: 4. In what ways is Prince John a menace to Maid Marian?
+[qa-5] CORE (sample) How did Maid Marian come to live in the greenwood?
+   model: Marian puts on her page’s costume and comes to Robin because Prince John means her no good. In Sherwood, a glancing blow from the stag’s antlers leaves her upon the ground. Her life is in danger. Robin shoots the stag to save her, then carries her to a brook and dashes cool water upon her face. She comes back to consciousness. She explains her troubles, and Robin promises to protect her. The whole band welcomes her, and Allan-a-Dale’s wife makes her feel at home.
+   mention: She comes to Robin dressed as a page because of Prince John’s actions (p. 182-183)
+   mention: Robin saves her from the stag and cares for her at the brook (p. 180-182)
+   mention: Robin promises protection, and the band and Allan-a-Dale’s wife welcome her (p. 183)
+   TEACHER GUIDE ORIGINAL: 5. How did Maid Marian come to live in the greenwood? QUESTION FOR FURTHER DISCUSSION 1. Describe the terrifying life and death incident that Marian experiences in this chapter. Can you compare it to any fear you have experienced? 2. Describe the feelings that you think Robin might have experienced as he helped Marian come back to consciousness. 3. Why do you think Robin Hood chose to loan money to Sir Richard of Lea? Was it unusual for Robin to lend money/aid to such men of status? Why was this situation different?
+
+== DEEP QUESTIONS ==
+[compare] Describe the terrifying life and death incident that Marian experiences in this chapter. Can you compare it to any fear you have experienced?
+   premise: A glancing blow from the antlers stretched Marian upon the ground. The stag prepared to gore her to death. (p. 180-181)
+   premise: Robin cried to Marian to get down and shot the stag. (p. 181)
+   starter: Marian faces danger when... A fear I can compare with hers is...
+   checklist: You described the danger and how Robin rescued Marian. (p. 180-181)
+   checklist: You compared Marian’s fear with a feeling of your own. The events do not need to be the same. (p. 180-182)
+   talk: How can a story help us understand another person’s fear?
+[why] Describe the feelings that you think Robin might have experienced as he helped Marian come back to consciousness.
+   premise: Robin feared that Marian was already dead as he dashed cool water upon her face. (p. 181)
+   premise: He nearly shed tears of joy when her eyelids trembled. (p. 181)
+   starter: At first Robin might have felt... When her eyelids moved, he...
+   checklist: You explained his fear using Marian’s faint and his care at the brook. (p. 181)
+   checklist: You explained his joy when she showed signs of waking. Other feelings you suggest should fit those facts. (p. 181-182)
+   talk: Which words in the Reader show how strongly Robin feels?
+[judge] Why do you think Robin Hood chose to loan money to Sir Richard of Lea? Was it unusual for Robin to lend money/aid to such men of status? Why was this situation different?
+   premise: The outlaws relieved the rich of their purses and aided the poor. (p. 178)
+   premise: Sir Richard had only ten silver pennies and had borrowed money to save his son. (p. 187-188)
+   premise: The Bishop would take his castle if the debt was not paid promptly. (p. 189)
+   starter: I think Robin chose to help because... Although Sir Richard is a knight,...
+   checklist: You compared Robin’s usual treatment of the rich with this knight’s need. (p. 178-189)
+   checklist: You supported your view with the pennies, the son’s accident, or the threatened castle. Different views can use these facts. (p. 187-189)
+   talk: Should a person’s rank decide whether someone helps them? Use this story to explain your view.
+[whatif] Suppose Sir Richard returned after twelve months but had not prospered. What might Robin do? Use his words to support your idea.
+   premise: Robin said the knight would repay the loan if he had prospered. (p. 191)
+   premise: Sir Richard promised to return the money within the year and be a steadfast friend. (p. 191)
+   starter: Robin might... His words make me think this because...
+   checklist: You used Robin’s condition that the knight repay if he had prospered. (p. 191)
+   checklist: You treated what Robin might do as a possibility, not as an event the chapter tells us happened. (p. 191)
+   talk: How is a promise of friendship different from a promise to repay money?
+
+== PANELS ==
+--- panel 1 (Reader p. 177)
+  caption: Winter dragged through Sherwood. Robin and his men gathered by crackling fires outside their cave. Nearby, Friar Tuck lived with his dogs in a little  hermitage .
+  alt text: Robin and his men warm themselves beside their woodland cave.
+  Robin Hood: These fires bring us some cheer.
+--- panel 2 (Reader p. 177-178)
+  caption: Spring came and went. Another summer passed. The band grew to seven companies, each with its own lieutenant. They still took from the rich and aided the poor.
+  alt text: Robin’s band gathers in the greenwood after the seasons change.
+  Robin Hood: Our band has grown.
+--- panel 3 (Reader p. 178)
+  caption: King Henry died. Richard the Lion Hearted was proclaimed his successor—the next king. This change spared the Sheriff from probably losing his office.
+  alt text: Robin and companions sit together in Sherwood.
+  Robin Hood: England has a new king.
+--- panel 4 (Reader p. 178)
+  caption: The outlaws hoped for the new king’s mercy. They would swear  allegiance  and ask to become Royal Foresters. Will Scarlet, Will Stutely and Little John carried the message to London, first for Marian.
+  alt text: Robin discusses a message with Will Scarlet, Will Stutely and Little John.
+  Robin Hood: Let us ask to be Royal Foresters.
+--- panel 5 (Reader p. 178-179)
+  caption: The messengers returned with bad news. King Richard was away on a  Crusade  in the Holy Land. His brother, Prince John, was cruel and treacherous. He seized whatever property he could.
+  alt text: The three messengers return and tell Robin troubling news.
+  Little John: King Richard is still away.
+--- panel 6 (Reader p. 178-179)
+  caption: Marian’s father, the Earl of Huntingdon, had also died. Prince John took her  estates . Marian had lost the former Queen’s protection. John thought he could carry her away to a castle with no one stopping him.
+  alt text: Robin looks worried as he hears about the Huntingdon lands.
+  Robin Hood: Marian may be in danger.
+--- panel 7 (Reader p. 179)
+  caption: Robin knew about the seized lands, but had not heard the full danger Marian faced. He worried about her. One autumn morning, he walked by a  glade , scarcely noticing the does feeding across it.
+  alt text: Robin walks by an autumn glade while does feed at its far edge.
+  Robin Hood: How is Marian faring?
+--- panel 8 (Reader p. 179-180)
+  caption: A wild, furious stag dashed from the trees and scattered the does. It saw Robin’s green-and-gold tunic, lowered its head and charged.
+  alt text: A stag emerges from the trees as Robin notices it.
+  Robin Hood: A stag!
+--- panel 9 (Reader p. 180)
+  caption: The attack came too suddenly for Robin to ready his bow. He sprang behind a tree and fitted an arrow. The stag crashed into the trunk, shaking leaves down over him.
+  alt text: Robin shelters behind a tree and sets an arrow to his bow.
+  Robin Hood: Behind this tree!
+--- panel 10 (Reader p. 180)
+  caption: The stag turned toward some bushes. A slight figure stepped through: Marian, disguised as a page! She had come back to Sherwood, unaware of the danger.
+  alt text: Marian steps from the bushes in her page disguise.
+  Robin Hood: Marian!
+--- panel 11 (Reader p. 180)
+  caption: Robin could not safely shoot: Marian stood directly in line with the stag. Her bow was on her shoulder. Her small sword could not stop the animal’s charge.
+  alt text: Robin keeps his bow steady while Marian stands in the glade.
+  Robin Hood: I dare not shoot while she is in line.
+--- panel 12 (Reader p. 180-181)
+  caption: Marian sprang aside, but an antler struck her and knocked her down. The stag turned to attack again. Her life was in danger, and she struggled to rise.
+  alt text: Marian begins stepping aside as the stag approaches from a distance.
+  Maid Marian: Get out of its path!
+--- panel 13 (Reader p. 181)
+  caption: “Down, Marian!” Robin cried. She obeyed. His arrow passed close above her head and killed the stag. It fell across Marian, who had fainted.
+  alt text: Robin calls out with his bow ready, the target beyond the frame.
+  Robin Hood: Down, Marian!
+--- panel 14 (Reader p. 181)
+  caption: Robin pulled the stag off Marian and carried her to a brook. He splashed cool water on her face, afraid she had died. Then her eyelids trembled. She gasped—and Robin nearly cried with joy.
+  alt text: Robin tends Marian beside a cool woodland brook.
+  Robin Hood: Her eyelids moved!
+--- panel 15 (Reader p. 182)
+  caption: Marian opened her eyes and sat up. At first she thanked the stranger who had rescued her. Then she recognized Robin! Smiling with relief, she rested her head on his shoulder.
+  alt text: Marian sits up and recognizes Robin beside the brook.
+  Maid Marian: Oh, Robin, it is you!
+--- panel 16 (Reader p. 182)
+  caption: Robin suddenly remembered to ask whether any bones were broken. Marian said no and sprang to her feet. Robin asked her to stay a little and tell him the news.
+  alt text: Marian stands lightly to show that she can walk.
+  Maid Marian: We can now go on our way.
+--- panel 17 (Reader p. 182-183)
+  caption: Marian told how Prince John took her father’s lands. He offered to return them if she would listen to his proposal. She knew he meant her no good: he was already asking to marry a princess.
+  alt text: Marian explains her troubles to Robin beside the brook.
+  Maid Marian: His proposal was not honest.
+--- panel 18 (Reader p. 183)
+  caption: That was why Marian put on her page’s costume and came to Robin. She arrived in Sherwood still dressed as a page.
+  alt text: Marian gestures to the page clothing she used to escape to Sherwood.
+  Maid Marian: That is why I came to you.
+--- panel 19 (Reader p. 183)
+  caption: Robin put his hand on the sword Queen Eleanor had given him. He spoke  impetuously —with sudden, strong feeling. He promised that Prince John and his armies would not harm Marian.
+  alt text: Robin places a hand on his sword hilt while promising to protect Marian.
+  Robin Hood: I promise that he shall not harm you.
+--- panel 20 (Reader p. 183)
+  caption: Marian came to live in the greenwood. The whole band welcomed her gladly. Allan-a-Dale’s wife helped her feel at home.
+  alt text: Marian is warmly welcomed by the band and Allan-a-Dale’s wife.
+  Maid Marian: I have friends here.
+--- panel 21 (Reader p. 183)
+  caption: Meanwhile, Little John, Much and Will Scarlet watched the high road to Barnesdale. They hoped to meet a knight or priest whose purse was too full.
+  alt text: Little John, Much and Will Scarlet watch the high road.
+  Little John: Let us watch the high road.
+--- panel 22 (Reader p. 183-184)
+  caption: Before long, they spotted a knight riding by. He looked very sad. His appearance did not tell them how much money he had.
+  alt text: Sir Richard rides slowly along the road in bent armor and torn clothes.
+  Little John: A knight is coming.
+--- panel 23 (Reader p. 184)
+  caption: Little John bowed and invited the knight to dine with Robin Hood. Then he held the horse’s bridle. With Much and Will approaching, the knight saw that this invitation could hardly be refused.
+  alt text: Little John holds the knight’s bridle while inviting him to dinner.
+  Little John: My master expects you to dine with him.
+--- panel 24 (Reader p. 184-186)
+  caption: The knight had planned to dine at Doncaster, but let them lead him into Sherwood. Marian recognized Sir Richard of the Lea from court. Still disguised, she agreed to act as Robin’s page.
+  alt text: Marian notices the arriving knight while still dressed as a page.
+  Maid Marian: I know Sir Richard from court.
+--- panel 25 (Reader p. 186)
+  caption: Sir Richard put aside his heavy gear and washed. He joined Robin and the men for a plentiful dinner. Marian stood behind Robin, filling his cup and the guest’s.
+  alt text: Marian fills cups behind Robin while Sir Richard shares dinner.
+  Robin Hood: Welcome, Sir Knight.
+--- panel 26 (Reader p. 186)
+  caption: The good meal lifted Sir Richard’s spirits. He had not enjoyed such a dinner for nearly three weeks! He promised to offer them as fine a meal if they visited his lands.
+  alt text: The knight thanks his hosts with a brighter expression.
+  Sir Richard: You shall dine as well on my lands.
+--- panel 27 (Reader p. 186-187)
+  caption: Robin had expected payment, not an invitation in return. He said a yeoman could hardly give such a dinner to a knight as charity. Sir Richard admitted he had almost no money.
+  alt text: Robin talks with the knight after dinner.
+  Sir Richard: I have so little to offer you.
+--- panel 28 (Reader p. 187)
+  caption: Sir Richard had only  ten silver pennies . He offered them and wished they were ten times as many. He handed his pouch to Little John.
+  alt text: Sir Richard gives his small pouch to Little John.
+  Sir Richard: I have ten silver pennies.
+--- panel 29 (Reader p. 187)
+  caption: Robin asked Little John to count. John emptied the pouch onto his cloak. The knight had told the truth: ten silver pennies were all he had.
+  alt text: Little John empties the pouch onto his cloak.
+  Little John: It is true, as the knight said.
+--- panel 30 (Reader p. 187)
+  caption: Robin noticed the bent armor and torn clothes. He remembered seeing the knight looking more prosperous at court. Had he wasted money in lawsuits? Robin invited him to explain.
+  alt text: Robin asks about the knight’s bent armor and torn clothes.
+  Robin Hood: Why these sorry times?
+--- panel 31 (Reader p. 187-188)
+  caption: He was Sir Richard of the Lea, a Saxon knight. His castle had belonged to his family for generations. He had gone on a Crusade with King Richard and had recently returned. Now his wealth was gone.
+  alt text: Sir Richard tells Robin about his family and his return from the Crusade.
+  Sir Richard: My family has long held our castle.
+--- panel 32 (Reader p. 188)
+  caption: His son had trained as a  squire . In a tournament, he accidentally killed a knight. To save his son, Sir Richard sold land and  mortgaged  the castle. He also borrowed from the Bishop at high  interest .
+  alt text: The knight explains his son’s costly accident while Robin listens.
+  Sir Richard: I sold my lands to save my son.
+--- panel 33 (Reader p. 189)
+  caption: The debt was  four hundred pounds . The Bishop threatened to take Sir Richard’s castle if he failed to pay promptly. No friend would guarantee the debt for him. If only good King Richard were there!
+  alt text: Sir Richard tells Robin that his castle may be taken for his debt.
+  Sir Richard: The Bishop swears he will take my castle.
+--- panel 34 (Reader p. 189)
+  caption: Robin invited the knight to fill his goblet again. Then he whispered to Marian. What plan was taking shape?
+  alt text: Robin quietly speaks to Marian behind his seat.
+  Robin Hood: Fill your goblet again, Sir Knight.
+--- panel 35 (Reader p. 189)
+  caption: Marian nodded. She drew Little John and Will Scarlet aside and spoke earnestly to them in a low voice.
+  alt text: Marian draws Little John and Will Scarlet aside for a quiet talk.
+  Maid Marian: A quiet word with John and Will.
+--- panel 36 (Reader p. 189)
+  caption: Sir Richard raised his goblet to Robin’s health and prosperity. He called Robin  gallant —noble and generous. He hoped to repay the welcome better on his next visit.
+  alt text: Sir Richard raises his goblet and thanks Robin for his hospitality.
+  Sir Richard: Health and prosperity to you, gallant Robin.
+--- panel 37 (Reader p. 189)
+  caption: Little John and Will Scarlet consulted the others. The men nodded their agreement. The help would come from the band.
+  alt text: Little John and Will Scarlet consult the other outlaws.
+  Little John: The men agree.
+--- panel 38 (Reader p. 189)
+  caption: The two men went into the cave and returned with a bag of gold. They counted  four hundred gold pieces  before the astonished knight. The Reader gives his debt as four hundred pounds.
+  alt text: Little John and Will Scarlet bring a bag of gold before the knight.
+  Sir Richard: A bag of gold—for my debt?
+--- panel 39 (Reader p. 191)
+  caption: Robin offered the money as a  loan  to pay the Bishop. Sir Richard was exchanging  creditors —the people he owed. The knight’s eyes filled with grateful tears.
+  alt text: Robin explains the loan while the grateful knight listens.
+  Robin Hood: Take this loan and pay your debt.
+--- panel 40 (Reader p. 191)
+  caption: Robin would wait here twelve months and accept repayment if Sir Richard had prospered. The knight promised to return the money within the year. He pledged to be a  steadfast  friend, then rode away with an outlaw guiding him.
+  alt text: Robin and Sir Richard shake hands before the knight leaves.
+  Sir Richard: Count on me as a steadfast friend.
+--- vocabulary hermitage: A small, quiet home apart from other people.
+--- vocabulary successor: Someone who takes another person’s place in an office or job.
+--- vocabulary allegiance: Loyalty to a ruler or country.
+--- vocabulary Crusade: A medieval military journey fought for religious aims, here in the Holy Land.
+--- vocabulary estate: Land and other property belonging to someone.
+--- vocabulary glade: An open place among trees in a wood.
+--- vocabulary impetuous: Acting suddenly, with strong feeling and little time for thought. Impetuously means acting in that way.
+--- vocabulary squire: A young man training to become a knight.
+--- vocabulary mortgage: To promise a lender your property if you cannot repay a loan.
+--- vocabulary interest: Extra money charged for borrowing money.
+--- vocabulary gallant: Noble, brave, and courteous.
+--- vocabulary loan: Something lent with a promise that it will be returned or repaid.
+--- vocabulary creditor: A person to whom someone owes money.
+--- vocabulary steadfast: Firm and loyal; keeping true to a promise or a friend.
+--- true/false 1: The new King Richard was away on a Crusade to the Holy Land. Fact. The new King was still gone on a Crusade to the Holy Land (p. 178).
+--- true/false 2: Robin hid behind a rock when the stag first charged. Fib. He sprang behind a tree while he fixed an arrow upon the string (p. 180).
+--- true/false 3: Marian came to Robin dressed in a princess’s gown. Fib. She put on her page’s costume and came to him (p. 183).
+--- true/false 4: Marian filled Robin’s cup and the guest’s cup at dinner. Fact. She stood behind Robin and filled his cup and that of the guest (p. 186).
+--- true/false 5: The Bishop threatened to take Sir Richard’s castle if the debt was not paid promptly. Fact. Sir Richard said the Bishop would take his castle if the four hundred pounds were not paid promptly (p. 189).
+--- true/false 6: Robin described the money for Sir Richard as a gift. Fib. Robin said to take the loan and pay the debt to the Bishop (p. 191).
+--- true/false 7: Friar Tuck lived with numerous dogs in a little hermitage not far away. Fact. He lived comfortably with his numerous dogs at the little hermitage (p. 177).
+--- true/false 8: Prince John was King Richard’s brother. Fact. The book names Prince John as the new King’s brother (p. 178).
+--- true/false 9: Allan-a-Dale’s wife made Marian feel at home in the greenwood. Fact. The whole band welcomed Marian and Allan-a-Dale’s wife made her fully at home (p. 183).
+--- true/false 10: Little John emptied the knight’s pouch onto a cloak. Fact. He emptied the contents on his cloak and said it was true, as the knight had said (p. 187).
+--- true/false 11: Robin asked Sir Richard to return the loan the next morning. Fib. Robin said they would wait twelve months and the knight would repay the loan if he had prospered (p. 191).
+--- true/false 12: Sir Richard’s son killed the knight on purpose in the open lists. Fib. He accidentally killed a knight in the open lists (p. 188).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  Reader
+
+Exceptions applied / notes:
+  vocab hermitage: Authored definition for Tuck’s small home, Reader177; the Reader gives no definition.
+  vocab successor: Authored definition for Richard taking Henry’s place as king, Reader178.
+  vocab allegiance: Authored definition for the loyalty Robin’s band proposes to swear, Reader178.
+  vocab Crusade: Authored definition of the medieval religious military journey named on Reader178 and188.
+  vocab estate: Authored definition for the land/property seized from Marian, Reader178–179.
+  vocab glade: Authored definition for the woodland clearing on Reader179–180.
+  vocab impetuous: TG List2 word; the Reader183 uses impetuously for Robin’s sudden vow. TG46 supplies no definition; official ListII key60 was verified.
+  vocab impetuous: TG List2 word; the Reader183 uses impetuously for Robin’s sudden vow. TG46 supplies no definition; official ListII key60 was verified.
+  vocab squire: Authored definition for Sir Richard’s son’s training before the knightly games, Reader188.
+  vocab mortgage: Authored definition for promising the family castle as security for money, Reader188–189.
+  vocab interest: Authored definition for the additional charge on borrowed money, Reader188.
+  vocab gallant: TG List2 word; Sir Richard calls his host gallant on Reader189. TG46 supplies no definition; official ListII key60 was verified.
+  vocab loan: Authored definition for money to be repaid, as Robin explains on Reader191.
+  vocab creditor: Authored definition for the person owed money, Reader191; Robin says the knight is exchanging creditors.
+  vocab steadfast: TG List2 word; the knight pledges to be a steadfast friend on Reader191. TG46 supplies no definition; official ListII key60 was verified.
+  neg mc-3: The evidence’s negative says Robin dared not shoot; the marked answer gives the positive cause, Marian standing in line with the animal. Both agree with Reader180.
+  neg mc-5: The marked answer identifies Prince John’s promise to restore the lands. The evidence’s later no good describes Marian’s justified distrust, not a negation of that promise; Reader182–183.
+  neg mc-16: The marked answer gives the knight’s brighter mood. The later not enjoyed so good a dinner for nearly three weeks explains it and does not negate it; Reader186.
+  neg mc-17: The answer identifies the family castle that was mortgaged. The evidence’s not being enough explains why the knight also borrowed from Hereford; Reader188.
+  comicSays speakers (confirm each is one person): Little John, Maid Marian, Robin Hood, Sir Richard

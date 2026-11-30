@@ -1,0 +1,13 @@
+# Checked by eye against read.txt/sr.txt.
+book|iwassincerelyaffectedbyt-f0ca1b69|pp.4-5: sentence is split after 'my' by the POVERTY NOR RICHES Bible sidebar before 'father desired'.
+vocab|vow|Kid-level definition of the book word vows, p.6; not defined in the Reader.
+vocab|hold|Kid-level meaning of hold on p.8; Reader does not define it.
+vocab|conscience|Kid-level definition; Reader uses conscience on pp.6-7 without a glossary definition.
+neg|mc-1|The evidence contrasts the father's lawyer plan with Crusoe being satisfied with nothing but the sea; 'nothing' does not negate the father's plan.
+neg|mc-3|The promise not to sail again is conditional on not liking the voyage; it does not negate asking to try one voyage.
+neg|mc-5|The narrator's 'never' concerns his misfortunes, not the September 1, 1651 departure.
+neg|mc-6|The evidence's 'never' explains inexperience, not whether he felt sick and terrified.
+neg|mc-13|The evidence's 'not without difficulty' concerns landing, not Yarmouth's kind treatment.
+num|1640|Deliberately wrong date in mc-5.
+num|1655|Deliberately wrong date in mc-5.
+num|1660|Deliberately wrong date in mc-5.

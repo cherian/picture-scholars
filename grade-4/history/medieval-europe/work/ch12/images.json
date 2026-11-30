@@ -1,0 +1,196 @@
+{
+ "01-hard-working-lives": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:03:06"
+ },
+ "02-hauling-water": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:08:14"
+ },
+ "03-crops-and-animals": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:10:33"
+ },
+ "04-weaving-cloth": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:10:33"
+ },
+ "05-cooking-and-care": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:10:33"
+ },
+ "06-busy-fields": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:16:12"
+ },
+ "07-health-in-the-middle-ages": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:16:12"
+ },
+ "08-a-better-diet": {
+  "note": "Keep exactly one wealthy adult woman and one wealthy adult man at a wooden table with several simple food dishes. Show their adequate diet, not ostentatious luxury. Both wear plain, good wool garments with no gold or silver trim, embroidery, brooches, necklaces, rings or other jewelry. The stone dining room has bare walls, a plain floor, and simple unadorned wooden chairs. No tapestry, decorative rug, ornate chair, luxury object, servants, crown, writing or extra people. Preserve the calm continuous upper room above the people for the HTML bubble.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:26:35"
+ },
+ "09-the-missing-connection": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:16:12"
+ },
+ "10-risks-for-mothers-and-children": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:16:12"
+ },
+ "11-a-religious-life": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:16:12"
+ },
+ "12-devoted-to-god": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:16:12"
+ },
+ "13-prayer-and-help": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:16:12"
+ },
+ "14-girls-could-join": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:16:12"
+ },
+ "15-different-work": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:16:12"
+ },
+ "16-the-abbess": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:17:40"
+ },
+ "17-making-peace": {
+  "note": "Exactly one abbess sits between exactly two adult male nobles at an empty plain wooden table. Both male nobles must have completely bare heads showing only natural hair: absolutely no crown, circlet, diadem, headband, coronet, hat or head ornament on either man. They are nobles listening peacefully to the abbess, not crowned kings. Keep the abbess in a plain dark wool robe and pale head covering, the nobles in wool tunics, and the same modest stone room. No documents, weapons, battle, extra people, lettering, frame or margin.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-10-31T19:29:01"
+ },
+ "18-a-remembered-composer": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:17:40"
+ },
+ "19-born-in-germany": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:17:40"
+ },
+ "20-hildegards-visions": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:19:22"
+ },
+ "21-jutta-teaches": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:19:49"
+ },
+ "22-religious-education": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:19:49"
+ },
+ "23-inspired-to-create": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:19:22"
+ },
+ "24-admired-works": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:20:15"
+ },
+ "25-a-convent-in-bingen": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:20:15"
+ },
+ "26-working-in-business": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:21:47"
+ },
+ "27-continuing-the-work": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:21:47"
+ },
+ "28-starting-a-business": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:21:47"
+ },
+ "29-women-in-the-trades": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:22:09"
+ },
+ "30-universities-excluded-women": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:23:55"
+ },
+ "31-learning-to-teach": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:23:55"
+ },
+ "32-helping-families": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-10-31T19:23:55"
+ }
+}

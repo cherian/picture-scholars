@@ -1,0 +1,20 @@
+# kind|key|reason   (every line read by eye in read.txt / sr.txt, 2026-10-25)
+vocab|flee|kid-level meaning (not a Teacher's Guide word); book p. 57 ("flee the house tonight") uses it without a definition.
+vocab|warden|kid-level meaning; book p. 57 ("I know the warden at the west gate") uses it without a definition.
+vocab|plate|kid-level meaning; book p. 57-58 ("the Sheriff's silver plate", later "his own silverware") uses it without a definition.
+vocab|theft|kid-level meaning; book p. 58 ("the theft went undiscovered") uses it without a definition.
+vocab|vision|kid-level meaning; book p. 58 ("a vision of them had been in his dreams") uses it without a definition.
+vocab|courage|kid-level meaning; book p. 59 ("to keep my courage up") uses it without a definition.
+vocab|bridle|kid-level meaning; book p. 60 ("seizing the Sheriff's bridle") uses it without a definition.
+vocab|reverence|kid-level meaning; book p. 61 ("bending his knee in mock reverence") uses it without a definition.
+vocab|garland|kid-level meaning; book p. 62 calls it "a wreath" and then "the garland".
+vocab|lieutenant|kid-level meaning; book p. 62 ("a blow from the tall lieutenant", meaning Little John) uses it without a definition.
+vocab|guffaw|kid-level meaning; book p. 62 ("a hearty guffaw") uses it without a definition.
+vocab|rascals|kid-level meaning; book p. 63 ("You rascals!") uses it without a definition.
+vocab|landlord|kid-level meaning; book p. 64 ("he who dines at the Greenwood Inn must pay the landlord") uses it without a definition.
+vocab|wages|kid-level meaning; book pp. 64-65 ("my own wages", "our back wages") uses it without a definition.
+vocab|decreed|kid-level meaning; book p. 65 ("decreed Robin") uses it without a definition.
+neg|mc-4|the evidence's "Nay, I will not" refuses the cook's offer; "I shall go through with the Sheriff himself" is stated positively.
+neg|mc-6|the evidence's "would not be noticed as missing" is about how they took it; "filled it with silver plate from the shelves" is stated positively.
+neg|mc-16|the question asks what happened to an archer who missed; the evidence "anyone who did not shoot through the garland ... was given a good sound rap" states it.
+neg|mc-22|the evidence's "never disturb the outlaws" is the oath; "I swear by St. George" is stated positively.

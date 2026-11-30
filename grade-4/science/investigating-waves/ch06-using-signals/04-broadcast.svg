@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<path d="M200,760 L260,380 L320,760" fill="none" stroke="#d1432f" stroke-width="10"/><path d="M220,646.0 H300 M235,532.0 H285" stroke="#d1432f" stroke-width="8"/><circle cx="260" cy="380" r="12" fill="#d1432f"/>
+<path d="M330,430 q40,120 0,240" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M390,440 q40,120 0,220" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M450,450 q40,120 0,200" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M510,460 q40,120 0,180" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<rect x="960" y="420" width="180" height="120" rx="16" fill="#c9a77c" stroke="#1f2f3d" stroke-width="5"/><circle cx="1010" cy="480" r="30" fill="#8a6a44"/><rect x="1060" y="455" width="60" height="16" rx="6" fill="#1f2f3d"/>
+<rect x="1190" y="620" width="220" height="150" rx="14" fill="#25313b" stroke="#1f2f3d" stroke-width="6"/><rect x="1205" y="635" width="190" height="120" fill="#4fa8dc" opacity=".6"/><rect x="1280" y="770" width="40" height="30" fill="#3a4a58"/>
+<line class="dim" x1="600" y1="520" x2="894.1" y2="492.4"/><path class="dimh" d="M920,490L895.6,508L892.7,476.9z"/>
+<line class="dim" x1="600" y1="640" x2="1124.1" y2="687.6"/><path class="dimh" d="M1150,690L1122.7,703.2L1125.5,672.1z"/>
+<text x="260" y="840" class="t tm mid" style="font-size:40px">broadcast station</text>
+<text x="1180" y="860" class="t tm mid" style="font-size:40px">receivers in TVs and radios</text>
+<text x="800" y="320" class="t tr mid" style="font-size:44px">to broadcast: to transmit a signal in some form of a wave</text>
+</svg>

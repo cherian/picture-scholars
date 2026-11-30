@@ -1,0 +1,594 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Where is the archery contest held?
+   * Finsbury Field
+     Sherwood Forest
+     Plympton Church
+     Nottingham Castle
+   evidence: All the surrounding country folk were awake early and began to make their way to Finsbury Field, a broad stretch of practice ground near Moorfields.
+   explanation shown to the child: The people made their way to Finsbury Field near Moorfields (p. 140).
+[mc-2] What feather decorates the King’s hat?
+     A short black feather
+   * A curling pure-white ostrich plume
+     A green peacock feather
+     A red eagle feather
+   evidence: His hat had a long curling ostrich plume of pure white, and he lifted it graciously to answer to the shouts of the people.
+   explanation shown to the child: His hat had a long curling ostrich plume of pure white (p. 142).
+[mc-3] What is the third prize?
+     A golden sword
+     A new longbow
+   * A silver bugle inlaid with gold
+     A velvet cloak
+   evidence: For second, a purse containing forty silver pennies, and for third, a silver bugle inlaid with gold.
+   explanation shown to the child: The third prize is a silver bugle inlaid with gold (p. 143).
+[mc-4] Who leads the company shooting with six exact centers?
+     Gilbert
+     Clifton
+     Elwyn
+   * Tepus
+   evidence: At last the company targets were decided and Tepus, as expected, led the score, having made six exact centers in a row.
+   explanation shown to the child: Tepus leads with six exact centers in a row (p. 145).
+[mc-5] How far away is the open target?
+   * Two hundred and fifty paces
+     Within arm’s reach
+     Just beyond the tent
+     Across Sherwood Forest
+   evidence: A new target—the open one— was set up at two hundred and fifty paces.
+   explanation shown to the child: The open target is at two hundred and fifty paces (p. 145).
+[mc-6] How many outside challengers step forward for the open contest?
+     A pair of knights
+   * A dozen men
+     Every London citizen
+     The whole outlaw band
+   evidence: only a dozen men stepped forward to give their names.
+   explanation shown to the child: Only a dozen men step forward to give their names (p. 145).
+[mc-7] What favor does the Queen ask for her archers?
+     Free horses
+     A royal feast
+   * Full amnesty
+     New pavilions
+   evidence: If I find five archers who can outshoot your ten, will you grant my men full amnesty?
+   explanation shown to the child: The Queen asked the King to grant her men full amnesty (p. 146).
+[mc-8] Whose wager does the Bishop support?
+     Sir Richard’s
+     Marian’s
+     Robin’s
+   * The King’s
+   evidence: If you pardon me, I will add to the King’s wager that his men are invincible.
+   explanation shown to the child: The Bishop will add to the King’s wager, calling his men invincible (p. 147).
+[mc-9] Which independent archer finishes fourth in the open contest?
+   * Geoffrey
+     Clifton
+     Tepus
+     Elwyn
+   evidence: One of the private archers, named Geoffrey, came in fourth;
+   explanation shown to the child: Geoffrey is a private archer who comes in fourth (p. 149).
+[mc-10] What does the Queen give each of her five archers?
+     A gold helmet
+   * A scarf of green and gold
+     A scarlet cloak
+     A new sword
+   evidence: The Queen leaned forward and handed them each a scarf of green and gold.
+   explanation shown to the child: She gives each a scarf of green and gold (p. 150).
+[mc-11] After learning who the archers are, what limit does the King set?
+     Protection for life
+     Safety until sunset
+   * Forty days of amnesty
+     Freedom only inside the field
+   evidence: But I grant only forty days of amnesty.
+   explanation shown to the child: The King grants only forty days of amnesty (p. 151).
+[mc-12] How is the side that shoots first chosen?
+     The Queen draws straws
+     The Bishop names his favorite
+     The crowd shouts a choice
+   * Gilbert and Robin toss a penny
+   evidence: Gilbert and Robin tossed up a penny for the lead, and it fell to the King’s men, so Clifton was to shoot first.
+   explanation shown to the child: Gilbert and Robin tossed a penny; it fell to the King’s men (p. 152).
+[mc-13] What spoils Will Scarlet’s first shot?
+   * Too much care
+     A broken bowstring
+     A shout from the Bishop
+     A sudden gust
+   evidence: Too much care spoiled his aim.
+   explanation shown to the child: Too much care spoils Will’s aim (p. 153).
+[mc-14] Who draws the long straw to shoot next?
+     Little John
+   * Stutely
+     Robin
+     Allan
+   evidence: “The long straw goes next!” he decided—Stutely drew it.
+   explanation shown to the child: Stutely draws the long straw and goes next (p. 154).
+[mc-15] Where do Stutely’s first two arrows land?
+     In the full center
+     Inside Elwyn’s mark
+   * Outside the Welshman’s mark
+     On the royal platform
+   evidence: So his first two shafts flew swiftly, one after the other, to places outside the Welshman’s mark.
+   explanation shown to the child: His first two shafts land outside the Welshman’s mark (p. 154).
+[mc-16] Who is declared the winner of the match against Stutely?
+     Robin’s
+     Allan’s
+     Geoffrey’s
+   * Elwyn’s
+   evidence: Some shouted for Stutely and some shouted for Elwyn, but Elwyn’s total mark was declared the better.
+   explanation shown to the child: Elwyn’s total mark is declared better (p. 155).
+[mc-17] What happens to Tepus’s center arrow when Little John shoots his third?
+   * It is driven out and replaced by the outlaw’s arrow
+     It flies into a tent
+     It splits Robin’s arrow
+     It falls before John shoots
+   evidence: he shot his own arrow in a graceful curve, which descended from above upon Tepus’s final center shaft with a glancing blow that drove the other out and left the outlaw’s in its place.
+   explanation shown to the child: John’s arrow descends in a curve, drives Tepus’s center shaft out, and takes its place (p. 156).
+[mc-18] What does the Queen say after Little John’s shooting?
+     The King has won
+   * The score is tied
+     The contest is canceled
+     Only Elwyn remains
+   evidence: “The score is tied, my lord,” said the Queen;
+   explanation shown to the child: The Queen says the score is tied (p. 156).
+[mc-19] What does Robin set in the ground for the deciding target?
+     A golden ring
+     A silk cap
+   * A light, peeled willow branch
+     A silver coin
+   evidence: Then Robin prepared another old trick of the greenwood and got a light, peeled willow branch, which he set in the ground as a target.
+   explanation shown to the child: Robin set a light, peeled willow branch in the ground (p. 157).
+[mc-20] What happens to the willow wand when Robin shoots?
+     It is carried to the King
+     It bends in the breeze
+     It catches fire
+   * It splits in two
+   evidence: The willow wand was split in two, as though it had been sliced by a hunter’s knife.
+   explanation shown to the child: The willow wand splits in two (p. 158).
+[mc-21] How does the King look at the archers as he leaves?
+   * With a short, sinister look
+     With a broad, happy smile
+     With a playful wink
+     With a sleepy yawn
+   evidence: The archers dropped upon one knee as he passed, but he gave them a short, sinister look and was gone.
+   explanation shown to the child: The King gives them a short, sinister look (p. 158).
+[mc-22] What does the Queen tell Robin to buy for all his band?
+     White horses
+   * The best swords in London
+     Purple flags
+     Silver crowns
+   evidence: Buy with some of this money the best swords you can find in London for all your band,
+   explanation shown to the child: She tells them to buy the best swords they can find in London for all the band (p. 159).
+[mc-23] Who receives the fine inlaid bugle?
+     Robin Hood
+     Little John
+   * Allan-a-Dale
+     Will Stutely
+   evidence: and to Allan-a- Dale the fine inlaid bugle, much to his delight,
+   explanation shown to the child: Allan-a-Dale receives the fine inlaid bugle (pp. 159–160).
+[mc-24] Who accepts Robin’s offer and grasps his hand?
+     The King
+     The Bishop
+     Marian
+   * Gilbert
+   evidence: “Right gladly,” replied Gilbert, grasping his hand.
+   explanation shown to the child: Gilbert gladly accepts and grasps Robin’s hand (p. 160).
+
+== FACT OR FIB ==
+[tf-1] The King rides a fine white charger.  -> True   evidence: He rode a fine white charger and was clad in a rich dark suit of velvet with satin and gold facings.
+[tf-2] The company winners go straight home after their own band’s contest.  -> False   evidence: These ten chosen archers would then enter a contest for an open target—three shots apiece—and at that time any other bowman could try his skill.
+[tf-3] The Bishop says the King’s men are invincible.  -> True   evidence: If you pardon me, I will add to the King’s wager that his men are invincible.
+[tf-4] The Bishop’s purse contains exactly a hundred pounds.  -> False   evidence: It contains nearly a hundred pounds.
+[tf-5] Robin wears Lincoln green in this tournament.  -> False   evidence: Four were clad in Lincoln green, while the fifth, who seemed to be the leader, was dressed in a suit of scarlet red.
+[tf-6] The Queen’s five men press the scarves to their lips to show loyalty.  -> True   evidence: The five men pressed the scarves to their lips to show their loyalty.
+[tf-7] Will Scarlet beats Clifton on the total score.  -> False   evidence: Each struck the bull’seye, and one even nearer the center than his rival’s mark, but the total score was still in favor of Clifton.
+[tf-8] Stutely’s last arrow strikes the exact center.  -> True   evidence: It whistled down the course and struck in the exact center—the best shot yet made.
+[tf-9] The King declares Gilbert beaten as soon as Robin shoots three arrows.  -> False   evidence: “Gilbert is not yet beaten!” he cried. “Did he not shoot within the mark three times? And that is allowed a tie in all the rules of archery.”
+[tf-10] Gilbert’s final arrow misses the willow wand.  -> True   evidence: But this final shot proved his undoing, and his shaft flew harmlessly by the thin white streak.
+[tf-11] The Queen tells the men to protect the poor and helpless.  -> True   evidence: swear with them to protect all the poor and helpless, and all the women who come your way.
+[tf-12] Robin gives the meat and drink to the King’s archers.  -> True   evidence: Now, Gilbert and Tepus and their men have shot well—therefore the meat and drink must go to them, if they will accept it from us.
+
+== CAUSE -> EFFECT ==
+  Too much care  =>  Spoiled Will’s aim
+     evidence: Too much care spoiled his aim.
+  Tepus held the string a moment too long  =>  Both his first and second arrows landed off center
+     evidence: He held the string a moment too long, and both his first and second arrows landed off center.
+  Gilbert and Tepus and their men have shot well  =>  The meat and drink must go to them
+     evidence: Now, Gilbert and Tepus and their men have shot well—therefore the meat and drink must go to them, if they will accept it from us.
+
+== BOOK QUOTES ("real words") ==
+[quote-queen] "The score is tied, my lord" said by Queen Eleanor (p. 156)
+   attribution sentence: “The score is tied, my lord,” said the Queen; “we have still to see Gilbert and Robin Hood.”
+[quote-gilbert] "But, for the King’s honor, I will try." said by Gilbert (p. 158)
+   attribution sentence: “I can scarcely see it from here,” said Gilbert, “much less hit it. But, for the King’s honor, I will try.”
+[quote-robin] "You should come see our merry lads in the greenwood" said by Robin Hood (p. 158)
+   attribution sentence: “You should come see our merry lads in the greenwood,” answered Robin lightly.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank reader: words = ['captain', 'care', 'castle', 'invincible', 'loyalty', 'scarf', 'sinister', 'trumpet', 'willow']
+[fill-captain] (book, p. 141) There were ten of these bands, each containing a score of men, headed by a ___.
+   -> ['captain']
+[fill-trumpet] (book, p. 143) The herald rose, and the clear note of his ___ hushed the crowd to silence.
+   -> ['trumpet']
+[fill-invincible] (book, p. 147) If you pardon me, I will add to the King’s wager that his men are ___.
+   -> ['invincible']
+[fill-scarf] (book, p. 150) The Queen leaned forward and handed them each a ___ of green and gold.
+   -> ['scarf']
+[fill-loyalty] (book, p. 150) The five men pressed the scarves to their lips to show their ___.
+   -> ['loyalty']
+[fill-care] (book, p. 153) Too much ___ spoiled his aim.
+   -> ['care']
+[fill-willow] (book, p. 158) The ___ wand was split in two, as though it had been sliced by a hunter’s knife.
+   -> ['willow']
+[fill-sinister] (book, p. 158) The archers dropped upon one knee as he passed, but he gave them a short, ___ look and was gone.
+   -> ['sinister']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (sample) Describe the appearance of the King.
+   model: King Harry rides a fine white charger and wears a rich dark velvet suit with satin and gold facings. His hat has a long, curling pure-white ostrich plume. He lifts the hat to acknowledge the people’s cheers.
+   mention: Dark velvet suit with satin and gold facings (p. 142)
+   mention: A hat with a long curling white ostrich plume and a white charger (p. 142)
+   TEACHER GUIDE ORIGINAL: 1. Describe the appearance of the King.
+[qa-2] (sample) What rewards are being offered to the winners of the tournament?
+   model: First prize is a purse of forty gold pounds; second is forty silver pennies; third is a silver bugle inlaid with gold. Winning King’s companies can also receive two casks of Rhine wine, two casks of English beer, and five fat harts.
+   mention: Gold pounds, silver pennies, and a silver bugle inlaid with gold (p. 143)
+   mention: Two casks each of Rhine wine and English beer, and five harts for winning companies (p. 143)
+   TEACHER GUIDE ORIGINAL: 2. What rewards are being offered to the winners of the tournament?
+[qa-3] (sample) Which of the King’s archers are the best?
+   model: Tepus, Gilbert of the White Hand, and Clifton are the archers the King calls the best. Tepus leads the company shooting with six exact centers, Gilbert follows with five, and Clifton has four. In the open contest Gilbert and Tepus tie at the top, followed by Elwyn, Geoffrey, and Clifton; Geoffrey is a private archer.
+   mention: The King calls Tepus, Gilbert, and Clifton the best (p. 145-146)
+   mention: Gilbert and Tepus tie at the top of the open contest (p. 149)
+   TEACHER GUIDE ORIGINAL: 3. Which of the King’s archers are the best?
+[qa-4] CORE (sample) What wager do the King and Queen make about the outcome of the tournament? Whose side does the Bishop take?
+   model: The King stakes five hundred pounds that his archers are the best. The Queen accepts and will produce five men to face his best five after the open contest. She first asked for amnesty for her men. The Bishop takes the King’s side with a wager of nearly a hundred pounds from his purse.
+   mention: The five-hundred-pound wager and the Queen’s request for amnesty (p. 146)
+   mention: The King agrees to match the five best at the open target against her five (p. 148)
+   mention: The Bishop backs the King with nearly a hundred pounds (p. 147-148)
+   TEACHER GUIDE ORIGINAL: 4. What wager do the King and Queen make about the outcome of the tournament? Whose side does the Bishop take?
+[qa-5] (sample) What does the Queen give each of the men who will shoot for her? Why?
+   model: She gives each man a scarf of green and gold so that he wears her colors and serves her in the tournament. They press the scarves to their lips to show their loyalty.
+   mention: A scarf of green and gold for each man (p. 150)
+   mention: They wear her colors, serve her, and show loyalty (p. 150)
+   TEACHER GUIDE ORIGINAL: 5. What does the Queen give each of the men who will shoot for her? Why?
+[qa-6] CORE (sample) What is the King’s reaction when he finds out who the Queen’s archers really are?
+   model: The King’s brows grow dark, and he demands to know whether the Bishop is telling the truth. He holds his anger in check with a mighty effort. He says he will keep his promise, but gives the outlaws only forty days of amnesty; when the time has passed they must look to their safety.
+   mention: He grows stern, holding his anger in check (p. 151)
+   mention: He grants only forty days of amnesty; then they must look to their safety (p. 151)
+   TEACHER GUIDE ORIGINAL: 6. What is the King’s reaction when he finds out who the Queen’s archers really are?
+[qa-7] (sample) How well does Clifton shoot?
+   model: Clifton’s first two arrows hit the black bull’s-eye, the second on the opposite rim from the first. His third goes into the second ring. It is his best shooting of the day. His total score beats Will Scarlet’s, even though one of Will’s arrows is closer to the center.
+   mention: Two shots in the black and a third in the second ring (p. 152)
+   mention: His total score beats Will Scarlet’s (p. 153)
+   TEACHER GUIDE ORIGINAL: 7. How well does Clifton shoot?
+[qa-8] (sample) Why doesn’t Will Scarlet shoot as well as he can?
+   model: Robin tells Will to be careful, and too much care spoils his aim. Will’s first arrow lands even farther from the center than Clifton’s worst. He looses his next two freely and each strikes the bull’s-eye, but his total still loses to Clifton.
+   mention: Too much care spoils his first shot (p. 153)
+   mention: The next two improve, but his total still loses (p. 153)
+   TEACHER GUIDE ORIGINAL: 8. Why doesn’t Will Scarlet shoot as well as he can?
+[qa-9] (sample) Who shoots better, Geoffrey or Allan-a-Dale?
+   model: Allan-a-Dale shoots better. Geoffrey’s three arrows lie around the rim of the bull’s-eye, with space for Allan’s arrows to graze inside them. Allan’s graceful shooting is heartily applauded.
+   mention: Allan’s shots go just inside Geoffrey’s (p. 153-154)
+   mention: The crowd, led by the ladies, applauds Allan (p. 153-154)
+   TEACHER GUIDE ORIGINAL: 9. Who shoots better, Geoffrey or Allan-a-Dale?
+[qa-10] (sample) Why doesn’t Stutely shoot well?
+   model: Stutely is hasty and careless, and he is moody because Little John has outranked him. His first two arrows land outside Elwyn’s marks. After Robin speaks of the honor of the Queen and Sherwood, he puts the last arrow in the exact center, but Elwyn’s total is better.
+   mention: Haste, carelessness, and moodiness over Little John (p. 154)
+   mention: The first two shots spoil his total despite a last center (p. 154-155)
+   TEACHER GUIDE ORIGINAL: 10. Why doesn’t Stutely shoot well?
+[qa-11] (sample) How well does Little John shoot? Be specific.
+   model: Little John beats Tepus by a tiny margin with each shot. His first two arrows graze the inner sides of Tepus’s arrows. His third curves down onto Tepus’s center shaft, knocks it out, and takes its place. This makes the match score tied before Robin and Gilbert shoot.
+   mention: The first two arrows graze just inside Tepus’s (p. 156)
+   mention: The third descends, drives the center shaft out, and takes its place (p. 156)
+   mention: The score is tied (p. 156)
+   TEACHER GUIDE ORIGINAL: 11. How well does Little John shoot? Be specific.
+[qa-12] CORE (sample) Describe Robin’s shooting. How does the King react?
+   model: Robin’s first two arrows pack into the space Gilbert left at the center. His third splits between Robin’s first two, taking half of each so that all three look like one huge arrow from a distance. The King rises in amazement and anger and calls it a tie. Robin then chooses a peeled willow wand: Gilbert misses, but Robin splits it. The King orders the prizes given out and departs in anger, giving the archers a sinister look.
+   mention: Robin packs and splits his own arrows at the center (p. 157)
+   mention: The King calls it a tie (p. 157)
+   mention: Robin splits the willow after Gilbert misses (p. 158)
+   mention: The King orders the prizes and departs in anger (p. 158)
+   TEACHER GUIDE ORIGINAL: 12. Describe Robin’s shooting. How does the King react?
+[qa-13] CORE (sample) What prizes does the Queen give her men? What does she tell them to do with their new weapons?
+   model: The Queen gives the men her winnings from the King and the Bishop. She tells them to buy the best swords in London for all the band and call them the swords of the Queen. They must swear to protect the poor, the helpless, and all women who come their way. The five men swear to do so.
+   mention: She gives them her winnings from both wagers (p. 159)
+   mention: Buy swords for the band and call them swords of the Queen (p. 159)
+   mention: Protect the poor, helpless, and women who come their way (p. 159)
+   TEACHER GUIDE ORIGINAL: 13. What prizes does the Queen give her men? What does she tell them to do with their new weapons?
+[qa-14] (sample) What does Robin do with the food and drink they have won? Why?
+   model: Robin gives the meat and drink to Gilbert, Tepus, and their men because they have shot well. He says wine and beer are not needed so far from the greenwood, and taking deer to Sherwood would be unnecessary, like carrying coals to Newcastle. Gilbert gladly accepts.
+   mention: He gives the meat and drink to the King’s archers because they shot well (p. 160)
+   mention: The outlaws do not need those prizes for Sherwood (p. 160)
+   mention: Gilbert gladly accepts (p. 160)
+   TEACHER GUIDE ORIGINAL: 14. What does Robin do with the food and drink they have won? Why? QUESTIONS FOR FURTHER DISCUSSION 1. The setting for the tournament is described at the beginning of this chapter. Draw a picture of it, or create a mural with other members of your class. 2. Do you think the King will keep his word not to come after the outlaws? Why or why not?
+
+== DEEP QUESTIONS ==
+[why] Why can one exact center fail to win a match? Use Stutely’s three shots to explain.
+   premise: Stutely’s first two shafts landed outside the Welshman’s mark. (p. 154)
+   premise: His last shaft struck the exact center, but Elwyn’s total mark was declared better. (p. 154-155)
+   starter: One exact center does not settle the match because...
+   checklist: You included Stutely’s first two shots as well as his last. (p. 154-155)
+   checklist: You explained that Elwyn won on the total mark. (p. 155)
+   talk: How might Stutely’s result help you think about doing your best throughout a task?
+[compare] Compare the early contest at the company targets with the final match between Robin and Gilbert.
+   premise: The company targets stood at two hundred paces. Each archer shot three arrows per round, with another three to decide a tie. (p. 143-145)
+   premise: Robin’s last target was a light, peeled willow branch. Gilbert missed it, and Robin split it. (p. 157-158)
+   starter: At first the archers... In the deciding match, Robin and Gilbert...
+   checklist: You compared the company targets with the thin willow branch. (p. 143-158)
+   checklist: You explained how the final shot settled Robin’s tie with Gilbert. (p. 157-158)
+   talk: The setting for the tournament is described at the beginning of this chapter. Draw a picture of it, or create a mural with other members of your class.
+[whatif] What advice might you give Will Scarlet and Stutely before their next contest?
+   premise: Too much care spoiled Will Scarlet’s aim. (p. 153)
+   premise: Stutely’s failing at archery had always been haste and carelessness. (p. 154)
+   starter: Will might need... Stutely might need...
+   checklist: You used the fact that Will was too careful and Stutely was hasty. (p. 153-154)
+   checklist: You explained how different advice might help each man. Your new result is a possibility, not a fact from the book. (p. 153-154)
+   talk: Can the same advice help one person and hinder another?
+[judge] Do you think the King will keep his word not to come after the outlaws? Why or why not?
+   premise: The King says he will keep his promise but grants only forty days of amnesty. (p. 151)
+   premise: He ordered the judges to distribute the prizes, then gave the archers a sinister look and was gone. (p. 158)
+   starter: During the promised forty days, I think the King might... because...
+   checklist: You remembered that the promise lasts forty days. (p. 151)
+   checklist: You supported your view with his royal word and his angry departure. Either prediction can use the book’s facts. (p. 151-158)
+   talk: Which seems stronger here: the King’s anger or the value of his royal promise?
+
+== PANELS ==
+--- panel 1 (Reader p. 140-141)
+  caption: London woke early for the great archery contest. At Finsbury Field near Moorfields, seats rose around three sides. The royal boxes and booths stood in the center.
+  alt text: Spectators fill the tiered seats around Finsbury Field.
+  A spectator: Everyone wants a good seat!
+--- panel 2 (Reader p. 141)
+  caption: Ten bands of the King’s archers had ten colorful pavilions. Each band had a captain and a score of men—a score means twenty. Pennants fluttered in the morning breeze. The proud King wanted to show his archers’ skill and perhaps recruit more men.
+  alt text: Colorful flags fly over the tents of the King’s archery bands.
+  A spectator: Each band has its own colors.
+--- panel 3 (Reader p. 141)
+  caption: Tepus, the King’s bow bearer, was thought England’s finest archer. His flag was purple. Clifton’s was yellow, Gilbert’s blue, Elwyn’s green, and Robert’s white. Each flag bore its own  device .
+  alt text: Tepus, Clifton, Gilbert, Elwyn, and Robert stand by their company flags.
+  A spectator: Which captain will win?
+--- panel 4 (Reader p. 141-142)
+  caption: Hawkers sold small pennants for rival bands. Other vendors sold pies, little cakes, and cider. Some people had rushed out so early that they had missed breakfast!
+  alt text: Vendors carry pennants and breakfast food among the spectators.
+  A vendor: Pies and small cakes!
+--- panel 5 (Reader p. 142)
+  caption: A trumpeter and six flagbearers announced King Harry. The King rode a fine white charger. His dark velvet suit had satin and gold facings, and his hat carried a long, curling white ostrich plume.
+  alt text: King Harry rides a white charger and raises his feathered hat.
+  A spectator: The King has arrived!
+--- panel 6 (Reader p. 142-143)
+  caption: Queen Eleanor rode beside him. Prince Richard and Prince John followed in mail coats and helmets. After the procession, the King and Queen took their thrones beneath striped canvas, with purple and gold hangings.
+  alt text: Queen Eleanor rides beside the King, with the two princes behind.
+  Queen Eleanor: A fine day for archery.
+--- panel 7 (Reader p. 143)
+  caption: The prizes were forty gold pounds, forty silver pennies, and a silver bugle inlaid with gold. Winning companies could also receive two casks of Rhine wine, two of English beer, and five fat  harts .
+  alt text: The King explains the archery prizes to Queen Eleanor.
+  Queen Eleanor: What is the reward?
+--- panel 8 (Reader p. 143-144)
+  caption: The King ordered the first targets set at  two hundred paces . Tepus set up ten targets, each with a company’s pennant. The herald announced the rules and prizes.
+  alt text: Tepus sets a company target at the King’s chosen distance.
+  King Harry: Set up the targets at two hundred paces.
+--- panel 9 (Reader p. 144)
+  caption: Each King’s archer would shoot three arrows at his company target until one bowman won each band. Those ten winners would then shoot at the open target, where other archers could enter too.
+  alt text: The King’s archers ready their bows at their company targets.
+  A King’s archer: Three arrows for each man.
+--- panel 10 (Reader p. 144-145)
+  caption: The crowd fell silent while the bands shot. Ties brought another three shots. Arrows sometimes split earlier arrows, and the crowded targets looked like bristle hairbrushes. Each arrow bore its owner’s number for counting.
+  alt text: Arrows crowd together in a company target.
+  A spectator: How closely those arrows lie!
+--- panel 11 (Reader p. 145)
+  caption: Tepus led with six exact centers in a row. Gilbert followed with five; Clifton and two other captains had four. Some captains lost to men in their own bands. The winners saluted, rested, and changed their bowstrings.
+  alt text: Tepus and the company winners salute the royal box.
+  Tepus: The next contest will be harder.
+--- panel 12 (Reader p. 145)
+  caption: Now the open target stood at  two hundred and fifty paces . Any man could try for the title of best archer in all England. The target was farther away than the company targets.
+  alt text: A new target stands farther across the open field.
+  A spectator: Who will try this longer shot?
+--- panel 13 (Reader p. 145)
+  caption: The earlier shooting was so good that many would-be challengers held back. Only a dozen men stepped forward to enter the open contest alongside the ten company winners.
+  alt text: A dozen independent archers step forward to enter the open contest.
+  A challenger: Those royal archers are hard to beat.
+--- panel 14 (Reader p. 146)
+  caption: The Queen asked whether the King thought his ten men were the best in England. He said they were the best in all the world—and offered to stake  five hundred pounds  on it!
+  alt text: King Harry confidently praises his archers to the Queen.
+  King Harry: I will stake five hundred pounds on it!
+--- panel 15 (Reader p. 146)
+  caption: The Queen would take his  wager  if he granted a favor: full  amnesty  for five archers who could outshoot his ten. The King cheerfully agreed before he knew who those men were.
+  alt text: The Queen asks for protection for the five archers she may choose.
+  Queen Eleanor: Will you grant my men full amnesty?
+--- panel 16 (Reader p. 146-147)
+  caption: Sir Richard of the Lea advised against the bet: no one present could match the royal archers. Then he quietly mentioned men hiding in Sherwood Forest who could show them strange targets. The Queen smiled.
+  alt text: Sir Richard kneels before the Queen and quietly mentions Sherwood.
+  Sir Richard of the Lea: I have heard of some in Sherwood...
+--- panel 17 (Reader p. 147)
+  caption: The Bishop of Hereford refused to support her bet. The Queen mentioned skilled archers around Nottingham and Plympton. He glanced about nervously, thinking the story of Allan-a-Dale’s wedding must have reached her.
+  alt text: The Bishop nervously looks around as the Queen questions him.
+  Bishop of Hereford: Has she heard about the wedding?
+--- panel 18 (Reader p. 147-148)
+  caption: The Bishop called the King’s men  invincible —impossible to defeat. He joined the King’s side with a purse containing  nearly  a hundred pounds. The Queen took that bet too.
+  alt text: The Bishop offers his purse to support the King’s wager.
+  Bishop of Hereford: His men are invincible!
+--- panel 19 (Reader p. 148)
+  caption: The Queen accepted the King’s five-hundred-pound wager. He said the open contest must choose his five best before they faced her champions. The Queen called Marian from a nearby booth and whispered to her.
+  alt text: Queen Eleanor whispers to Maid Marian beside the royal box.
+  Maid Marian: The Queen has a task for me.
+--- panel 20 (Reader p. 148-149)
+  caption: Ten company winners and twelve challengers shot. Gilbert led; Tepus just tied him. Elwyn came third, Geoffrey fourth, and Clifton fifth. Geoffrey was one of the independent archers.
+  alt text: Gilbert and Tepus lead the open contest’s five finalists.
+  A spectator: These five will face the Queen’s men.
+--- panel 21 (Reader p. 149)
+  caption: Instead of naming prizewinners, the herald announced another contest. The five finalists would face five archers chosen by the Queen—men who had not yet shot that day. Who could they be?
+  alt text: The herald announces a new contest while the spectators listen.
+  The herald: Five others of the Queen’s choosing!
+--- panel 22 (Reader p. 149-150)
+  caption: The field gate opened. Marian rode across the arena with five men escorting her. People recognized her at once, but no one seemed to know her companions’ faces.
+  alt text: Marian rides toward the royal box with five archers walking beside her.
+  A spectator: Who are the Queen’s archers?
+--- panel 23 (Reader p. 150)
+  caption: The leader wore scarlet red; the other four wore Lincoln green. All five had black caps with curling white feathers. Each carried a bow, fresh arrows, and a short hunting knife. They raised their caps as Marian dismounted.
+  alt text: Robin wears scarlet while his four companions wear Lincoln green.
+  Robin Hood: We have come to serve the Queen.
+--- panel 24 (Reader p. 150)
+  caption: Marian presented the men to the Queen. Eleanor gave each a scarf of green and gold, her colors. Calling Robin “Lockesley,” she thanked them. The five pressed the scarves to their lips to show loyalty.
+  alt text: The Queen gives her five archers green-and-gold scarves.
+  Queen Eleanor: Wear my colors and serve me.
+--- panel 25 (Reader p. 151)
+  caption: The King asked who they were. The Bishop hurried forward: the man in scarlet was Robin Hood! His companions were Little John, Will Stutely, Will Scarlet, and Allan-a-Dale. The King’s face darkened.
+  alt text: The Bishop identifies Robin Hood to the King.
+  Bishop of Hereford: That man in scarlet is Robin Hood!
+--- panel 26 (Reader p. 151)
+  caption: Eleanor reminded the angry King of his promise. He said he would keep it, but now allowed only  forty days of amnesty . After that, the outlaws would have to look to their safety. This protection had a time limit.
+  alt text: The King limits the outlaws’ amnesty while the Queen remains calm.
+  King Harry: I grant only forty days of amnesty.
+--- panel 27 (Reader p. 151-152)
+  caption: The King urged Gilbert, Tepus, Geoffrey, Elwyn, and Clifton to win. If they won, he promised to fill their caps with silver pennies and knight the man who came first. If they lost, his royal word required him to award the prizes to Robin’s men.
+  alt text: The King offers extra rewards to his five chosen archers.
+  King Harry: Look well to it, my men!
+--- panel 28 (Reader p. 152)
+  caption: A fresh target stood at the same distance: two hundred and fifty paces. Each of the ten archers would shoot three arrows in turn. Gilbert and Robin tossed a penny for the lead. The King’s side won the toss, so Clifton went first.
+  alt text: Gilbert and Robin toss a penny to choose which side shoots first.
+  Robin Hood: Who goes first?
+--- panel 29 (Reader p. 152)
+  caption: Clifton planted his feet and licked his fingers before shooting. His first two arrows hit opposite rims of the black bull’s-eye; the third dropped into the second ring. It was his best shooting of the day.
+  alt text: Clifton aims carefully at the distant target.
+  Clifton: I can better my earlier score.
+--- panel 30 (Reader p. 153)
+  caption: Robin told Will Scarlet to be careful. That was the wrong advice: too much care spoiled Will’s aim. His first arrow landed in the second ring, even farther from the center than Clifton’s worst shot.
+  alt text: Will Scarlet holds his bowstring too cautiously after Robin’s warning.
+  Robin Hood: Careful, cousin!
+--- panel 31 (Reader p. 153)
+  caption: Robin apologized and told Will to let fly. His next two arrows struck the bull’s-eye; one came closer to the center than Clifton’s. But  Clifton’s total score was better . Will bit his lip and said nothing.
+  alt text: Will lowers his bow after two better arrows, but Clifton wins on the total.
+  Robin Hood: Let go of your string!
+--- panel 32 (Reader p. 153)
+  caption: The target was cleared for Geoffrey and Allan-a-Dale. Geoffrey placed three arrows around the rim of the bull’s-eye. He shot well, but left space nearer the center.
+  alt text: Geoffrey shoots around the rim of the bull’s-eye.
+  Allan-a-Dale: There is room inside his arrows.
+--- panel 33 (Reader p. 153-154)
+  caption: Allan put his arrows just inside Geoffrey’s. He won their match, and his graceful shooting drew warm applause, led by the ladies. The two sides had now won one match each.
+  alt text: Allan-a-Dale shoots smoothly as the spectators applaud.
+  Allan-a-Dale: A little nearer the center.
+--- panel 34 (Reader p. 154)
+  caption: Little John and Will Stutely had long been friendly rivals for second-best archer in Robin’s band. Now both watched Robin: which would he choose to shoot third?
+  alt text: Little John and Will Stutely look toward Robin to see who goes next.
+  Will Stutely: Which of us goes next?
+--- panel 35 (Reader p. 154)
+  caption: Robin laughed and held out two straws. The long straw meant shooting next.  Stutely drew it.  Little John would shoot later.
+  alt text: Robin holds out two straws and Stutely draws the longer one.
+  Robin Hood: The long straw goes next!
+--- panel 36 (Reader p. 154)
+  caption: Elwyn the Welshman shot before Stutely. His score was no better than Geoffrey’s. That gave Stutely a chance—but he still had to shoot steadily.
+  alt text: Elwyn takes his turn before Stutely.
+  Elwyn: Now it is my turn.
+--- panel 37 (Reader p. 154)
+  caption: Stutely was often hasty and careless. Today he was also moody because Little John had outranked him. His first two arrows flew too quickly and landed outside Elwyn’s marks. Robin reminded him of the Queen and Sherwood.
+  alt text: Stutely shoots hastily while Robin watches with concern.
+  Robin Hood: You forget the honor of the Queen!
+--- panel 38 (Reader p. 154-155)
+  caption: Stutely apologized. His last arrow struck the exact center—the best shot yet! But one excellent arrow could not undo the first two:  Elwyn’s total was declared better .
+  alt text: Stutely sends his last arrow into the exact center.
+  Will Stutely: I ask your pardon, master!
+--- panel 39 (Reader p. 155)
+  caption: The King’s men had won two of the first three matches. Eleanor stayed calm: she still had Little John and Robin. The King answered that he still had Tepus and Gilbert.
+  alt text: The King boasts of his lead, but the Queen remains hopeful.
+  Queen Eleanor: I still have Little John and Robin Hood.
+--- panel 40 (Reader p. 155-156)
+  caption: Tepus made Will Scarlet’s mistake: he held the string too long. His first two arrows landed off center, though one landed inside the black rim. His third struck the full center, just as Stutely’s last had.
+  alt text: Tepus releases his bowstring a moment too late.
+  Tepus: I held it a moment too long.
+--- panel 41 (Reader p. 156)
+  caption: Little John improved on Tepus shot by shot. His first two arrows grazed the inner sides of Tepus’s arrows, placing them a tiny bit nearer the center.
+  alt text: Little John shoots just inside Tepus’s first two arrows.
+  Little John: Just a little closer.
+--- panel 42 (Reader p. 156)
+  caption: For his third shot, Little John used a forest trick. His arrow curved down from above, glanced against Tepus’s center shaft, drove it out, and stayed in its place. The crowd roared!
+  alt text: Little John’s curved shot dislodges Tepus’s center arrow.
+  Little John: The center is mine.
+--- panel 43 (Reader p. 156)
+  caption: The King could hardly believe such shooting. In amazement, he said Little John deserved either a dukedom or a hanging! Eleanor brought him back to the contest: the score was tied, with Gilbert and Robin still to shoot.
+  alt text: The King is astonished by Little John while the Queen announces the tie.
+  Queen Eleanor: The score is tied, my lord.
+--- panel 44 (Reader p. 156)
+  caption: Gilbert slowly placed all three arrows in the bull’s-eye. This was his best shooting yet. Only the smallest space remained at the very center.
+  alt text: Gilbert places all three arrows in the bull’s-eye.
+  Gilbert: Three arrows in the bull’s-eye.
+--- panel 45 (Reader p. 156-157)
+  caption: Robin praised Gilbert, then shot as he spoke. His first two arrows packed into the tiny space at the center. His third split between them, taking half of each, so the three looked like one huge arrow from a distance.
+  alt text: Robin shoots into the tiny space Gilbert left.
+  Robin Hood: Well done, Gilbert!
+--- panel 46 (Reader p. 157)
+  caption: The crowd applauded wildly, but the King rose in anger. Gilbert had hit within the mark three times, he said, so the rules allowed a tie. Robin bowed and asked to choose the next target.
+  alt text: The King rises and declares that Gilbert is still tied with Robin.
+  King Harry: Gilbert is not yet beaten!
+--- panel 47 (Reader p. 157-158)
+  caption: With the King’s permission, Robin chose another forest trick. He planted a light, peeled willow branch in the ground. Could Gilbert hit that thin white wand?
+  alt text: Robin sets a peeled willow branch in the ground as the new target.
+  Robin Hood: Perhaps you can hit that!
+--- panel 48 (Reader p. 158)
+  caption: Gilbert could scarcely see the wand, much less hit it. Still, he tried for the King’s honor. His arrow flew harmlessly past the thin white streak.
+  alt text: Gilbert tries to aim at the thin willow wand.
+  Gilbert: For the King’s honor, I will try.
+--- panel 49 (Reader p. 158)
+  caption: Robin carefully chose an arrow and tested his string. In the silence, he drew his yew bow to his ear and let fly. The willow wand split in two, as neatly as if a knife had sliced it.
+  alt text: Robin’s arrow splits the willow wand in two.
+  Robin Hood: One careful shot.
+--- panel 50 (Reader p. 158)
+  caption: Gilbert could hardly believe the shot and spoke of witchcraft. Robin answered lightly: Gilbert should visit the merry men in the greenwood. Willow wands did not grow on London’s cobblestones!
+  alt text: Robin invites the amazed Gilbert to see the forest archers.
+  Robin Hood: Come see our merry lads in the greenwood.
+--- panel 51 (Reader p. 158)
+  caption: The angry King signaled for the judges to award the prizes, then rode off with his sons and knights. He said nothing to the Queen. The archers knelt as he passed, but he gave them a  sinister , threatening look.
+  alt text: The King rides away with a threatening look while the archers kneel.
+  Robin Hood: The King is still angry.
+--- panel 52 (Reader p. 158-159)
+  caption: The Queen called the five to her and praised them. She regretted the King’s anger, but said his word still held. To their tournament prizes she added the money she had won from the King and the Bishop.
+  alt text: The five outlaws kneel before Queen Eleanor as she rewards them.
+  Queen Eleanor: His word holds true.
+--- panel 53 (Reader p. 159)
+  caption: She told them to buy the best swords in London for the whole band and call them the  swords of the Queen . They must use them to protect the poor, the helpless, and all the women who came their way. The five solemnly swore.
+  alt text: The outlaws solemnly promise to protect the poor and helpless.
+  The five outlaws: We swear.
+--- panel 54 (Reader p. 159)
+  caption: The Queen offered each man her hand to kiss, then left with her ladies. The King’s archers crowded around the famous outlaws, and spectators pressed closer behind them.
+  alt text: The King’s archers gather around Robin’s men after the Queen leaves.
+  A King’s archer: So these are the men of Sherwood!
+--- panel 55 (Reader p. 159-160)
+  caption: The judges announced the awards. Robin received forty golden pounds, Little John forty silver pennies, and Allan-a-Dale the fine inlaid bugle. Allan was delighted!
+  alt text: Robin, Little John, and Allan receive the tournament prizes.
+  Allan-a-Dale: A splendid bugle!
+--- panel 56 (Reader p. 160)
+  caption: Robin said they did not need wine or beer so far from Sherwood, and taking deer there would be like  carrying coals to Newcastle —doing something unnecessary. Gilbert, Tepus, and their men had shot well. The food and drink should go to them.
+  alt text: Robin offers the food and drink prizes to Gilbert and Tepus.
+  Robin Hood: The meat and drink must go to them.
+--- panel 57 (Reader p. 160)
+  caption: Gilbert gladly accepted and shook Robin’s hand. He called them good men and promised a toast in memory of a remarkable day of archery. Rivals could admire one another’s skill.
+  alt text: Gilbert accepts Robin’s gift and shakes his hand.
+  Gilbert: You are good men all!
+--- vocabulary device: The design or emblem that identified a person or family; a coat-of-arms.
+--- vocabulary pennant: A flag, often narrow, used here to show which band an archer or supporter favors.
+--- vocabulary herald: A messenger who makes public announcements, such as the rules of the tournament.
+--- vocabulary wager: A bet: an agreement to risk something on the outcome of an event.
+--- vocabulary amnesty: Protection from punishment for past offenses. Here the King limits the outlaws’ protection to forty days.
+--- vocabulary invincible: Impossible to defeat. The Bishop claims the King’s archers are invincible, but the contest proves him wrong.
+--- vocabulary sinister: Threatening or suggesting that something bad may happen. The King gives the archers a sinister look as he leaves.
+--- vocabulary harts: Male deer.
+--- vocabulary carrying-coals: To do something unnecessary. Newcastle is an English port noted for shipping coal.
+--- true/false 1: The King rides a fine white charger. True. The King rides a fine white charger (p. 142).
+--- true/false 2: The company winners go straight home after their own band’s contest. Fib. The ten chosen archers then enter a contest for an open target (p. 144).
+--- true/false 3: The Bishop says the King’s men are invincible. True. He supports the King’s wager and calls his men invincible (p. 147).
+--- true/false 4: The Bishop’s purse contains exactly a hundred pounds. Fib. He says it contains nearly a hundred pounds (p. 148).
+--- true/false 5: Robin wears Lincoln green in this tournament. Fib. Four wear Lincoln green, and their leader wears scarlet red (p. 150).
+--- true/false 6: The Queen’s five men press the scarves to their lips to show loyalty. True. They press the scarves to their lips to show their loyalty (p. 150).
+--- true/false 7: Will Scarlet beats Clifton on the total score. Fib. The total score is in favor of Clifton (p. 153).
+--- true/false 8: Stutely’s last arrow strikes the exact center. True. His last shaft strikes the exact center (pp. 154–155).
+--- true/false 9: The King declares Gilbert beaten as soon as Robin shoots three arrows. Fib. The King says Gilbert is not yet beaten and calls the result a tie (p. 157).
+--- true/false 10: Gilbert’s final arrow misses the willow wand. True. His shaft flew harmlessly by the thin white streak (p. 158).
+--- true/false 11: The Queen tells the men to protect the poor and helpless. True. Her charge includes protecting all the poor and helpless (p. 159).
+--- true/false 12: Robin gives the meat and drink to the King’s archers. True. Robin says Gilbert and Tepus and their men have shot well and should receive the meat and drink (p. 160).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab pennant: Authored child-level definition grounded in company pennants on pp.141–142; neither source supplies a definition.
+  vocab herald: Authored child-level definition from his trumpet and public announcement of rules and prizes on pp.143–144.
+  vocab wager: Authored child-level definition from the King’s and Queen’s bet on pp.146–148.
+  vocab amnesty: Authored child-level definition grounded in the royal promise and its explicit forty-day limit on p.151; not a permanent pardon.
+  vocab amnesty: Authored child-level definition grounded in the royal promise and its explicit forty-day limit on p.151; not a permanent pardon.
+  vocab invincible: TG List 2 word; p.147 the Bishop claims the King’s men cannot be beaten, disproved by pp.156–158. Neither source defines it.
+  vocab invincible: TG List 2 word; p.147 the Bishop claims the King’s men cannot be beaten, disproved by pp.156–158. Neither source defines it.
+  vocab sinister: TG List 2 word; p.158 the angry King gives the archers a sinister look. Child-level definition and context.
+  vocab sinister: TG List 2 word; p.158 the angry King gives the archers a sinister look. Child-level definition and context.
+  comicSays speakers (confirm each is one person): Bishop of Hereford, Gilbert, King Harry, Queen Eleanor, Robin Hood, Will Stutely

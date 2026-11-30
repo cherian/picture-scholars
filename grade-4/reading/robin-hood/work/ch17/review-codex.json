@@ -1,0 +1,19 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "3423179b0650057322a0e924b691a53a214f3588a81f3d344b11f51587b74916",
+ "reviewed_at": "2026-11-15T15:30:05",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "qa-11",
+   "problem": "The sample states the content and earlier location of Sir Richard’s promise, neither of which is supplied in read.txt.",
+   "quote": "What promise had Sir Richard of the Lea made Robin Hood? How does he keep his promise in this chapter?",
+   "page": "p. 225",
+   "fix": "Replace the model with: \"This chapter’s question refers to an earlier promise, but the passage does not repeat its words. Here Sir Richard leads men from his castle to help the outlaws and shelters them inside while the bridge rises and the doors shut out the Sheriff.\"",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "TG question11 explicitly asks for a prior promise. Verified Reader Chapter14 printed191 (work/ch14/read.txt): “I shall return it to you within the year, upon my honor as Sir Richard of the Lea. And for all time, count on me as a steadfast friend.” Model now states precisely steadfast friend with Chapter14/p191 citation; current chapter evidence proves fulfilment. Removing the promise would leave half the mandatory exact TG question unanswered."
+  }
+ ]
+}

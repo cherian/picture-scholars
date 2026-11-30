@@ -1,0 +1,12 @@
+# All definitions below are authored for the child; they are not quoted book definitions.
+vocab|grace|Child-level meaning of "said grace ... over the food" on Reader p. 93; the Reader uses the word without defining it.
+vocab|yeoman|Child-level meaning of "a sturdy yeoman" on Reader p. 93; the Reader uses the word without defining it. It describes the term generally and does not claim Allan farms.
+vocab|tatters|Child-level meaning of "his clothes all in tatters" on Reader p. 94.
+vocab|pledged|Child-level meaning of "stood pledged to a maid and thought I would marry her soon" on Reader p. 95.
+vocab|covet|Teacher Guide List 2 word; child-level definition. Reader p. 95 has the inflection "coveted the land where my lady dwells". The guide asks pupils to find a definition; the fill-in here is a Reader sentence, not a TG exercise.
+vocab|estate|Child-level meaning of the lady's land, "The estate is not large, but it is all her own" on Reader p. 95.
+vocab|pomp|Child-level meaning of "full of pomp" on Reader p. 97; no definition appears there.
+vocab|gentry|Child-level meaning of "All the gentry in the vicinity were to attend" on Reader p. 97; no definition appears there.
+vocab|vicinity|Teacher Guide List 2 word; child-level definition. Reader p. 97 uses "in the vicinity"; official List 2 Part II item 4 confirms neighborhood = vicinity. No TG exercise is scored here.
+vocab|bugle|Child-level meaning of Robin's horn (Reader p. 101 says "horn" then "bugle").
+vocab|choir|Child-level meaning of the church location Little John climbs into on Reader p. 103; not the group of singers.

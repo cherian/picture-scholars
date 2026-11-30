@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<path d="M180,540 l160,-80 v240 l-160,-80z" fill="#9aa5ad" stroke="#1f2f3d" stroke-width="6"/>
+<path d="M400,500 q30,80 0,160" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M418,492 q30,80 0,176" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M436,484 q30,80 0,192" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M510,500 q30,80 0,160" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M528,492 q30,80 0,176" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M546,484 q30,80 0,192" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M730,500 q30,80 0,160" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M748,492 q30,80 0,176" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M766,484 q30,80 0,192" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M1060,500 q30,80 0,160" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M1078,492 q30,80 0,176" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M1096,484 q30,80 0,192" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M1170,500 q30,80 0,160" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M1188,492 q30,80 0,176" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M1206,484 q30,80 0,192" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M1390,500 q30,80 0,160" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M1408,492 q30,80 0,176" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<path d="M1426,484 q30,80 0,192" fill="none" stroke="#4fa8dc" stroke-width="9" stroke-linecap="round"/>
+<text x="800" y="330" class="t tr mid" style="font-size:46px">each foghorn makes its own unique pattern of sounds</text>
+<text x="800" y="800" class="t tm mid" style="font-size:44px">sound waves sent out in a pattern</text>
+</svg>

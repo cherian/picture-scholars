@@ -1,0 +1,18 @@
+# Every exception checked by eye against supplied sr.txt/read.txt.
+book|iresolvedtomakethesamevo-144abdff|p.12: the Reader route map and labels interrupt the sentence between 'again and' and 'embarked ... command of the ship'.
+evidence|iresolvedtomakethesamevo-144abdff|Same p.12 map interruption; used for order and TG Exercise 3 item 10.
+book|butheleftmeonshoretolook-4be95722|p.13: MAN-OF-WAR sidebar interrupts 'on shore ... garden and do chores around his house'.
+evidence|butheleftmeonshoretolook-4be95722|Same p.13 sidebar-split sentence in mc-5.
+book|themoorthinkingnoharmagr-e75b010a|p.15: MOOR glossary interrupts 'out to sea a league farther'.
+evidence|themoorthinkingnoharmagr-e75b010a|Same p.15 MOOR glossary interruption in mc-7.
+book|wemadeonsouthwardlivingv-65b76fbf|pp.16-17: full-page illustration's violent threat caption interrupts 'on our provisions'; retained the clean full sentence without that caption.
+vocab|navigation|Kid definition of word on p.12; not defined by Reader.
+vocab|merchant|Kid definition of word on p.12; not defined by Reader.
+vocab|rigging|Exact Reader p.13 glossary definition, but interleaved extraction mixes its lines with the adjacent BROADSIDE definition; checked by eye.
+vocab|cabin|Kid definition of word on pp.13-14; not defined by Reader.
+vocab|fog|Kid definition of word on p.14; not defined by Reader.
+vocab|provisions|Kid definition of word on p.14; not defined by Reader.
+vocab|tiller|Kid definition of word on p.15; not defined by Reader.
+vocab|sparingly|Kid definition of word on pp.16-17; not defined by Reader.
+vocab|Scot|Kid definition of p.19 word; not defined by Reader.
+neg|mc-7|The Moor 'thinking no harm' concerns his trusting attitude, not whether the boat went a league farther.

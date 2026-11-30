@@ -1,0 +1,6 @@
+{
+ "source": "Teacher's Guide to the Core Classics Edition of Robinson Crusoe (Kathy Sublette, 2003): Vocabulary List 3 (TG pp. 78-84) and Answers to Vocabulary Exercises (TG p. 94). Exercise 3 items 5-10 (racked, delusion, inhuman + brutality as one two-blank item 7 AND 8, cutlass, retreat) are Chapter 10 book sentences (pp. 109-119); Exercise 2 items 10, 2, 13, 8, 5, 9 are the modern sentences for the same words (TG pp. 81-82). Study-question answers (TG pp. 53-55) are model answers, not keys (Q&A is self-checked).",
+ "answers": {"fill-l3e3-5": "racked", "fill-l3e3-6": "delusion", "fill-l3e3-7-1": "inhuman", "fill-l3e3-7-2": "brutality", "fill-l3e3-9": "cutlass", "fill-l3e3-10": "retreat",
+             "fill-l3e2-10": "racked", "fill-l3e2-2": "delusion", "fill-l3e2-13": "inhuman", "fill-l3e2-8": "brutality", "fill-l3e2-5": "cutlasses", "fill-l3e2-9": "retreat"},
+ "vocab": ["rack", "delusion", "inhuman", "brutality", "cutlass", "retreat"]
+}

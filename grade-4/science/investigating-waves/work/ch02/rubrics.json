@@ -1,0 +1,50 @@
+{
+ "unitAssessment": "Unit Assessment: Investigating Waves, Teacher Guide printed pp. 148-155 (items) and 159-161 (Teacher Evaluation Guide). Source file: source/CKSci_G4_U2_Investigating-Waves.zip",
+ "items": [
+  {
+   "id": "ua-q4",
+   "ch": 2,
+   "ref": "Unit Assessment Q4 (TG p. 150; model response p. 159; 3 points)",
+   "kind": "explain",
+   "q": "Describe three ways you can use vibrations to make sound. How does sound travel? Use Core Vocabulary to explain your answer.",
+   "answer": "Official guide: accept plausible ways (strumming a guitar, tapping an object, whispering into a tin-can walkie-talkie). The second part should use words such as sound wave, vibration, wave, and wavelength and say that sound travels in waves through particles in matter.",
+   "note": "The Reader supports: something vibrates (p. 5), the vibration passes from air particle to air particle as a sound wave (p. 5), and air is matter (p. 6). Her try-it boxes (throat, desk, rubber band) are three ways.",
+   "pg": 5,
+   "panel": 5
+  },
+  {
+   "id": "ua-q5",
+   "ch": 2,
+   "ref": "Unit Assessment Q5 (TG p. 150; rubric p. 160; 5 points)",
+   "kind": "draw",
+   "q": "In each box, draw a model to show how sound waves travel through solids, liquids, and gases. Label each drawing as Solid, Liquid, or Gas.",
+   "answer": "Official rubric (above average): particles in solids close together, liquids farther apart, gases farthest apart; sound travels fastest through solids, less fast through liquids, most slowly through gases.",
+   "note": "The Reader states the speed order (p. 9) but NOT particle spacing, so her page does not show spacing. Accept the speed order as the key point; spacing is the Teacher Guide's addition.",
+   "pg": 9,
+   "panel": 32
+  },
+  {
+   "id": "ua-q6",
+   "ch": 2,
+   "ref": "Unit Assessment Q6 (TG p. 151; key p. 160)",
+   "kind": "choose-all",
+   "q": "Which sentence describes a way that energy from sound waves can cause a change? Circle each correct answer. (a) Glass is shattered by an opera singer's voice. (b) A woman gets burned by the midday sun. (c) High winds cause large ocean waves to form. (d) A loud concert causes a man's ears to ring. (e) A warm oven turns dough into bread. (f) The phone vibrates when it rings.",
+   "answer": "Official key: a, d, f.",
+   "note": "Not scored on her page. The Reader supports (a) (a sound at a particular pitch can shatter certain glasses, p. 10). It says nothing about ears ringing (d) or a phone vibrating (f). (f) is arguably a vibration making sound, not sound causing a change. If she picks only (a), ask her why; accept her reasoning from the book.",
+   "pg": 10,
+   "panel": 37
+  }
+ ],
+ "deferred": [
+  {
+   "id": "ua-q7",
+   "ref": "Unit Assessment Q7",
+   "why": "Asks to label the amplitude of a sound wave; the Reader introduces amplitude in Chapter 3 (p. 19). Revisit in Chapter 3."
+  },
+  {
+   "id": "ua-q3",
+   "ref": "Unit Assessment Q3",
+   "why": "Amplitude again (Chapter 3)."
+  }
+ ]
+}

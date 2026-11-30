@@ -1,0 +1,76 @@
+{
+  "phase": "after_parent_geometry_fix_review_ok_before_layout",
+  "recorded_at": "2026-11-09T02:43:03.653108-08:00",
+  "chapter": "grade-4/reading/robin-hood/ch14-sir-richard",
+  "content_review": "REVIEW OK (check exit0)",
+  "source_sha256": {
+    "grade-4/reading/robin-hood/work/ch14/read.txt": "8a21c535b95d654aaa5120a1379cc3cea61a01b40b87ed60d7a5e00613303b69",
+    "grade-4/reading/robin-hood/work/ch14/sr.txt": "2f56b6ffee728902118546cfabd5bf7ca1be283fd16fccbc9f8ec2eedc96b7ab",
+    "grade-4/reading/robin-hood/work/ch14/tg.txt": "4ad5ac28bec99c6299d8d013cf7c87973d670d3da39a2ae6c2d736f37f282568",
+    "grade-4/reading/robin-hood/work/ch14/keys.json": "892f672786b3e7d5af8d386ae2451157709baddf2638e5e3020ea6c0c82799c2",
+    "grade-4/reading/robin-hood/work/ch14/qa-evidence.json": "9ecbc7ce133a61e5bee3154ff29e373fdea111344013a877953c18b997174e1c",
+    "grade-4/reading/robin-hood/work/ch14/align-exceptions.txt": "017cba799ca9b301fb01be20356a16d90f1e840be67bbf214575d21880437f59",
+    "grade-4/reading/robin-hood/work/ch14/scenes.tsv": "ccc79a4d61f815b4ea00244216f9cca07e9e6c55904057544c16f3f54efa8c6c",
+    "grade-4/reading/robin-hood/work/ch14/build_data.py": "ba0806cfed7dc4972a71492eaf14fa39542b51a1d64050f8b79d6f2e19c3903f",
+    "grade-4/reading/robin-hood/work/characters.json": "71597e5bd1cb3ae2b843372260d9027c7fb2ad4cb5921dfdd19de0d4d443c3b4"
+  },
+  "data_sha256": "059292168b4e9df26f7b09c9b8fc02d7e40a9d88e96d0793fd9feabc34e49419",
+  "semantic_data_sha256_excluding_bubble_placement": "ffbc20df088701ccf98cd1e970a5daaeb42337040073dbbc0d77fa81a47794bf",
+  "review_file_sha256": "f9277b93a96d85bd282e16982a780a5e925f3168938067af171546f1e3ac49b8",
+  "promoted_image_sha256_before_review": {
+    "01-winter-cave.png": "7944862fae0b44047f7aecf5a6cba79354c277c35ddce9154e3c966b3623bd4e",
+    "03-henrys-successor.png": "a08a20fae7804c39636b7e3818ba5719026234854df5b036453d737eb3c4febb",
+    "05-bad-tidings.png": "4994a6c47b24d875b92184600b308e17822001af77234ddae8e127682c972df3",
+    "04-royal-foresters.png": "20f5e5c52b8889b13236b5becd2ab427656ffc8f424bc1adc97d35ffcec7154f",
+    "06-marians-peril.png": "76dc257ada55b845373c0650d6331f153ec5a3316406d31e649bd082fda831b2",
+    "07-autumn-thoughts.png": "70a35005a13c7e768bbd941c4498ee75468075e711b0aa4e9886498b4c77dbfe",
+    "08-sudden-stag.png": "5578366eb6a808e0116838c5af2665bc89b17b0b80b3cdf2a0c24c2377f88289",
+    "09-behind-tree.png": "148030cf04502f7e4a1311e35c1795d222ef81228fe817d7a2d900c3b49fbe0d",
+    "10-page-in-bushes.png": "fd505feac0e6f662ed3494752aab7563e6625ff4bb364ce8c4a40f7ca714f659",
+    "12-marian-in-danger.png": "b4836e523b1614211e5b420d06e7787a03d466dbfa18e174aa6f9bdc7669aa43",
+    "13-down-marian.png": "a2edc1443a3f823e3576491e4ed5f17d5a237a49c62bcc527133c66ff5975d36",
+    "14-cool-brook.png": "957748458f65f55ecfd672d373b9b8f0b7cdde565dc38799003322d3b14736f0",
+    "15-recognition.png": "ed6b47f3d94b91e9383da5cf3bcf415a537b8fe7f2e94a9b18c81826f856f901",
+    "16-on-her-feet.png": "aa105cd867a30d6473bd8f310b9cc8958244ccb35d50da485105568f5dc483f9",
+    "17-unwanted-proposal.png": "9a100e20c87bdfdeb4cf5e71d14133fd48f39b1d7846c3b6728876d35a5978db",
+    "18-page-escape.png": "4f6a7172ea325ce84b61d23c1ec9d2c4b7ee2cd07b7543130f6d8097601466e4",
+    "19-queens-sword.png": "a88797be0b0d8c69e5490868786083cd880a6190be07ac12f63187d9b2a03052",
+    "20-greenwood-welcome.png": "f98a71931b9d7660f760e7f2187e67e4f8547d34f54e2dc91fd436de7cd9a89b",
+    "21-watching-road.png": "6779410286f0b988fbec42bfcb6da16aa00c5dedb5569415d53b41d859506c4b",
+    "22-sad-knight.png": "6db6caaeb0dca7685f79b0a491bd004cae1523aa3d29e31893dbd44e34d276d0",
+    "23-invitation.png": "dc0f29165bf440f9a7f51f216d7e65823ed37053ff3c380d46fc59e3b2642f8c",
+    "24-marian-recognizes.png": "e70635212d29636848fd9d716ed5ca6cfd7a1674f5d62871bc21c1ba8fd63469",
+    "25-forest-dinner.png": "5c9adcec86c63a68d5845b2912f14283275bfa31a2f3c6ab06955f4fdfc13cf0",
+    "26-knight-brightens.png": "cd83890e4229e66415a87d71562ad70c72a455484e76d636047b6a3613a51ca2",
+    "27-expected-payment.png": "d299f43bd045ef152c1983f41742733b6b0dbdab147285d3fdb5e29dcbf0358e",
+    "28-ten-pennies.png": "06b4a749b3781f17887c27d45a66ae6becc7de6cd4cb5876c5a851fc245135c6",
+    "30-worn-armor.png": "567746a535ae4ee63a408ccff8513c4d47919176103e7dd08abd4209ddf07528",
+    "31-saxon-family.png": "ab1a2d2fdabb50436737ac4fd289f55eb4de4ddb053061c24b0228fe19d997f7",
+    "32-sons-accident.png": "dc17f8341754597ffccc4fb52e0acf886ecb6e470ef98968041ebd8158d2d063",
+    "33-castle-at-risk.png": "44dc4a78ee6ce0aaad05afa0e4db09a6678d29ecd7d7de687785678bb2e81849",
+    "34-quiet-word.png": "d85a9315032c3361378dc04f32498c103b6293235c4d0b40512cb3a235d53af2",
+    "35-marian-consults.png": "b2c4e0bee413c1f1355fb84302145e91911db6f8470b4d9f7baff935966b6bb6",
+    "37-band-agrees.png": "394db24783e6f89601f6d09ad7979f9d6da5a358ba44f2b45fd030565f58ed7c",
+    "36-gallant-robin.png": "b85a88b8e4d2172753d5c2e65b6a789af6e8b80a7411740967464978f44a6c7b",
+    "38-bag-of-gold.png": "b2d7d01ff2be11e35c933ae1da916d6c395d8fcd8b66f800766fb7e12ec8d72d",
+    "39-loan-for-debt.png": "de246afaf61fd6b49b1bd6cd2b1b284c749fb6b57d84707c8de4cc8fa4b3e9b6"
+  },
+  "allowed_layout_fields": [
+    "x",
+    "y",
+    "w",
+    "sx",
+    "notail"
+  ],
+  "review_fingerprint": "3b40f6aece425abf469e8a61982eb17a334c7383d606bfbd1ee5b0f469a3531c",
+  "approved_source_changes": {
+    "grade-4/reading/robin-hood/work/ch14/scenes.tsv": {
+      "before": "c6fd8405d4bc90fd0f2906e9b051e0dec4bd0a95723f31d19418caa8c1500a09",
+      "after": "ccc79a4d61f815b4ea00244216f9cca07e9e6c55904057544c16f3f54efa8c6c"
+    },
+    "grade-4/reading/robin-hood/work/ch14/build_data.py": {
+      "before": "bd47ad3759c3423e138c1e3469af068b22ae69417e8d00eb3ed1d399f9825f0f",
+      "after": "ba0806cfed7dc4972a71492eaf14fa39542b51a1d64050f8b79d6f2e19c3903f"
+    }
+  }
+}

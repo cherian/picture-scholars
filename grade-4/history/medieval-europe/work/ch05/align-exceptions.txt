@@ -1,0 +1,10 @@
+# Sentences that are in the Reader but cannot match as continuous text in the PDF extract.
+# Keys are bound to the FULL normalized sentence (hash), so editing a sentence invalidates its exception.
+# Each was read in sr.txt and confirmed word-for-word (checked 2026-10-08).
+book|thesegoalsandcharlessabi-624fadd5|a figure caption ("This illustration shows Charlemagne...") is printed in the middle of the sentence
+book|thepopesenemiesactuallya-bba25bbd|printed page number 38 falls in the middle of the sentence
+book|longlifeandvictorytochar-0cfa459d|a Vocabulary sidebar (Mass/cathedral) is printed in the middle of the quotation
+book|charlemagnebuiltabeautif-51d49d22|the pronunciation key (/ah*ken/) is printed after "Aachen"
+book|hestartedaschoolinhispal-989c43ca|a caption and a Vocabulary sidebar interrupt the sentence
+# vocabulary: the flip card for "manage" adds one connecting sentence ("A manager is a person who does this.") that is not word-for-word in the book. It paraphrases the Reader's separate entry for "manager" ("a person who leads and directs something"). Reviewed 2026-10-08.
+vocab|manage|connecting sentence paraphrases the Reader's own entry for "manager"

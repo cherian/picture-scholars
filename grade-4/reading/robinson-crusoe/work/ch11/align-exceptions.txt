@@ -1,0 +1,13 @@
+# kind|key|reason   (every line read by eye in sr.txt / read.txt, 2026-10-12)
+book|iturnedonthetwothatfollo-f4913342|p. 128: "I turned on the two that followed and charged and struck the first with the stock of my gun." In sr.txt the sidebar headword STOCK sits in the middle of the sentence ("with the STOCK stock of my gun"), so the plain sentence does not match.
+book|fridayadmiredthisverymuc-8c73259c|pp. 136-138: "Friday admired this very much and liked the meat so well / he told me he would never eat human flesh again." is split by the p. 137 and p. 138 illustration captions (IF I WOULD HAVE LET HIM ... / I WAS VERY DELIGHTED WITH MY NEW COMPANION ...).
+neg|mc-10|the evidence's "not" is in "Though I did not understand them"; the answer is the reason the words were pleasant ("they were the first human sounds I had heard, except for my own, in 25 years").
+neg|tf-4|the evidence's "not" is in "not too large" (a description of his build), not a negation of the age estimate ("I estimated about 26 years old").
+vocab|stock|the book's own sidebar definition on p. 128, word for word ("The part of a gun to which the barrel is attached."); in sr.txt the sidebar lines are interleaved with the story text, so the sentence is not contiguous.
+vocab|swiftness|kid-level meaning; book p. 127 ("incredible swiftness") uses the word without defining it.
+vocab|providence|first sentence is a kid-level meaning; the second quotes the TG List 2 definition (B) word for word (the word is on List 2, used again in the book on p. 128).
+vocab|tawny|kid-level meaning; book p. 132 ("His skin was tawny.") uses the word without defining it.
+vocab|humble|first sentence is a kid-level meaning; the second quotes the TG List 3 definition (I) word for word.
+vocab|submission|first sentence is a kid-level meaning; the second quotes the TG List 3 definition (K) word for word.
+vocab|navigation|kid-level meaning; book p. 146 uses the word without defining it.
+vocab|dejected|first sentence is a kid-level meaning (added after the Codex review); the second quotes the TG List 2 definition (M) word for word.

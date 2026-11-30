@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef7fc"/><stop offset="1" stop-color="#d3eaf7"/></linearGradient></defs>
+<style>.t{font:700 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#1f2f3d;paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round}.tr{fill:#d1432f}.tm{font-size:48px;font-weight:600;fill:#2c4256}.ts{font-size:46px;font-weight:600;fill:#2c4256}.tb{font-size:84px}.mid{text-anchor:middle}.end{text-anchor:end}.dim{stroke:#d1432f;stroke-width:7;fill:none;stroke-linecap:round}.dimh{fill:#d1432f}.guide{stroke:#5b6f80;stroke-width:4;stroke-dasharray:14 12;fill:none}.wl{fill:none;stroke:#2f84b8;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.wb{fill:#4fa8dc;opacity:.55}.dot{fill:#d1432f;stroke:#fff;stroke-width:6}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<rect x="100" y="400" width="400" height="360" rx="22" fill="#fff" stroke="#1f2f3d" stroke-width="6"/>
+<rect x="160" y="470" width="280" height="220" rx="10" fill="#c9a77c" stroke="#1f2f3d" stroke-width="6"/>
+<path d="M170,500 q70,-14 140,0 t120,0" fill="none" stroke="#8a6a44" stroke-width="5"/>
+<path d="M170,540 q70,-14 140,0 t120,0" fill="none" stroke="#8a6a44" stroke-width="5"/>
+<path d="M170,580 q70,-14 140,0 t120,0" fill="none" stroke="#8a6a44" stroke-width="5"/>
+<path d="M170,620 q70,-14 140,0 t120,0" fill="none" stroke="#8a6a44" stroke-width="5"/>
+<path d="M170,660 q70,-14 140,0 t120,0" fill="none" stroke="#8a6a44" stroke-width="5"/>
+<rect x="600" y="400" width="400" height="360" rx="22" fill="#fff" stroke="#1f2f3d" stroke-width="6"/>
+<path d="M640,520 q40,-18 80,0 t80,0 t80,0 t80,0 V720 H640Z" fill="#4fa8dc" opacity=".8"/>
+<rect x="1100" y="400" width="400" height="360" rx="22" fill="#eef7fc" stroke="#1f2f3d" stroke-width="6"/>
+<circle cx="1336.9" cy="642.9" r="14" fill="#cfe3ef" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="1388.6" cy="695" r="14" fill="#cfe3ef" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="1158.7" cy="571.1" r="14" fill="#cfe3ef" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="1433" cy="618.7" r="14" fill="#cfe3ef" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="1420.3" cy="479.4" r="14" fill="#cfe3ef" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="1290.7" cy="514.1" r="14" fill="#cfe3ef" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="1233.8" cy="688.2" r="14" fill="#cfe3ef" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="1150.5" cy="676.6" r="14" fill="#cfe3ef" stroke="#1f2f3d" stroke-width="4"/>
+<circle cx="1212.8" cy="506" r="14" fill="#cfe3ef" stroke="#1f2f3d" stroke-width="4"/>
+<text x="300" y="830" class="t tr mid" style="font-size:56px">solid</text>
+<text x="800" y="830" class="t tr mid" style="font-size:56px">liquid</text>
+<text x="1300" y="830" class="t tr mid" style="font-size:56px">gas</text>
+<text x="800" y="330" class="t tm mid" style="font-size:50px">each one is a type of medium</text>
+</svg>

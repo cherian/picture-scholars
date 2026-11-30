@@ -1,0 +1,19 @@
+# kind|key|reason   (every line read by eye in read.txt / sr.txt, 2026-10-25)
+vocab|boaster|kid-level meaning (not a Teacher's Guide word); book p. 44 ("He was a great boaster") uses it without a definition.
+vocab|scoffing|kid-level meaning; book p. 44 ("the beggar scoffing at one of his boasts") uses it without a definition.
+vocab|braggart|kid-level meaning; book p. 44 ("take a braggart down a notch") uses it without a definition.
+vocab|parried|kid-level meaning; book p. 46 ("his blows were parried") uses it without a definition.
+vocab|bully|kid-level meaning drawn from the book: "Eric had been a great bully, and many had suffered insults at his hands" (p. 46).
+vocab|oxen|kid-level meaning; book pp. 48-49 calls the prize "a team of oxen" and then "the steers".
+vocab|sapling|kid-level meaning; book p. 48 ("a slender, peeled sapling") uses it without a definition.
+vocab|reputation|kid-level meaning; book p. 48 ("risk his reputation") uses it without a definition.
+vocab|marks|kid-level meaning; book p. 49 ("twenty marks a year") uses it without a definition.
+vocab|esteem|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 50 "held him in high esteem".
+vocab|steward|kid-level meaning; book p. 51 ("the fat steward", locking up the pantry) uses it without a definition.
+vocab|appetite|kid-level meaning; book p. 51 ("take your appetite back to bed") uses it without a definition.
+vocab|swordsman|kid-level meaning; book p. 54 ("the best swordsman that I ever yet saw") uses it without a definition.
+neg|mc-7|the evidence's "such as he had never before seen" describes the blow; "he dealt Eric a backhanded blow" is stated positively.
+neg|mc-15|the evidence's "do not need the steers" is the reason; "take them for yourselves to feast on" is stated positively.
+neg|mc-20|the evidence "neither could touch the other" is what happened for the full hour; the time (a full hour) is stated positively.
+vocab|wary|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 46 "Eric tried to be wary".
+vocab|beckon|Teacher's Guide List 1 word (no definition given); kid-level meaning; book p. 49 "He beckoned to him".

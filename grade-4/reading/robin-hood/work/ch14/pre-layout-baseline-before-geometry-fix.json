@@ -1,0 +1,28 @@
+{
+  "phase": "prepared-awaiting-parent-FULL-BATCH",
+  "recorded_at": "2026-11-08T23:11:29",
+  "chapter": "grade-4/reading/robin-hood/ch14-sir-richard",
+  "content_review": "REVIEW OK (check exit0)",
+  "source_sha256": {
+    "grade-4/reading/robin-hood/work/ch14/read.txt": "8a21c535b95d654aaa5120a1379cc3cea61a01b40b87ed60d7a5e00613303b69",
+    "grade-4/reading/robin-hood/work/ch14/sr.txt": "2f56b6ffee728902118546cfabd5bf7ca1be283fd16fccbc9f8ec2eedc96b7ab",
+    "grade-4/reading/robin-hood/work/ch14/tg.txt": "4ad5ac28bec99c6299d8d013cf7c87973d670d3da39a2ae6c2d736f37f282568",
+    "grade-4/reading/robin-hood/work/ch14/keys.json": "892f672786b3e7d5af8d386ae2451157709baddf2638e5e3020ea6c0c82799c2",
+    "grade-4/reading/robin-hood/work/ch14/qa-evidence.json": "9ecbc7ce133a61e5bee3154ff29e373fdea111344013a877953c18b997174e1c",
+    "grade-4/reading/robin-hood/work/ch14/align-exceptions.txt": "017cba799ca9b301fb01be20356a16d90f1e840be67bbf214575d21880437f59",
+    "grade-4/reading/robin-hood/work/ch14/scenes.tsv": "c6fd8405d4bc90fd0f2906e9b051e0dec4bd0a95723f31d19418caa8c1500a09",
+    "grade-4/reading/robin-hood/work/ch14/build_data.py": "bd47ad3759c3423e138c1e3469af068b22ae69417e8d00eb3ed1d399f9825f0f",
+    "grade-4/reading/robin-hood/work/characters.json": "71597e5bd1cb3ae2b843372260d9027c7fb2ad4cb5921dfdd19de0d4d443c3b4"
+  },
+  "data_sha256": "059292168b4e9df26f7b09c9b8fc02d7e40a9d88e96d0793fd9feabc34e49419",
+  "semantic_data_sha256_excluding_bubble_placement": "ffbc20df088701ccf98cd1e970a5daaeb42337040073dbbc0d77fa81a47794bf",
+  "review_file_sha256": "434100b3055c39ff36167da8787bce85e7da02f9425da6fdcb931dc8ea3df1d7",
+  "promoted_image_sha256_before_review": {},
+  "allowed_layout_fields": [
+    "x",
+    "y",
+    "w",
+    "sx",
+    "notail"
+  ]
+}

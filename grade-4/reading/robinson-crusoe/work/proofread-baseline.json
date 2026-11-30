@@ -1,0 +1,704 @@
+{
+  "1": {
+    "qa": [
+      [
+        "qa-1",
+        "What kind of life would Robinson Crusoe have had if he had obeyed his father and remained at home?"
+      ],
+      [
+        "qa-2",
+        "What signs does Defoe give us that Crusoe is not suited for what his father calls “the middle way”?"
+      ],
+      [
+        "qa-3",
+        "How does Crusoe try to get his mother to help him fulfill his dreams?"
+      ],
+      [
+        "qa-4",
+        "Who suggests Crusoe leave home and go on board the ship?"
+      ],
+      [
+        "qa-5",
+        "What makes Crusoe forget his vow to return home if God saves him from the first storm?"
+      ],
+      [
+        "qa-6",
+        "How does the second storm differ from the first one?"
+      ],
+      [
+        "qa-7",
+        "How are the men finally saved when the boat sinks?"
+      ],
+      [
+        "qa-8",
+        "How does the ship’s master contrast his reasons for going to sea with Crusoe’s reasons?"
+      ],
+      [
+        "qa-9",
+        "What is the captain trying to convince Crusoe to do?"
+      ],
+      [
+        "qa-10",
+        "In your own words, analyze the last sentence of this chapter. What do you think it means? Do you agree?"
+      ],
+      [
+        "qa-11",
+        "In this Chapter Crusoe’s father gives him advice. What piece of advice have you received from your parents or relatives? Was it good advice? Why or why not?"
+      ]
+    ],
+    "tgfill": {
+      "fill-l1e3-1": {
+        "s": "There seemed to be something in my nature that led me directly into a life of ___.",
+        "a": [
+          "misery"
+        ],
+        "tg": "List 1, Exercise 3, item 1",
+        "src": "book",
+        "pg": 3,
+        "tgpg": null
+      },
+      "fill-l1e3-2": {
+        "s": "Temperance, ___, quietness, and health are the blessings of the middle way.",
+        "a": [
+          "moderation"
+        ],
+        "tg": "List 1, Exercise 3, item 2",
+        "src": "book",
+        "pg": 4,
+        "tgpg": null
+      },
+      "fill-l1e3-3": {
+        "s": "___, moderation, quietness, and health are the blessings of the middle way.",
+        "a": [
+          "Temperance"
+        ],
+        "tg": "List 1, Exercise 3, item 3",
+        "src": "book",
+        "pg": 4,
+        "tgpg": null
+      },
+      "fill-l1e3-4": {
+        "s": "I began to ___ on what I had done and how justly I was treated by heaven for my wicked leaving of my father and abandoning my duty.",
+        "a": [
+          "reﬂect"
+        ],
+        "tg": "List 1, Exercise 3, item 4",
+        "src": "book",
+        "pg": 6,
+        "tgpg": null
+      },
+      "fill-l1e3-5": {
+        "s": "My conscience ___ me.",
+        "a": [
+          "reproached"
+        ],
+        "tg": "List 1, Exercise 3, item 5",
+        "src": "book",
+        "pg": 6,
+        "tgpg": null
+      },
+      "fill-l1e3-6": {
+        "s": "And in one night’s wickedness I drowned all my ___ and I entirely forgot all the promises that I made in my distress.",
+        "a": [
+          "repentance"
+        ],
+        "tg": "List 1, Exercise 3, item 6",
+        "src": "book",
+        "pg": 7,
+        "tgpg": null
+      },
+      "fill-l1e3-7": {
+        "s": "My companion, who helped to harden me before, and who was the master’s son, was now looking very ___.",
+        "a": [
+          "melancholy"
+        ],
+        "tg": "List 1, Exercise 3, item 7",
+        "src": "book",
+        "pg": 9,
+        "tgpg": null
+      },
+      "fill-l1e3-8": {
+        "s": "“It is my ___,” said he, “and therefore my duty.",
+        "a": [
+          "calling"
+        ],
+        "tg": "List 1, Exercise 3, item 8",
+        "src": "book",
+        "pg": "9-10",
+        "tgpg": null
+      },
+      "fill-l1e2-1": {
+        "s": "In the depth of winter some people become ___ for weeks at a time because they find the cold, dark season so depressing.",
+        "a": [
+          "melancholy"
+        ],
+        "tg": "List 1, Exercise 2, item 1",
+        "src": "tg",
+        "pg": 9,
+        "tgpg": 67
+      },
+      "fill-l1e2-2": {
+        "s": "Ever since she was seven and had mended a bird's broken wing, Anne knew her ___ was to be a veterinarian.",
+        "a": [
+          "calling"
+        ],
+        "tg": "List 1, Exercise 2, item 2",
+        "src": "tg",
+        "pg": "9-10",
+        "tgpg": 67
+      },
+      "fill-l1e2-3": {
+        "s": "The family trapped in the mountains by the surprise snow storm knew they faced great ___ if they weren't rescued soon.",
+        "a": [
+          "misery"
+        ],
+        "tg": "List 1, Exercise 2, item 3",
+        "src": "tg",
+        "pg": 3,
+        "tgpg": 67
+      },
+      "fill-l1e2-5": {
+        "s": "Before accepting a new job in a different state, Mr. Galvez ___ on what the move would mean for his family.",
+        "a": [
+          "reflected"
+        ],
+        "tg": "List 1, Exercise 2, item 5",
+        "src": "tg",
+        "pg": 6,
+        "tgpg": 67
+      },
+      "fill-l1e2-9": {
+        "s": "The ancient Greeks believed people's best chance for happiness lay in living a life of ___ and thereby avoiding dangerous extremes.",
+        "a": [
+          "moderation"
+        ],
+        "tg": "List 1, Exercise 2, item 9",
+        "src": "tg",
+        "pg": 4,
+        "tgpg": 67
+      },
+      "fill-l1e2-13": {
+        "s": "___ societies were started early in this century to encourage people not to drink alcohol and to live simply in other ways.",
+        "a": [
+          "temperance"
+        ],
+        "tg": "List 1, Exercise 2, item 13",
+        "src": "tg",
+        "pg": 4,
+        "tgpg": 68
+      },
+      "fill-l1e2-14": {
+        "s": "The drunk driver was full of ___ after the wreck, but his regret could not bring his victim back to life.",
+        "a": [
+          "repentance"
+        ],
+        "tg": "List 1, Exercise 2, item 14",
+        "src": "tg",
+        "pg": 7,
+        "tgpg": 68
+      },
+      "fill-l1e2-15": {
+        "s": "The principal ___ the students who threw food in the cafeteria.",
+        "a": [
+          "reproached"
+        ],
+        "tg": "List 1, Exercise 2, item 15",
+        "src": "tg",
+        "pg": 6,
+        "tgpg": 68
+      }
+    }
+  },
+  "2": {
+    "qa": [
+      [
+        "qa-1",
+        "What does the master of the ship going to Guinea teach Crusoe?"
+      ],
+      [
+        "qa-2",
+        "What happens that makes Crusoe say his father’s earlier prophecy had “come to pass”?"
+      ],
+      [
+        "qa-3",
+        "What sorts of work does Crusoe do for his new master at Sallee?"
+      ],
+      [
+        "qa-4",
+        "What combination of lucky events results in Crusoe being able to gain his freedom?"
+      ],
+      [
+        "qa-5",
+        "How does Crusoe treat the adult Moor who is on board ship with him? Does this behavior seem fair to you? Explain."
+      ],
+      [
+        "qa-6",
+        "What is smart about Crusoe’s attempt to prevent being followed?"
+      ],
+      [
+        "qa-7",
+        "How is Crusoe able to impress the Africans he sees on the shore? What do they give him in return?"
+      ],
+      [
+        "qa-8",
+        "How is the Portugese captain very generous and fair in his treatment of Crusoe?"
+      ],
+      [
+        "qa-9",
+        "Do you think Crusoe is generous and fair in his treatment of Xury? Explain."
+      ],
+      [
+        "qa-10",
+        "Write a short dialog between Crusoe’s master and the Moor upon his return to shore."
+      ]
+    ],
+    "tgfill": {
+      "fill-l1e3-9": {
+        "s": "Of all my adventures, this is the only voyage that I may say was successful, which I owe to the ___ of my friend.",
+        "a": [
+          "integrity"
+        ],
+        "tg": "List 1, Exercise 3, item 9",
+        "src": "book",
+        "pg": 12,
+        "tgpg": null
+      },
+      "fill-l1e3-10": {
+        "s": "I resolved to make the same voyage again and ___ in the same vessel with his mate, who now had command of the ship.",
+        "a": [
+          "embarked"
+        ],
+        "tg": "List 1, Exercise 3, item 10",
+        "src": "book",
+        "pg": 12,
+        "tgpg": null
+      },
+      "fill-l1e2-10": {
+        "s": "Supreme Court justices must be people of absolute ___ because they make final decisions on our nation's laws.",
+        "a": [
+          "integrity"
+        ],
+        "tg": "List 1, Exercise 2, item 10",
+        "src": "tg",
+        "pg": 12,
+        "tgpg": 67
+      },
+      "fill-l1e2-12": {
+        "s": "The night before she ___ on her first trip to Europe, Marie was so excited she couldn't sleep.",
+        "a": [
+          "embarked"
+        ],
+        "tg": "List 1, Exercise 2, item 12",
+        "src": "tg",
+        "pg": 12,
+        "tgpg": 68
+      }
+    }
+  },
+  "3": {
+    "qa": [
+      [
+        "qa-1",
+        "Summarize Crusoe’s successes in Brazil."
+      ],
+      [
+        "qa-2",
+        "Why is Crusoe not content with these successes?"
+      ],
+      [
+        "qa-3",
+        "What is the purpose of Crusoe’s voyage back to Guinea?"
+      ],
+      [
+        "qa-4",
+        "What is important about the date on which Crusoe sets out on this voyage?"
+      ],
+      [
+        "qa-5",
+        "Why does he call the date “an evil hour”?"
+      ],
+      [
+        "qa-6",
+        "Why do the men have very little chance of reaching shore, even in the small boat?"
+      ],
+      [
+        "qa-7",
+        "What details does Defoe use to make us realize how desperate Crusoe’s situation is once he is in the sea alone?"
+      ],
+      [
+        "qa-8",
+        "Write an alternate title for this chapter and explain your choice."
+      ]
+    ],
+    "tgfill": {
+      "fill-l1e3-11": {
+        "s": "We had no ___ except such toys as we meant to trade.",
+        "a": [
+          "cargo"
+        ],
+        "tg": "List 1, Exercise 3, item 11",
+        "src": "book",
+        "pg": 24,
+        "tgpg": null
+      },
+      "fill-l1e3-12": {
+        "s": "Now our case was very ___.",
+        "a": [
+          "dismal"
+        ],
+        "tg": "List 1, Exercise 3, item 12",
+        "src": "book",
+        "pg": 25,
+        "tgpg": null
+      },
+      "fill-l1e2-6": {
+        "s": "When the ship's deck began to leak, some of the ___ stored beneath that level was ruined.",
+        "a": [
+          "cargo"
+        ],
+        "tg": "List 1, Exercise 2, item 6",
+        "src": "tg",
+        "pg": 24,
+        "tgpg": 67
+      },
+      "fill-l1e2-7": {
+        "s": "Even though his chances of beating the disease were ___, Leon never gave up hope and remained brave.",
+        "a": [
+          "dismal"
+        ],
+        "tg": "List 1, Exercise 2, item 7",
+        "src": "tg",
+        "pg": 25,
+        "tgpg": 67
+      }
+    }
+  },
+  "4": {
+    "qa": [
+      [
+        "qa-1",
+        "Why should the men have stayed on board the ship during the storm?"
+      ],
+      [
+        "qa-2",
+        "How is Crusoe able to reach the ship easier than he would have expected when he first came on shore?"
+      ],
+      [
+        "qa-3",
+        "How does Crusoe solve the problem of getting the things he wants back on the island?"
+      ],
+      [
+        "qa-4",
+        "What is clever about the way Crusoe lands everything safely back on the island?"
+      ],
+      [
+        "qa-5",
+        "From the order in which he takes things to the island, what can you tell Crusoe thinks is most important to have?"
+      ],
+      [
+        "qa-6",
+        "Why does Crusoe climb to the top of a steep hill?"
+      ],
+      [
+        "qa-7",
+        "Show how the places Crusoe sleeps become increasingly secure by explaining all three."
+      ],
+      [
+        "qa-8",
+        "What is Crusoe’s attitude when he finds the money on the ship?"
+      ],
+      [
+        "qa-9",
+        "How is this reaction a change from his earlier ambitions?"
+      ],
+      [
+        "qa-10",
+        "What eventually happens to the ship?"
+      ]
+    ],
+    "tgfill": {
+      "fill-l1e3-13": {
+        "s": "I had no clothes, nothing to eat or drink, nor any ___ but perishing from hunger.",
+        "a": [
+          "prospect"
+        ],
+        "tg": "List 1, Exercise 3, item 13",
+        "src": "book",
+        "pg": 30,
+        "tgpg": null
+      },
+      "fill-l1e3-15": {
+        "s": "My next work was to view the country and seek a place for my dwelling, and a place to ___ my goods to secure them from whatever might happen.",
+        "a": [
+          "stow"
+        ],
+        "tg": "List 1, Exercise 3, item 15",
+        "src": "book",
+        "pg": 37,
+        "tgpg": null
+      },
+      "fill-l2e3-1": {
+        "s": "I brought everything inside that I thought would spoil from either sun or rain, and I piled the empty chests and casks in a circle around the tent to ___ it.",
+        "a": [
+          "fortify"
+        ],
+        "tg": "List 2, Exercise 3, item 1",
+        "src": "book",
+        "pg": 41,
+        "tgpg": null
+      },
+      "fill-l2e3-2": {
+        "s": "I got home to my little tent, where I lay ___ with my wealth about me.",
+        "a": [
+          "secure"
+        ],
+        "tg": "List 2, Exercise 3, item 2",
+        "src": "book",
+        "pg": 42,
+        "tgpg": null
+      },
+      "fill-l1e2-4": {
+        "s": "It takes a long time to board an airplane if people try to ___ all their luggage in the overhead compartments.",
+        "a": [
+          "stow"
+        ],
+        "tg": "List 1, Exercise 2, item 4",
+        "src": "tg",
+        "pg": 30,
+        "tgpg": 67
+      },
+      "fill-l1e2-8": {
+        "s": "The cold water and strong currents made it hard to ___ the treasure from the wreck.",
+        "a": [
+          "salvage"
+        ],
+        "tg": "List 1, Exercise 2, item 8",
+        "src": "tg",
+        "pg": 30,
+        "tgpg": 67
+      },
+      "fill-l1e2-11": {
+        "s": "After the house fire, the family faced the ___ of rebuilding from scratch but were grateful that no one was hurt.",
+        "a": [
+          "prospect"
+        ],
+        "tg": "List 1, Exercise 2, item 11",
+        "src": "tg",
+        "pg": 30,
+        "tgpg": 67
+      },
+      "fill-l2e2-1": {
+        "s": "Vitamins ___ people's bodies by supplying elements that are often missing from regular diets.",
+        "a": [
+          "fortify"
+        ],
+        "tg": "List 2, Exercise 2, item 1",
+        "src": "tg",
+        "pg": 41,
+        "tgpg": 74
+      },
+      "fill-l2e2-8": {
+        "s": "Once he was in the house with the windows shut, Jason felt ___ even in the middle of the terrible thunderstorm.",
+        "a": [
+          "secure"
+        ],
+        "tg": "List 2, Exercise 2, item 8",
+        "src": "tg",
+        "pg": 42,
+        "tgpg": 74
+      }
+    }
+  },
+  "5": {
+    "qa": [
+      [
+        "qa-1",
+        "What features of the site cause Crusoe to build his home where he does?"
+      ],
+      [
+        "qa-2",
+        "How does Crusoe make his home as safe as possible from the beginning?"
+      ],
+      [
+        "qa-3",
+        "What particularly worries Crusoe about lightning?"
+      ],
+      [
+        "qa-4",
+        "How does Crusoe get his first meat?"
+      ],
+      [
+        "qa-5",
+        "When Crusoe is facing feelings of despair, how is he able to reason his way out of this mood?"
+      ],
+      [
+        "qa-6",
+        "Describe the calendar Crusoe creates to keep track of time."
+      ],
+      [
+        "qa-7",
+        "Why does Crusoe decide to write down his account of what is happening to him?"
+      ],
+      [
+        "qa-8",
+        "What improvements does Crusoe make to his cave?"
+      ],
+      [
+        "qa-9",
+        "What does Crusoe learn about his – or any person’s – ability to make basic things?"
+      ],
+      [
+        "qa-10",
+        "How does Crusoe first react when he realizes barley is growing outside his house?"
+      ],
+      [
+        "qa-11",
+        "What does he realize is the real reason the barley sprouted?"
+      ],
+      [
+        "qa-12",
+        "What do you think is the most important thing Crusoe does in this chapter. Explain your choice."
+      ]
+    ],
+    "tgfill": {
+      "fill-l2e3-3": {
+        "s": "But they were so shy, so ___, so swift of foot, that it was the most difficult thing in the world to come at them.",
+        "a": [
+          "subtle"
+        ],
+        "tg": "List 2, Exercise 3, item 3",
+        "src": "book",
+        "pg": 46,
+        "tgpg": null
+      },
+      "fill-l2e3-4": {
+        "s": "Sometimes I would wonder why ___ should so ruin his creatures, make them so absolutely miserable, that it could hardly be rational to be thankful for such a life.",
+        "a": [
+          "Providence"
+        ],
+        "tg": "List 2, Exercise 3, item 4",
+        "src": "book",
+        "pg": "46-48",
+        "tgpg": null
+      },
+      "fill-l2e3-5": {
+        "s": "Sometimes I would wonder why Providence should so ruin his creatures, make them so absolutely miserable, that it could hardly be ___ to be thankful for such a life.",
+        "a": [
+          "rational"
+        ],
+        "tg": "List 2, Exercise 3, item 5",
+        "src": "book",
+        "pg": "46-48",
+        "tgpg": null
+      },
+      "fill-l2e3-6": {
+        "s": "After I had been on the island about twelve days, I began to worry I would lose my ___ of time.",
+        "a": [
+          "reckoning"
+        ],
+        "tg": "List 2, Exercise 3, item 6",
+        "src": "book",
+        "pg": 49,
+        "tgpg": null
+      },
+      "fill-l2e2-5": {
+        "s": "Sara is a ___ checkers player; her opponent rarely realizes he is in trouble until Sara suddenly wins.",
+        "a": [
+          "subtle"
+        ],
+        "tg": "List 2, Exercise 2, item 5",
+        "src": "tg",
+        "pg": 46,
+        "tgpg": 74
+      },
+      "fill-l2e2-13": {
+        "s": "The Pilgrims believed divine ___ led them off course to settle in Massachusetts in 1620.",
+        "a": [
+          "providence"
+        ],
+        "tg": "List 2, Exercise 2, item 13",
+        "src": "tg",
+        "pg": 46,
+        "tgpg": 75
+      },
+      "fill-l2e2-4": {
+        "s": "Barry's arguments for his family adopting the stray dog were so ___ that his parents were thoroughly convinced to do so.",
+        "a": [
+          "rational"
+        ],
+        "tg": "List 2, Exercise 2, item 4",
+        "src": "tg",
+        "pg": 46,
+        "tgpg": 74
+      },
+      "fill-l2e2-9": {
+        "s": "By his ___, Jared decided it would take him ten months to save up his allowance to buy the new baseball mitt he wanted.",
+        "a": [
+          "reckoning"
+        ],
+        "tg": "List 2, Exercise 2, item 9",
+        "src": "tg",
+        "pg": 49,
+        "tgpg": 74
+      }
+    }
+  },
+  "6": {
+    "qa": [
+      [
+        "qa-1",
+        "What details does Defoe use to show how frightening the earthquake was?"
+      ],
+      [
+        "qa-2",
+        "Why does Crusoe consider moving his home from its current location?"
+      ],
+      [
+        "qa-3",
+        "Describe Crusoe’s illness. How does he react to it?"
+      ],
+      [
+        "qa-4",
+        "Who do you think is the figure in Crusoe’s dream? What is the figure trying to tell Crusoe?"
+      ],
+      [
+        "qa-5",
+        "What effect do the dream-figure’s words seem to have on Crusoe?"
+      ],
+      [
+        "qa-6",
+        "Why does the Bible verse Crusoe first reads seem to have a particularly important message for him?"
+      ],
+      [
+        "qa-7",
+        "What might be the “past wickedness” to which Crusoe refers before he prays sincerely?"
+      ],
+      [
+        "qa-8",
+        "How does this experience mark a major turning point in Crusoe’s attitudes and goals?"
+      ]
+    ],
+    "tgfill": {
+      "fill-l2e3-7": {
+        "s": "All this time I sat on the ground very terrified and ___.",
+        "a": [
+          "dejected"
+        ],
+        "tg": "List 2, Exercise 3, item 7",
+        "src": "book",
+        "pg": 58,
+        "tgpg": null
+      },
+      "fill-l2e2-11": {
+        "s": "After losing the city championship on penalty kicks, the soccer team members were all ___.",
+        "a": [
+          "dejected"
+        ],
+        "tg": "List 2, Exercise 2, item 11",
+        "src": "tg",
+        "pg": 58,
+        "tgpg": 74
+      }
+    }
+  }
+}

@@ -1,0 +1,402 @@
+{
+ "source": "TG pp. 64-70 (List 1) and 71-77 (List 2, items in Ch1-6) (pdf); keys transcribed from the Answers to Vocabulary Exercises (TG p. 92-93). tg-vocab.json keeps its Ch7-13 chapter mapping; this file maps the Ch1-6 items.",
+ "lists": {
+  "1": {
+   "words": [
+    {
+     "w": "calling",
+     "def": "a career one considers his destiny"
+    },
+    {
+     "w": "cargo",
+     "def": "goods being transported for sale"
+    },
+    {
+     "w": "dismal",
+     "def": "hopeless, depressing"
+    },
+    {
+     "w": "embark",
+     "def": "to start on a journey"
+    },
+    {
+     "w": "integrity",
+     "def": "honesty, trustworthiness"
+    },
+    {
+     "w": "melancholy",
+     "def": "very sad"
+    },
+    {
+     "w": "misery",
+     "def": "great sorrow or pain"
+    },
+    {
+     "w": "moderation",
+     "def": "the quality of living carefully and avoiding extremes."
+    },
+    {
+     "w": "prospect",
+     "def": "outlook for the future"
+    },
+    {
+     "w": "reflect",
+     "def": "to think about something seriously"
+    },
+    {
+     "w": "repentance",
+     "def": "regret for one’s past deeds"
+    },
+    {
+     "w": "reproach",
+     "def": "to criticize someone’s actions"
+    },
+    {
+     "w": "salvage",
+     "def": "to save from destruction"
+    },
+    {
+     "w": "stow",
+     "def": "to store supplies for safe-keeping"
+    },
+    {
+     "w": "temperance",
+     "def": "the habit of not eating or drinking to excess"
+    }
+   ],
+   "ex2": [
+    {
+     "id": "l1e2-1",
+     "s": "In the depth of winter some people become ______________ for weeks at a time because they find the cold, dark season so depressing.",
+     "a": [
+      "melancholy"
+     ]
+    },
+    {
+     "id": "l1e2-2",
+     "s": "Ever since she was seven and had mended a bird's broken wing, Anne knew her _______________ was to be a veterinarian.",
+     "a": [
+      "calling"
+     ]
+    },
+    {
+     "id": "l1e2-3",
+     "s": "The family trapped in the mountains by the surprise snow storm knew they faced great ______________ if they weren't rescued soon.",
+     "a": [
+      "misery"
+     ]
+    },
+    {
+     "id": "l1e2-4",
+     "s": "It takes a long time to board an airplane if people try to ___________ all their luggage in the overhead compartments.",
+     "a": [
+      "stow"
+     ]
+    },
+    {
+     "id": "l1e2-5",
+     "s": "Before accepting a new job in a different state, Mr. Galvez ______________ on what the move would mean for his family.",
+     "a": [
+      "reflected"
+     ]
+    },
+    {
+     "id": "l1e2-6",
+     "s": "When the ship's deck began to leak, some of the _______________ stored beneath that level was ruined.",
+     "a": [
+      "cargo"
+     ]
+    },
+    {
+     "id": "l1e2-7",
+     "s": "Even though his chances of beating the disease were ______________, Leon never gave up hope and remained brave.",
+     "a": [
+      "dismal"
+     ]
+    },
+    {
+     "id": "l1e2-8",
+     "s": "The cold water and strong currents made it hard to ________________ the treasure from the wreck.",
+     "a": [
+      "salvage"
+     ]
+    },
+    {
+     "id": "l1e2-9",
+     "s": "The ancient Greeks believed people's best chance for happiness lay in living a life of ___________________ and thereby avoiding dangerous extremes.",
+     "a": [
+      "moderation"
+     ]
+    },
+    {
+     "id": "l1e2-10",
+     "s": "Supreme Court justices must be people of absolute ________________ because they make final decisions on our nation's laws.",
+     "a": [
+      "integrity"
+     ]
+    },
+    {
+     "id": "l1e2-11",
+     "s": "After the house fire, the family faced the ________________ of rebuilding from scratch but were grateful that no one was hurt.",
+     "a": [
+      "prospect"
+     ]
+    },
+    {
+     "id": "l1e2-12",
+     "s": "The night before she _______________ on her first trip to Europe, Marie was so excited she couldn't sleep.",
+     "a": [
+      "embarked"
+     ]
+    },
+    {
+     "id": "l1e2-13",
+     "s": "_________________ societies were started early in this century to encourage people not to drink alcohol and to live simply in other ways.",
+     "a": [
+      "temperance"
+     ]
+    },
+    {
+     "id": "l1e2-14",
+     "s": "The drunk driver was full of _________________ after the wreck, but his regret could not bring his victim back to life.",
+     "a": [
+      "repentance"
+     ]
+    },
+    {
+     "id": "l1e2-15",
+     "s": "The principal _______________ the students who threw food in the cafeteria.",
+     "a": [
+      "reproached"
+     ]
+    }
+   ],
+   "ex3": [
+    {
+     "id": "l1e3-1",
+     "s": "Looking back on his problems Crusoe says, \"something in my nature led me directly into a life of ________________.\"",
+     "a": [
+      "misery"
+     ],
+     "quote": "something in my nature led me directly into a life of ________________.",
+     "pg": 3,
+     "ch": 1
+    },
+    {
+     "id": "l1e3-2",
+     "s": "When Crusoe's father says the happiest men were those not \"enraged by passions of envy or ambition\" he is advising his son to practice _____________.",
+     "a": [
+      "moderation"
+     ],
+     "quote": "enraged by passions of envy or ambition",
+     "pg": 4,
+     "ch": 1
+    },
+    {
+     "id": "l1e3-3",
+     "s": "Crusoe's father also thinks health is a \"blessing of the middle way,\" which can be gained by practicing _______________ in one's appetites.",
+     "a": [
+      "temperance"
+     ],
+     "quote": "blessing of the middle way,",
+     "pg": 4,
+     "ch": 1
+    },
+    {
+     "id": "l1e3-4",
+     "s": "When Crusoe is caught in his first storm, he says, \"I began to __________ on what I had done and how justly I was treated by heaven.",
+     "a": [
+      "reflect"
+     ],
+     "quote": "",
+     "pg": 6,
+     "ch": 1
+    },
+    {
+     "id": "l1e3-5",
+     "s": "Once he realizes his danger is his own fault, Crusoe says that \"my conscience ________________ me.\"",
+     "a": [
+      "reproached"
+     ],
+     "quote": "my conscience ________________ me.",
+     "pg": 6,
+     "ch": 1
+    },
+    {
+     "id": "l1e3-6",
+     "s": "After the first storm Crusoe no longer feels guilt and explains, \"I drowned all my ______________ and I entirely forgot all the promises that I made in my distress.\"",
+     "a": [
+      "repentance"
+     ],
+     "quote": "I drowned all my ______________ and I entirely forgot all the promises that I made in my distress.",
+     "pg": 7,
+     "ch": 1
+    },
+    {
+     "id": "l1e3-7",
+     "s": "After the second storm the ship master's son \"was looking very __________” because he was sad that he had influenced Crusoe unwisely.",
+     "a": [
+      "melancholy"
+     ],
+     "quote": "",
+     "pg": 9,
+     "ch": 1
+    },
+    {
+     "id": "l1e3-8",
+     "s": "When the captain explains his reasons for going to sea he says, \"It is my _____________ and therefore my duty,\" thus making the point that the sea is not Crusoe's career.",
+     "a": [
+      "calling"
+     ],
+     "quote": "It is my _____________ and therefore my duty,",
+     "pg": 9,
+     "ch": 1
+    },
+    {
+     "id": "l1e3-9",
+     "s": "Crusoe was lucky to find an honest teacher to assist him in making this trip, which he says was \"the only voyage which I may say was successful, which I owe to the ___________________ of my friend.\"",
+     "a": [
+      "integrity"
+     ],
+     "quote": "the only voyage which I may say was successful, which I owe to the ___________________ of my friend.",
+     "pg": 12,
+     "ch": 2
+    },
+    {
+     "id": "l1e3-10",
+     "s": "When the honest captain died, Crusoe decided to continue as a trader and \"resolved to make the same voyage again and _____________ in the same vessel with his mate.\"",
+     "a": [
+      "embarked"
+     ],
+     "quote": "resolved to make the same voyage again and _____________ in the same vessel with his mate.",
+     "pg": 12,
+     "ch": 2
+    },
+    {
+     "id": "l1e3-11",
+     "s": "On his slaving trip, Crusoe carried \"no ____________ except such toys as we meant to trade,\" implying there was not much very valuable on the ship.",
+     "a": [
+      "cargo"
+     ],
+     "quote": "no ____________ except such toys as we meant to trade,",
+     "pg": 24,
+     "ch": 3
+    },
+    {
+     "id": "l1e3-12",
+     "s": "Even in the small boat, Crusoe felt the men's \"case was very ____________\" because it seemed hopeless that they could land on shore safely.",
+     "a": [
+      "dismal"
+     ],
+     "quote": "case was very ____________",
+     "pg": 25,
+     "ch": 3
+    },
+    {
+     "id": "l1e3-13",
+     "s": "When Crusoe first thought of the future on the island, he said \"I had no clothes, nothing to eat or drink, nor any _____________ but perishing from hunger.\"",
+     "a": [
+      "prospect"
+     ],
+     "quote": "I had no clothes, nothing to eat or drink, nor any _____________ but perishing from hunger.",
+     "pg": 30,
+     "ch": 4
+    },
+    {
+     "id": "l1e3-14",
+     "s": "Chapter 4 is called \"_____________ the Wreck\" because it recounts how Crusoe saved as much as possible before the ship disappeared.",
+     "a": [
+      "salvaging"
+     ],
+     "quote": "_____________ the Wreck",
+     "pg": 29,
+     "ch": 4
+    },
+    {
+     "id": "l1e3-15",
+     "s": "Once Crusoe gets his goods off the ship he said he needed \"a place to ___________ my goods to secure them from whatever might happen.\"",
+     "a": [
+      "stow"
+     ],
+     "quote": "a place to ___________ my goods to secure them from whatever might happen.",
+     "pg": 37,
+     "ch": 4
+    }
+   ]
+  },
+  "2": {
+   "ex3": [
+    {
+     "id": "l2e3-1",
+     "s": "Crusoe wanted to make his things as safe as possible so he \"piled the empty chests and casks in a circle around the tent to ____________ it.\"",
+     "a": [
+      "fortify"
+     ],
+     "quote": "piled the empty chests and casks in a circle around the tent to ____________ it.",
+     "pg": 41,
+     "ch": 4
+    },
+    {
+     "id": "l2e3-2",
+     "s": "Once he had returned safely from his last trip to the ship, Crusoe says \"I got home to my little tent, where I lay ____________ with all my wealth about me.\"",
+     "a": [
+      "secure"
+     ],
+     "quote": "I got home to my little tent, where I lay ____________ with all my wealth about me.",
+     "pg": 42,
+     "ch": 4
+    },
+    {
+     "id": "l2e3-3",
+     "s": "Crusoe had a hard time catching the clever goats because \"they were so shy, so _______________, so swift of foot, that it was the most difficult thing in the world to come near them.”",
+     "a": [
+      "subtle"
+     ],
+     "quote": "",
+     "pg": 46,
+     "ch": 5
+    },
+    {
+     "id": "l2e3-4",
+     "s": "When Crusoe was most depressed about his fate he \"would wonder why ________________ should so ruin his creatures.\"",
+     "a": [
+      "providence"
+     ],
+     "quote": "would wonder why ________________ should so ruin his creatures.",
+     "pg": 46,
+     "ch": 5
+    },
+    {
+     "id": "l2e3-5",
+     "s": "He went on to wonder, if his life was \"absolutely miserable,\" how it could be \"be _______________ to be thankful for such a life.\" It just didn't make sense to him.",
+     "a": [
+      "rational"
+     ],
+     "quote": "absolutely miserable, be _______________ to be thankful for such a life.",
+     "pg": 48,
+     "ch": 5
+    },
+    {
+     "id": "l2e3-6",
+     "s": "Crusoe is concerned with keeping accurate records and says, \"I began to worry I would lose my ________________ of time.\"",
+     "a": [
+      "reckoning"
+     ],
+     "quote": "I began to worry I would lose my ________________ of time.",
+     "pg": 49,
+     "ch": 5
+    },
+    {
+     "id": "l2e3-7",
+     "s": "After the earthquake, Crusoe was so depressed that he said he \"sat on the ground very terrified and ________________.\"",
+     "a": [
+      "dejected"
+     ],
+     "quote": "sat on the ground very terrified and ________________.",
+     "pg": 58,
+     "ch": 6
+    }
+   ]
+  }
+ }
+}

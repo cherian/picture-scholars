@@ -1,0 +1,166 @@
+{
+ "grade": 4,
+ "subject": "science",
+ "unit": "Structures and Functions of Living Things",
+ "unitNumber": 3,
+ "series": "Core Knowledge Science (CKSci)",
+ "publisher": "Core Knowledge Foundation",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "noticeHtml": "This work is based on an original work of the Core Knowledge&reg; Foundation (<a href=\"https://www.coreknowledge.org\">www.coreknowledge.org</a>) made available through licensing under a <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. <b>This does not in any way imply that the Core Knowledge Foundation endorses this work.</b>"
+ },
+ "zip": "source/CKSci_G4_U3_Structure-and-Functions.zip",
+ "pdfs": {
+  "reader": "CKSci_G4_U3_Structure and Functions/G4S_U3_Structure Function_SR.pdf",
+  "teacher": "CKSci_G4_U3_Structure and Functions/CKSci_G4_U3_Structure and Function_TG.pdf",
+  "terms": "CKSci_G4_U3_Structure and Functions/Core-Knowledge-Curriculum-Series-CCL-Terms-of-Use.pdf"
+ },
+ "sectionWord": "Chapter",
+ "readerName": "Student Reader",
+ "readingLevel": "Grade 4 (the Student Reader's back cover, pdf page 52, prints its Lexile measure: 770L): short sentences (about 20 words or fewer), define every new word, warm teacher voice.",
+ "style": {
+  "look": "Warm, bright children's science graphic novel: clean ink linework, soft watercolor color, friendly and clear, a natural everyday world of animals, plants and children. Living things are shown whole, healthy and gentle: animals in their habitats, plants growing, children using their senses. The inside of the body is never drawn as a scene (no organs, blood or bones); body structures appear only in the hand-built diagrams",
+  "bans": [
+   "any text, letters, numbers, labels, captions or signs",
+   "arrows, diagram marks or lines floating in the air",
+   "gore, blood, injuries, wounds, bandages or anyone hurt or sick",
+   "dissection, cut-open bodies, exposed organs, bones or skeletons, X-ray views or anatomical cutaways",
+   "a predator catching, biting or eating another animal",
+   "a frame, border, inset box or blank band around or above the picture (the scene itself fills the whole image edge to edge; only a split scene may have one thin divider)",
+   "a straight horizontal line, seam or panel edge drawn across the picture (the ceiling or sky simply continues into the scene below)"
+  ],
+  "imageProvider": "codex",
+  "refs": [
+   "ch01-biological-organization/01-look-at-hand.webp",
+   "ch01-biological-organization/13-fur-hair-nails.webp"
+  ],
+  "composition": "COMPOSITION: one natural, continuous scene, like a single photograph. Keep faces and the main action below the upper quarter of the picture; the upper part simply shows more of the same place (ceiling and upper walls, sky, or open water) flowing into the scene with no line, edge, frame, strip or band separating it. Never draw a second panel or a box inside the picture."
+ },
+ "qaEvidence": "required",
+ "alignCommonWords": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Biological Organization",
+   "slug": "ch01-biological-organization",
+   "status": "ready",
+   "readerPages": [
+    7,
+    10
+   ],
+   "tgPages": [
+    23,
+    37
+   ],
+   "cover": "08-plants-and-animals.webp"
+  },
+  {
+   "n": 2,
+   "title": "Organs and Organ Systems",
+   "slug": "ch02-organs-and-organ-systems",
+   "status": "ready",
+   "readerPages": [
+    11,
+    16
+   ],
+   "tgPages": [
+    38,
+    50
+   ],
+   "cover": "10-blue-whale.webp"
+  },
+  {
+   "n": 3,
+   "title": "Functions in Animals",
+   "slug": "ch03-functions-in-animals",
+   "status": "ready",
+   "readerPages": [
+    17,
+    20
+   ],
+   "tgPages": [
+    51,
+    58
+   ],
+   "cover": "07-baby-birds-hatch.webp"
+  },
+  {
+   "n": 4,
+   "title": "Functions in Plants",
+   "slug": "ch04-functions-in-plants",
+   "status": "ready",
+   "readerPages": [
+    21,
+    26
+   ],
+   "tgPages": [
+    59,
+    73
+   ],
+   "cover": "14-flytrap.webp"
+  },
+  {
+   "n": 5,
+   "title": "Human Vision and Hearing",
+   "slug": "ch05-human-vision-and-hearing",
+   "status": "ready",
+   "readerPages": [
+    27,
+    32
+   ],
+   "tgPages": [
+    74,
+    88
+   ],
+   "cover": "20-eyes-in-front.webp"
+  },
+  {
+   "n": 6,
+   "title": "Animal Senses",
+   "slug": "ch06-animal-senses",
+   "status": "ready",
+   "readerPages": [
+    33,
+    38
+   ],
+   "tgPages": [
+    89,
+    103
+   ],
+   "cover": "18-elephant.webp"
+  },
+  {
+   "n": 7,
+   "title": "Plant Responses",
+   "slug": "ch07-plant-responses",
+   "status": "ready",
+   "readerPages": [
+    39,
+    42
+   ],
+   "tgPages": [
+    104,
+    113
+   ],
+   "cover": "29-venus-flytrap.webp"
+  },
+  {
+   "n": 8,
+   "title": "Helen Keller and Louis Braille",
+   "slug": "ch08-helen-keller-and-louis-braille",
+   "status": "ready",
+   "readerPages": [
+    43,
+    46
+   ],
+   "tgPages": [
+    114,
+    120
+   ],
+   "cover": "16-spell-on-hand.webp"
+  }
+ ],
+ "trim": false,
+ "pageRangeNote": "trim=false: readerPages/tgPages are INCLUSIVE pdf page ranges set by hand. Reader pdf page = printed page + 6 (Reader printed pp. 1-40; Glossary p. 41 = pdf 47). Teacher Guide pdf page = printed page + 6. Teacher Guide chapters map to LESSONS (per the TG Sample Pacing Guide, printed p. 14): Ch1 = lessons 1-2 (with the Part A intro, TG pp. 17-31), Ch2 = lessons 3-4 (pp. 32-44), Ch3 = lesson 5 (pp. 45-52), Ch4 = lessons 6-7 (pp. 53-67), Ch5 = lessons 8-10 (with the Part B intro, pp. 68-82), Ch6 = lessons 11-12 (with the Part C intro, pp. 83-97), Ch7 = lessons 13-14 (pp. 98-107), Ch8 = Unit Review (pp. 108-114). The Reader is read in lessons 2, 3, 5, 6, 9, 12, 13 and the Unit Review. Activity pages are TG pp. 117-152, the Unit Assessment pp. 153-158 (pdf 159-164), the Activity Pages Answer Key pp. 159-163 (pdf 165-169) and the Unit Assessment Teacher Evaluation Guide pp. 164-165 (pdf 170-171)."
+}

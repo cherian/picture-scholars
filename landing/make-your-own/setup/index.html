@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up the tools · Picture Scholars</title>
+<meta name="description" content="Get the Picture Scholars files and lesson-comic tools ready to build your first comic lesson.">
+<link rel="stylesheet" href="../../landing.css">
+<link rel="stylesheet" href="../../library.css">
+<link rel="stylesheet" href="../../pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the guide</a>
+<header class="top wrap">
+  <a class="tname" href="../../index.html">Picture Scholars</a>
+  <nav aria-label="Main"><a href="../../library.html">All chapters</a><a href="../../make-your-own/index.html" aria-current="page">Make your own</a><a href="https://github.com/cherian/picture-scholars">GitHub</a></nav>
+  <a class="tcoffee" href="../../index.html#support">Buy me a coffee</a>
+</header>
+<main id="main" class="wrap page-copy">
+  <h1>Set up the tools</h1>
+  <p class="lede">You’ll work in a copy of the project on your computer. A terminal is the app where you type the commands below.</p>
+  <nav class="guide-nav" aria-label="Make your own"><a href="../index.html">Overview</a><a href="../setup/index.html" aria-current="page">Setup</a><a href="../first-chapter/index.html">First chapter</a><a href="../contribute/index.html">Contribute</a></nav>
+
+  <h2>What you’ll need</h2>
+  <p>You’ll need a Mac: the website’s complete build and automated checks run on macOS.</p>
+  <ul>
+    <li><b>Git</b> to get the files and keep track of your changes.</li>
+    <li><b>Claude Code</b> to run the lesson-comic skill and <b>Codex CLI</b> to review a chapter. Both need paid access.</li>
+    <li><b>Gemini (through nano-banana) or Codex image generation</b> to make the pictures. Gemini needs an API key.</li>
+    <li><b>Python 3 and Pillow</b> for the build tools, <b>cwebp</b> for web images, <b>Poppler’s pdftotext</b> for reading source PDFs, and <b>coreutils timeout</b> for timed checks.</li>
+    <li><b>Node.js, npm and Playwright with Chromium</b> for browser checks. This project uses Playwright 1.58.2.</li>
+  </ul>
+  <p>Follow the <a href="https://github.com/cherian/lesson-comic#readme">lesson-comic installation guide</a> for the tool installation steps and prerequisite check.</p>
+
+  <h2>1. Get Picture Scholars</h2>
+  <p>This command downloads the current files without fetching every old image from the project’s history.</p>
+  <pre><code>git clone --filter=blob:none https://github.com/cherian/picture-scholars.git
+cd picture-scholars</code></pre>
+  <p>If you plan to contribute, make your own fork on GitHub first and clone that fork instead. The <a href="https://github.com/cherian/picture-scholars/blob/main/CONTRIBUTING.md">contribution guide</a> has the full workflow.</p>
+
+  <h2>2. Install lesson-comic</h2>
+  <p>The skill lives in Claude Code’s skills folder. Run the checkout command from inside your Picture Scholars folder so it selects the version this project uses.</p>
+  <pre><code>git clone https://github.com/cherian/lesson-comic ~/.claude/skills/lesson-comic
+git -C ~/.claude/skills/lesson-comic checkout $(cat .lesson-comic-rev)
+npm ci --prefix ~/.claude/skills/lesson-comic/tools</code></pre>
+  <p>If you already have the skill, keep your local changes safe before updating it. Fetch the available versions with <code>git -C ~/.claude/skills/lesson-comic fetch origin</code>, then run the checkout command above.</p>
+
+  <h2>3. Start a chapter branch</h2>
+  <p>A branch keeps your work together while you make and check the chapter.</p>
+  <pre><code>git switch -c add-my-chapter</code></pre>
+  <p>Check that the required tools are available before starting your chapter:</p>
+  <pre><code>~/.claude/skills/lesson-comic/tools/check-prereqs.sh</code></pre>
+  <p>If you chose Codex for pictures, use its prerequisite check instead:</p>
+  <pre><code>~/.claude/skills/lesson-comic/tools/check-prereqs.sh --provider codex</code></pre>
+  <p>Open Claude Code from this project folder and ask it to use <b>lesson-comic</b>.</p>
+  <div class="guide-next"><a class="btn" href="../first-chapter/index.html">Build your first chapter</a></div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p><b>Picture Scholars.</b> Comic lessons for curious readers.</p>
+    <p class="foot-links"><a href="../../library.html">All chapters</a><a href="../../make-your-own/index.html">Make your own</a><a href="../../privacy.html">Privacy</a><a href="../../takedown/index.html">Report a concern</a><a href="https://github.com/cherian/picture-scholars">GitHub</a></p>
+    <!-- UNIT_CREDITS -->
+  </div>
+</footer>
+</body>
+</html>

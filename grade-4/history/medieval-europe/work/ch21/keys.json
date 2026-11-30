@@ -1,0 +1,20 @@
+{
+  "source": "CKHG Medieval Europe Teacher Guide Unit Assessment Q25 printed194/PDF200; official answer a printed214/PDF220. Native extract.py CKHG extraction. No activity page.",
+  "answers": {
+    "mc-unit-q25": 0
+  },
+  "vocab": [
+    "plague",
+    "rodent",
+    "labor-saving",
+    "Renaissance"
+  ],
+  "bqPoints": 3,
+  "officialTimelineCards": [
+    {
+      "text": "Between 1347 and 1351, the plague, or Black Death, may have killed half the population of Europe.",
+      "displayed": false,
+      "reason": "Reader instead says worst outbreak 1347\u20131350 and estimates about25million or one-third. Reader is law."
+    }
+  ]
+}

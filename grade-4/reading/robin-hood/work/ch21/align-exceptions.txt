@@ -1,0 +1,12 @@
+neg|mc-7|Harming no one does not negate their waiting for King Richard.
+neg|mc-10|Did not seem serious describes the cut; fever is explicitly present.
+neg|mc-14|Would never have been heard is a counterfactual; Little John was explicitly nearby.
+neg|mc-15|Refusal concerns burning the nunnery; forgiveness is explicitly urged.
+vocab|pomp|Authored child-level definition; Reader uses word on p261 without defining it.
+vocab|Regent|Authored child-level definition; Reader uses word on p262 without defining it.
+vocab|renounced|Authored child-level definition; Reader uses word on p263 without defining it.
+vocab|skirmishes|Authored child-level definition; Reader uses word on p264 without defining it.
+vocab|ebbed|Authored child-level definition; Reader uses word on p264 without defining it.
+vocab|abbess|Authored child-level definition; Reader uses word on p265 without defining it.
+vocab|treachery|Authored child-level definition; Reader uses word on p267 without defining it.
+vocab|rallied|Authored child-level definition; Reader uses word on p267 without defining it.

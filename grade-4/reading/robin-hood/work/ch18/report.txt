@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 18: How Sir Richard of the Lea Repaid His Debt ==
+Reader text: 181 lines (pdf p240-247); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

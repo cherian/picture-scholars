@@ -1,0 +1,4 @@
+== Robin Hood, Chapter 6: How Robin Hood Met Will Scarlet ==
+Reader text: 249 lines (pdf p81-91); heading check: OK
+
+Teacher's Guide (pdfs.teacherGuide) is not in the CKLA format: tg.txt is written empty here; run tg-text.py next.

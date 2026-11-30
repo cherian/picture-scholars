@@ -1,0 +1,401 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did Robin and his men become?
+   * Royal Archers
+     Royal cooks
+     Palace builders
+     Ship captains
+   evidence: Robin Hood and his men, now the Royal Archers, went with King Richard the Lion Hearted through England settling private disputes that had arisen while the King was gone to the Holy Land.
+   explanation shown to the child: Royal Archers (p. 261).
+[mc-2] What did Robin long for?
+     A new palace
+     A sea voyage
+     A larger title
+   * The fresh air of the greenwood
+   evidence: He longed for the fresh air of the greenwood and the merry society of his yeomen.
+   explanation shown to the child: The fresh air of the greenwood (p. 262).
+[mc-3] Who travelled with Robin?
+     The Sheriff
+     The abbess
+   * Maid Marian
+     Little John
+   evidence: Finally he asked leave to travel in foreign lands, and this was granted to him. He took Maid Marian with him, and together they went through many strange countries.
+   explanation shown to the child: Maid Marian (p. 262).
+[mc-4] How long had Robin and Marian been married when she died?
+     One day
+   * Five years
+     A few weeks
+     One month
+   evidence: Finally, in an Eastern land, Marian sickened of a plague and died. They had been married only five years, and Robin felt as though all the light was gone out from his life.
+   explanation shown to the child: Five years (p. 262).
+[mc-5] Where did Prince John order Robin imprisoned?
+   * The Tower
+     Kirklees Abbey
+     Sherwood
+     Derbyshire
+   evidence: He answered Prince John hotly, and the Prince ordered his guards to seize Robin and cast him into the Tower.
+   explanation shown to the child: The Tower (p. 263).
+[mc-6] Who helped free Robin?
+     The abbess
+     The former Sheriff
+     Marian
+   * Will Stutely and the Royal Archers
+   evidence: After lying there for a few weeks, he was released by the faithful Will Stutely and the Royal Archers and all together they fled to the greenwood.
+   explanation shown to the child: Will Stutely and the Royal Archers (p. 263).
+[mc-7] Whose return did the band await?
+     The Bishop’s
+     The tinker’s
+   * King Richard’s
+     The Sheriff’s
+   evidence: All renounced their loyalty to Prince John and lived quietly with Robin in the greenwood, harming no one and only waiting for the day when King Richard would come home again.
+   explanation shown to the child: King Richard’s (p. 263).
+[mc-8] Why was Little John pleased to lose his office?
+     He desired to guard the palace
+   * He desired to join Robin in the greenwood
+     He desired to go abroad
+     He desired to live in the Tower
+   evidence: The new King has removed me, and it is greatly to my liking, for I have long desired to join you here again in the greenwood.
+   explanation shown to the child: He desired to join Robin in the greenwood (p. 264).
+[mc-9] Where did Robin’s band go when King John sent scouts?
+   * Derbyshire
+     London
+     The Holy Land
+     The Tower
+   evidence: The new King waged war upon the outlaws soon after this, and he sent so many scouting parties into Sherwood that Robin and his men left the woods for a time and went into Derbyshire.
+   explanation shown to the child: Derbyshire (p. 264).
+[mc-10] What remained after Robin’s cut seemed to heal?
+     A desire for palace life
+     A royal commission
+     A new title
+   * A lurking fever
+   evidence: The cut did not seem serious and healed over the top, but it left a lurking fever. Daily his strength ebbed away from him, until he was in sore distress.
+   explanation shown to the child: A lurking fever (p. 264).
+[mc-11] What help did Robin say he needed?
+     Help to hold a feast
+     Help to win a tournament
+   * Help because he was ill of a fever
+     Help to build a bridge
+   evidence: I am Robin Hood, ill of a fever and in sore need of help.
+   explanation shown to the child: Help because he was ill of a fever (p. 265).
+[mc-12] What did the abbess say bleeding would do?
+     Make him a Sheriff
+   * Make his fever sink
+     Make his arrows fly farther
+     Bring Richard home
+   evidence: Your fever will sink, if you are bled.
+   explanation shown to the child: Make his fever sink (p. 265).
+[mc-13] How did Robin use his horn in the abbey?
+   * He blew three weak blasts
+     He played a merry song
+     He gave it to the abbess
+     He hid it outside
+   evidence: He then thought of his horn, which hung at his knee, and blew out three weak blasts.
+   explanation shown to the child: He blew three weak blasts (p. 266).
+[mc-14] Why could Little John hear Robin’s horn?
+     He was in London
+     He was at sea
+     He was in the Tower
+   * He was in the forest nearby
+   evidence: Little John was out in the forest nearby, or the notes would never have been heard. At their sound he sprang to his feet.
+   explanation shown to the child: He was in the forest nearby (p. 266).
+[mc-15] What did Robin say they must do toward their enemies?
+     Take their horses
+     Send them abroad
+   * Forgive all their enemies
+     Burn their homes
+   evidence: No, good comrade,” answered Robin Hood gently, “I cannot grant such a request. We must forgive all our enemies.
+   explanation shown to the child: Forgive all their enemies (p. 267).
+[mc-16] What did Robin ask Little John to put on his bowstring?
+     A flower
+   * A broad arrow
+     A written message
+     A small stone
+   evidence: Give me my good yew bow and fix a broad arrow upon the string.
+   explanation shown to the child: A broad arrow (p. 267).
+[mc-17] What did the last arrow strike?
+   * The largest oak
+     The abbey gate
+     The palace roof
+     The Tower door
+   evidence: And with one last mighty effort he sped his shaft out the open window, straight and true, as in the days of old, till it struck the largest oak of them all and dropped in the shadow of the trees.
+   explanation shown to the child: The largest oak (p. 267).
+[mc-18] Where did his friends bury Robin?
+     In London’s palace
+     At sea
+     At the Tower
+   * Where his last arrow had fallen
+   evidence: They buried him where his last arrow had fallen and set up a stone to mark the spot.
+   explanation shown to the child: Where his last arrow had fallen (p. 269).
+
+== FACT OR FIB ==
+[tf-1] Half the Royal Archers returned to Sherwood.  -> True   evidence: The Royal Archers were now divided into two bands; one half of them remained in London, while the other half returned to Sherwood to guard the King’s preserves.
+[tf-2] Marian died of a plague.  -> True   evidence: Finally, in an Eastern land, Marian sickened of a plague and died. They had been married only five years, and Robin felt as though all the light was gone out from his life.
+[tf-3] Will Stutely freed Robin alone.  -> False   evidence: After lying there for a few weeks, he was released by the faithful Will Stutely and the Royal Archers and all together they fled to the greenwood.
+[tf-4] The band waited for Prince John to come home.  -> False   evidence: All renounced their loyalty to Prince John and lived quietly with Robin in the greenwood, harming no one and only waiting for the day when King Richard would come home again.
+[tf-5] King John removed Little John as Sheriff.  -> True   evidence: The new King has removed me, and it is greatly to my liking, for I have long desired to join you here again in the greenwood.
+[tf-6] Robin knocked at the abbey gate.  -> True   evidence: He dismounted weakly and knocked at the abbey gate. A woman shrouded in black peered out.
+[tf-7] The book settles that the abbess acted for revenge.  -> False   evidence: Some say this abbess who bled him did it in all kindness of heart. Others say that she was none other than the former Sheriff’s daughter and found her revenge at last in this cruel deed.
+[tf-8] Robin blew three strong blasts at the abbey.  -> False   evidence: He then thought of his horn, which hung at his knee, and blew out three weak blasts.
+[tf-9] Robin agreed to burn the nunnery.  -> False   evidence: No, good comrade,” answered Robin Hood gently, “I cannot grant such a request. We must forgive all our enemies.
+[tf-10] A stone marked Robin’s grave.  -> True   evidence: They buried him where his last arrow had fallen and set up a stone to mark the spot.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank book: words = ['air', 'day', 'fever', 'leap', 'rallied', 'skill', 'slowly', 'stone', 'three']
+[fill-1] (book, p. 262) He longed for the fresh ___ of the greenwood and the merry society of his yeomen.
+   -> ['air']
+[fill-2] (book, p. 262) Woe is me! I fear my hand is fast losing its old ___ at the bowstring!
+   -> ['skill']
+[fill-3] (book, p. 263) All renounced their loyalty to Prince John and lived quietly with Robin in the greenwood, harming no one and only waiting for the ___ when King Richard would come home again.
+   -> ['day']
+[fill-4] (book, p. 265) I am Robin Hood, ill of a ___ and in sore need of help.
+   -> ['fever']
+[fill-5] (book, p. 266) He looked longingly through the window at the green of the forest, but he was too weak to make the ___ that would be needed to reach the ground.
+   -> ['leap']
+[fill-6] (book, p. 266) He then thought of his horn, which hung at his knee, and blew out ___ weak blasts.
+   -> ['three']
+[fill-7] (book, p. 267) Great tears fell from the giant’s eyes and wet his master’s hand. Robin slowly ___ and seized his comrade’s outstretched arm.
+   -> ['rallied']
+[fill-8] (book, p. 269) They buried him where his last arrow had fallen and set up a ___ to mark the spot.
+   -> ['stone']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (sample) Why is Robin Hood not really happy with his new life as the Earl of Huntington? What does he do to try to change his mood?
+   model: He began to tire of the customs of city life. He longed for the fresh air of the greenwood and the society of his yeomen. He asked leave to travel in foreign lands. He took Maid Marian with him.
+   mention: He longed for the fresh air of the greenwood and the merry society of his yeomen. (p. 262)
+   mention: Finally he asked leave to travel in foreign lands, and this was granted to him. He took Maid Marian with him, and together they went through many strange countries. (p. 262)
+   TEACHER GUIDE ORIGINAL: 1. Why is Robin Hood not really happy with his new life as the Earl of Huntington? What does he do to try to change his mood?
+[qa-2] (sample) Explain what happens to Marian.
+   model: In an Eastern land, Marian sickened of a plague and died. They had been married only five years.
+   mention: Marian sickened of a plague and died in an Eastern land. (p. 262)
+   mention: They had been married only five years. (p. 262)
+   TEACHER GUIDE ORIGINAL: 2. Explain what happens to Marian.
+[qa-3] CORE (sample) Why is Robin Hood thrown into the Tower of London on his return? What does he do after Will Stutely frees him?
+   model: Prince John receives Robin with a sarcastic smile. His cold words about killing more of the King’s deer are a taunt. The taunt fires Robin’s blood, and Robin answers hotly. Prince John orders him into the Tower. After Will Stutely and the Royal Archers free him, they flee to the greenwood. Robin sounds his horn and rejoins his men. They renounce loyalty to Prince John and wait for King Richard.
+   mention: Go into Sherwood Forest,” said he coldly, “and kill some more of the King’s deer. (p. 263)
+   mention: He answered Prince John hotly, and the Prince ordered his guards to seize Robin and cast him into the Tower. (p. 263)
+   mention: After lying there for a few weeks, he was released by the faithful Will Stutely and the Royal Archers and all together they fled to the greenwood. (p. 263)
+   mention: There Robin blew the old familiar call, which all had known and loved so well. (p. 263)
+   mention: All renounced their loyalty to Prince John and lived quietly with Robin in the greenwood, harming no one and only waiting for the day when King Richard would come home again. (p. 263)
+   TEACHER GUIDE ORIGINAL: 3. Why is Robin Hood thrown into the Tower of London on his return? What does he do after Will Stutely frees him?
+[qa-4] (sample) Why does Little John also come to live in the greenwood once more?
+   model: King John removes Little John as Sheriff. Little John is pleased because he has long wanted to join Robin again in the greenwood.
+   mention: King John removed Little John. (p. 264)
+   mention: Little John had long desired to join Robin in the greenwood. (p. 264)
+   TEACHER GUIDE ORIGINAL: 4. Why does Little John also come to live in the greenwood once more?
+[qa-5] CORE (sample) When Robin enters the Abbey, the abbess bleeds him. What is this supposed to do for him? Who do some say is the real identity of the abbess?
+   model: The abbess says his fever will sink. Some say she was the former Sheriff’s daughter and found her revenge. Others say she did it in kindness of heart. The book gives both, without telling which is true.
+   mention: Your fever will sink, if you are bled. (p. 265)
+   mention: So she bled him, and he fell into a sleep that lasted nearly all that day; he awoke weak and exhausted from loss of blood. (p. 265)
+   mention: Some say this abbess who bled him did it in all kindness of heart. Others say that she was none other than the former Sheriff’s daughter and found her revenge at last in this cruel deed. (p. 265-266)
+   TEACHER GUIDE ORIGINAL: 5. When Robin enters the Abbey, the abbess bleeds him. What is this supposed to do for him? Who do some say is the real identity of the abbess?
+[qa-6] (sample) What happens when Robin Hood blows his horn?
+   model: Little John hears the three weak blasts because he is nearby. He came running to the abbey. When no one answers, he breaks in and reaches Robin’s room.
+   mention: He then thought of his horn, which hung at his knee, and blew out three weak blasts. (p. 266)
+   mention: Little John was out in the forest nearby, or the notes would never have been heard. At their sound he sprang to his feet. (p. 266)
+   mention: Failing to get a reply, he beat in the door with frenzied blows of his mighty fist and soon came running up to the room where Robin lay, white and faint. (p. 266)
+   TEACHER GUIDE ORIGINAL: 6. What happens when Robin Hood blows his horn?
+[qa-7] (sample) When Little John sees that Robin is dying, what does he ask of Robin? What is Robin’s reply?
+   model: Little John requested to burn Kirklees Hall and its nunnery. Robin refuses. He says they must forgive their enemies and that he has never hurt a woman, or any man in a woman’s company.
+   mention: Let me burn Kirklees Hall with fire, and all its nunnery. (p. 267)
+   mention: No, good comrade,” answered Robin Hood gently, “I cannot grant such a request. We must forgive all our enemies. (p. 267)
+   TEACHER GUIDE ORIGINAL: 7. When Little John sees that Robin is dying, what does he ask of Robin? What is Robin’s reply?
+[qa-8] CORE (sample) Explain how the spot for Robin Hood’s grave is chosen.
+   model: Robin tells Little John to lift him and fix an arrow upon his bowstring. Robin wants to be buried where his arrow falls among the oaks. He shoots through the window; the arrow strikes the largest oak and drops in its shade. His friends buried him there.
+   mention: Give me my good yew bow and fix a broad arrow upon the string. (p. 267)
+   mention: And with one last mighty effort he sped his shaft out the open window, straight and true, as in the days of old, till it struck the largest oak of them all and dropped in the shadow of the trees. (p. 267)
+   mention: They buried him where his last arrow had fallen and set up a stone to mark the spot. (p. 269)
+   TEACHER GUIDE ORIGINAL: 8. Explain how the spot for Robin Hood’s grave is chosen.
+[qa-9] (sample) What does Robin’s epitaph say?
+   model: It names Robert, Earl of Huntingdon, whom people called Robin Hood. It says no archer was as good as he was and England will never see such outlaws as him and his men again.
+   mention: Robert, Earl of Huntingdon, was called Robin Hood. (p. 269)
+   mention: The stone remembers his archery and his men. (p. 269)
+   TEACHER GUIDE ORIGINAL: 9. What does Robin’s epitaph say? QUESTIONS FOR FURTHER DISCUSSION 1. Do you like the way the book ends? Why or why not? 2. If you were writing Robin Hood’s epitaph yourself, would you have added or changed anything? If so, what? 3. Write an epitaph for one of the other characters. Try to include what you feel are the most important parts of your character’s life. 4. Robin Hood is remembered as one of England’s greatest heroes. Why do you think this is? What traits in particular do you think make him so well loved?
+
+== DEEP QUESTIONS ==
+[why] Why does Robin refuse Little John’s request?
+   premise: Let me burn Kirklees Hall with fire, and all its nunnery. (p. 267)
+   premise: No, good comrade,” answered Robin Hood gently, “I cannot grant such a request. We must forgive all our enemies. (p. 267)
+   starter: Robin refuses because...
+   checklist: Use Robin’s call to forgive enemies. (p. 267)
+   checklist: Explain how that call answers Little John’s request. (p. 267)
+   talk: How can grief affect a person’s choices?
+[compare] Compare Robin’s feelings at court with his men’s feelings when he returns.
+   premise: He longed for the fresh air of the greenwood and the merry society of his yeomen. (p. 262)
+   premise: Up came running the remainder of the band, who had been Royal Foresters, and when they saw their old master they embraced him and nearly cried for joy that he had come again to them. (p. 263)
+   starter: At court Robin... His men...
+   checklist: Robin longs for the greenwood. (p. 262)
+   checklist: The men embrace him and nearly cry for joy. (p. 263)
+   talk: What makes a place feel like home?
+[whatif] What might happen if Little John were farther from the abbey?
+   premise: He then thought of his horn, which hung at his knee, and blew out three weak blasts. (p. 266)
+   premise: Little John was out in the forest nearby, or the notes would never have been heard. At their sound he sprang to his feet. (p. 266)
+   starter: He might...
+   checklist: Maybe he would miss the weak notes. (p. 266)
+   checklist: Say might: your answer is a possibility. (p. 266)
+   talk: Why does the narrator mention how near Little John is?
+[judge] What part of Robin’s character should his friends remember most?
+   premise: No, good comrade,” answered Robin Hood gently, “I cannot grant such a request. We must forgive all our enemies. (p. 267)
+   premise: And with one last mighty effort he sped his shaft out the open window, straight and true, as in the days of old, till it struck the largest oak of them all and dropped in the shadow of the trees. (p. 267)
+   premise: They buried him where his last arrow had fallen and set up a stone to mark the spot. (p. 269)
+   starter: I would remember... because...
+   checklist: Use two story details to support your opinion. (p. 267-269)
+   checklist: Different choices can be supported. (p. 267-269)
+   talk: Would you emphasize his skill, his friendships, or his forgiveness?
+
+== PANELS ==
+--- panel 1 (Reader p. 261)
+  caption: Robin’s men serve King Richard as Royal Archers.
+  alt text: Robin and King Richard confer in the countryside.
+--- panel 2 (Reader p. 261)
+  caption: Robin brings his Countess to London.
+  alt text: Robin and Marian walk together inside a palace.
+--- panel 3 (Reader p. 261-262)
+  caption: Half the archers stay in London; half guard Sherwood.
+  alt text: Archers walk through Sherwood Forest.
+--- panel 4 (Reader p. 262)
+  caption: Robin longs for the greenwood and his yeomen.
+  alt text: Robin gazes wistfully from a palace window.
+--- panel 5 (Reader p. 262)
+  caption: Watching lads practise, Robin worries about his skill.
+  alt text: Robin watches two lads practising archery.
+  Robin Hood: I fear my hand is losing its skill!
+--- panel 6 (Reader p. 262)
+  caption: Robin gets leave to travel abroad with Marian.
+  alt text: Robin and Marian travel along a quiet country path.
+--- panel 7 (Reader p. 262)
+  caption: Marian dies of a plague in an Eastern land. They have been married five years.
+  alt text: Robin sits alone in grief.
+--- panel 8 (Reader p. 262)
+  caption: Robin returns to London seeking active service. Richard is away and Prince John is Regent.
+  alt text: Robin stands before Prince John at court.
+--- panel 9 (Reader p. 263)
+  caption: Prince John sarcastically mocks Robin’s past life in Sherwood.
+  alt text: Prince John speaks coldly to Robin.
+  Prince John: Go into Sherwood Forest and kill more of the King’s deer.
+--- panel 10 (Reader p. 263)
+  caption: Robin answers hotly. Prince John orders him imprisoned in the Tower.
+  alt text: Robin waits behind a barred prison door.
+--- panel 11 (Reader p. 263)
+  caption: Will Stutely and the Royal Archers free Robin. Together they flee to the greenwood.
+  alt text: Robin and Will Stutely walk free toward the trees.
+--- panel 12 (Reader p. 263)
+  caption: Robin sounds his familiar horn.
+  alt text: Robin sounds his familiar horn in Sherwood.
+--- panel 13 (Reader p. 263)
+  caption: The men who stayed in Sherwood joyfully greet Robin.
+  alt text: Two foresters embrace Robin in welcome.
+--- panel 14 (Reader p. 263)
+  caption: They renounce loyalty to Prince John and wait quietly for King Richard.
+  alt text: Robin sits peacefully with his men.
+--- panel 15 (Reader p. 264)
+  caption: News comes that King Richard has died abroad and King John now reigns.
+  alt text: Robin listens with a solemn face in Sherwood.
+--- panel 16 (Reader p. 264)
+  caption: Little John returns. King John has removed him as Sheriff.
+  alt text: Robin embraces Little John in the greenwood.
+  Little John: I have long desired to join you here again.
+--- panel 17 (Reader p. 264)
+  caption: King John sends so many scouting parties that the outlaws leave Sherwood for Derbyshire.
+  alt text: Robin leads his men along a wooded path.
+--- panel 18 (Reader p. 264)
+  caption: Robin has been hurt in a skirmish. Though the cut seems to heal, a fever weakens him.
+  alt text: A tired Robin rests fully clothed.
+--- panel 19 (Reader p. 264-265)
+  caption: Near Kirklees Abbey, Robin becomes faint. He dismounts and knocks.
+  alt text: Robin stands at the abbey gate as a woman peers out.
+--- panel 20 (Reader p. 265)
+  caption: Robin identifies himself and asks for help with his fever.
+  alt text: Robin speaks wearily to the abbess.
+  Robin Hood: I am ill of a fever and need help.
+--- panel 21 (Reader p. 265)
+  caption: She admits Robin, helps him upstairs and bathes his face.
+  alt text: The abbess bathes Robin’s face with a cloth.
+--- panel 22 (Reader p. 265)
+  caption: The abbess says that bleeding him will lower his fever. This is her claim in the story.
+  alt text: The abbess speaks while Robin rests; no treatment is shown.
+  Abbess: Your fever will sink, if you are bled.
+--- panel 23 (Reader p. 265)
+  caption: After being bled, Robin sleeps nearly all day and wakes exhausted from blood loss.
+  alt text: Robin sits awake and exhausted, his arms covered.
+--- panel 24 (Reader p. 265-266)
+  caption: The story gives two accounts: kindness, or revenge by the former Sheriff’s daughter. It does not settle which is true.
+  alt text: An empty abbey corridor gives no clue to the abbess’s motive.
+--- panel 25 (Reader p. 266)
+  caption: No one answers Robin’s call. He looks toward the forest but is too weak to leap down.
+  alt text: Robin looks toward the forest from a safe place inside the window.
+--- panel 26 (Reader p. 266)
+  caption: Robin blows three weak blasts on his horn.
+  alt text: Robin blows his horn weakly.
+--- panel 27 (Reader p. 266)
+  caption: Little John is nearby in the forest and hears the notes.
+  alt text: Little John rises urgently in the nearby forest.
+  Little John: I fear my master is near dead!
+--- panel 28 (Reader p. 266)
+  caption: Getting no reply, Little John breaks in and reaches Robin’s room.
+  alt text: Little John arrives through Robin’s doorway.
+--- panel 29 (Reader p. 267)
+  caption: Little John fears treachery and asks to burn Kirklees Hall and its nunnery.
+  alt text: Little John speaks in grief to Robin.
+  Little John: Let me burn Kirklees Hall and its nunnery.
+--- panel 30 (Reader p. 267)
+  caption: Robin refuses. He says they must forgive their enemies.
+  alt text: Robin gently addresses Little John.
+  Robin Hood: We must forgive all our enemies.
+--- panel 31 (Reader p. 267)
+  caption: Little John’s tears wet Robin’s hand. Robin rallies and takes his friend’s arm.
+  alt text: Little John cries while Robin takes his arm.
+--- panel 32 (Reader p. 267)
+  caption: Robin asks Little John to lift him and prepare his bow and arrow.
+  alt text: Little John supports Robin beside the window with the bow.
+  Robin Hood: Give me my good yew bow.
+--- panel 33 (Reader p. 267)
+  caption: Robin’s arrow strikes the largest oak and drops into its shadow. He has chosen where his grave should be.
+  alt text: An arrow drops into the shade of a large oak.
+--- panel 34 (Reader p. 267-269)
+  caption: Robin asks that his bow be laid beside him.
+  alt text: Robin speaks softly to Little John, with his bow nearby.
+  Robin Hood: Lay me with my bent bow at my side.
+--- panel 35 (Reader p. 269)
+  caption: Robin seems to think he is back with his friends and Marian. Then he dies.
+  alt text: Robin’s eyes brighten as he looks into the distance.
+  Robin Hood: Marian! My Marian—come at last!
+--- panel 36 (Reader p. 269)
+  caption: His friends bury Robin where his arrow fell and mark the spot with a stone. The epitaph remembers his archery and his band.
+  alt text: A simple stone stands in the quiet shade of oak trees.
+--- vocabulary pomp: A grand public display or ceremony.
+--- vocabulary Regent: A person who rules while the king is away.
+--- vocabulary renounced: Gave up or rejected.
+--- vocabulary skirmishes: Small fights between opposing groups.
+--- vocabulary ebbed: Gradually became less.
+--- vocabulary abbess: The woman in charge of an abbey of nuns.
+--- vocabulary treachery: Betrayal of someone’s trust.
+--- vocabulary rallied: Recovered some strength.
+--- true/false 1: Half the Royal Archers returned to Sherwood. Half returned to guard the King’s preserves. (p. 261-262).
+--- true/false 2: Marian died of a plague. Marian sickened of a plague and died. (p. 262).
+--- true/false 3: Will Stutely freed Robin alone. Will Stutely and the Royal Archers freed him. (p. 263).
+--- true/false 4: The band waited for Prince John to come home. They waited for King Richard. (p. 263).
+--- true/false 5: King John removed Little John as Sheriff. Little John said King John had removed him. (p. 264).
+--- true/false 6: Robin knocked at the abbey gate. Robin dismounted and knocked. (p. 264-265).
+--- true/false 7: The book settles that the abbess acted for revenge. Some say kindness; others say revenge. (p. 265-266).
+--- true/false 8: Robin blew three strong blasts at the abbey. The three blasts were weak. (p. 266).
+--- true/false 9: Robin agreed to burn the nunnery. Robin refused and said they must forgive all enemies. (p. 267).
+--- true/false 10: A stone marked Robin’s grave. His friends set up a stone to mark the spot. (p. 269).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab pomp: Authored child-level definition; Reader uses word on p261 without defining it.
+  vocab Regent: Authored child-level definition; Reader uses word on p262 without defining it.
+  vocab renounced: Authored child-level definition; Reader uses word on p263 without defining it.
+  vocab skirmishes: Authored child-level definition; Reader uses word on p264 without defining it.
+  vocab ebbed: Authored child-level definition; Reader uses word on p264 without defining it.
+  vocab abbess: Authored child-level definition; Reader uses word on p265 without defining it.
+  vocab treachery: Authored child-level definition; Reader uses word on p267 without defining it.
+  vocab rallied: Authored child-level definition; Reader uses word on p267 without defining it.
+  neg mc-7: Harming no one does not negate their waiting for King Richard.
+  neg mc-10: Did not seem serious describes the cut; fever is explicitly present.
+  neg mc-14: Would never have been heard is a counterfactual; Little John was explicitly nearby.
+  neg mc-15: Refusal concerns burning the nunnery; forgiveness is explicitly urged.
+  comicSays speakers (confirm each is one person): Abbess, Little John, Prince John, Robin Hood
