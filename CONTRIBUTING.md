@@ -89,3 +89,4 @@ env -u CLOUDFLARE_API_TOKEN -u CF_API_TOKEN wrangler pages deploy publish/web --
 Check the preview in a browser before running `publish/deploy-web.sh` for production. A normal `publish/push.sh` publishes the configured web target and also mirrors the kid site. Its Mac account and host come from the ignored `private/config.env` file as `HER_MAC`; there is no default host. The local `PUSH_DEST` override is for transport tests. Never commit the private configuration.
 
 Use `111813+cherian@users.noreply.github.com` as the repository commit email. Before a public push, inspect `git log --format='%an %ae %cn %ce'` and scan the diff for secrets and personal information. Merged chapter contributions go live on the next publishing run.
+
