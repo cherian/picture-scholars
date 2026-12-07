@@ -1,0 +1,29 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "1f47f017aeb62d0297dcbfb702b594ca836d7d0f4df3c2b19a4a3d517ec08a53",
+ "reviewed_at": "2026-12-06T13:37:32",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "panel 9",
+   "problem": "Likelihood 5/5; impact 1/5. The caption adds that al-Khwarizmi is a different person from the Prophet Muhammad. Although accurate, this fact is not stated in the supplied book chapter.",
+   "quote": "One mathematician, Muhammad al-Khwarizmi, created an entirely new form of mathematics—algebra.",
+   "page": "p. 29",
+   "fix": "Delete the sentence “He is a different person from the Prophet Muhammad.”",
+   "id": "F1",
+   "status": "open"
+  },
+  {
+   "severity": "medium",
+   "item": "timeline",
+   "problem": "Likelihood 5/5; impact 3/5. The 750–1200 range comes from the timeline metadata, not the book. The book does not date European awareness of Islamic knowledge to 750.",
+   "quote": "By 1150, European doctors were reading translations of Ibn Sina’s medical encyclopedia and philosophical works. By 1200, Europeans had been introduced to algebra.",
+   "page": "p. 31",
+   "fix": "Replace the timeline array with [{\"year\":\"By 1150\",\"text\":\"European doctors were reading translations of Ibn Sina’s medical encyclopedia and philosophical works.\"},{\"year\":\"By 1200\",\"text\":\"Europeans had been introduced to algebra.\"}].",
+   "id": "R2",
+   "status": "rejected",
+   "reason": "The range 750-1200 and the wording are printed on the publisher's official Chapter 4 Timeline Card (TL PDF10, recorded in keys.json). Timeline entries are the official cards."
+  }
+ ]
+}

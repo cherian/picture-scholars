@@ -1,0 +1,77 @@
+{
+  "source": "Alice R. Marshall (2003), Treasure Island Teacher Guide, PDF pp. 17–17; original numbered questions 1, 2, 3, 4, 5.",
+  "answers": {},
+  "scoringKeyNote": "No official numbered MC/TF assessment or vocabulary exercise answer key is printed. Open responses below are verbatim guide text, not machine-scoring keys. Do not infer option indexes or fill answers.",
+  "studyResponses": {
+    "tg-ch04-q1": {
+      "id": "tg-ch04-q1",
+      "originalQuestionNumber": 1,
+      "guideChapterGroup": [
+        4
+      ],
+      "question": "Why won't the villagers help Jim and his mother?",
+      "sourcePdfPages": [
+        17
+      ],
+      "response": "Even the name \"Captain Flint\" scares them; besides, they've already seen smugglers around.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch04-q2": {
+      "id": "tg-ch04-q2",
+      "originalQuestionNumber": 2,
+      "guideChapterGroup": [
+        4
+      ],
+      "question": "Where does Jim find the key to the dead man's chest?",
+      "sourcePdfPages": [
+        17
+      ],
+      "response": "On a tarry string around Billy Bones's neck.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch04-q3": {
+      "id": "tg-ch04-q3",
+      "originalQuestionNumber": 3,
+      "guideChapterGroup": [
+        4
+      ],
+      "question": "What is the piece of paper near the captain's hand? What does it say? What does it look like?",
+      "sourcePdfPages": [
+        17
+      ],
+      "response": "It is the black spot. One side is colored black and the other says \"You have till ten tonight.\"",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch04-q4": {
+      "id": "tg-ch04-q4",
+      "originalQuestionNumber": 4,
+      "guideChapterGroup": [
+        4
+      ],
+      "question": "Why does Jim's mother take so long to count the money?",
+      "sourcePdfPages": [
+        17
+      ],
+      "response": "The coins are from all the countries of the world. She can count only the English coins, so that she must search through the moneybag.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch04-q5": {
+      "id": "tg-ch04-q5",
+      "originalQuestionNumber": 5,
+      "guideChapterGroup": [
+        4
+      ],
+      "question": "What does Jim take from the captain's chest?",
+      "sourcePdfPages": [
+        17
+      ],
+      "response": "He takes an oilskin packet, which he thinks must be valuable, though he doesn't yet know what is inside of it.",
+      "responseStatus": "printed-response"
+    }
+  },
+  "unansweredStudyQuestions": [],
+  "studyQuestionCount": 5,
+  "printedStudyResponseCount": 5,
+  "substantivePrintedStudyResponseCount": 5,
+  "officialScoringKeyCount": 0
+}

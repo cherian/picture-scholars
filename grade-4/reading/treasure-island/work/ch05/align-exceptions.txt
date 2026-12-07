@@ -1,0 +1,10 @@
+vocab|curiosity|Meaning written for this comic and checked in the Reader context, printed p. 30.
+vocab|shirking|Meaning written for this comic and checked in the Reader context, printed p. 31.
+vocab|lubbers|Meaning written for this comic and checked in the Reader context, printed p. 31.
+vocab|audible|Meaning written for this comic and checked in the Reader context, printed p. 32.
+vocab|pluck|Meaning written for this comic and checked in the Reader context, printed p. 32.
+vocab|doubloons|Meaning written for this comic and checked in the Reader context, printed p. 33.
+vocab|frenzy|Meaning written for this comic and checked in the Reader context, printed p. 33.
+vocab|revenue-officers|Meaning written for this comic and checked in the Reader context, printed p. 34-35.
+vocab|lugger|Meaning written for this comic and checked in the Reader context, printed p. 35.
+vocab|hamlet|Meaning written for this comic and checked in the Reader context, printed p. 35.

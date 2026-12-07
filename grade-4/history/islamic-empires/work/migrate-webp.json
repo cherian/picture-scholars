@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "unit": "grade-4/history/islamic-empires",
+  "chapters": {
+    "ch01-pillars-of-islam": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 19
+    },
+    "ch02-muhammad": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 19
+    },
+    "ch03-islamic-expansion": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 19
+    },
+    "ch04-islamic-culture": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 19
+    },
+    "ch05-crusades": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 19
+    }
+  },
+  "checks": {
+    "ch01-pillars-of-islam": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":23,\"panels\":21,\"bubbles\":22,\"scripts\":0}\nok   light 740 {\"imgs\":23,\"panels\":21,\"bubbles\":22,\"scripts\":0}\nok   light 660 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   light 390 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   dark 1280 {\"imgs\":23,\"panels\":21,\"bubbles\":22,\"scripts\":0}\nok   dark 740 {\"imgs\":23,\"panels\":21,\"bubbles\":22,\"scripts\":0}\nok   dark 660 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   dark 390 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 36 questions (0 choose-all), 9 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 14 core panels\nfill: 2 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 2 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (4 section(s), 21 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 2)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch02-muhammad": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   light 740 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   light 660 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   light 390 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   dark 1280 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   dark 740 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   dark 660 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   dark 390 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 31 questions (0 choose-all), 5 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 15 core panels\nfill: 2 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 2 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (3 section(s), 21 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 3)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch03-islamic-expansion": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   light 740 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   light 660 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   light 390 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   dark 1280 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   dark 740 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   dark 660 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   dark 390 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 31 questions (0 choose-all), 6 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 14 core panels\nfill: 2 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 2 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (4 section(s), 21 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 4)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch04-islamic-culture": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   light 740 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   light 660 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   light 390 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   dark 1280 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   dark 740 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   dark 660 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   dark 390 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 31 questions (0 choose-all), 6 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 15 core panels\nfill: 2 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 1 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (3 section(s), 21 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 5)\nSTUDY CHECK PASSED\n"
+      }
+    },
+    "ch05-crusades": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   light 740 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   light 660 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   light 390 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   dark 1280 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   dark 740 {\"imgs\":23,\"panels\":21,\"bubbles\":20,\"scripts\":0}\nok   dark 660 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nok   dark 390 {\"imgs\":23,\"panels\":21,\"bubbles\":0,\"scripts\":20}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 32 questions (0 choose-all), 6 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 15 core panels\nfill: 2 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 2 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (4 section(s), 21 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (back to History)\nSTUDY CHECK PASSED\n"
+      }
+    }
+  },
+  "complete": true
+}

@@ -1,0 +1,9 @@
+vocab|bearings|Meaning written for this comic and checked in the Reader context, printed p. 1.
+vocab|sea-chest|Meaning written for this comic and checked in the Reader context, printed p. 1-2.
+vocab|cove|Meaning written for this comic and checked in the Reader context, printed p. 2.
+vocab|berth|Meaning written for this comic and checked in the Reader context, printed p. 2.
+vocab|weather-eye|Meaning written for this comic and checked in the Reader context, printed p. 3.
+vocab|wage|Meaning written for this comic and checked in the Reader context, printed p. 3.
+vocab|magistrate|Meaning written for this comic and checked in the Reader context, printed p. 7.
+neg|mc-1|The opening sentence says keeping nothing back but the bearings. The positive answer correctly names the one withheld detail.
+neg|mc-12|Nothing but patches means the coat is covered in patches. The marked answer correctly says he patches it himself.

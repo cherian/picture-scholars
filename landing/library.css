@@ -1,4 +1,4 @@
-/* the all-chapters page: a plain table of contents for five books */
+/* the all-chapters page: a plain table of contents for every book */
 .top{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line)}
 .tname{font-size:28px;font-weight:700;line-height:1;letter-spacing:-.01em;color:var(--ink);text-decoration:none;min-height:44px;display:flex;align-items:center}
 .tgrade{border:1.5px solid var(--blue);border-radius:7px;color:var(--blue);font:700 14px/1 var(--sans);padding:6px 9px}
@@ -17,7 +17,7 @@ main .lede{font-size:21px;line-height:1.55}
 .cover img{display:block;width:100%;height:auto}
 .cover span{position:absolute;left:26%;right:12%;text-align:center}
 .ct{top:6.5%;height:20%;display:flex;align-items:center;justify-content:center;font-size:9.6cqw;font-weight:700;line-height:1.02;letter-spacing:-.01em;color:var(--cover-ink);text-wrap:balance}
-#structures-and-functions .ct{font-size:7.4cqw}
+#structures-and-functions .ct,#islamic-empires .ct{font-size:7.4cqw}
 .cm{top:27.5%;font-size:max(11px,5.2cqw);line-height:1.1;color:var(--cover-muted);white-space:nowrap}
 .chapters h2{margin:0 0 .15em}
 .chapters h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.18em}

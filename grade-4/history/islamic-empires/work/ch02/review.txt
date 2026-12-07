@@ -1,0 +1,330 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] In which city was Muhammad born?
+     Medina
+   * Mecca
+     Cairo
+     Damascus
+   evidence: Muhammad was born in the Arabian city of Mecca more than 1,400 years ago, in about 570 CE.
+   explanation shown to the child: Muhammad was born in the Arabian city of Mecca. (p. 12)
+[mc-2] Who raised Muhammad?
+     His father
+     A king
+   * His uncle
+     A teacher in Cairo
+   evidence: He was raised by his uncle.
+   explanation shown to the child: His father died shortly before he was born, and he was raised by his uncle. (p. 12)
+[mc-3] What did the clans argue about?
+   * Who would replace the stone
+     Who owned the most camels
+     Where to build a market
+     When to leave for Medina
+   evidence: These clans argued over which one would have the privilege of replacing the stone.
+   explanation shown to the child: Each clan wanted the privilege of replacing the stone. (p. 14)
+[mc-4] Where did Muhammad place the sacred stone?
+     Inside a clay jar
+     On top of the wall
+     On a camel’s back
+   * In the middle of his cloak
+   evidence: He took off his cloak and spread it on the ground. He placed the sacred stone in the middle of it.
+   explanation shown to the child: He spread his cloak on the ground and placed the stone in the middle of it. (p. 14)
+[mc-5] In what year did Muhammad have his first vision?
+     570
+   * 610
+     613
+     622
+   evidence: In 610, while meditating, Muhammad had a vision.
+   explanation shown to the child: He had a vision in 610, while meditating. (p. 15)
+[mc-6] What did Muhammad teach about all believers?
+   * They were equal in God’s eyes
+     They should become traders
+     They had to live in Mecca
+     They should worship statues
+   evidence: Muhammad also taught that all believers were equal in God’s eyes.
+   explanation shown to the child: He taught that all believers were equal in God’s eyes. (p. 15)
+[mc-7] What did Muhammad say the rich must do?
+     Build a larger shrine
+     Move away from Mecca
+   * Share their wealth with the poor
+     Pay the clan leaders
+   evidence: The rich, he said, must share their wealth with the poor.
+   explanation shown to the child: He said the rich must share their wealth with the poor. (p. 15)
+[mc-8] Who invited Muhammad and his followers to Medina?
+     The angel Gabriel
+     His uncle
+     The merchants of Mecca
+   * Two Arab clans
+   evidence: Muhammad and his followers were invited by two Arab clans to move to Medina, a town two hundred or so miles north of Mecca.
+   explanation shown to the child: Two Arab clans invited them to move to Medina. (p. 16)
+[mc-9] Who traveled with Muhammad when he secretly left Mecca?
+     A large army
+   * A trusted friend
+     All the clan leaders
+     A group of merchants
+   evidence: In September 622, when he learned of his enemies’ plans, Muhammad and a trusted friend secretly left Mecca.
+   explanation shown to the child: Muhammad and a trusted friend secretly left Mecca. (p. 17)
+[mc-10] What dates from the year of the Hegira?
+   * The Muslim calendar
+     The building of the Kaaba
+     The great flood
+     The market in Mecca
+   evidence: The Muslim calendar dates from the year in which the Hegira took place.
+   explanation shown to the child: The Muslim calendar dates from the year of the Hegira. (p. 17)
+[mc-unit-q5] A group of families claiming a common ancestor is called a
+     kingdom.
+   * clan.
+     dynasty.
+     caravan.
+   evidence: (official item)
+   explanation shown to the child: Many clans lived in Mecca. (p. 14)
+[mc-unit-q6] Who is the main prophet of Islam?
+     Ali
+   * Muhammad
+     Yusuf
+     Khalid
+   evidence: (official item)
+   explanation shown to the child: Muhammad’s family and friends told him he was meant to be a prophet. (p. 15)
+[mc-unit-q7] The Hegira was
+     the city to which Muhammad and his followers moved.
+   * Muhammad’s escape to Medina.
+     an extraordinary effort and struggle.
+     the name of the chief clan of Mecca.
+   evidence: (official item)
+   explanation shown to the child: The Hegira was the escape from Mecca to Medina. (p. 17)
+[mc-unit-q14] Match the word to its meaning: meditate
+     to change from one belief or religion to another
+     a high tower on a mosque, from which Muslims may be called to prayer
+     related to religion; holy
+   * to think quietly or carefully about something
+     a religious official who calls Muslims to prayer
+     a place of worship for Muslims
+     a journey undertaken for a religious purpose
+     a person who does not accept or follow the ideas of a particular religion
+     someone chosen by God to bring a message to people
+   evidence: (official item)
+   explanation shown to the child: Muhammad had a vision while meditating. (p. 15)
+[mc-unit-q18] Match the word to its meaning: sacred
+     to change from one belief or religion to another
+     a high tower on a mosque, from which Muslims may be called to prayer
+   * related to religion; holy
+     to think quietly or carefully about something
+     a religious official who calls Muslims to prayer
+     a place of worship for Muslims
+     a journey undertaken for a religious purpose
+     a person who does not accept or follow the ideas of a particular religion
+     someone chosen by God to bring a message to people
+   evidence: (official item)
+   explanation shown to the child: The Kaaba is a holy shrine that houses a sacred black stone. (p. 14)
+
+== FACT OR FIB ==
+[tf-1] Muhammad grew up to become a trader.  -> True   evidence: Muhammad grew up to become a well-respected trader in his community.
+[tf-2] A fire badly damaged the Kaaba.  -> False   evidence: One year, floodwaters badly damaged the Kaaba.
+[tf-3] Muhammad was the next man to enter the courtyard.  -> True   evidence: Muhammad was the next man to enter.
+[tf-4] One clan leader lifted the stone by himself.  -> False   evidence: Carefully, they lifted the stone to its place in the wall.
+[tf-5] Muhammad believed the angel Gabriel appeared to him.  -> True   evidence: He believed the angel Gabriel, a messenger from God, appeared to him.
+[tf-6] Muhammad warned that people would be judged by their wealth.  -> False   evidence: He warned people that they would be judged by their actions, not by their wealth.
+[tf-7] Medina is north of Mecca.  -> True   evidence: Muhammad and his followers were invited by two Arab clans to move to Medina, a town two hundred or so miles north of Mecca.
+[tf-8] Muhammad left Mecca before most of his followers did.  -> False   evidence: But Muhammad himself remained in Mecca.
+
+== ORDER ==
+  Muhammad is born in Mecca.
+     evidence: Muhammad was born in the Arabian city of Mecca more than 1,400 years ago, in about 570 CE.
+  He has a vision while meditating.
+     evidence: In 610, while meditating, Muhammad had a vision.
+  He begins sharing the messages he received.
+     evidence: In 613, after a second vision, Muhammad began sharing the messages he received.
+  He and a trusted friend secretly leave Mecca.
+     evidence: In September 622, when he learned of his enemies’ plans, Muhammad and a trusted friend secretly left Mecca.
+
+== CAUSE -> EFFECT ==
+  A flood hit the Kaaba.  =>  The sacred stone was knocked loose from its special place.
+     evidence: The flood knocked the stone loose from its special place in one of the Kaaba’s walls.
+  The clans could not agree.  =>  They let the next man who entered the courtyard decide.
+     evidence: They could not agree. They decided that the next man who entered the courtyard would decide.
+  Muhammad learned of his enemies’ plans.  =>  He secretly left with a trusted friend.
+     evidence: In September 622, when he learned of his enemies’ plans, Muhammad and a trusted friend secretly left Mecca.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank fill-bank-1: words = ['floodwaters', 'stone', 'teacher', 'uncle', 'unique']
+bank fill-bank-2: words = ['calendar', 'equal', 'garden', 'routes', 'thoughtful']
+[fill-1-1] (book, p. 12) He was raised by his ___.
+   -> ['uncle']
+[fill-1-2] (book, p. 14) One year, ___ badly damaged the Kaaba.
+   -> ['floodwaters']
+[fill-1-3] (book, p. 14) He found a ___ solution.
+   -> ['unique']
+[fill-1-4] (book, p. 15) Carefully, they lifted the ___ to its place in the wall.
+   -> ['stone']
+[fill-2-1] (book, p. 15) Muhammad was a ___ man.
+   -> ['thoughtful']
+[fill-2-2] (book, p. 15) Muhammad also taught that all believers were ___ in God’s eyes.
+   -> ['equal']
+[fill-2-3] (book, p. 17) They traveled on little-used ___ to Medina.
+   -> ['routes']
+[fill-2-4] (book, p. 17) The Muslim ___ dates from the year in which the Hegira took place.
+   -> ['calendar']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) What is the story that Muslims tell about Muhammad and a problem in the Kaaba? How did Muhammad solve the problem?
+   model: The problem was that a flood knocked a stone loose from one of the Kaaba’s walls. Since the Kaaba is a holy shrine, every clan wanted the honor of putting the stone back in its proper place. Muhammad solved the problem by having the clans cooperate to replace the stone. He put the stone on top of his cloak and asked all of the clan leaders to lift it together to put it back in the wall.
+   mention: The flood, the loose stone, and how the clans argued. (p. 14)
+   mention: The cloak and how the leaders lifted it together. (p. 14-15)
+[qa-2] (tg) How did the story show that Muhammad possessed the necessary qualities for a good leader?
+   model: The story shows that Muhammad was thoughtful, creative, and intelligent in coming up with a solution to the problem that did not favor just one clan. He was able to think of a way to get all of the clans to cooperate, so that all were happy.
+   mention: A word that describes him, such as thoughtful. (p. 15)
+   mention: How all the clan leaders lifted the stone. (p. 14-15)
+[qa-3] CORE (tg) What were the main points of Muhammad’s message?
+   model: People should pray to Allah, who was the only God; all believers were equal; the rich should share their wealth with the poor; people would be judged by what they did, not how rich they were.
+   mention: One God, and all believers are equal. (p. 15)
+   mention: The rich must share. People are judged by their actions. (p. 15)
+[qa-4] CORE (sample) Why were some people unhappy with Muhammad’s messages?
+   model: People of many faiths came to Mecca to worship their gods at the Kaaba, and they spent a lot of money there. Some people were worried that these visitors would not come if the people of Mecca worshipped only Allah.
+   mention: Why visitors came to Mecca. (p. 15)
+   mention: The money they spent there. (p. 15)
+[qa-5] CORE (tg) Why did Muhammad leave Mecca?
+   model: Muhammad’s enemies were plotting to kill him because they did not like what he had to say.
+   mention: What his enemies planned. (p. 17)
+   mention: Why they were upset. (p. 17)
+[qa-6] (sample) How is the Hegira honored today in the Muslim world?
+   model: The Muslim calendar dates from the year in which the Hegira took place.
+   mention: What the Hegira was. (p. 17)
+   mention: What the Muslim calendar dates from. (p. 17)
+
+== DEEP QUESTIONS ==
+[why] Why did the clans need someone else to decide about the stone?
+   premise: These clans argued over which one would have the privilege of replacing the stone. (p. 14)
+   premise: They could not agree. (p. 14)
+   starter: The clans needed help because...
+   checklist: Each clan wanted the privilege of replacing the stone. (p. 14)
+   checklist: They could not agree. (p. 14)
+   talk: When have you needed someone else to help settle an argument?
+[compare] How did some people of Mecca and many people of Medina treat Muhammad differently?
+   premise: Some Meccans were so upset by Muhammad’s teaching that they planned to kill him. (p. 17)
+   premise: Many people in Medina welcomed Muhammad. (p. 17)
+   starter: In Mecca, some people... In Medina, many people...
+   checklist: Some Meccans were upset by his teaching. (p. 17)
+   checklist: Many people in Medina welcomed him. (p. 17)
+   talk: What makes a new person feel welcome?
+[whatif] What might have happened if Muhammad had chosen just one clan to replace the stone?
+   premise: These clans argued over which one would have the privilege of replacing the stone. (p. 14)
+   premise: The clan leaders praised him for his solution to a difficult problem. (p. 15)
+   starter: If he had chosen one clan, the others might...
+   checklist: Maybe the other clans would still argue. (p. 14)
+   checklist: Maybe the leaders would not all praise the solution. (p. 15)
+   talk: How can you solve a problem so that everyone gets to help?
+[judge] Which shows more about Muhammad’s character: the story of the stone or his message about sharing?
+   premise: He found a unique solution. (p. 14)
+   premise: The rich, he said, must share their wealth with the poor. (p. 15)
+   starter: I think... shows more because...
+   checklist: Use how he solved the problem of the stone. (p. 14-15)
+   checklist: Use what he said about the rich and the poor. Either opinion can work. (p. 15)
+   talk: What do people’s choices tell you about them?
+
+== PANELS ==
+--- panel 1 (Reader p. 12)
+  caption: Our story begins in Mecca, a city in Arabia, more than 1,400 years ago. Muhammad was born there in about 570 CE.
+  alt text: The small desert town of Mecca at sunrise.
+  Storyteller: This is Mecca, more than 1,400 years ago.
+--- panel 2 (Reader p. 12)
+  caption: Muhammad’s father died shortly before he was born. In Arabian tribal society, that made him an orphan. His uncle raised him.
+  alt text: A lamp glows on the step of a small mud-brick house.
+  Storyteller: His uncle gave him a home.
+--- panel 3 (Reader p. 12)
+  caption: Muhammad grew up to be a trader. A trader buys and sells things. The people in his community respected him.
+  alt text: Three camels rest beside cloth, jars, and baskets ready for trade.
+  Storyteller: He became a trader people respected.
+--- panel 4 (Reader p. 14)
+  caption: Muslims tell a story to show why people respected Muhammad. One year, a flood badly damaged the Kaaba, the holy shrine in Mecca.
+  alt text: Brown floodwater swirls around the Kaaba under dark clouds.
+  Storyteller: The floodwater has reached the Kaaba!
+--- panel 5 (Reader p. 14)
+  caption: The Kaaba holds a sacred black stone. The flood knocked the stone loose from its special place in the wall.
+  alt text: A smooth black stone lies on wet sand below an empty hollow in the wall.
+  Storyteller: The sacred stone has come loose.
+--- panel 6 (Reader p. 14)
+  caption: Many clans, or groups of families, lived in Mecca. Each clan wanted the honor of putting the stone back. They argued and argued.
+  alt text: Four clan leaders argue around the black stone on the sand.
+  Clan leader: Our clan should put the stone back!
+--- panel 7 (Reader p. 14)
+  caption: The clans could not agree. So they made a plan. The next man to enter the courtyard would decide for them. That man was Muhammad.
+  alt text: The four leaders watch an empty gateway and wait.
+  Clan leader: The next man to come in will decide.
+--- panel 8 (Reader p. 14)
+  caption: Muhammad found a unique, or one-of-a-kind, answer. He spread his cloak on the ground and placed the sacred stone in the middle.
+  alt text: The black stone rests in the middle of a cloak spread on the sand.
+  Storyteller: Look! The stone is in the middle of the cloak.
+--- panel 9 (Reader p. 14-15)
+  caption: Then every clan leader could help. They held the ends of the cloak and carefully lifted the stone together.
+  alt text: Four clan leaders each hold a corner of the cloak and lift the stone together.
+  Clan leader: All together now. Lift!
+--- panel 10 (Reader p. 15)
+  caption: Muhammad gently slid the stone into its place. The clan leaders praised him. He had solved a difficult problem.
+  alt text: The clan leaders smile beside the stone, which is back in the wall.
+  Clan leader: What a good solution! Every clan helped.
+--- panel 11 (Reader p. 15)
+  caption: Muhammad often went off by himself to think about life. In 610, while he was meditating, he had a vision. He believed the angel Gabriel told him he was to be God’s messenger.
+  alt text: A quiet, empty desert hilltop under a sky full of stars.
+  Storyteller: He often came to quiet places to think.
+--- panel 12 (Reader p. 15)
+  caption: At first, he was confused and frightened. His wife, some family members, and friends reassured him. They told him he was meant to be a prophet.
+  alt text: Warm light shines from one small house at night.
+  Storyteller: His family and friends gave him courage.
+--- panel 13 (Reader p. 15)
+  caption: In 613, after a second vision, Muhammad began sharing the messages. He said there was only one God, Allah. He taught that all believers were equal in God’s eyes.
+  alt text: Five people, rich and poor, stand side by side as equals.
+  Follower: Rich or poor, we are equal in God’s eyes.
+--- panel 14 (Reader p. 15)
+  caption: Muhammad said the rich must share with the poor. He warned that people would be judged by their actions, not by their wealth.
+  alt text: A wealthy woman gives a basket of food to a poor mother.
+  Follower: Please take this. We must share what we have.
+--- panel 15 (Reader p. 15-16)
+  caption: Many people opposed the messages. Visitors of many faiths spent a lot of money in Mecca. Would they still come if the city worshipped only Allah?
+  alt text: Two worried merchants talk at their market stall.
+  Merchant: What if the visitors stop coming to Mecca?
+--- panel 16 (Reader p. 16)
+  caption: Muhammad worried that his followers were not safe. Two Arab clans invited them to Medina. In July 622, most of his followers left Mecca, but Muhammad stayed behind.
+  alt text: Families walk away from town with loaded camels at dawn.
+  Follower: I hope we will be safe in Medina.
+--- panel 17 (Reader p. 16)
+  caption: Find both towns on the map. Medina is about two hundred miles north of Mecca.
+  alt text: A map with pins for Mecca and Medina on the Arabian Peninsula.
+  Map guide: Go north from pin 1 to pin 2.
+--- panel 18 (Reader p. 17)
+  caption: Some people in Mecca planned to kill Muhammad. In September 622, he learned of the plan. He and a trusted friend secretly left and took little-used routes.
+  alt text: An empty, narrow track winds through desert hills at night.
+  Storyteller: They chose a path that few people used.
+--- panel 19 (Reader p. 17)
+  caption: Many people in Medina welcomed Muhammad. Some of them followed other religions, such as the Jewish people, who followed Judaism.
+  alt text: Smiling people wave in welcome under the palm trees of Medina.
+  Neighbor: Welcome to Medina!
+--- panel 20 (Reader p. 17)
+  caption: The escape from Mecca to Medina is called the Hegira. It is so important that the Muslim calendar dates from the year it took place.
+  alt text: A crescent moon shines over the rooftops and palms of Medina.
+  Storyteller: The Muslim calendar dates from this year.
+--- vocabulary sacred: related to religion; holy
+--- vocabulary clan: a group of families claiming a common ancestor
+--- vocabulary meditate: to think quietly or carefully about something
+--- map hegira title: Map key: Mecca and Medina, on the Arabian Peninsula (the shaded area; the outline is approximate)
+--- map hegira pin 1: Mecca, where the Hegira began
+--- map hegira pin 2: Medina, two hundred or so miles north of Mecca
+--- true/false 1: Muhammad grew up to become a trader. True. He was a well-respected trader. (p. 12)
+--- true/false 2: A fire badly damaged the Kaaba. Fib. Floodwaters badly damaged the Kaaba. (p. 14)
+--- true/false 3: Muhammad was the next man to enter the courtyard. True. So Muhammad would decide what to do. (p. 14)
+--- true/false 4: One clan leader lifted the stone by himself. Fib. The clan leaders lifted the stone together. (p. 15)
+--- true/false 5: Muhammad believed the angel Gabriel appeared to him. True. Gabriel told him he was to be God’s messenger. (p. 15)
+--- true/false 6: Muhammad warned that people would be judged by their wealth. Fib. He said they would be judged by their actions. (p. 15)
+--- true/false 7: Medina is north of Mecca. True. It is a town two hundred or so miles north of Mecca. (p. 16)
+--- true/false 8: Muhammad left Mecca before most of his followers did. Fib. Most of his followers left in July 622, but Muhammad remained in Mecca. (p. 16)
+--- big question: The story shows that Muhammad was thoughtful and fair. He found a solution that let every clan help, and the clan leaders praised him for it.
+--- big question reason: He was thoughtful He thought of a unique solution to a difficult problem.
+--- big question reason: He was fair He let all of the clan leaders lift the stone together.
+--- big question reason: He earned praise The clan leaders praised him for his solution.
+--- timeline: 622 In 622 CE, Muhammad and his followers escaped to Medina (the Hegira).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  comicSays speakers (confirm each is one person): Clan leader, Follower, Merchant, Neighbor
+  count pictures: The user chose about 20 pictures per chapter for this unit (2026-12-06) to limit picture-making cost; every Reader section is still covered, and the questions and games keep the full standard.

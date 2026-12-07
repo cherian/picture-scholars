@@ -1,0 +1,64 @@
+{
+  "source": "Alice R. Marshall (2003), Treasure Island Teacher Guide, PDF pp. 20–20; original numbered questions 1, 2, 3, 4.",
+  "answers": {},
+  "scoringKeyNote": "No official numbered MC/TF assessment or vocabulary exercise answer key is printed. Open responses below are verbatim guide text, not machine-scoring keys. Do not infer option indexes or fill answers.",
+  "studyResponses": {
+    "tg-ch05-q1": {
+      "id": "tg-ch05-q1",
+      "originalQuestionNumber": 1,
+      "guideChapterGroup": [
+        5
+      ],
+      "question": "How do the buccaneers react to finding out that Billy Bones is dead?",
+      "sourcePdfPages": [
+        20
+      ],
+      "response": "They don’t care. When they tell Pew that he is dead, he just orders some to search his body and others to search for the chest.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch05-q2": {
+      "id": "tg-ch05-q2",
+      "originalQuestionNumber": 2,
+      "guideChapterGroup": [
+        5
+      ],
+      "question": "What are Pew and his men looking for?",
+      "sourcePdfPages": [
+        20
+      ],
+      "response": "They are looking for \"Flint's fist,\" apparently a treasure map.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch05-q3": {
+      "id": "tg-ch05-q3",
+      "originalQuestionNumber": 3,
+      "guideChapterGroup": [
+        5
+      ],
+      "question": "Why does Pew begin to strike the other men?",
+      "sourcePdfPages": [
+        20
+      ],
+      "response": "They want to leave after hearing the second warning. They are satisfied with the doubloons, but Pew says,\" You have your hands on thousands, you fools, and you hang a leg! You'd be as rich as kings if you could find it, and you stand there skulking.\" He is so angry at their lack of courage that he lashes out at them with his stick.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch05-q4": {
+      "id": "tg-ch05-q4",
+      "originalQuestionNumber": 4,
+      "guideChapterGroup": [
+        5
+      ],
+      "question": "How does Pew die?",
+      "sourcePdfPages": [
+        20
+      ],
+      "response": "In a frenzy and deserted by his men, he runs into the path of revenue officers and the boy who was sent to the doctor. He is trampled to death by their horses.",
+      "responseStatus": "printed-response"
+    }
+  },
+  "unansweredStudyQuestions": [],
+  "studyQuestionCount": 4,
+  "printedStudyResponseCount": 4,
+  "substantivePrintedStudyResponseCount": 4,
+  "officialScoringKeyCount": 0
+}

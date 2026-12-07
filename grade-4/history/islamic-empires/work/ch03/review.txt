@@ -1,0 +1,328 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What did Muhammad concentrate on in Medina?
+     Digging gold mines
+   * Building a community
+     Sailing to Spain
+     Writing laws for Rome
+   evidence: He concentrated on building a community among the people of Medina.
+   explanation shown to the child: He concentrated on building a community among the people of Medina. (p. 18)
+[mc-2] How did Muhammad have Muslims called to prayer?
+     With a ram’s horn
+     With wooden clappers
+     With a large drum
+   * By a crier, or muezzin
+   evidence: Muhammad appointed a crier, or muezzin, to call Muslim believers to prayer.
+   explanation shown to the child: Muhammad appointed a crier, or muezzin. (p. 18)
+[mc-3] Which day did Muslims choose as their holy day?
+   * Friday
+     Saturday
+     Sunday
+     Monday
+   evidence: Muslims chose Friday.
+   explanation shown to the child: Muslims chose Friday. Jews set aside Saturday, and Christians chose Sunday. (p. 20)
+[mc-4] What did Muhammad do to the statues in the Kaaba?
+     He sold them
+     He moved them to Medina
+   * He destroyed them
+     He painted them
+   evidence: Muhammad destroyed the statues or idols of the many gods in the Kaaba.
+   explanation shown to the child: He destroyed the statues of the many gods. The Kaaba became a holy place for Islam’s God alone. (p. 21)
+[mc-5] How long did Muhammad live after his return to Mecca?
+   * Two more years
+     Ten more years
+     One more month
+     Forty more years
+   evidence: Muhammad lived two more years after his return to Mecca.
+   explanation shown to the child: He lived two more years after his return to Mecca. (p. 21)
+[mc-6] What was collected in the Koran?
+     The taxes of the empire
+     The maps of Arabia
+     The songs of the traders
+   * The revelations
+   evidence: After his death the revelations were collected in a single book, the Koran.
+   explanation shown to the child: After Muhammad’s death, the revelations were collected in a single book, the Koran. (p. 21)
+[mc-7] Whom did the elders of Medina choose?
+     Ali
+     Umar
+   * Abu Bakr
+     Khalid
+   evidence: The important elders of Medina chose Abu Bakr.
+   explanation shown to the child: The elders chose Abu Bakr, who became the first caliph. (p. 23)
+[mc-8] Who are the Shiite?
+     The merchants of Mecca
+   * The followers of Ali
+     The soldiers of Rome
+     The elders of Damascus
+   evidence: Within twenty-four years of Muhammad’s death, there was a civil war that created the two branches of Islam—the Shiite, who are the followers of Ali, and the Sunni.
+   explanation shown to the child: The Shiite are the followers of Ali. The other branch is the Sunni. (p. 23)
+[mc-9] What helped the Muslim warriors win the battle for Damascus?
+   * A strong wind
+     A deep river
+     A heavy snow
+     A dark night
+   evidence: a strong wind blew in from behind the Muslim troops, swirling dust and sand and blinding the enemy forces.
+   explanation shown to the child: A strong wind blew dust and sand, blinding the enemy forces. (pp. 23–24)
+[mc-10] How far west had Muslim rule spread?
+     To India
+     To China
+     To Persia
+   * Into Spain
+   evidence: It spread through North Africa and into Spain in the west.
+   explanation shown to the child: It spread through North Africa and into Spain in the west. (p. 24)
+[mc-11] Which language became the official language of the government?
+     Greek
+   * Arabic
+     Latin
+     Persian
+   evidence: They made Arabic the official language of the government.
+   explanation shown to the child: The caliphs made Arabic the official language. (p. 25)
+[mc-12] Who were known as “People of the Book”?
+     Traders and sailors
+     Warriors and elders
+   * Jews and Christians
+     Scholars and teachers
+   evidence: Jews and Christians were known as “People of the Book.”
+   explanation shown to the child: Jews and Christians were known as “People of the Book.” (p. 25)
+[mc-13] How long did it take for most conquered people to convert?
+     A few weeks
+   * Hundreds of years
+     One summer
+     Two years
+   evidence: This took hundreds of years.
+   explanation shown to the child: Most conquered people did convert over time, but it took hundreds of years. (pp. 24–25)
+[mc-unit-q8] Muhammad’s successors were called
+     prophets.
+     kings.
+     emperors.
+   * caliphs.
+   evidence: (official item)
+   explanation shown to the child: Muhammad’s successors were called caliphs. (p. 23)
+[mc-unit-q17] Match the word to its meaning: convert
+   * to change from one belief or religion to another
+     a high tower on a mosque, from which Muslims may be called to prayer
+     related to religion; holy
+     to think quietly or carefully about something
+     a religious official who calls Muslims to prayer
+     a place of worship for Muslims
+     a journey undertaken for a religious purpose
+     a person who does not accept or follow the ideas of a particular religion
+     someone chosen by God to bring a message to people
+   evidence: (official item)
+   explanation shown to the child: Muhammad tried hard to convert the citizens of Medina to Islam. (p. 18)
+
+== FACT OR FIB ==
+[tf-1] Ramadan is the ninth month of the Islamic calendar.  -> True   evidence: Muhammad’s followers fasted between sunrise and sunset during the entire month of Ramadan, the ninth month of the Islamic calendar.
+[tf-2] Muslims first prayed toward Damascus.  -> False   evidence: Muslims also first prayed toward Jerusalem until Muhammad instructed them to pray toward the Kaaba in Mecca.
+[tf-3] Muhammad entered Mecca with a large force in 630.  -> True   evidence: Finally, in 630, backed by a large force, Muhammad entered Mecca.
+[tf-4] Muhammad died in 750.  -> False   evidence: Some of his followers thought Muhammad would live forever, but in 632 he became ill. The man known as God’s messenger died.
+[tf-5] The second caliph was Umar.  -> True   evidence: The second Caliph was Umar, another close companion of Muhammad’s.
+[tf-6] Damascus is an ancient city in Spain.  -> False   evidence: The great ancient Syrian city of Damascus was theirs.
+[tf-7] The caliphs collected taxes.  -> True   evidence: They collected taxes.
+[tf-8] “People of the Book” paid no tax.  -> False   evidence: This tax, according to Islamic law, provided them with protection and released them from having to serve in the army.
+
+== ORDER ==
+  Muhammad enters Mecca with a large force.
+     evidence: Finally, in 630, backed by a large force, Muhammad entered Mecca.
+  Muhammad becomes ill and dies.
+     evidence: Some of his followers thought Muhammad would live forever, but in 632 he became ill.
+  Islam has spread across the shaded lands on the map.
+     evidence: This map shows how far Islam spread from the time of Muhammad’s death in 632 to 750 CE.
+  Muslim armies conquer Constantinople.
+     evidence: Muslim armies also advanced as far as Constantinople, the capital of the Byzantine Empire, conquering it in 1453.
+
+== CAUSE -> EFFECT ==
+  Muhammad’s death  =>  Conflict over who was the rightful leader of the community
+     evidence: But Muhammad’s death caused conflict over who was the rightful leader of the Islamic community.
+  A strong wind blew in from behind the Muslim troops.  =>  Dust and sand were blinding the enemy forces.
+     evidence: a strong wind blew in from behind the Muslim troops, swirling dust and sand and blinding the enemy forces.
+  There was a civil war.  =>  The two branches of Islam, the Shiite and the Sunni, were created.
+     evidence: Within twenty-four years of Muhammad’s death, there was a civil war that created the two branches of Islam—the Shiite, who are the followers of Ali, and the Sunni.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank fill-bank-1: words = ['Meccans', 'center', 'community', 'final', 'river']
+bank fill-bank-2: words = ['bridge', 'city', 'elders', 'language', 'taxes']
+[fill-1-1] (book, p. 18) He concentrated on building a ___ among the people of Medina.
+   -> ['community']
+[fill-1-2] (book, p. 21) Few ___ fought against him.
+   -> ['Meccans']
+[fill-1-3] (book, p. 21) Mecca was now the ___ of Islam.
+   -> ['center']
+[fill-1-4] (book, p. 21) Muslims believe the Koran is the ___ word of God.
+   -> ['final']
+[fill-2-1] (book, p. 23) The important ___ of Medina chose Abu Bakr.
+   -> ['elders']
+[fill-2-2] (book, p. 24) The great ancient Syrian ___ of Damascus was theirs.
+   -> ['city']
+[fill-2-3] (book, p. 25) They collected ___.
+   -> ['taxes']
+[fill-2-4] (book, p. 25) They made Arabic the official ___ of the government.
+   -> ['language']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) What are some of the religious practices of Islam that you just read about?
+   model: A muezzin calls followers to prayer. Muslims fast during the month of Ramadan. Muslims pray facing Mecca. Friday is the holy day of the week.
+   mention: The call to prayer and the fast. (p. 18-20)
+   mention: Facing Mecca, and the holy day. (p. 20)
+[qa-2] CORE (sample) How did Mecca become the center of Islam?
+   model: Meccans launched several attacks on Medina but were turned back. In 630, Muhammad entered Mecca with a large force. He destroyed the idols in the Kaaba and dedicated the shrine to God alone. Mecca was now the center of Islam.
+   mention: The attacks and the return to Mecca. (p. 21)
+   mention: The idols and the Kaaba. (p. 21)
+[qa-3] (tg) What is the Koran?
+   model: It is the holy book of Islam, a collection of revelations to Muhammad. Muslims believe the Koran is the final word of God and therefore has no errors.
+   mention: What was collected in it. (p. 21)
+   mention: What Muslims believe about it. (p. 21)
+[qa-4] (tg) Who were the caliphs?
+   model: They were the successors to Muhammad and the rulers of the Muslim world.
+   mention: They came after Muhammad. (p. 23)
+   mention: They ruled a growing empire. (p. 24-25)
+[qa-5] CORE (sample) How did the two branches of Islam that continue to exist today, the Shiite and the Sunni, come about?
+   model: Muhammad’s death caused conflict over who was the rightful leader. The elders of Medina chose Abu Bakr, and the second caliph was Umar. Ali was overlooked. A civil war then created the two branches: the Shiite, who are the followers of Ali, and the Sunni.
+   mention: The conflict over the rightful leader. (p. 23)
+   mention: The civil war and the two branches. (p. 23)
+[qa-6] CORE (tg) How did Islam spread throughout the Middle East, Europe, and Asia?
+   model: Islam spread through the leadership of the caliphs and through military battles fought by Islamic warriors.
+   mention: What the caliphs did. (p. 23)
+   mention: The battles, such as the one for Damascus. (p. 23-24)
+
+== DEEP QUESTIONS ==
+[why] Why did people disagree after Muhammad died?
+   premise: When Muhammad died, he appears to have left no instructions for choosing a successor. (p. 23)
+   premise: But Muhammad’s death caused conflict over who was the rightful leader of the Islamic community. (p. 23)
+   starter: People disagreed because...
+   checklist: He appears to have left no instructions. (p. 23)
+   checklist: People did not agree on the rightful leader. (p. 23)
+   talk: How does your class or family choose a leader?
+[compare] How were Muslim practices like Jewish practices, and how were they different?
+   premise: Jews fasted on the Day of Atonement, which came once a year. (p. 20)
+   premise: Muhammad’s followers fasted between sunrise and sunset during the entire month of Ramadan. (p. 20)
+   starter: Both groups... But Muslims...
+   checklist: Both groups fasted. (p. 20)
+   checklist: They fasted at different times and had different holy days. (p. 20)
+   talk: What is something your family shares with other families but does in its own way?
+[whatif] What might have happened at Damascus if the wind had blown the other way?
+   premise: A much larger army outnumbered the Muslim warriors. (p. 23)
+   premise: A strong wind blew in from behind the Muslim troops, swirling dust and sand and blinding the enemy forces. (p. 23-24)
+   starter: If the wind had changed, the Muslim warriors might...
+   checklist: Maybe the sand would blind the Muslim warriors. (p. 24)
+   checklist: Maybe the larger army would win. (p. 23)
+   talk: How much do you think luck matters?
+[judge] What helped the caliphs more: winning battles or organizing the empire?
+   premise: The first four caliphs conquered land throughout Syria, Egypt, North Africa, and Persia. (p. 23)
+   premise: The caliphs worked to organize and govern their growing empire. (p. 25)
+   starter: I think... helped more because...
+   checklist: Use a fact about conquered land. (p. 23)
+   checklist: Use a fact about taxes or language. Either opinion can work. (p. 25)
+   talk: What is hard about being in charge of a big group?
+
+== PANELS ==
+--- panel 1 (Reader p. 18)
+  caption: The Hegira, Muhammad’s flight to Medina, began a new period in the history of Islam. In Medina, Muhammad worked on building a community. He tried hard to convert people to Islam.
+  alt text: People of Medina work together at a wall and a well.
+  Neighbor: We are building a community here in Medina.
+--- panel 2 (Reader p. 18)
+  caption: Muhammad gave Islam its own features. Christians and Jews used wooden clappers or rams’ horns to call people to prayer. Muslims had a crier, or muezzin.
+  alt text: A crier calls from a rooftop in Medina at dawn.
+  Crier: Come to prayer!
+--- panel 3 (Reader p. 20)
+  caption: Jewish people fasted on the Day of Atonement, once a year. Muhammad’s followers fasted between sunrise and sunset for the whole month of Ramadan.
+  alt text: Dates, bread, and water sit untouched by a window in the late afternoon.
+  Follower: The sun is still up, so we wait to eat.
+--- panel 4 (Reader p. 20)
+  caption: At first, Muslims prayed toward Jerusalem, as Jewish people did. Then Muhammad told them to pray toward the Kaaba in Mecca.
+  alt text: A row of worshippers stands under a palm-leaf roof, facing the same way.
+  Follower: Now we turn toward Mecca to pray.
+--- panel 5 (Reader p. 20)
+  caption: Each religion had its own holy day of the week. Jewish people set aside Saturday. Christians chose Sunday. Muslims chose Friday.
+  alt text: Three neighbors talk together on a street in Medina.
+  Neighbor: Our holy day is Friday.
+--- panel 6 (Reader p. 20-21)
+  caption: Most Jewish people in Medina kept their own religion. Conflicts grew between them and Muhammad’s followers. In the end, the Jewish people of Medina were driven out, killed, or enslaved. You may find this part of the story sad.
+  alt text: An empty street with an open door and a blanket left on the step.
+  Storyteller: These homes are empty now.
+--- panel 7 (Reader p. 21)
+  caption: The merchants of Mecca were not pleased that Islam was spreading. Meccans attacked Medina several times but were turned back. In 630, Muhammad entered Mecca with a large force. Few Meccans fought him.
+  alt text: People of Mecca stand in their doorways and look down an empty street.
+  A woman of Mecca: They are here. Almost nobody is fighting!
+--- panel 8 (Reader p. 21)
+  caption: Muhammad destroyed the statues of the many gods in the Kaaba. He made it a holy place for Islam’s God alone. Mecca was now the center of Islam.
+  alt text: The Kaaba stands in a quiet court with a pile of broken stone beside it.
+  Storyteller: Now the Kaaba is for God alone.
+--- panel 9 (Reader p. 21)
+  caption: Muhammad lived two more years. Islam kept spreading across the Arabian Peninsula. Muslim warriors helped spread it by conquering nearby communities.
+  alt text: A long line of riders crosses a wide desert plain.
+  Storyteller: Islam is spreading across Arabia.
+--- panel 10 (Reader p. 21)
+  caption: Muslims believe Muhammad received revelations from Allah. After his death, they were collected in a single book, the Koran. Muslims believe it is the final word of God.
+  alt text: A closed leather book rests on a wooden stand beside an oil lamp.
+  Storyteller: The revelations were collected in one book.
+--- panel 11 (Reader p. 21)
+  caption: Some followers thought Muhammad would live forever. But in 632, he became ill and died.
+  alt text: Sad townspeople comfort one another under the palms at sunset.
+  Follower: God’s messenger has died.
+--- panel 12 (Reader p. 23)
+  caption: Muhammad seems to have left no instructions for choosing a new leader. People disagreed about who should lead. The leaders who came after him were called caliphs.
+  alt text: Five elders sit in a circle and talk seriously.
+  Elder: Who should lead us now?
+--- panel 13 (Reader p. 23)
+  caption: Two men stood ready: Ali, Muhammad’s cousin, and Abu Bakr, one of his closest friends. The elders of Medina chose Abu Bakr. Umar was the second caliph. Ali was passed over both times.
+  alt text: Elders share their news with people outside a house in Medina.
+  Elder: We have chosen Abu Bakr.
+--- panel 14 (Reader p. 23)
+  caption: The conflict did not go away. A civil war created two branches of Islam. The Shiite are the followers of Ali. The other branch is the Sunni.
+  alt text: A desert track splits into two paths.
+  Storyteller: One path became two.
+--- panel 15 (Reader p. 23-24)
+  caption: In a battle for the city of Damascus, the Muslim warriors faced a much larger army. Then a strong wind blew from behind them. It blew dust and sand at the enemy, who could not see.
+  alt text: A great cloud of sand blows past the warriors toward a distant army.
+  Warrior: The wind is on our side!
+--- panel 16 (Reader p. 24)
+  caption: The great ancient Syrian city of Damascus now belonged to the Muslims. It became the capital of an Islamic empire.
+  alt text: The walled city of Damascus beside green gardens.
+  Storyteller: Damascus is now a capital city.
+--- panel 17 (Reader p. 24-25)
+  caption: Look how far Muslim rule spread within one hundred years of Muhammad’s death! It reached the borders of India and China in the east and Spain in the west.
+  alt text: A map with the lands under Muslim rule by 750 shaded, from Spain to the borders of India.
+  Map guide: Start at Mecca. Then look east and west.
+--- panel 18 (Reader p. 24-25)
+  caption: The caliphs ruled a huge area. Most conquered people did not become Muslims right away. It took hundreds of years, but over time most did convert.
+  alt text: A grandmother tells a story to her daughter and granddaughter.
+  Grandmother: Big changes can take a very long time.
+--- panel 19 (Reader p. 25)
+  caption: The caliphs had to organize and govern their growing empire. They used their armed forces to control it. They collected taxes and made Arabic the official language of the government.
+  alt text: An official counts coins on a table while two men wait.
+  Official: Next, please. I am collecting the taxes.
+--- panel 20 (Reader p. 25)
+  caption: Jews and Christians also worshipped one God. The caliphs called them “People of the Book.” They had more rights than other non-Muslims. They paid a tax, but they did not have to serve in the army.
+  alt text: Neighbors talk and trade at a market in Damascus.
+  Neighbor: We pay a tax, but we need not join the army.
+--- vocabulary convert: to change from one belief or religion to another
+--- vocabulary revelation: something that is made known to humans by God
+--- vocabulary caliph: a successor of Muhammad; the leader of Islam
+--- map spread title: Map key: lands under Muslim rule by 750 CE (the shaded area; the outline is approximate)
+--- map spread pin 1: Mecca, the center of Islam
+--- map spread pin 2: Damascus, which became the capital of an Islamic empire
+--- map spread pin 3: Spain, in the west
+--- map spread pin 4: The east, toward the borders of India and China
+--- true/false 1: Ramadan is the ninth month of the Islamic calendar. True. Muhammad’s followers fasted during the entire month. (p. 20)
+--- true/false 2: Muslims first prayed toward Damascus. Fib. They first prayed toward Jerusalem. Then Muhammad instructed them to pray toward the Kaaba in Mecca. (p. 20)
+--- true/false 3: Muhammad entered Mecca with a large force in 630. True. Few Meccans fought against him. (p. 21)
+--- true/false 4: Muhammad died in 750. Fib. He became ill and died in 632. (p. 21)
+--- true/false 5: The second caliph was Umar. True. Umar was another close companion of Muhammad’s. (p. 23)
+--- true/false 6: Damascus is an ancient city in Spain. Fib. Damascus is an ancient Syrian city. (p. 24)
+--- true/false 7: The caliphs collected taxes. True. Taxes were part of how they governed the empire. (p. 25)
+--- true/false 8: “People of the Book” paid no tax. Fib. They did pay a tax. It released them from having to serve in the army. (p. 25)
+--- big question: In Medina, Muhammad built a community, and Islam got its own features. Then he returned to Mecca and made it the center of Islam. After his death, the caliphs spread Muslim rule to many other lands.
+--- big question reason: A new community In Medina, Muhammad built a community and gave Islam its own features.
+--- big question reason: Back to Mecca In 630, he returned, and Mecca became the center of Islam.
+--- big question reason: Islam spread far After Muhammad died, Muslim rule spread east and west under the caliphs.
+--- timeline: 632–750 Between 632 CE and 750 CE, Islam spread to the borders of India and China in the east, through northern Africa, and into Spain.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book eventuallythejewishpeopl-09e1eaa5: Read by eye: the sentence runs from p. 20 to p. 21 and is split by the picture caption at the foot of p. 20.
+  comicSays speakers (confirm each is one person): Crier, Elder, Follower, Grandmother, Official, Warrior
+  count pictures: The user chose about 20 pictures per chapter for this unit (2026-12-06) to limit picture-making cost; every Reader section is still covered, and the questions and games keep the full standard.

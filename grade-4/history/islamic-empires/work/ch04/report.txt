@@ -1,0 +1,37 @@
+== Medieval Islamic Empires, Chapter 4: Islamic Culture ==
+Reader text: 151 lines (pdf p29-36); heading check: OK
+Teacher text: 441 lines (pdf p39-46)
+
+BIG QUESTION: How did the Islamic Empire contribute to the development of Western knowledge and culture?
+OBJECTIVES: ✓ ✓ Explain the importance of trade in the development of Islamic civilization. (RI.4.2) ✓ ✓ Describe the contributions of Islamic scientists, scholars, and artists. (RI.4.2) ✓ ✓ Explain how Muslim scholars preserved, built on, and passed along the works of Greek and Roman thinkers. (RI.4.3) ✓ ✓ Understand the meaning of the following domain-specific vocabulary: scribe,navigation,algebra, stucco, and calligraphy. (RI.4.4)
+
+
+VERIFIED SETUP REPAIRS (supersede original parser counts):
+Original extraction report retained in work/setup/extract-chNN.log. These notes use the hand-checked guide and assessment audits.
+Reader: read-text.py layout, offset3, followed by work/repair-reader-order.py; all 8 pages preserve the PDF character inventory.
+GUIDE STUDY QUESTIONS: 7 labeled blocks with official responses on TG PDF[41, 42]; Big Question response PDF43.
+Optional art question blocks: 14; see work/setup/guide-audit.md. No chapter lacks study questions.
+
+CORE VOCABULARY (complete verified list; TG PDF[39, 40]):
+  scribe (n.): a person whose job is copying written information
+  navigation (n.): the act of planning and directing the movement of a ship, plane, or other vehicle
+  algebra (n.): a type of advanced mathematics
+  stucco (n.): a type of rough plaster; a material used to make walls
+  calligraphy (n.): artistic handwriting
+  Verified 5 entries; parser omissions repaired: none
+
+ACTIVITY PAGES AND OFFICIAL ANSWERS (all key entries: TG PDF74 / printed69):
+  ap4.1-q1: Islamic Art and Architecture; question PDF68; OFFICIAL ANSWER: left: dome right: calligraphy (and floral designs)
+  ap4.1-q2: Islamic Art and Architecture; question PDF68; OFFICIAL ANSWER: left: pointed arch right: animal statues
+  ap4.1-q3: Islamic Art and Architecture; question PDF69; OFFICIAL ANSWER: left: floral designs right: minarets (and dome)
+
+TIMELINE CARDS (clean event captions; no map labels, Big Question, or unit footer):
+  TL PDF10 [CHAPTER CARD; printed date: 750–1200 CE; TG placement: 1000s, TG PDF p43]: 750–1200 CE: Europeans became aware of Islamic knowledge, especially in medicine and mathematics.
+  TL PDF11 [CHAPTER CARD; printed date: none; TG placement: 1000s, TG PDF p43]: The distinctive features of Islamic art and architecture were introduced to Europeans.
+
+UNIT ASSESSMENT: 20 verified items across the unit; 1 assigned to this chapter.
+Chapter items: Q9 [official b]
+All options and chapter-mapping reasons are in assessment.txt; scored indexes and per-item sources are in keys.json.
+KEY COUNTS: 1 scored Unit Assessment keys; 3 numbered activity-key entries.
+
+SOURCE CAUTIONS: read work/readme-sources.md and work/AUTHORING-BRIEF.md before authoring. Preserve source errors in transcripts; do not turn them into new facts.

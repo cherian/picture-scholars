@@ -1,0 +1,39 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "ce4ac960f8d7bbb5720ce0784f697839bec20e9d067b0648925d5f6a48cee460",
+ "reviewed_at": "2026-12-06T15:48:57",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "scene:31-oilskin-packet (picfix.json)",
+   "problem": "The picture-fix prompt says the chest below the packet 'holds only a folded dark cloak'. In the book the cloak is whitened with sea salt. Jim's mother has already pulled it up to uncover the bundle at the bottom, so a dark cloak folded neatly beneath the packet contradicts the book. It also contradicts panels 20 and 21.",
+   "quote": "Underneath was an old cloak, whitened with sea salt. My mother pulled it up, and at the bottom lay a bundle tied up in oilcloth and a canvas bag that gave forth the jingle of gold.",
+   "page": "p. 26",
+   "fix": "In picfix.json, change the '31-oilskin-packet' text to: \"There is only ONE packet, the one in Jim's hands. The bare wooden bottom of the chest shows below it; the old salt-whitened cloak has been pulled aside over the chest's edge.\" If the finished picture shows a dark cloak lying under the packet, redraw it.",
+   "id": "F1",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "qa-2",
+   "problem": "The question asks only where Jim finds the key, but the second checklist point requires how he cut the string. The sample answer ('On a tarry string around Billy Bones's neck.') does not mention the knife, so a complete and correct answer, including the sample itself, misses half the checklist.",
+   "quote": "I tore open his shirt, and there, sure enough, hanging to a bit of tarry string, which I cut with his knife, we found the key.",
+   "page": "p. 26",
+   "fix": "Replace the two look points with two that answer 'where': \"The key is round the captain’s neck.\" (pg 26) and \"It hangs from a bit of tarry string.\" (pg 26). Remove \"Jim cut the string with the captain’s knife.\"",
+   "id": "F2",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "vocab:quadrant; vocab:farthing; vocab:guineas; vocab:oilskin",
+   "problem": "Likelihood 5/5; impact 2/5. Under the book-only sourcing rule, these definitions add unsupported details: the quadrant’s navigational function, the farthing’s British origin and quarter-penny value, the guineas’ British origin, and oilskin’s waterproof treatment. The supplied Reader names these things without supplying those details.",
+   "quote": "Under that were a quadrant, a tin, tobacco, pistols, a bar of silver, a Spanish watch, compasses, and some West Indian shells. […] “I’ll have my dues, and not a farthing over.” […] The guineas were the scarcest, and it was with these only that my mother knew how to make her count. […] “And I’ll take this to square the count,” said I, picking up the oilskin packet.",
+   "page": "p. 26; p. 28",
+   "fix": "Replace the definitions with contextual descriptions: quadrant: 'An object found beneath the unworn clothes in the captain’s chest.' farthing: 'Used in “not a farthing over” to show that Jim’s mother will take no extra money.' guineas: 'The scarce coins Jim’s mother knows how to count.' oilskin: 'The material wrapping the packet Jim takes.' Change each source label from 'Meaning written for this comic' to 'Context note written for this comic', retaining its page citation.",
+   "id": "R3",
+   "status": "rejected",
+   "reason": "The frozen AUTHORING-BRIEF explicitly permits child-friendly vocabulary definitions not printed in the Reader when each has a vocab exception. All four are visibly labeled meanings written for this comic and have those required exceptions. The supplied guide matching vocabulary defines farthing, guinea, and oilskin; the short quadrant meaning is authored under the same explicit exception. They are not represented as Reader quotations or official scored facts. Replacing these permitted definitions with object-only descriptions would remove the requested vocabulary teaching."
+  }
+ ]
+}

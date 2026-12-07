@@ -1,0 +1,14 @@
+vocab|buccaneer|Meaning written for this comic and checked in Reader context, printed p. 39.
+vocab|clue|Meaning written for this comic and checked in Reader context, printed p. 39.
+vocab|sealed|Meaning written for this comic and checked in Reader context, printed p. 39.
+vocab|latitude-longitude|Meaning written for this comic and checked in Reader context, printed p. 40.
+vocab|account-book|Meaning written for this comic and checked in Reader context, printed p. 40.
+vocab|plundered|Meaning written for this comic and checked in Reader context, printed p. 40.
+vocab|anchorage|Meaning written for this comic and checked in Reader context, printed p. 40.
+vocab|soundings|Meaning written for this comic and checked in Reader context, printed p. 40.
+vocab|landlocked|Meaning written for this comic and checked in Reader context, printed p. 40.
+vocab|cache|Meaning written for this comic and checked in Reader context, printed p. 42.
+vocab|arms|Meaning written for this comic and checked in Reader context, printed p. 42.
+vocab|incomprehensible|Meaning written for this comic and checked in Reader context, printed p. 42.
+vocab|cabin-boy|Meaning written for this comic and checked in Reader context, printed p. 42.
+neg|mc-19|The evidence for this question is the positive sentence naming Redruth, Joyce, and Hunter; the negative in the teaching panel only qualifies the squire’s confidence about difficulty.

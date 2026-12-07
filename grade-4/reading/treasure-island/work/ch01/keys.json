@@ -1,0 +1,66 @@
+{
+  "source": "Alice R. Marshall (2003), Treasure Island Teacher Guide, PDF pp. 10–10; original numbered questions 1, 2, 3, 4.",
+  "answers": {},
+  "scoringKeyNote": "No official numbered MC/TF assessment or vocabulary exercise answer key is printed. Open responses below are verbatim guide text, not machine-scoring keys. Do not infer option indexes or fill answers.",
+  "studyResponses": {
+    "tg-ch01-q1": {
+      "id": "tg-ch01-q1",
+      "originalQuestionNumber": 1,
+      "guideChapterGroup": [
+        1
+      ],
+      "question": "What does the captain look like? What do his looks tell about his life?",
+      "sourcePdfPages": [
+        10
+      ],
+      "response": "He is tanned and badly scarred. Rather than having lead a cozy fireside life, he has obviously faced physical hardship.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch01-q2": {
+      "id": "tg-ch01-q2",
+      "originalQuestionNumber": 2,
+      "guideChapterGroup": [
+        1
+      ],
+      "question": "Whom is the captain hiding from? Why is he hiding?",
+      "sourcePdfPages": [
+        10
+      ],
+      "response": "He his hiding from other seafaring men, a one-legged man in particular.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch01-q3": {
+      "id": "tg-ch01-q3",
+      "originalQuestionNumber": 3,
+      "guideChapterGroup": [
+        1
+      ],
+      "question": "How does the doctor stand up to the captain? Why does the captain back down?",
+      "sourcePdfPages": [
+        10
+      ],
+      "response": "When the captain yells for silence, the doctor calmly continues to speak. After the captain threatens him to pin him to the wall, the doctor warns him that if he doesn't put the knife away, he will hang.",
+      "responseStatus": "printed-response"
+    }
+  },
+  "unansweredStudyQuestions": [
+    {
+      "id": "tg-ch01-q4",
+      "originalQuestionNumber": 4,
+      "guideChapterGroup": [
+        1
+      ],
+      "question": "Stevenson tried especially hard to write good openings. Reread the first paragraph and tell whether or not you think he succeeded. How many elements of the story does he introduce in the first paragraph?",
+      "sourcePdfPages": [
+        10
+      ],
+      "response": null,
+      "responseStatus": "no-printed-answer",
+      "note": "No printed answer. Any model must be a Reader-evidenced sample."
+    }
+  ],
+  "studyQuestionCount": 4,
+  "printedStudyResponseCount": 3,
+  "substantivePrintedStudyResponseCount": 3,
+  "officialScoringKeyCount": 0
+}

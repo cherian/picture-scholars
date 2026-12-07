@@ -1,0 +1,21 @@
+{
+ "hegira": {
+  "title": "Map key: Mecca and Medina, on the Arabian Peninsula (the shaded area; the outline is approximate)",
+  "pins": [
+   [
+    1,
+    72,
+    62.2,
+    "Mecca, where the Hegira began",
+    false
+   ],
+   [
+    2,
+    71.6,
+    53.9,
+    "Medina, two hundred or so miles north of Mecca",
+    true
+   ]
+  ]
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "01-bitter-winter": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:26:59"
+ },
+ "02-morning-walk": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:30:06"
+ },
+ "03-breakfast-table": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:29:15"
+ },
+ "04-unfamiliar-visitor": {
+  "note": "The candidate wrongly shows five full fingers on Black Dog\u2019s LEFT hand. Keep his LEFT hand completely hidden behind his own coat at his left hip; it must not be visible at all. His RIGHT hand may hold the door. Exactly Black Dog and Jim, entering/parlor scene otherwise unchanged. Do not place an inn sign inside the parlor; no hanging signboard is visible in this interior view.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:20:00"
+ },
+ "05-left-hand": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:33:09"
+ },
+ "06-asking-for-bill": {
+  "note": "The visitor is Black Dog, a pale man who must look distinct from the broad grey-haired captain in the style reference. Use a lean pale face with lank dark hair and light stubble, matching the unfamiliar visitor in this chapter. Black Dog stands questioning Jim; Jim STANDS beside the table and is NOT eating, holding food, or seated. Black Dog\u2019s LEFT hand must be fully hidden behind his own coat; no left digits visible. Only his right hand may be visible. No hanging inn sign in this interior; no sea chest. Keep both faces below the upper 30 percent.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:20:00"
+ },
+ "07-right-cheek-clue": {
+  "note": "This conversation is INSIDE the inn parlor, not outdoors. Jim and Black Dog stand on an interior wooden floor beside the inside of the parlor doorway; show plaster walls and ceiling. Do not show any exterior facade, sea, coastline, inn sign or sea chest. Jim gestures toward the way out without leaving the room. Black Dog is a lean pale man with lank dark hair and light stubble, distinct from the grey-haired captain. His LEFT hand is completely hidden behind his own coat. Exactly Jim and Black Dog.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:20:00"
+ },
+ "08-watching-door": {
+  "note": "The candidate incorrectly gives Black Dog all five left-hand digits. Show him peering around the door using ONLY his RIGHT hand on the lower door edge. His LEFT arm and LEFT hand remain completely concealed behind the door: no upper hand, fingers or thumb may appear. Keep the same lean dark-haired pale Black Dog and the quiet inn doorway; no other person.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:20:00"
+ },
+ "09-ordered-back": {
+  "note": "Keep the current interior doorway, Jim startled at the threshold, and Black Dog speaking sharply. Black Dog\u2019s LEFT hand must be completely hidden behind the table edge or his own coat; no fingers of that hand may be visible. Only his RIGHT hand gestures toward Jim. Do not add anyone else or change the action. The wooden door edge is part of the scene, not a frame.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "10-hidden-corner": {
+  "note": "Black Dog's coat is plain dark brown, not blue. Indoors only; no hanging sign.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:27:13"
+ },
+ "11-shared-fear": {
+  "note": "Show this scene INSIDE the inn parlor behind its open wooden door. Jim and Black Dog stand close to the interior corner; Jim stays behind Black Dog. A close shoulder-and-face composition conveys their fear. No exterior facade, coastline, inn sign, or sea chest. Black Dog is a pale lean stranger with dark hair and light stubble, visibly different from the heavy captain. Keep Black Dogs LEFT arm and hand completely hidden behind his own coat or the door. At most his RIGHT hand is visible. Leave the upper quarter quiet for the caption.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "12-ready-cutlass": {
+  "note": "A natural tight detail crop INSIDE the inn parlor: Black Dogs RIGHT hand loosens his cutlass at his waist. Show only the right hand, cuff, cutlass hilt and upper sheath against a small area of coat, with a plain indoor plaster-and-wood background. His LEFT arm, LEFT hand, head, and neck are entirely outside the picture. No second hand anywhere. No table, exterior facade, coast, sea chest, or inn sign. Do not show a headless torso; crop tightly around the hand and weapon detail. The cutlass remains largely sheathed. Leave quiet upper space for the caption.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "13-captain-returns": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:37:52"
+ },
+ "14-startled-captain": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:37:52"
+ },
+ "15-old-shipmates": {
+  "note": "Keep both men facing one another inside the parlor. The captain is heavy with grey hair, blue patched coat, healed right-cheek scar, and alarmed expression. Black Dog is the pale lean dark-haired stranger with light stubble and a plain dark coat. Use a natural CHEST-UP two-person crop: all hands and cutlasses are entirely below the bottom edge. His raised left hand is outside this crop, so there are no visible intact left fingers. Do not add inset hands or gesture drawings. Leave quiet upper wall or ceiling for the caption.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "16-watching-retreat": {
+  "note": "Black Dog's LEFT hand is out of sight under the table; only his right hand shows, holding a mug.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "17-voices-rise": {
+  "note": "Indoors: Jim stands in the inn's bar room beside a closed inner wooden door, listening. No outdoor view, no sea chest.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "18-overturned-table": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:18:01"
+ },
+ "19-black-dog-flees": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "20-signboard-stops-blow": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "21-over-the-hill": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "22-unsteady-captain": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "23-loud-fall": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "24-mother-hurries": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "25-helping-together": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:23:43"
+ },
+ "26-doctor-arrives": {
+  "note": "INDOORS, seen from inside the parlor: the doctor has just come in through the door, serious and concerned, not smiling. Jim is inside the room looking up at him. No house or outside wall is visible.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:27:13"
+ },
+ "27-a-stroke": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:25:42"
+ },
+ "28-bring-a-basin": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:25:42"
+ },
+ "29-billy-bones": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:25:42"
+ },
+ "30-old-treatment": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:25:42"
+ },
+ "31-recognizing-jim": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:25:42"
+ },
+ "32-warning-again": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:25:42"
+ },
+ "33-upstairs-to-bed": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:25:42"
+ },
+ "34-a-week-of-rest": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:25:42"
+ }
+}

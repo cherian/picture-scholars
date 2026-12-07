@@ -1,0 +1,27 @@
+Medieval Islamic Empires — Chapter 3: Islamic Expansion
+Verified chapter allocation from all 20 Unit Assessment items. Questions: TG PDF55–57 / printed50–52; official key: PDF74 / printed69.
+All stems, choices, and key letters checked against the rendered PDF. Full canonical unit: work/setup/assessment-all.txt and assessment-transcript.json.
+Matching Q12–20 retain the original a–i definition bank and zero-based option indexes.
+
+Q8 (mc-unit-q8; TG PDF56) [multiple-choice]
+Muhammad’s successors were called
+  a. prophets.
+  b. kings.
+  c. emperors.
+  d. caliphs.
+OFFICIAL ANSWER: d — caliphs. (index 3; TG PDF74)
+Chapter assignment: Chapter 3 introduces the succession and defines caliph.
+
+Q17 (mc-unit-q17; TG PDF57) [matching]
+convert
+  a. to change from one belief or religion to another
+  b. a high tower on a mosque, from which Muslims may be called to prayer
+  c. related to religion; holy
+  d. to think quietly or carefully about something
+  e. a religious official who calls Muslims to prayer
+  f. a place of worship for Muslims
+  g. a journey undertaken for a religious purpose
+  h. a person who does not accept or follow the ideas of a particular religion
+  i. someone chosen by God to bring a message to people
+OFFICIAL ANSWER: a — to change from one belief or religion to another (index 0; TG PDF74)
+Chapter assignment: Chapter 3 vocabulary definition.

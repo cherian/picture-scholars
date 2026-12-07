@@ -1,0 +1,425 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What season is it when Black Dog arrives?
+   * A bitter cold winter
+     A warm summer
+     A rainy spring
+     An early autumn
+   evidence: It was a bitter cold winter, and it was plain that my poor father was unlikely to see the spring.
+   explanation shown to the child: It is a bitter cold winter. (p. 8).
+[mc-2] What is Jim doing when the stranger enters?
+     Mending a coat
+   * Setting the breakfast table
+     Carrying a sea chest
+     Cleaning a telescope
+   evidence: Mother was upstairs with father, and I was setting the breakfast table when the parlor door opened, and a man stepped in on whom I had never set eyes before.
+   explanation shown to the child: Jim is setting the breakfast table. (p. 9).
+[mc-3] What is unusual about the stranger’s left hand?
+     It holds a gold watch
+     It is painted blue
+   * It is missing two fingers
+     It has six fingers
+   evidence: He was a pale creature, missing two fingers of his left hand.
+   explanation shown to the child: Two fingers of his left hand are missing. (p. 9).
+[mc-4] Which cheek does the stranger say has a cut?
+     The left one
+     Both cheeks
+     Neither cheek
+   * The right one
+   evidence: “Well,” said he, “my mate Bill would likely be called the captain. Let’s say that your captain has a cut on one cheek – the right one. Now, is my mate Bill in this here house?” I told him he was out walking.
+   explanation shown to the child: The stranger says the cut is on the right cheek. (p. 9).
+[mc-5] Where do Jim and the stranger hide?
+   * Behind the door
+     In the sea chest
+     Under the bed
+     Behind the signboard
+   evidence: The stranger put me behind him in the corner, so that we were both hidden by the door.
+   explanation shown to the child: Both are hidden by the door. (p. 10).
+[mc-6] What adds to Jim’s fear while he waits?
+     The sea turns rough
+   * The stranger is frightened himself
+     His father calls out
+     The breakfast burns
+   evidence: I was very uneasy, and it added to my fears that the stranger was frightened himself.
+   explanation shown to the child: The stranger is frightened himself, and this adds to Jim’s fears. (p. 10).
+[mc-7] What weapon does the stranger loosen in its sheath?
+     A pistol
+     A musket
+   * A cutlass
+     A pike
+   evidence: He cleared the hilt of his cutlass and loosened the blade in the sheath.
+   explanation shown to the child: He loosens the blade of his cutlass in its sheath. (p. 10).
+[mc-8] How does Black Dog describe Billy?
+     His doctor
+     His landlord
+     His gardener
+   * His old shipmate
+   evidence: “And who else?” returned the other, getting more at ease. “Black Dog come to see his old shipmate Billy. Ah, Bill, Bill, we have seen a sight of times, us two, since I lost them two talons,” holding up his mutilated hand.
+   explanation shown to the child: Black Dog calls Billy his old shipmate. (p. 11).
+[mc-9] Where does Black Dog sit during their talk?
+   * Next to the door
+     Beside the upstairs bed
+     Under the window
+     On the stairs
+   evidence: When I returned, they were seated–Black Dog next to the door, sitting sideways, to have one eye on his old shipmate, and one on his retreat.
+   explanation shown to the child: Black Dog is seated next to the door, watching his retreat. (p. 11).
+[mc-10] What stops the captain’s final cut?
+     A heavy curtain
+   * The inn’s signboard
+     A brass telescope
+     A chair cushion
+   evidence: At the door, the captain aimed one last tremendous cut, which would certainly have split Black Dog to the backbone had it not been intercepted by the inn’s signboard.
+   explanation shown to the child: The inn’s signboard intercepts the cut. (p. 11-13).
+[mc-11] Where does Black Dog disappear?
+     Into a cellar
+     Under the table
+   * Over the hill
+     Across the harbor
+   evidence: Once on the road, Black Dog, in spite of his wound, disappeared over the hill in half a minute.
+   explanation shown to the child: Black Dog disappears over the hill. (p. 13).
+[mc-12] What supports the captain when he reels?
+     The breakfast table
+     A chest lid
+     The stair rail
+   * One hand against the wall
+   evidence: “Jim,” says he, “rum.” And he reeled and caught himself with one hand against the wall.
+   explanation shown to the child: He catches himself with one hand against the wall. (p. 13).
+[mc-13] What brings Jim’s mother downstairs?
+   * Cries and fighting
+     A dinner bell
+     A knock from a guest
+     The sound of rain
+   evidence: My mother, alarmed by cries and fighting, came running downstairs.
+   explanation shown to the child: Cries and fighting alarm her. (p. 13).
+[mc-14] Whom has Dr. Livesey come to visit?
+     Black Dog
+   * Jim’s father
+     The squire
+     A sailor at the beach
+   evidence: We had no idea what to do to help him, when Dr. Livesey came in to visit my father.
+   explanation shown to the child: Dr. Livesey comes to visit Jim’s father. (p. 13).
+[mc-15] What does the doctor say has happened to the captain?
+     A broken leg
+     A sword wound
+   * A stroke
+     A fall from a horse
+   evidence: “Wounded? No, the man has had a stroke, as I warned him.
+   explanation shown to the child: The doctor says the captain has had a stroke. (p. 13).
+[mc-16] What does Jim bring to the doctor?
+     A blanket
+     A telescope
+     A coat
+   * A basin
+   evidence: When I got back with the basin, the doctor had already exposed the captain’s great sinewy arm.
+   explanation shown to the child: Jim comes back with the basin. (p. 14).
+[mc-17] Which name is written on the captain’s forearm?
+   * Billy Bones
+     John Trelawney
+     Jim Hawkins
+     Dr. Livesey
+   evidence: It was tattooed in several places. “Here’s luck,” “A fair wind,” and “Billy Bones his fancy” were on the forearm.
+   explanation shown to the child: Billy Bones his fancy is written on his forearm. (p. 14).
+[mc-18] How does the captain look when he sees Jim after waking?
+     Furious
+   * Relieved
+     Amused
+     Proud
+   evidence: Then he saw me, and he looked relieved.
+   explanation shown to the child: When he sees Jim, he looks relieved. (p. 14).
+[mc-19] How long does the doctor say the captain should lie in bed?
+     For a month
+     For one hour
+   * For a week
+     For a year
+   evidence: He should lie for a week where he is.
+   explanation shown to the child: The doctor says he should lie for a week. (p. 15).
+
+== FACT OR FIB ==
+[tf-1] The captain takes a brass telescope on his morning walk.  -> True   evidence: One January morning very early, the captain set out down the beach, his cutlass swinging under the skirts of the old blue coat, his brass telescope under his arm, his hat tilted back.
+[tf-2] Black Dog is missing two fingers from his right hand.  -> False   evidence: He was a pale creature, missing two fingers of his left hand.
+[tf-3] Jim and the stranger hide behind the door.  -> True   evidence: The stranger put me behind him in the corner, so that we were both hidden by the door.
+[tf-4] The stranger seems frightened while waiting.  -> True   evidence: I was very uneasy, and it added to my fears that the stranger was frightened himself.
+[tf-5] Black Dog sits far from the door.  -> False   evidence: When I returned, they were seated–Black Dog next to the door, sitting sideways, to have one eye on his old shipmate, and one on his retreat.
+[tf-6] The inn’s signboard stops the captain’s cut.  -> True   evidence: At the door, the captain aimed one last tremendous cut, which would certainly have split Black Dog to the backbone had it not been intercepted by the inn’s signboard.
+[tf-7] Jim’s mother comes downstairs because she hears singing.  -> False   evidence: My mother, alarmed by cries and fighting, came running downstairs.
+[tf-8] Dr. Livesey has come to visit Jim’s father.  -> True   evidence: We had no idea what to do to help him, when Dr. Livesey came in to visit my father.
+[tf-9] The captain is laid on his bed upstairs.  -> True   evidence: We managed to hoist him upstairs and laid him on his bed.
+[tf-10] The doctor says the captain should rest for one hour.  -> False   evidence: “I have drawn blood enough to keep him quiet awhile,” he said. “He should lie for a week where he is. Another stroke would finish him.”
+
+== ORDER ==
+  A stranger enters while Jim sets breakfast.
+     evidence: Mother was upstairs with father, and I was setting the breakfast table when the parlor door opened, and a man stepped in on whom I had never set eyes before.
+  The stranger hides Jim behind the door.
+     evidence: The stranger put me behind him in the corner, so that we were both hidden by the door.
+  The captain returns to breakfast.
+     evidence: At last the captain strode in, slammed the door, and marched straight to his breakfast.
+  Black Dog escapes over the hill.
+     evidence: Once on the road, Black Dog, in spite of his wound, disappeared over the hill in half a minute.
+  Jim finds the captain on the floor.
+     evidence: I ran to fetch it, but while I was fumbling, I heard a loud fall in the parlor, and running in, saw the captain lying on the floor.
+  The captain is laid on his bed upstairs.
+     evidence: We managed to hoist him upstairs and laid him on his bed.
+
+== CAUSE -> EFFECT ==
+  The stranger orders Jim in with an oath.  =>  The oath makes Jim jump.
+     evidence: Once I stepped out myself, but he ordered me in with an oath that made me jump.
+  The stranger is frightened himself.  =>  This adds to Jim’s fears.
+     evidence: I was very uneasy, and it added to my fears that the stranger was frightened himself.
+  Cries and fighting alarm Jim’s mother.  =>  She comes running downstairs.
+     evidence: My mother, alarmed by cries and fighting, came running downstairs.
+
+== BOOK QUOTES ("real words") ==
+[quote-blackdog] "I’ll have a glass of rum, and we’ll sit down, and talk square, like old mates," said by Black Dog (p. 11)
+   attribution sentence: “I’ll have a glass of rum, and we’ll sit down, and talk square, like old mates,” said Black Dog.
+[quote-captain] "You’ve run me down. Speak up: what is it?" said by The captain (p. 11)
+   attribution sentence: “Now look here,” said the captain. “You’ve run me down. Speak up: what is it?”
+[quote-doctor] "There’s no Black Dog here," said by The doctor (p. 14)
+   attribution sentence: “There’s no Black Dog here,” said the doctor.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank bank-1: words = ['breakfast', 'door', 'left', 'sheath', 'telescope']
+bank bank-2: words = ['basin', 'downstairs', 'hill', 'shoulder', 'week']
+[fill-5] (book, p. 9) He was a pale creature, missing two fingers of his ___ hand.
+   -> ['left']
+[fill-10] (book, p. 10) The stranger put me behind him in the corner, so that we were both hidden by the ___.
+   -> ['door']
+[fill-12] (book, p. 10) He cleared the hilt of his cutlass and loosened the blade in the ___.
+   -> ['sheath']
+[fill-13] (book, p. 10) At last the captain strode in, slammed the door, and marched straight to his ___.
+   -> ['breakfast']
+[fill-21] (book, p. 13) Once on the road, Black Dog, in spite of his wound, disappeared over the ___ in half a minute.
+   -> ['hill']
+[fill-24] (book, p. 13) My mother, alarmed by cries and fighting, came running ___.
+   -> ['downstairs']
+[fill-28] (book, p. 14) When I got back with the ___, the doctor had already exposed the captain’s great sinewy arm.
+   -> ['basin']
+[fill-34] (book, p. 15) He should lie for a ___ where he is.
+   -> ['week']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) What is unusual about Black Dog's physical appearance?
+   model: He is missing two fingers.
+   mention: Two fingers are missing. (p. 9)
+   mention: The missing fingers are on his left hand. (p. 9)
+   TEACHER GUIDE ORIGINAL: 1. What is unusual about Black Dog's physical appearance? He is missing two fingers.
+[qa-2] CORE (tg) How do the captain and Black Dog feel about each other?
+   model: Each is afraid of the other.
+   mention: The stranger is frightened while waiting. (p. 10)
+   mention: The captain looks suddenly old and sick. (p. 10)
+   TEACHER GUIDE ORIGINAL: 2. How do the captain and Black Dog feel about each other? Each is afraid of the other.
+[qa-3] CORE (tg) What causes the captain's stroke?
+   model: He fights and then hotly pursues Black Dog; he aims a "tremendous cut" at him but hits the signboard instead. Whether these exertions or the fears aroused by Black Dog's appearance caused the stroke is unclear.
+   mention: The fight and chase come before the fall. (p. 11-13)
+   mention: The doctor says the captain has been drinking and has had a stroke. The cause is not settled by the story. (p. 14)
+   TEACHER GUIDE ORIGINAL: 3. What causes the captain's stroke? He fights and then hotly pursues Black Dog; he aims a "tremendous cut" at him but hits the signboard instead. Whether these exertions or the fears aroused by Black Dog's appearance caused the stroke is unclear. Exercise: Pesky Punctuation: ’Marks the Spot One of Billy Bones' tattoos says, "Bill Bones His Fancy." Today we would write that, "Billy Bones' Fancy" ("Fancy" meaning what he likes best.) We would use an apostrophe after the s’ in place of "His." Some people think that apostrophes are going out of style. Because they think they aren't necessary, people forget or don't bother to put them where they belong. Even if apostrophes are not headed the way of the horse and buggy, students aren't the only ones who are confused about when to use apostrophes. They have two different meanings-they show where letters have been left out and they show possession. It might help to know how they got started, how possessives might once have been contractions. So far, most writers remember to use apostrophes to show that letters are missing from that spot in a contraction. do + not ----------don't is not-------isn't he will ------------he'll they are -----they're of the clock-----o'clock what is up?---what's up?---sup? We also but less reliably use them with an 's' to indicate possession, as in the child's toy or the dog's leash. These possessive apostrophes may actually be contractions. In the 1700's "his" after the owner's name showed possession, as in Billy Bones His Fancy ------------ Billy Bones' Fancy Although practice differs, if the word already ends in “s,” most prefer to just add the apostrophe without another “s.” or John Smith His Book ------------- John Smith's book In medieval times people wrote, "For Jesus Christ His Sake." Now we would write "For Jesus Christ's Sake." Apostrophes mark the spot where letters are missing.
+[qa-4] CORE (sample) How does Jim help when the captain collapses?
+   model: Jim and his mother raise the captain’s head. Jim got a basin and held it when the doctor asked. Then Jim helps the doctor get the captain upstairs and lay him on his bed.
+   mention: Jim and his mother raise the captain’s head. (p. 13)
+   mention: Jim got the basin and held it. (p. 14)
+
+== DEEP QUESTIONS ==
+[why] Why does the stranger’s fear make the waiting harder for Jim?
+   premise: The stranger put me behind him in the corner, so that we were both hidden by the door. (p. 10)
+   premise: I was very uneasy, and it added to my fears that the stranger was frightened himself. (p. 10)
+   starter: Jim is already uneasy, and...
+   checklist: The two are hidden behind the door. (p. 10)
+   checklist: The stranger’s fear adds to Jim’s fear. (p. 10)
+   talk: Explain the link Jim himself gives.
+[compare] Compare Black Dog’s manner toward Jim with his feelings while waiting.
+   premise: Once I stepped out myself, but he ordered me in with an oath that made me jump. (p. 10)
+   premise: I was very uneasy, and it added to my fears that the stranger was frightened himself. (p. 10)
+   starter: He gives Jim orders, but...
+   checklist: He orders Jim back inside with an oath. (p. 10)
+   checklist: He is frightened himself while waiting. (p. 10)
+   talk: Can someone act forcefully and still feel afraid?
+[whatif] What might have happened if the inn’s signboard had not stopped the captain’s cut?
+   premise: The next instant I saw Black Dog in full flight, and the captain hotly pursuing, both with drawn cutlasses. Blood streamed from Black Dog’s left shoulder. (p. 11)
+   premise: At the door, the captain aimed one last tremendous cut, which would certainly have split Black Dog to the backbone had it not been intercepted by the inn’s signboard. (p. 11-13)
+   starter: Without the signboard, Black Dog might...
+   checklist: The drawn cutlasses might help explain the danger. (p. 11)
+   checklist: The signboard stopped the blow, so without it Black Dog might have been hurt much worse. (p. 11-13)
+   talk: Use the book’s account without adding a new event or a graphic description.
+[judge] Does Dr. Livesey show responsibility when he helps the captain? Use two details.
+   premise: “Wounded? No, the man has had a stroke, as I warned him. Now, Mrs. Hawkins, run upstairs to your husband, and tell him nothing about it. I must do my best to save this fellow’s worthless life. Jim, you get me a basin.” (p. 13-14)
+   premise: “I have drawn blood enough to keep him quiet awhile,” he said. “He should lie for a week where he is. Another stroke would finish him.” (p. 15)
+   starter: I think the doctor... because...
+   checklist: He tries to save the captain’s life. (p. 13-14)
+   checklist: He warns about another stroke and orders rest. (p. 15)
+   talk: Support your opinion with what the doctor does. You may weigh the details differently.
+
+== PANELS ==
+--- panel 1 (Reader p. 8)
+  caption: A bitter winter has come. Jim fears his very ill father may not live until spring.
+  alt text: Jim’s father rests in bed during the cold winter.
+  Jim: Father was very ill.
+--- panel 2 (Reader p. 8-9)
+  caption: One January morning, the captain goes down the beach with his cutlass and telescope.
+  alt text: The captain walks on the beach with his telescope and sheathed cutlass.
+  Jim: He went down the beach.
+--- panel 3 (Reader p. 9)
+  caption: Jim sets the breakfast table while his mother stays upstairs with his father.
+  alt text: Jim sets dishes on the inn’s breakfast table.
+  Jim: I was setting the breakfast table.
+--- panel 4 (Reader p. 9)
+  caption: A man Jim has never seen steps into the parlor.
+  alt text: An unfamiliar pale man enters while Jim watches.
+  Jim: I had never seen him before.
+--- panel 5 (Reader p. 9)
+  caption: The pale visitor has two fingers missing from his left hand.
+  alt text: The visitor’s left hand has two fingers missing, with old healed ends.
+  Jim: Two fingers were missing from his left hand.
+--- panel 6 (Reader p. 9)
+  caption: The stranger asks whether the breakfast is for his mate Bill.
+  alt text: The visitor questions Jim beside the breakfast table.
+  The stranger: Is this table for my mate Bill?
+--- panel 7 (Reader p. 9)
+  caption: The stranger describes a cut on Bill’s right cheek. Jim says the captain is out walking.
+  alt text: Jim tells the stranger that the captain is out walking.
+  Jim: He is out walking.
+--- panel 8 (Reader p. 9-10)
+  caption: The stranger peers around the door, waiting for the captain to return.
+  alt text: The stranger peers cautiously around the door.
+  Jim: He watched the door.
+--- panel 9 (Reader p. 10)
+  caption: When Jim steps outside, the stranger orders him back with an oath that makes him jump.
+  alt text: Jim looks startled as the stranger orders him inside.
+  Jim: His oath made me jump.
+--- panel 10 (Reader p. 10)
+  caption: The stranger places Jim behind him. Both hide behind the door.
+  alt text: Jim stands behind the stranger in the corner hidden by the door.
+  Jim: We were both hidden by the door.
+--- panel 11 (Reader p. 10)
+  caption: Jim feels uneasy. Seeing the stranger’s own fear makes Jim more afraid.
+  alt text: Jim and the stranger wait with worried faces.
+  Jim: He was frightened too.
+--- panel 12 (Reader p. 10)
+  caption: The stranger loosens his cutlass in its sheath while they wait.
+  alt text: The stranger keeps a hand on the hilt of his sheathed cutlass.
+  Jim: He loosened his cutlass.
+--- panel 13 (Reader p. 10)
+  caption: The captain strides in, slams the door, and heads for breakfast.
+  alt text: The captain strides toward the breakfast table.
+  Jim: The captain came straight to breakfast.
+--- panel 14 (Reader p. 10)
+  caption: The stranger calls him Bill. The captain spins around, looking suddenly old and sick.
+  alt text: The captain turns with a shocked, frightened expression.
+  Jim: I felt sorry to see his fear.
+--- panel 15 (Reader p. 11)
+  caption: The captain recognizes Black Dog. Black Dog calls him his old shipmate Billy.
+  alt text: Black Dog speaks to the captain as an old shipmate.
+  Black Dog: I have come to see my old shipmate.
+--- panel 16 (Reader p. 11)
+  caption: They sit down to talk. Black Dog sits sideways by the door, watching Bill and his escape route.
+  alt text: Black Dog sits sideways by the door, watching the captain and his route out.
+  Jim: Black Dog kept watch on the door.
+--- panel 17 (Reader p. 11)
+  caption: At first Jim hears only low talk. Then their voices grow louder.
+  alt text: Jim listens anxiously outside the parlor.
+  Jim: Their voices grew higher.
+--- panel 18 (Reader p. 11)
+  caption: The quarrel turns violent. Jim hears furniture fall, steel clash, and a cry of pain.
+  alt text: An overturned table and chair show the aftermath of the quarrel.
+  Jim: The chair and table went over.
+--- panel 19 (Reader p. 11)
+  caption: Black Dog flees with an injured left shoulder. The captain chases him with a drawn cutlass.
+  alt text: Black Dog runs ahead of the captain; both hold cutlasses away from bodies.
+  Jim: The captain chased Black Dog.
+--- panel 20 (Reader p. 11-13)
+  caption: The captain aims a terrible blow. The inn’s signboard stops it from reaching Black Dog.
+  alt text: The captain’s cutlass meets the inn’s unlettered wooden signboard.
+  Jim: The signboard stopped the blow.
+--- panel 21 (Reader p. 13)
+  caption: Despite his injury, Black Dog disappears over the hill in half a minute.
+  alt text: Black Dog runs over the hill along the country road.
+  Jim: He disappeared over the hill.
+--- panel 22 (Reader p. 13)
+  caption: The captain returns inside, calls for rum, and catches himself against the wall.
+  alt text: The captain steadies himself against the inn wall.
+  The captain: I must get away from here.
+--- panel 23 (Reader p. 13)
+  caption: Jim hears a fall and rushes back. The captain is lying on the floor.
+  alt text: Jim finds the captain lying on the parlor floor.
+  Jim: I heard a loud fall.
+--- panel 24 (Reader p. 13)
+  caption: Alarmed by the cries and fighting, Jim’s mother comes downstairs.
+  alt text: Jim’s mother hurries downstairs with an alarmed expression.
+  Jim: Mother came running downstairs.
+--- panel 25 (Reader p. 13)
+  caption: Jim and his mother raise the captain’s head. He is breathing loudly and with difficulty.
+  alt text: Jim and his mother support the captain’s head while he breathes with difficulty.
+  Jim: We did not know how to help him.
+--- panel 26 (Reader p. 13)
+  caption: Dr. Livesey arrives to visit Jim’s father and finds this new emergency.
+  alt text: Dr. Livesey arrives as Jim looks up for help.
+  Jim: Dr. Livesey had come to see Father.
+--- panel 27 (Reader p. 13-14)
+  caption: The doctor says the captain has had a stroke, not a sword wound. He sends Mrs. Hawkins back to her husband.
+  alt text: The doctor attends to the captain while Mrs. Hawkins turns toward the stairs.
+  Dr. Livesey: He has had a stroke.
+--- panel 28 (Reader p. 14)
+  caption: Jim brings a basin as the doctor asks.
+  alt text: Jim brings an empty basin to Dr. Livesey.
+  Jim: I brought the basin.
+--- panel 29 (Reader p. 14)
+  caption: The captain’s tattooed arm bears the words “Billy Bones his fancy.” Jim learns more about the mysterious man.
+  alt text: Jim looks thoughtfully at the captain’s arm outside the crop.
+  Jim: His arm bore the name Billy Bones.
+--- panel 30 (Reader p. 14)
+  caption: The doctor uses bloodletting, taking blood from the captain’s arm. This is a treatment described in the story.
+  alt text: Jim holds the basin, with all treatment outside the picture.
+  Jim: I held the basin for the doctor.
+--- panel 31 (Reader p. 14)
+  caption: The captain opens his eyes. He frowns at the doctor, then looks relieved when he sees Jim.
+  alt text: The awake captain looks relieved as Jim kneels nearby.
+  Jim: He looked relieved to see me.
+--- panel 32 (Reader p. 14-15)
+  caption: Dr. Livesey warns that one glass can lead to more. He tells the captain to stop drinking.
+  alt text: The doctor speaks firmly to the awake captain.
+  Dr. Livesey: You must stop drinking.
+--- panel 33 (Reader p. 15)
+  caption: They get the captain upstairs and lay him on his bed.
+  alt text: The captain rests in the upstairs bed.
+  Jim: We laid him on his bed.
+--- panel 34 (Reader p. 15)
+  caption: The doctor says the captain should stay in bed for a week. Another stroke could kill him.
+  alt text: Dr. Livesey talks with Jim in the upstairs passage.
+  Dr. Livesey: He should lie here for a week.
+--- vocabulary leer: An unpleasant look that can make someone uneasy.
+--- vocabulary oath: Here, an angry or rude expression.
+--- vocabulary hilt: The handle of a sword or cutlass.
+--- vocabulary sheath: A cover that holds a blade safely when it is not being used.
+--- vocabulary shipmate: Someone who sails on the same ship as another person.
+--- vocabulary retreat: Here, a way to get away from danger.
+--- vocabulary sinewy: Strong and muscular.
+--- vocabulary basin: A wide bowl used to hold liquid.
+--- true/false 1: The captain takes a brass telescope on his morning walk. True. His brass telescope is under his arm. (p. 8-9).
+--- true/false 2: Black Dog is missing two fingers from his right hand. Fib. The missing fingers are on his left hand. (p. 9).
+--- true/false 3: Jim and the stranger hide behind the door. True. They are both hidden by the door. (p. 10).
+--- true/false 4: The stranger seems frightened while waiting. True. Jim sees that the stranger is frightened himself. (p. 10).
+--- true/false 5: Black Dog sits far from the door. Fib. He sits next to the door. (p. 11).
+--- true/false 6: The inn’s signboard stops the captain’s cut. True. The signboard intercepts the cut. (p. 11-13).
+--- true/false 7: Jim’s mother comes downstairs because she hears singing. Fib. She is alarmed by cries and fighting. (p. 13).
+--- true/false 8: Dr. Livesey has come to visit Jim’s father. True. He comes in to visit Jim’s father. (p. 13).
+--- true/false 9: The captain is laid on his bed upstairs. True. They hoist him upstairs and lay him on his bed. (p. 15).
+--- true/false 10: The doctor says the captain should rest for one hour. Fib. He says the captain should lie for a week. (p. 15).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab leer: Meaning written for this comic, checked against Reader context p. 9.
+  vocab oath: Meaning written for this comic, checked against Reader context p. 10.
+  vocab hilt: Meaning written for this comic, checked against Reader context p. 10.
+  vocab sheath: Meaning written for this comic, checked against Reader context p. 10.
+  vocab shipmate: Meaning written for this comic, checked against Reader context p. 11.
+  vocab retreat: Meaning written for this comic, checked against Reader context p. 11.
+  vocab sinewy: Meaning written for this comic, checked against Reader context p. 14.
+  vocab basin: Meaning written for this comic, checked against Reader context p. 14.
+  neg mc-2: Never describes Jim’s unfamiliarity with the visitor, not whether he is setting breakfast.
+  neg mc-10: The counterfactual says the cut would have struck Black Dog had it not been intercepted; the positive answer correctly names the intercepting signboard.
+  neg mc-14: No idea refers to Jim and his mother’s uncertainty; it does not negate the doctor’s stated visit to Jim’s father.
+  neg mc-15: The doctor rejects a wound with No, then positively states that the captain has had a stroke.
+  neg tf-6: The counterfactual had it not been intercepted confirms that the signboard did intercept the cut.
+  neg tf-8: No idea refers to the family’s uncertainty, not the doctor’s reason for visiting.
+  cause 1: direction not machine-checkable; confirm by reading (The stranger orders Jim in with an oath. => The oath makes Jim jump.)

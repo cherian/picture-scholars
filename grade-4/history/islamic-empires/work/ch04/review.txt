@@ -1,0 +1,315 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Which city became the new center of government?
+     Damascus
+     Mecca
+   * Baghdad
+     Cairo
+   evidence: Baghdad became the center of a great empire.
+   explanation shown to the child: New rulers moved the center of government from Damascus to Baghdad. (p. 26)
+[mc-2] How did the new rulers strengthen their empire?
+   * Through trade, agriculture, and learning
+     By closing the markets
+     By moving to Spain
+     Through a war with India
+   evidence: Instead, they strengthened their empire though trade, agriculture, and learning.
+   explanation shown to the child: They strengthened it with trade, agriculture, and learning. (p. 26)
+[mc-3] Besides goods, what did traders exchange?
+     Armies and castles
+   * Ideas, customs, and practices
+     Rivers and farms
+     Crowns and thrones
+   evidence: Traders also exchanged ideas, customs, and practices.
+   explanation shown to the child: Traders also exchanged ideas, customs, and practices. (p. 26)
+[mc-4] What did Muslim scholars do with the works of Greek philosophers?
+     They hid them in caves
+     They sold them to kings
+     They burned them
+   * They translated them into Arabic
+   evidence: Muslim scholars translated the works of Greek philosophers such as Plato, Aristotle, Galen, and many other great scholars into Arabic.
+   explanation shown to the child: They translated the works into Arabic and saved many of them. (p. 28)
+[mc-5] What was the astrolabe used for?
+   * Navigation and astronomy
+     Cooking and baking
+     Weaving cloth
+     Painting tiles
+   evidence: Muslim scholars greatly improved the accuracy of the astrolabe, which was used for navigation and astronomy.
+   explanation shown to the child: The astrolabe was used for navigation and astronomy. (p. 28)
+[mc-6] Which writings introduced the numerals 0 through 9?
+     Greek writings
+     Roman writings
+   * Indian writings
+     Spanish writings
+   evidence: Indian writings introduced the numerals 0 through 9.
+   explanation shown to the child: Indian writings introduced these numerals. (p. 28)
+[mc-7] What new form of mathematics did al-Khwarizmi create?
+     Navigation
+   * Algebra
+     Calligraphy
+     Astronomy
+   evidence: One mathematician, Muhammad al-Khwarizmi, created an entirely new form of mathematics—algebra.
+   explanation shown to the child: He created algebra. He built on the work of Greek mathematicians. (p. 29)
+[mc-8] Which diseases were Muslim doctors the first to describe accurately?
+     Colds and coughs
+     Broken bones
+     Toothaches
+   * Measles and smallpox
+   evidence: Muslim doctors were the first to describe measles and smallpox accurately.
+   explanation shown to the child: They were the first to describe measles and smallpox accurately. (p. 30)
+[mc-9] What was the Canon of Medicine?
+   * A medical encyclopedia
+     A poem about the sea
+     A map of Spain
+     A kind of plaster
+   evidence: As an adult he wrote a detailed medical encyclopedia, the Canon of Medicine, and a review of all the philosophical sciences of his day.
+   explanation shown to the child: Ibn Sina wrote this detailed medical encyclopedia. (p. 30)
+[mc-10] Which Spanish city became a center of Muslim art and learning?
+     Samarra
+     Alexandria
+   * Córdoba
+     Baghdad
+   evidence: The Spanish city of Córdoba became a center of Muslim art and learning.
+   explanation shown to the child: Córdoba had many mosques, libraries, and universities. (p. 31)
+[mc-11] Where is the Great Mosque of Samarra?
+     In Spain
+   * In Iraq
+     In Egypt
+     In India
+   evidence: The Great Mosque of Samarra, in Iraq, is one of these buildings.
+   explanation shown to the child: The Great Mosque of Samarra is in Iraq. (p. 32)
+[mc-12] What did Muslims often use calligraphy to write?
+     Shopping lists
+     Ship names
+     Tax records
+   * Words from the Koran
+   evidence: Muslims often used calligraphy to write words from the Koran.
+   explanation shown to the child: They often used calligraphy to write words from the Koran. (p. 32)
+[mc-13] Which group took control of much of the Islamic Empire?
+   * The Seljuk Turks
+     The Greek philosophers
+     The doctors of Europe
+     The scribes of Rome
+   evidence: During this time a new group of Muslims, the Seljuk (sel-jook) Turks, took control of much of the Islamic Empire.
+   explanation shown to the child: The Seljuk Turks were a new group of Muslims. (p. 33)
+[mc-14] By what year had Europeans been introduced to algebra?
+     784
+     980
+     1100
+   * 1200
+   evidence: By 1200, Europeans had been introduced to algebra.
+   explanation shown to the child: By 1200, Europeans had been introduced to algebra. (p. 31)
+[mc-unit-q9] In the field of medicine, the Islamic Empire was
+     behind Europe.
+   * ahead of Europe.
+     about the same as Europe.
+     without any doctors at all.
+   evidence: (official item)
+   explanation shown to the child: Muslim doctors were far ahead of those in western Europe. (p. 30)
+
+== FACT OR FIB ==
+[tf-1] Alexandria, an ancient center of learning, was in Egypt.  -> True   evidence: The Islamic Empire had conquered many ancient centers of learning, such as Alexandria in Egypt.
+[tf-2] Muslim scholars saved many works of Greek and Roman thinkers.  -> True   evidence: They saved many original works of Greek and Roman thinkers.
+[tf-3] In the 800s, Muslims called the new numerals “Roman numbers.”  -> False   evidence: In the 800s, Muslims called these numerals “Hindi numbers,” after the language of northern India.
+[tf-4] Ibn Sina was born in 980 CE.  -> True   evidence: Ibn Sina was born in 980 CE.
+[tf-5] Ibn Sina’s encyclopedia was used to teach sailors.  -> False   evidence: The encyclopedia was used to teach doctors throughout the Muslim world.
+[tf-6] The Great Mosque of Córdoba was later turned into a library.  -> False   evidence: Later, it was turned into a Catholic cathedral.
+[tf-7] Muslim artists put patterns on pottery, tile, and glass.  -> True   evidence: They applied these patterns to all types of surfaces: pottery, tile, glass, wood, plaster, stucco, and even brick.
+[tf-8] By 1100, the Seljuk Turks had seized all of Spain.  -> False   evidence: By 1100, the Seljuk Turks had seized more than half of the old Byzantine Empire.
+
+== ORDER ==
+  The Great Mosque of Córdoba is built.
+     evidence: La Mezquita—the Great Mosque of Córdoba—was built in 784.
+  Ibn Sina is born.
+     evidence: Ibn Sina was born in 980 CE.
+  European doctors are reading Ibn Sina’s works.
+     evidence: By 1150, European doctors were reading translations of Ibn Sina’s medical encyclopedia and philosophical works.
+  Europeans have been introduced to algebra.
+     evidence: By 1200, Europeans had been introduced to algebra.
+
+== CAUSE -> EFFECT ==
+  The numerals were part of a translation into Arabic.  =>  They have been called “Arabic numbers.”
+     evidence: However, since their translation into Arabic, they have been called “Arabic numbers.”
+  Muslims often used calligraphy to write words from the Koran.  =>  The words were turned into works of art.
+     evidence: Muslims often used calligraphy to write words from the Koran. Thus, they turned the words into works of art.
+  Muslim scribes did their work.  =>  Europeans rediscovered the ancient works.
+     evidence: Centuries later, the same would happen for Europeans, who rediscovered the ancient works, thanks to the work of Muslim scribes.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank fill-bank-1: words = ['center', 'diseases', 'numerals', 'saved', 'snow']
+bank fill-bank-2: words = ['algebra', 'patterns', 'poets', 'train', 'wonder']
+[fill-1-1] (book, p. 26) Baghdad became the ___ of a great empire.
+   -> ['center']
+[fill-1-2] (book, p. 28) They ___ many original works of Greek and Roman thinkers.
+   -> ['saved']
+[fill-1-3] (book, p. 28) Indian writings introduced the ___ 0 through 9.
+   -> ['numerals']
+[fill-1-4] (book, p. 30) They were the first to discover how some ___ spread.
+   -> ['diseases']
+[fill-2-1] (book, p. 30) He was a ___ child.
+   -> ['wonder']
+[fill-2-2] (book, p. 31) By 1200, Europeans had been introduced to ___.
+   -> ['algebra']
+[fill-2-3] (book, p. 32) Muslim artists created complex ___ and designs in bright colors.
+   -> ['patterns']
+[fill-2-4] (book, p. 32) Muslim ___ wrote poems of great beauty.
+   -> ['poets']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) What contributions by Muslim scholars are described in this section?
+   model: Muslim scholars translated the works of ancient Greek and Roman thinkers. They also borrowed and spread the use of written numerals 0–9.
+   mention: The works they translated. (p. 28)
+   mention: The numerals. (p. 28-29)
+[qa-2] CORE (tg) Who was Ibn Sina?
+   model: He was a gifted Muslim doctor and philosopher who wrote a medical encyclopedia and books on philosophy, astronomy, and mathematics.
+   mention: He was a doctor and philosopher. (p. 30)
+   mention: The books he wrote. (p. 30-31)
+[qa-3] CORE (tg) Why is the Spanish city of Córdoba important in Islamic history?
+   model: It became a center of Muslim art and learning after the Muslim conquest of Spain in the 700s.
+   mention: A center of art and learning. (p. 31)
+   mention: Its mosques, libraries, and universities. (p. 31)
+[qa-4] CORE (sample) What were some of the characteristics of medieval Islamic art?
+   model: Muslim artists created complex patterns and designs in bright colors. They put them on many surfaces, such as pottery, tile, and glass. They also developed calligraphy, the art of elegant writing.
+   mention: Patterns and bright colors. (p. 32)
+   mention: Calligraphy. (p. 32)
+[qa-5] (sample) Who were the Seljuk Turks?
+   model: They were a group of Muslims who took control of much of the Islamic Empire. By 1100, they had seized more than half of the old Byzantine Empire.
+   mention: They took control of much of the Islamic Empire. (p. 33)
+   mention: What they had seized by 1100. (p. 33)
+
+== DEEP QUESTIONS ==
+[why] Why were Europeans able to rediscover old Greek and Roman works?
+   premise: They saved many original works of Greek and Roman thinkers. (p. 28)
+   premise: Europeans rediscovered the ancient works, thanks to the work of Muslim scribes. (p. 28)
+   starter: Europeans could read the old works because...
+   checklist: Muslim scholars saved and translated the works. (p. 28)
+   checklist: Muslim scribes did important work. (p. 28)
+   talk: What would you save for people to read hundreds of years from now?
+[compare] How were al-Khwarizmi and Ibn Sina alike, and how were they different?
+   premise: One mathematician, Muhammad al-Khwarizmi, created an entirely new form of mathematics—algebra. (p. 29)
+   premise: As an adult he wrote a detailed medical encyclopedia, the Canon of Medicine. (p. 30)
+   starter: Both men... But al-Khwarizmi... and Ibn Sina...
+   checklist: Both added new learning. (p. 29-30)
+   checklist: One is known for algebra and the other for medicine. (p. 29-30)
+   talk: Which kind of learning would you like to add to?
+[whatif] What might math class be like without the numerals 0 through 9?
+   premise: These numerals have been used since that time throughout the world. (p. 29)
+   premise: The mathematics in your textbooks today is based on these numerals and this place-value system. (p. 29)
+   starter: Without these numerals, math might...
+   checklist: Maybe we would need another way to write numbers. (p. 29)
+   checklist: Maybe our textbooks would look different. (p. 29)
+   talk: Can you invent a new symbol for a number?
+[judge] Which helped the world more: saving old works or making new discoveries?
+   premise: They saved many original works of Greek and Roman thinkers. (p. 28)
+   premise: They made great advances in many fields, including philosophy, astronomy, medicine, and mathematics. (p. 29)
+   starter: I think... helped more because...
+   checklist: Use a fact about the saved works. (p. 28)
+   checklist: Use a fact about a new discovery. Either opinion can work. (p. 29-30)
+   talk: Can you have new discoveries without old ones?
+
+== PANELS ==
+--- panel 1 (Reader p. 26)
+  caption: New rulers took control of the Islamic empire. They moved the center of government from Damascus to Baghdad, in what is now Iraq.
+  alt text: The river city of Baghdad with small boats on the water.
+  Traveler: So this is Baghdad, the new center of the empire!
+--- panel 2 (Reader p. 26)
+  caption: These rulers did not conquer much new land. They made the empire stronger with trade, agriculture, or farming, and learning.
+  alt text: Three farmers harvest wheat beside a water channel.
+  Farmer: Good farms help make a strong empire.
+--- panel 3 (Reader p. 26)
+  caption: Traders crossed the empire with goods from many lands. They exchanged ideas, customs, and practices too.
+  alt text: Three traders talk around a table of cloth and spices.
+  Trader: I will trade you cloth, and a good story too!
+--- panel 4 (Reader p. 26)
+  caption: The empire had conquered many old centers of learning, such as Alexandria in Egypt. Traders and officials brought the writings they found there to Baghdad and other great cities.
+  alt text: A trader hands a bundle of scrolls to a happy scholar.
+  Trader: These old writings came all the way from Egypt.
+--- panel 5 (Reader p. 28)
+  caption: Muslim scholars translated the works of great Greek thinkers into Arabic. They saved many old Greek and Roman works. Centuries later, Europeans rediscovered them, thanks to Muslim scribes.
+  alt text: Three scribes work at low desks in a library.
+  Scribe: We must copy this with care, so it is not lost.
+--- panel 6 (Reader p. 28)
+  caption: Muslim scholars greatly improved the astrolabe. People used this tool for navigation and to study the stars.
+  alt text: A sailor holds up a round brass astrolabe under the stars.
+  Sailor: The stars will help us find our way.
+--- panel 7 (Reader p. 28-29)
+  caption: Indian writings introduced the numerals 0 through 9. Once they were translated into Arabic, people called them “Arabic numbers.” You use them every day!
+  alt text: The ten numerals from 0 through 9.
+  Number guide: You use these same ten numerals in math class!
+--- panel 8 (Reader p. 29)
+  caption: Muslim scholars did more than translate old works. They made great advances in philosophy, astronomy, medicine, and mathematics.
+  alt text: Three scholars study a plant and a globe in a courtyard garden.
+  Scholar: There is so much more to discover!
+--- panel 9 (Reader p. 29)
+  caption: One mathematician, Muhammad al-Khwarizmi, created a new form of mathematics called algebra. He built on the work of Greek mathematicians. He is a different person from the Prophet Muhammad.
+  alt text: The mathematician al-Khwarizmi arranges wooden squares on a table.
+  Al-Khwarizmi: I have found a new way to work with numbers.
+--- panel 10 (Reader p. 30)
+  caption: Muslim doctors were far ahead of those in western Europe. They were the first to describe measles and smallpox accurately and to discover how some diseases spread.
+  alt text: A doctor checks a boy who is resting in bed.
+  Doctor: Rest now. I will watch you closely.
+--- panel 11 (Reader p. 30)
+  caption: Ibn Sina was born in 980 CE. He was called a wonder child. It is said that he had memorized the whole Koran by the time he was ten!
+  alt text: Young Ibn Sina recites from memory beside a closed book.
+  Ibn Sina: I can say every verse from memory!
+--- panel 12 (Reader p. 30)
+  caption: When he grew up, Ibn Sina wrote a detailed medical encyclopedia, the Canon of Medicine. It was used to teach doctors throughout the Muslim world, and later in Europe.
+  alt text: Ibn Sina writes at his desk among medicine jars and herbs.
+  Ibn Sina: This book will help teach other doctors.
+--- panel 13 (Reader p. 31)
+  caption: Muslims conquered southern Spain. The Spanish city of Córdoba became a center of art and learning, with three thousand mosques, seven hundred libraries, and several universities.
+  alt text: Students carry books along a sunny street in Córdoba.
+  Student: So many libraries! Where shall we read today?
+--- panel 14 (Reader p. 31)
+  caption: The Great Mosque of Córdoba is called La Mezquita. It was built in 784. Later, it was turned into a Catholic cathedral.
+  alt text: Rows of columns and striped arches inside the Great Mosque of Córdoba.
+  Guide: Look at all these arches!
+--- panel 15 (Reader p. 31)
+  caption: Knowledge traveled to Europe. By 1150, European doctors were reading translations of Ibn Sina’s works. By 1200, Europeans had been introduced to algebra.
+  alt text: Two European doctors lean over a thick open book.
+  European doctor: We can learn so much from Ibn Sina.
+--- panel 16 (Reader p. 32)
+  caption: Muslim architects designed some of the most beautiful buildings in the world. One of them is the Great Mosque of Samarra, in Iraq.
+  alt text: The Great Mosque of Samarra with its tall spiral tower.
+  Traveler: What a beautiful building!
+--- panel 17 (Reader p. 32)
+  caption: Muslim artists made complex patterns in bright colors. They put them on pottery, tile, glass, wood, plaster, stucco, and even brick.
+  alt text: A tile maker sets a blue tile into a bright star pattern.
+  Tile maker: One more star, and my pattern is done.
+--- panel 18 (Reader p. 32)
+  caption: Islamic artists developed calligraphy, the art of elegant writing. They often wrote words from the Koran this way. They turned words into works of art.
+  alt text: An artist dips a reed pen in ink above a blank sheet of paper.
+  Artist: I will make each word a work of art.
+--- panel 19 (Reader p. 32-33)
+  caption: Muslim poets wrote beautiful poems. Other writers told stories that are still read today. One great collection is A Thousand and One Nights, also called The Arabian Nights.
+  alt text: A storyteller tells a tale to four listeners by lantern light.
+  Storyteller: Shall I tell you one more story?
+--- panel 20 (Reader p. 33)
+  caption: Islam continued to spread by preaching, by trade, and by warfare. Then a new group of Muslims, the Seljuk Turks, took control of much of the empire. By 1100, they had seized more than half of the old Byzantine Empire.
+  alt text: A long line of Seljuk Turk riders crosses the hills.
+  Seljuk rider: We will not stop here. Ride on!
+--- vocabulary scribe: a person whose job is copying written information
+--- vocabulary navigation: the act of planning and directing the movement of a ship, plane, or other vehicle
+--- vocabulary algebra: a type of advanced mathematics
+--- vocabulary stucco: a type of rough plaster; a material used to make walls
+--- vocabulary calligraphy: artistic handwriting
+--- true/false 1: Alexandria, an ancient center of learning, was in Egypt. True. The empire had conquered many ancient centers of learning. (p. 26)
+--- true/false 2: Muslim scholars saved many works of Greek and Roman thinkers. True. Europeans rediscovered these works centuries later. (p. 28)
+--- true/false 3: In the 800s, Muslims called the new numerals “Roman numbers.” Fib. They called them “Hindi numbers,” after the language of northern India. (p. 29)
+--- true/false 4: Ibn Sina was born in 980 CE. True. He was a wonder child. (p. 30)
+--- true/false 5: Ibn Sina’s encyclopedia was used to teach sailors. Fib. It was used to teach doctors. (p. 30)
+--- true/false 6: The Great Mosque of Córdoba was later turned into a library. Fib. It was turned into a Catholic cathedral. (p. 31)
+--- true/false 7: Muslim artists put patterns on pottery, tile, and glass. True. They also used wood, plaster, stucco, and brick. (p. 32)
+--- true/false 8: By 1100, the Seljuk Turks had seized all of Spain. Fib. They had seized more than half of the old Byzantine Empire. (p. 33)
+--- big question: Muslim scholars translated and saved the works of Greek and Roman thinkers. They helped share the numerals 0 through 9. They made advances in mathematics, astronomy, and medicine, and their works were translated and shared with Europe.
+--- big question reason: Saving old works Muslim scholars translated and saved Greek and Roman works.
+--- big question reason: Numbers and algebra The whole world uses the numerals 0 through 9. By 1200, Europeans had been introduced to algebra.
+--- big question reason: Medicine European doctors read translations of Ibn Sina’s works.
+--- timeline: 750–1200 Europeans became aware of Islamic knowledge, especially in medicine and mathematics.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  Prophet
+
+Exceptions applied / notes:
+  comicSays speakers (confirm each is one person): Doctor, Ibn Sina, Scribe, Seljuk rider, Tile maker, Trader
+  count pictures: The user chose about 20 pictures per chapter for this unit (2026-12-06) to limit picture-making cost; every Reader section is still covered, and the questions and games keep the full standard.

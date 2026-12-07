@@ -1,0 +1,18 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "ce37216625d242206a232c8499e27f4e0129e2090a855bb4e32b24ab62a915cd",
+ "reviewed_at": "2026-11-29T17:34:04",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "vocab:doubloons",
+   "problem": "Likelihood 5/5; impact 2/5. The definition adds historical details about gold, Spain and its colonies that the cited book passage does not supply.",
+   "quote": "“Hang it, Pew, we’ve got the doubloons!” grumbled one. “They might have hid the blessed thing,” said another. “Take the coins, Pew, and don’t stand there squalling.”",
+   "page": "p. 33",
+   "fix": "Replace the definition with: “Coins; here, the money the men say they have.”",
+   "id": "F1",
+   "status": "open"
+  }
+ ]
+}

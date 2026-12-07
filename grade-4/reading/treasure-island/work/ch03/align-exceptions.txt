@@ -1,0 +1,11 @@
+vocab|noggin|Meaning written for this comic and checked in the Reader context, printed p. 16.
+vocab|summons|Meaning written for this comic and checked in the Reader context, printed p. 18.
+vocab|magistrates|Meaning written for this comic and checked in the Reader context, printed p. 18.
+vocab|first-mate|Meaning written for this comic and checked in the Reader context, printed p. 18.
+vocab|mourning|Meaning written for this comic and checked in the Reader context, printed p. 19.
+vocab|cutlass|Meaning written for this comic and checked in the Reader context, printed p. 19.
+vocab|vise|Meaning written for this comic and checked in the Reader context, printed p. 20.
+vocab|buccaneer|Meaning written for this comic and checked in the Reader context, printed p. 21.
+vocab|nimbleness|Meaning written for this comic and checked in the Reader context, printed p. 21.
+neg|mc-3|No more limits the promised amount to one glass; it does not deny that Jim brings one glass.
+neg|mc-5|The captain says if he cannot get away the men are after his old sea chest. The negative condition does not deny the named target.

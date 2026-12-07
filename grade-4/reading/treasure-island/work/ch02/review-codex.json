@@ -1,0 +1,18 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "3a10a51ab3766f5963bcfa606ccf79d1d4ea27ba2699c2660500ef5c96c74bd8",
+ "reviewed_at": "2026-12-06T15:29:16",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "scene:13-captain-returns",
+   "problem": "The prompt says the captain \"is bareheaded\" as he strides in from his walk. The book has him set out wearing his hat, then come in and march straight to breakfast, with no mention of taking it off. It also conflicts with scene 02, which shows the hat on the same walk.",
+   "quote": "his hat tilted back ... At last the captain strode in, slammed the door, and marched straight to his breakfast.",
+   "page": "p. 8-9, p. 10",
+   "fix": "In scenes.tsv 13-captain-returns, change \"Right cheek visible; he is bareheaded.\" to \"Right cheek visible; he still wears his hat tilted back, as on his walk.\" For continuity, add \"He still wears his hat tilted back.\" to 14-startled-captain.",
+   "id": "F1",
+   "status": "open"
+  }
+ ]
+}

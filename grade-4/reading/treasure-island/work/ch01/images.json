@@ -1,0 +1,220 @@
+{
+ "01-jim-begins": {
+  "note": "Strict medium close-up: Jim alone at a plain wooden table with a pen above blank paper. The entire background is a plain warm plaster wall, no window and no view outside. Only the boy, table, pen and paper. No flag, skull, chest, hat, ship, island, sea, lantern, candle, tankard or nautical decoration. Keep the entire face below 30 percent of image height.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-29T16:41:58"
+ },
+ "02-stranger-arrives": {
+  "note": "Anatomy correction: place the captain on the LEFT looking RIGHT, with the inn or innkeeper on the RIGHT. His nose points to the RIGHT edge, exposing his anatomical RIGHT cheek. Put exactly one pale healed diagonal scar on that visible right cheek. His anatomical left cheek has NO scar. Preserve all actions and props requested by the Scene. Keep heads below the upper 30 percent.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-29T16:45:26"
+ },
+ "03-scarred-hands": {
+  "note": "Extreme detail crop of exactly two nut-brown weathered hands with old healed pale scars and black broken nails, beside one closed wooden sea chest. Only hands, navy cuffs and chest wood fill the image. Absolutely no head, face, torso, legs, doorway, inn facade, sky or sea; not a full portrait. Hands are the main subject and large enough to read the black nails.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-29T16:41:58"
+ },
+ "04-sea-song": {
+  "note": "Show the captain singing in a near-frontal view. His single healed cheek scar is on the VIEWERS LEFT side of his face, which is his anatomical RIGHT cheek. The opposite cheek has no scar. Keep his full head below the upper 30 percent and the sea chest behind him. No other person.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-29T16:41:58"
+ },
+ "05-rough-knock": {
+  "note": "Anatomy correction: place the captain on the LEFT looking RIGHT, with the inn or innkeeper on the RIGHT. His nose points to the RIGHT edge, exposing his anatomical RIGHT cheek. Put exactly one pale healed diagonal scar on that visible right cheek. His anatomical left cheek has NO scar. Preserve all actions and props requested by the Scene. Keep heads below the upper 30 percent.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-11-29T16:47:04"
+ },
+ "06-quiet-cove": {
+  "note": "The captain has exactly ONE short, fine healed pale diagonal scar on his anatomical right cheek. Do not draw multiple parallel white lines, stripes, claw marks, scratches, a scar network or face paint. Keep other facial wrinkles natural skin tone. Right-facing profile, captain on left and innkeeper at right; one glass held low. A single scar, not several.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 4,
+  "ts": "2026-11-29T17:05:38"
+ },
+ "07-call-me-captain": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:47:04"
+ },
+ "08-four-gold-pieces": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:47:04"
+ },
+ "09-brass-telescope": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:48:45"
+ },
+ "10-beside-the-fire": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:48:45"
+ },
+ "11-questions-about-sailors": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:48:45"
+ },
+ "12-avoiding-company": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:48:45"
+ },
+ "13-silver-penny-promise": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:50:19"
+ },
+ "14-waiting-for-wages": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:50:19"
+ },
+ "15-stormy-nightmares": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:50:20"
+ },
+ "16-less-afraid": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:51:47"
+ },
+ "17-forced-chorus": {
+  "note": "This scene takes place at NIGHT, as the quoted Reader says. Every window shows a dark deep-blue night sky and dark water, no daylight, sunlit cliffs or bright blue daytime sky. Warm indoor firelight lights the captain and exactly three uneasy adult neighbors singing at the table. Preserve the scene and the correct right-cheek scar; no extra people or objects.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-29T17:06:50"
+ },
+ "18-terrible-stories": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:52:13"
+ },
+ "19-shocking-language": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:52:13"
+ },
+ "20-money-runs-out": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:54:17"
+ },
+ "21-jims-belief": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:54:17"
+ },
+ "22-patched-coat": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:54:17"
+ },
+ "23-father-very-ill": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:54:44"
+ },
+ "24-doctor-visits": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:54:44"
+ },
+ "25-a-striking-contrast": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:56:04"
+ },
+ "26-the-song-again": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:56:37"
+ },
+ "27-a-demand-for-silence": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:56:37"
+ },
+ "28-clear-and-kind": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:57:51"
+ },
+ "29-warning-about-rum": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:58:48"
+ },
+ "30-a-knife-threat": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:58:26"
+ },
+ "31-the-doctors-warning": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T16:58:26"
+ },
+ "32-battle-of-looks": {
+  "note": "Strict heads-and-shoulders crop only: the lower picture edge cuts both people at upper chest. Absolutely no hands, arms, tabletop, waist, legs or knife. Captain on LEFT facing RIGHT, doctor seated on RIGHT looking up left. The captain has ONE pale healed line on the visible anatomical RIGHT cheek. His left cheek is hidden and unscarred. Keep faces below the top quarter, with plain plaster above.",
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-11-29T17:06:50"
+ },
+ "33-knife-put-away": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:01:11"
+ },
+ "34-a-magistrates-eye": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:00:03"
+ },
+ "35-quiet-evenings": {
+  "provider": "codex",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:01:45"
+ }
+}

@@ -1,0 +1,3410 @@
+{
+  "guide": {
+    "title": "Teacher’s Guide to The Core Classics Edition of Robert Louis Stevenson’s Treasure Island",
+    "author": "Alice R. Marshall",
+    "copyrightYear": 2003,
+    "publisher": "Core Knowledge Foundation",
+    "pdfPages": 133,
+    "bytes": 246426,
+    "sha256": "a187f48d524e806ecf2ba6e28a76ac8c03bb16d2ece85c3501962b82b958b15b",
+    "zipMember": "Teacher/Core-Classics-Treasure-Island-Teacher-Guide.pdf",
+    "url": "https://www.coreknowledge.org/wp-content/uploads/2017/01/Core-Classics-Treasure-Island-Teacher-Guide.pdf",
+    "license": "Copyright 2003 Core Knowledge Foundation. Free online teaching resource; resale strictly prohibited. No Creative Commons grant stated.",
+    "citedReaderEdition": "Core Classics edition published in 2000 (guide PDF p.2)"
+  },
+  "numberedUnitAssessment": null,
+  "officialMachineScoringKeys": 0,
+  "missingStudyQuestionChapters": [],
+  "unansweredStudyQuestions": [
+    "tg-ch01-q4",
+    "tg-ch06-q4"
+  ],
+  "vocabulary": [
+    {
+      "part": "I",
+      "name": "The Old Buccaneer",
+      "chapters": [
+        1,
+        6
+      ],
+      "listPdfPages": [
+        103,
+        103
+      ],
+      "exercisePdfPages": [
+        106,
+        110
+      ],
+      "words": [
+        "magistrate",
+        "leer",
+        "oath",
+        "sinewy",
+        "gallows",
+        "vise",
+        "hamlet",
+        "foolhardiness",
+        "farthing",
+        "guineas",
+        "oilskin",
+        "disperse",
+        "shirk",
+        "plunder",
+        "incomprehensible"
+      ],
+      "exerciseItemCounts": {
+        "matching": 15,
+        "fillA": 13,
+        "fillB": 13
+      },
+      "officialExerciseKeys": 0
+    },
+    {
+      "part": "II",
+      "name": "The Sea-Cook",
+      "chapters": [
+        7,
+        12
+      ],
+      "listPdfPages": [
+        103,
+        104
+      ],
+      "exercisePdfPages": [
+        111,
+        116
+      ],
+      "words": [
+        "public house",
+        "competent",
+        "glee",
+        "swagger",
+        "superintend",
+        "anecdote",
+        "slight, n.",
+        "precaution",
+        "wily",
+        "lanyard",
+        "confidant",
+        "grapple",
+        "burnished",
+        "yarn",
+        "trifle",
+        "corruption",
+        "duplicity"
+      ],
+      "exerciseItemCounts": {
+        "matching": 16,
+        "fillA": 14,
+        "fillB": 16
+      },
+      "officialExerciseKeys": 0
+    },
+    {
+      "part": "III",
+      "name": "My Shore Adventure",
+      "chapters": [
+        13,
+        15
+      ],
+      "listPdfPages": [
+        104,
+        104
+      ],
+      "exercisePdfPages": [
+        117,
+        119
+      ],
+      "words": [
+        "vegetation",
+        "apparition",
+        "adversary",
+        "desolate",
+        "pious",
+        "catechism"
+      ],
+      "exerciseItemCounts": {
+        "matching": 6,
+        "fillA": 6,
+        "fillB": 5
+      },
+      "officialExerciseKeys": 0
+    },
+    {
+      "part": "IV",
+      "name": "The Stockade",
+      "chapters": [
+        16,
+        21
+      ],
+      "listPdfPages": [
+        104,
+        104
+      ],
+      "exercisePdfPages": [
+        120,
+        122
+      ],
+      "words": [
+        "stench",
+        "gravely",
+        "rogue",
+        "submit",
+        "hurly-burly"
+      ],
+      "exerciseItemCounts": {
+        "matching": 5,
+        "fillA": 5,
+        "fillB": 5
+      },
+      "officialExerciseKeys": 0
+    },
+    {
+      "part": "V",
+      "name": "My Sea Adventure",
+      "chapters": [
+        22,
+        27
+      ],
+      "listPdfPages": [
+        105,
+        105
+      ],
+      "exercisePdfPages": [
+        123,
+        126
+      ],
+      "words": [
+        "carousing",
+        "formidable",
+        "crags",
+        "intermittent",
+        "ghastly",
+        "elated",
+        "treachery",
+        "pretext",
+        "peril"
+      ],
+      "exerciseItemCounts": {
+        "matching": 9,
+        "fillA": 8,
+        "fillB": 8
+      },
+      "officialExerciseKeys": 0
+    },
+    {
+      "part": "VI",
+      "name": "Captain Silver",
+      "chapters": [
+        28,
+        34
+      ],
+      "listPdfPages": [
+        105,
+        105
+      ],
+      "exercisePdfPages": [
+        127,
+        129
+      ],
+      "words": [
+        "incensed",
+        "tremulous",
+        "hostage",
+        "parole",
+        "feasible",
+        "rebuff",
+        "ingratiate"
+      ],
+      "exerciseItemCounts": {
+        "matching": 7,
+        "fillA": 7,
+        "fillB": 7
+      },
+      "officialExerciseKeys": 0
+    }
+  ],
+  "sharedSections": [
+    {
+      "pdfPages": [
+        1,
+        7
+      ],
+      "contents": "Credits, contents, writing introduction, Title Search (five printed parenthetical responses), Title Check"
+    },
+    {
+      "pdfPages": [
+        86,
+        95
+      ],
+      "contents": "Admiral Benbow background, whole-book discussion and Duty essay"
+    },
+    {
+      "pdfPages": [
+        96,
+        98
+      ],
+      "contents": "Nautical and weapons glossaries; also included in every tg.txt"
+    },
+    {
+      "pdfPages": [
+        99,
+        102
+      ],
+      "contents": "Acting, pirate rules, drawing, related literature, research, reading/viewing, vocabulary instructions"
+    },
+    {
+      "pdfPages": [
+        130,
+        133
+      ],
+      "contents": "Stevenson poems and bibliography"
+    }
+  ],
+  "nearbyActivities": [
+    {
+      "chapter": 2,
+      "pdfPages": [
+        12,
+        13
+      ],
+      "contents": "Pesky Punctuation"
+    },
+    {
+      "chapter": 4,
+      "pdfPages": [
+        18,
+        18
+      ],
+      "contents": "Courage and the Golden Mean"
+    },
+    {
+      "chapter": 14,
+      "pdfPages": [
+        38,
+        45
+      ],
+      "contents": "Visual imagery, comparisons, similes/metaphors, sound imagery, onomatopoeia"
+    },
+    {
+      "chapter": 34,
+      "pdfPages": [
+        82,
+        85
+      ],
+      "contents": "Weeding Out Unnecessary Words, exercises 1 and 2 (10 items each; no keys)"
+    }
+  ],
+  "findings": [
+    {
+      "id": "TG-01",
+      "likelihood": 5,
+      "impact": 3,
+      "chapters": [
+        8
+      ],
+      "sourcePdfPages": [
+        26
+      ],
+      "finding": "Ch8 Q3 contradicts the Reader's account of Jim's belief (Reader printed53).",
+      "handling": "Preserve source; flag defective question; use an explicitly labeled Practice replacement if needed."
+    },
+    {
+      "id": "TG-02",
+      "likelihood": 5,
+      "impact": 3,
+      "chapters": [
+        14,
+        20,
+        26
+      ],
+      "sourcePdfPages": [
+        37,
+        53,
+        63
+      ],
+      "finding": "Guide language can obscure Reader hedges about Tom's broken back, Ben Gunn's attack, and Jim's conscious aim.",
+      "handling": "Reader uncertainty controls; notes are attached to the affected study items."
+    },
+    {
+      "id": "TG-03",
+      "likelihood": 5,
+      "impact": 3,
+      "chapters": [
+        15
+      ],
+      "sourcePdfPages": [
+        47
+      ],
+      "finding": "Ch15 Q3 reveals Ben Gunn's excavation of the treasure before the Reader reveals it in Ch33.",
+      "handling": "Reserve original question for later review or substitute Reader-based Practice."
+    },
+    {
+      "id": "TG-04",
+      "likelihood": 5,
+      "impact": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "sourcePdfPages": [
+        2,
+        58,
+        60,
+        103,
+        129
+      ],
+      "finding": "The guide cites a 2000 Reader and has internally inconsistent page references, particularly Ch24–27 and vocabulary quotations.",
+      "handling": "Use manifest ranges and current Reader printed pages; guide page citations mean the guide PDF itself."
+    },
+    {
+      "id": "TG-05",
+      "likelihood": 5,
+      "impact": 2,
+      "chapters": [
+        1,
+        12,
+        13,
+        14,
+        15,
+        22
+      ],
+      "sourcePdfPages": [
+        7,
+        35,
+        92,
+        93,
+        111,
+        118
+      ],
+      "finding": "Source editing errors: Title Search Q5 omits possessive apostrophes; shared12–13 Q1 says squire where context means captain; the Duty essay conflates Jim's first shore trip with his later stockade departure; PartIII exercise A is mislabeled Sea Cook/7–12; PartII matching misspells superintend.",
+      "handling": "Retain printed text and document errors. Do not import conflicting title, chronology or attribution into the comic."
+    },
+    {
+      "id": "TG-06",
+      "likelihood": 5,
+      "impact": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "sourcePdfPages": [
+        8,
+        9,
+        14,
+        36,
+        60,
+        88,
+        93
+      ],
+      "finding": "Some teacher commentary treats disability as a sign of evil and makes broad gender claims. These are guide interpretations, not Reader facts.",
+      "handling": "Use concrete Reader descriptions and actions; do not teach disability or gender as moral character."
+    },
+    {
+      "id": "TG-07",
+      "likelihood": 5,
+      "impact": 2,
+      "chapters": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "sourcePdfPages": [
+        103,
+        104,
+        111,
+        114,
+        123,
+        126
+      ],
+      "finding": "Vocabulary counts are uneven in the printed guide: Part II lists wily without exercising it, exercise A has 14 items, and exercise B asks corruption although its bank omits it; Part V has 9 words but 8 items in each fill exercise.",
+      "handling": "Preserve the worksheets and counts, without inventing missing items or answers."
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "The Old Sea Dog at the “Admiral Benbow”",
+      "part": "I",
+      "readerPages": [
+        17,
+        23
+      ],
+      "guideChapterGroup": [
+        1
+      ],
+      "guideSectionPdfPages": [
+        8,
+        10
+      ],
+      "studyQuestionPdfPages": [
+        10,
+        10
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch01-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            1
+          ],
+          "question": "What does the captain look like? What do his looks tell about his life?",
+          "sourcePdfPages": [
+            10
+          ],
+          "response": "He is tanned and badly scarred. Rather than having lead a cozy fireside life, he has obviously faced physical hardship.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch01-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            1
+          ],
+          "question": "Whom is the captain hiding from? Why is he hiding?",
+          "sourcePdfPages": [
+            10
+          ],
+          "response": "He his hiding from other seafaring men, a one-legged man in particular.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch01-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            1
+          ],
+          "question": "How does the doctor stand up to the captain? Why does the captain back down?",
+          "sourcePdfPages": [
+            10
+          ],
+          "response": "When the captain yells for silence, the doctor calmly continues to speak. After the captain threatens him to pin him to the wall, the doctor warns him that if he doesn't put the knife away, he will hang.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch01-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            1
+          ],
+          "question": "Stevenson tried especially hard to write good openings. Reread the first paragraph and tell whether or not you think he succeeded. How many elements of the story does he introduce in the first paragraph?",
+          "sourcePdfPages": [
+            10
+          ],
+          "response": null,
+          "responseStatus": "no-printed-answer",
+          "note": "No printed answer. Any model must be a Reader-evidenced sample."
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        106,
+        110
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 15,
+        "fillA": 13,
+        "fillB": 13
+      }
+    },
+    {
+      "n": 2,
+      "title": "Black Dog Appears and Disappears",
+      "part": "I",
+      "readerPages": [
+        24,
+        31
+      ],
+      "guideChapterGroup": [
+        2
+      ],
+      "guideSectionPdfPages": [
+        11,
+        13
+      ],
+      "studyQuestionPdfPages": [
+        11,
+        11
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch02-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            2
+          ],
+          "question": "What is unusual about Black Dog's physical appearance?",
+          "sourcePdfPages": [
+            11
+          ],
+          "response": "He is missing two fingers.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch02-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            2
+          ],
+          "question": "How do the captain and Black Dog feel about each other?",
+          "sourcePdfPages": [
+            11
+          ],
+          "response": "Each is afraid of the other.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch02-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            2
+          ],
+          "question": "What causes the captain's stroke?",
+          "sourcePdfPages": [
+            11
+          ],
+          "response": "He fights and then hotly pursues Black Dog; he aims a \"tremendous cut\" at him but hits the signboard instead. Whether these exertions or the fears aroused by Black Dog's appearance caused the stroke is unclear.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        106,
+        110
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 15,
+        "fillA": 13,
+        "fillB": 13
+      }
+    },
+    {
+      "n": 3,
+      "title": "The Black Spot",
+      "part": "I",
+      "readerPages": [
+        32,
+        38
+      ],
+      "guideChapterGroup": [
+        3
+      ],
+      "guideSectionPdfPages": [
+        14,
+        15
+      ],
+      "studyQuestionPdfPages": [
+        15,
+        15
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch03-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            3
+          ],
+          "question": "What is the black spot?",
+          "sourcePdfPages": [
+            15
+          ],
+          "response": "The captain says that it is a summons.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch03-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            3
+          ],
+          "question": "What does the captain promise if Jim will help him?",
+          "sourcePdfPages": [
+            15
+          ],
+          "response": "He says that he will \"share with you equals, upon my honor.\" He has referred to something in his sea chest, which he received from Flint when he lay dying in Savannah.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch03-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            3
+          ],
+          "question": "Which pirate is most frightening so far? Why?",
+          "sourcePdfPages": [
+            15
+          ],
+          "response": "Answers will vary, but probably Pew, with his cold cruel voice, his harsh grip, and his arm-wrenching threats. Like the one-legged man of Jim's nightmares, Pew can run accurately and nimbly despite his disability.",
+          "responseStatus": "printed-discussion-guidance",
+          "note": "The guide says answers will vary. An authored model is a sample, not a fixed official answer."
+        },
+        {
+          "id": "tg-ch03-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            3
+          ],
+          "question": "Why is 10:00 important? What time is it when the captain dies?",
+          "sourcePdfPages": [
+            15
+          ],
+          "response": "The paper from Pew says 10:00 o’clock. It is 4:00 o’clock when the captain dies, because he says he has six hours.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch03-q5",
+          "originalQuestionNumber": 5,
+          "guideChapterGroup": [
+            3
+          ],
+          "question": "Why does Jim burst into tears when the captain dies?",
+          "sourcePdfPages": [
+            15
+          ],
+          "response": "It was the second death he had ever seen, and he was still freshly grieving for his father.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 5,
+      "substantivePrintedStudyResponseCount": 5,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        106,
+        110
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 15,
+        "fillA": 13,
+        "fillB": 13
+      }
+    },
+    {
+      "n": 4,
+      "title": "The Sea Chest",
+      "part": "I",
+      "readerPages": [
+        39,
+        45
+      ],
+      "guideChapterGroup": [
+        4
+      ],
+      "guideSectionPdfPages": [
+        16,
+        18
+      ],
+      "studyQuestionPdfPages": [
+        17,
+        17
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch04-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            4
+          ],
+          "question": "Why won't the villagers help Jim and his mother?",
+          "sourcePdfPages": [
+            17
+          ],
+          "response": "Even the name \"Captain Flint\" scares them; besides, they've already seen smugglers around.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch04-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            4
+          ],
+          "question": "Where does Jim find the key to the dead man's chest?",
+          "sourcePdfPages": [
+            17
+          ],
+          "response": "On a tarry string around Billy Bones's neck.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch04-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            4
+          ],
+          "question": "What is the piece of paper near the captain's hand? What does it say? What does it look like?",
+          "sourcePdfPages": [
+            17
+          ],
+          "response": "It is the black spot. One side is colored black and the other says \"You have till ten tonight.\"",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch04-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            4
+          ],
+          "question": "Why does Jim's mother take so long to count the money?",
+          "sourcePdfPages": [
+            17
+          ],
+          "response": "The coins are from all the countries of the world. She can count only the English coins, so that she must search through the moneybag.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch04-q5",
+          "originalQuestionNumber": 5,
+          "guideChapterGroup": [
+            4
+          ],
+          "question": "What does Jim take from the captain's chest?",
+          "sourcePdfPages": [
+            17
+          ],
+          "response": "He takes an oilskin packet, which he thinks must be valuable, though he doesn't yet know what is inside of it.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 5,
+      "substantivePrintedStudyResponseCount": 5,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        106,
+        110
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 15,
+        "fillA": 13,
+        "fillB": 13
+      }
+    },
+    {
+      "n": 5,
+      "title": "The Last of the Blind Man",
+      "part": "I",
+      "readerPages": [
+        46,
+        52
+      ],
+      "guideChapterGroup": [
+        5
+      ],
+      "guideSectionPdfPages": [
+        19,
+        20
+      ],
+      "studyQuestionPdfPages": [
+        20,
+        20
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch05-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            5
+          ],
+          "question": "How do the buccaneers react to finding out that Billy Bones is dead?",
+          "sourcePdfPages": [
+            20
+          ],
+          "response": "They don’t care. When they tell Pew that he is dead, he just orders some to search his body and others to search for the chest.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch05-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            5
+          ],
+          "question": "What are Pew and his men looking for?",
+          "sourcePdfPages": [
+            20
+          ],
+          "response": "They are looking for \"Flint's fist,\" apparently a treasure map.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch05-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            5
+          ],
+          "question": "Why does Pew begin to strike the other men?",
+          "sourcePdfPages": [
+            20
+          ],
+          "response": "They want to leave after hearing the second warning. They are satisfied with the doubloons, but Pew says,\" You have your hands on thousands, you fools, and you hang a leg! You'd be as rich as kings if you could find it, and you stand there skulking.\" He is so angry at their lack of courage that he lashes out at them with his stick.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch05-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            5
+          ],
+          "question": "How does Pew die?",
+          "sourcePdfPages": [
+            20
+          ],
+          "response": "In a frenzy and deserted by his men, he runs into the path of revenue officers and the boy who was sent to the doctor. He is trampled to death by their horses.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 4,
+      "substantivePrintedStudyResponseCount": 4,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        106,
+        110
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 15,
+        "fillA": 13,
+        "fillB": 13
+      }
+    },
+    {
+      "n": 6,
+      "title": "The Captain’s Papers",
+      "part": "I",
+      "readerPages": [
+        53,
+        61
+      ],
+      "guideChapterGroup": [
+        6
+      ],
+      "guideSectionPdfPages": [
+        21,
+        22
+      ],
+      "studyQuestionPdfPages": [
+        22,
+        22
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch06-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            6
+          ],
+          "question": "How do the doctor and the squire show their approval of Jim's mother's courage and determination?",
+          "sourcePdfPages": [
+            22
+          ],
+          "response": "The doctor slaps his thigh and the squire cries, \"Bravo!\"",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch06-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            6
+          ],
+          "question": "What are some of the outstanding features of the island on the map?",
+          "sourcePdfPages": [
+            22
+          ],
+          "response": "A safe anchorage, a hill called \"The Spyglass,\" three crosses of red ink, the notation \"Bulk of treasure here.\"",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch06-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            6
+          ],
+          "question": "What will be Jim Hawkins' role in the project?",
+          "sourcePdfPages": [
+            22
+          ],
+          "response": "He'll be the cabin boy.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch06-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            6
+          ],
+          "question": "Why must they keep the map and their planned voyage a secret?",
+          "sourcePdfPages": [
+            22
+          ],
+          "response": null,
+          "responseStatus": "no-printed-answer",
+          "note": "No printed answer. Any model must be a Reader-evidenced sample."
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        106,
+        110
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 15,
+        "fillA": 13,
+        "fillB": 13
+      }
+    },
+    {
+      "n": 7,
+      "title": "I Go to Bristol",
+      "part": "II",
+      "readerPages": [
+        62,
+        67
+      ],
+      "guideChapterGroup": [
+        7
+      ],
+      "guideSectionPdfPages": [
+        23,
+        24
+      ],
+      "studyQuestionPdfPages": [
+        24,
+        24
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch07-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            7
+          ],
+          "question": "How does Jim spend his time at the Hall while waiting for the squire to send for him and the doctor?",
+          "sourcePdfPages": [
+            24
+          ],
+          "response": "He studies the map of Treasure Island in detail and imagines the savage men and wild animals he'll encounter there. This knowledge helps Jim later when he leaves the stockade and sails out alone in the coracle.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch07-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            7
+          ],
+          "question": "According to the squire's letter, how did Long John Silver lose his leg?",
+          "sourcePdfPages": [
+            24
+          ],
+          "response": "He was wounded while serving his country.",
+          "responseStatus": "printed-response",
+          "note": "Keep the question's attribution to the squire's letter; the purported patriotic cause is not an independently established fact."
+        },
+        {
+          "id": "tg-ch07-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            7
+          ],
+          "question": "What does Long John Silver do for a living?",
+          "sourcePdfPages": [
+            24
+          ],
+          "response": "He runs an inn or public house.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        111,
+        116
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 16,
+        "fillA": 14,
+        "fillB": 16
+      }
+    },
+    {
+      "n": 8,
+      "title": "At the Sign of the “Spyglass”",
+      "part": "II",
+      "readerPages": [
+        68,
+        73
+      ],
+      "guideChapterGroup": [
+        8
+      ],
+      "guideSectionPdfPages": [
+        25,
+        26
+      ],
+      "studyQuestionPdfPages": [
+        26,
+        26
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch08-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            8
+          ],
+          "question": "Silver’s Tavern is named the Spyglass. Why might he have chosen that name?",
+          "sourcePdfPages": [
+            26
+          ],
+          "response": "Spyglasses are used by seafaring men, so “The Spyglass” is an appropriate name for a seaside tavern. However, some very alert students may also recall that the Spyglass is a hill on Treasure Island.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch08-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            8
+          ],
+          "question": "What things does Jim like about Long John Silver?",
+          "sourcePdfPages": [
+            26
+          ],
+          "response": "His inn is clean, neat, and cheerful. The landlord himself is merry. He's an interesting guide as they walk along the quay because he knows so much about seafaring life.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch08-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            8
+          ],
+          "question": "Billy Bones asked Jim to be on the lookout for a one-legged man. Long John Silver is a one- legged man. Why does Jim decide Silver is the same man? Are you persuaded by his reasoning?",
+          "sourcePdfPages": [
+            26
+          ],
+          "response": "Students may trust Jim’s judgment, or they may be suspicious of Long John, particularly since the pirate Black Dog turns up in Silver’s pub. Silver claims not to know Black Dog, and at this point it is impossible to be sure he is lying. However, it turns out later that Long John is a pirate himself. Students may not notice the foreshadowing in this chapter at this point, and you probably will not want to tell them about it. Later, once they find out the truth about Long John, you may want to have them come back and re-read this section.",
+          "responseStatus": "printed-discussion-guidance",
+          "note": "Defective premise: the guide says \"is the same man\"; Reader printed p.53 shows Jim deciding this pleasant landlord differs from the feared buccaneer. Retain source verbatim here, but omit or replace with explicitly labeled Reader-based Practice; do not call a repaired question verbatim TG."
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        111,
+        116
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 16,
+        "fillA": 14,
+        "fillB": 16
+      }
+    },
+    {
+      "n": 9,
+      "title": "Powder and Arms",
+      "part": "II",
+      "readerPages": [
+        74,
+        80
+      ],
+      "guideChapterGroup": [
+        9
+      ],
+      "guideSectionPdfPages": [
+        27,
+        28
+      ],
+      "studyQuestionPdfPages": [
+        28,
+        28
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch09-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            9
+          ],
+          "question": "What precautions does the captain insist on before they leave port?",
+          "sourcePdfPages": [
+            28
+          ],
+          "response": "He wants the powder and arms (gunpowder and weapons) put toward the stern near where the squire's men are berthed beside the captain's cabin instead of in the front where the common sailors will be.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch09-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            9
+          ],
+          "question": "What does the captain seem worried about?",
+          "sourcePdfPages": [
+            28
+          ],
+          "response": "Although he will not say that he fears a mutiny, he doesn't trust most of the crew, he doesn't like voyages to hunt treasure, and he doesn't want to know where the map is for fear that he will be forced (under torture) to reveal it.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch09-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            9
+          ],
+          "question": "How does Silver attempt to persuade them not to move the powder?",
+          "sourcePdfPages": [
+            28
+          ],
+          "response": "He claims that if they take time to do it, they'll miss the morning tide. The captain insists and orders Silver to go below and begin cooking.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch09-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            9
+          ],
+          "question": "Is the Captain too strict?",
+          "sourcePdfPages": [
+            28
+          ],
+          "response": "Answers will vary. He may seem too strict at this point, but students may change their minds later, when they learn he is justified in his suspicions. With the character of the captain still fresh this would be a good time to discuss the concept of duty, which is so central to his personality.",
+          "responseStatus": "printed-discussion-guidance",
+          "note": "The guide says answers will vary. Any chosen position is a Reader-evidenced sample."
+        }
+      ],
+      "printedStudyResponseCount": 4,
+      "substantivePrintedStudyResponseCount": 4,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        111,
+        116
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 16,
+        "fillA": 14,
+        "fillB": 16
+      }
+    },
+    {
+      "n": 10,
+      "title": "The Voyage",
+      "part": "II",
+      "readerPages": [
+        81,
+        87
+      ],
+      "guideChapterGroup": [
+        10
+      ],
+      "guideSectionPdfPages": [
+        29,
+        30
+      ],
+      "studyQuestionPdfPages": [
+        30,
+        30
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch10-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            10
+          ],
+          "question": "What song do the men sing as the crew pulls up anchor? Where have we heard this song before?",
+          "sourcePdfPages": [
+            30
+          ],
+          "response": "They sing “Yo ho, ho,” the same song the pirates had sung earlier. This is another hint that some of the men are really pirates, although it is a subtle one which many readers miss on first reading.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch10-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            10
+          ],
+          "question": "What phrase does Silver’s parrot repeat? Why might he repeat this phrase.",
+          "sourcePdfPages": [
+            30
+          ],
+          "response": "“Pieces of Eight.” It could be that someone has taught him this phrase, but in fact it is a phrase often used by pirates, who went searching for pieces of eight. This is another hint that Silver is not what he seems to be. Again, however, it is a subtle hint, and it is fine to let students go on trusting Silver until his wickedness is revealed in the next chapter.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch10-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            10
+          ],
+          "question": "What does Captain Smollett disapprove about the squire's treatment of the crew?",
+          "sourcePdfPages": [
+            30
+          ],
+          "response": "Smollett thinks that the squire is too nice to them--giving them \"double grog\" (rum) and pudding for special occasions, and providing a barrel of apples for the crew. The captain warns, \"Spoil the hands, make devils.\"",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        111,
+        116
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 16,
+        "fillA": 14,
+        "fillB": 16
+      }
+    },
+    {
+      "n": 11,
+      "title": "What I Heard in the Apple Barrel",
+      "part": "II",
+      "readerPages": [
+        88,
+        94
+      ],
+      "guideChapterGroup": [
+        11
+      ],
+      "guideSectionPdfPages": [
+        31,
+        33
+      ],
+      "studyQuestionPdfPages": [
+        33,
+        33
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch11-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            11
+          ],
+          "question": "Where are Long John Silver's savings now?",
+          "sourcePdfPages": [
+            33
+          ],
+          "response": "His wife has the money and is waiting to meet him and has the proceeds from. She has sold the \"Spyglass\" and has the prceeds of the sale with her as well.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch11-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            11
+          ],
+          "question": "What is a \"gentleman of fortune\"?",
+          "sourcePdfPages": [
+            33
+          ],
+          "response": "It is the pirates' term for a pirate--as opposed to a born gentleman; these men are gentlemen based on their luck or their money (both are meanings of the word fortune).",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch11-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            11
+          ],
+          "question": "Why does Long John Silver want to wait until the last minute to take over the ship?",
+          "sourcePdfPages": [
+            33
+          ],
+          "response": "The captain, \"a first rate seaman,\" is sailing the ship for them, the squire and the doctor have the map, and the rest of the hands will help them find the treasure and carry all the heavy stuff on board the ship. Silver would like to let the captain sail them halfway back before striking, but knows that his crew will want to kill the honest men on the island as soon as they get the treasure on board and that he probably won't be able to stop them.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch11-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            11
+          ],
+          "question": "What does Silver plan to do once this \"cruise\" is over?",
+          "sourcePdfPages": [
+            33
+          ],
+          "response": "He will live on his savings, become a gentleman, perhaps even a Member of Parliament, and ride in a coach.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch11-q5",
+          "originalQuestionNumber": 5,
+          "guideChapterGroup": [
+            11
+          ],
+          "question": "Why does Silver say that he votes for death (page 76)?",
+          "sourcePdfPages": [
+            33
+          ],
+          "response": "He doesn't want just to maroon the honest men because they might get back to England somehow once he's established as a gentleman and disclose his past.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch11-q6",
+          "originalQuestionNumber": 6,
+          "guideChapterGroup": [
+            11
+          ],
+          "question": "Whom does Silver himself want to kill?",
+          "sourcePdfPages": [
+            33
+          ],
+          "response": "Squire Trelawney. Note that the captain seems to be right: Spoil the hands, make devils. Though the squire is quite admiring of Silver and has been very generous with the crew, Silver wants to \"wring his head off.\"",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch11-q7",
+          "originalQuestionNumber": 7,
+          "guideChapterGroup": [
+            11
+          ],
+          "question": "What happened to Mr. Arrow?",
+          "sourcePdfPages": [
+            33
+          ],
+          "response": "Apparently Silver had been giving rum to him from the start. Since he warns Dick that he has a gauge on the keg (so that he can tell if any is stolen), he must have been the one supplying the first mate with the liquor that finally killed him.",
+          "responseStatus": "printed-response",
+          "note": "The printed response begins \"Apparently\"; preserve that inference about Silver supplying Arrow's rum."
+        }
+      ],
+      "printedStudyResponseCount": 7,
+      "substantivePrintedStudyResponseCount": 7,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        111,
+        116
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 16,
+        "fillA": 14,
+        "fillB": 16
+      }
+    },
+    {
+      "n": 12,
+      "title": "Council of War",
+      "part": "II",
+      "readerPages": [
+        95,
+        103
+      ],
+      "guideChapterGroup": [
+        12,
+        13
+      ],
+      "guideSectionPdfPages": [
+        34,
+        35
+      ],
+      "studyQuestionPdfPages": [
+        35,
+        35
+      ],
+      "originalQuestionNumbers": [
+        1
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch12-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            12,
+            13
+          ],
+          "question": "Why does the squire admit to the captain that he was wrong? What was he wrong and the captain right about?",
+          "sourcePdfPages": [
+            35
+          ],
+          "response": "The captain didn't like the voyage from the start, and didn't trust the crew, though he wasn't willing to say that he feared an outright mutiny. His foresight in moving the powder and arms now looks like wisdom. The squire, who thought he would play the role of \"admiral,\" now sees that the captain is the proper leader. He understands that the squire's emphasis on duty and discipline is necessary.",
+          "responseStatus": "printed-response",
+          "note": "The response says \"squire's emphasis on duty and discipline\" although its context describes the captain. Follow the Reader, documenting any model edit."
+        }
+      ],
+      "printedStudyResponseCount": 1,
+      "substantivePrintedStudyResponseCount": 1,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        111,
+        116
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 16,
+        "fillA": 14,
+        "fillB": 16
+      }
+    },
+    {
+      "n": 13,
+      "title": "How I Began My Shore Adventure",
+      "part": "III",
+      "readerPages": [
+        104,
+        109
+      ],
+      "guideChapterGroup": [
+        12,
+        13
+      ],
+      "guideSectionPdfPages": [
+        34,
+        35
+      ],
+      "studyQuestionPdfPages": [
+        35,
+        35
+      ],
+      "originalQuestionNumbers": [
+        2,
+        3,
+        4
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch13-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            12,
+            13
+          ],
+          "question": "What does Treasure Island look like from the sea? Why does Jim say that he hated it(p. 89)?",
+          "sourcePdfPages": [
+            35
+          ],
+          "response": "It is gloomy and marshy. The woods are grey, the marshes stink, it's really hot, and the ship is just rolling around like a bottle because there is no wind.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch13-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            12,
+            13
+          ],
+          "question": "Why does Jim jump into one of the boats bound for shore? What do you think that he was planning to do?",
+          "sourcePdfPages": [
+            35
+          ],
+          "response": "Apparently he wants to spy on the potential mutineers. Unfortunately for him, Silver calls aloud to him--and maybe thinks he's joined their party or that the boy wants to explore the new place.",
+          "responseStatus": "printed-response",
+          "note": "The answer proposes a motive with \"Apparently\"; the Reader describes an impulse. Do not turn an interpretation into an explicit fact."
+        },
+        {
+          "id": "tg-ch13-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            12,
+            13
+          ],
+          "question": "Why does Jim begin to regret his decision to go ashore?",
+          "sourcePdfPages": [
+            35
+          ],
+          "response": "Silver spots him sneaking into one of the gigs. He is afraid of Silver now.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        117,
+        119
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 6,
+        "fillA": 6,
+        "fillB": 5
+      }
+    },
+    {
+      "n": 14,
+      "title": "The First Blow",
+      "part": "III",
+      "readerPages": [
+        110,
+        115
+      ],
+      "guideChapterGroup": [
+        14
+      ],
+      "guideSectionPdfPages": [
+        36,
+        45
+      ],
+      "studyQuestionPdfPages": [
+        37,
+        37
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch14-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            14
+          ],
+          "question": "What \"warning\" does Silver seem to be giving Tom?",
+          "sourcePdfPages": [
+            37
+          ],
+          "response": "He warns him that he will be killed if he doesn't join the mutineers. When they hear the cries of Alan, Tom realizes how grave his situation is.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch14-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            14
+          ],
+          "question": "How does Silver kill dutiful Tom?",
+          "sourcePdfPages": [
+            37
+          ],
+          "response": "He grabs a tree branch to steady himself and hurls his crutch at Tom's back, breaking it. Then Silver leaps on his motionless body and stabs him to death.",
+          "responseStatus": "printed-response",
+          "note": "Guide states that the crutch broke Tom's back; Reader printed p.97 qualifies this with \"To judge from the sound\". Preserve the Reader's uncertainty and omit gore."
+        },
+        {
+          "id": "tg-ch14-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            14
+          ],
+          "question": "What are the cries that Jim, Silver and Tom hear?",
+          "sourcePdfPages": [
+            37
+          ],
+          "response": "First there are two angry cries and a horrid scream. The mutineers have killed Alan, Silver acknowledges with a frightening gleam in his eye as he is ready to get rid of Tom.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        117,
+        119
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 6,
+        "fillA": 6,
+        "fillB": 5
+      }
+    },
+    {
+      "n": 15,
+      "title": "The Man of the Island",
+      "part": "III",
+      "readerPages": [
+        116,
+        125
+      ],
+      "guideChapterGroup": [
+        15
+      ],
+      "guideSectionPdfPages": [
+        46,
+        47
+      ],
+      "studyQuestionPdfPages": [
+        47,
+        47
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch15-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            15
+          ],
+          "question": "What do Ben Gunn's clothes look like?",
+          "sourcePdfPages": [
+            47
+          ],
+          "response": "They are made of scraps of canvas held together with brass buttons and bits of sticks.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch15-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            15
+          ],
+          "question": "Why was Ben Gunn marooned?",
+          "sourcePdfPages": [
+            47
+          ],
+          "response": "His shipmates were punishing him for letting them spend twelve days in vain searching for Flint's treasure. They mockingly leave him there to find it for himself, and luckily for him, they also leave a spade and pickaxe (and a musket).",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch15-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            15
+          ],
+          "question": "Besides digging up the treasure, how has Ben Gunn spent his time?",
+          "sourcePdfPages": [
+            47
+          ],
+          "response": "He prays, thinks of his old mother, and presumably hunts goats and catches oysters.",
+          "responseStatus": "printed-response",
+          "note": "The question presupposes that Ben Gunn dug up the treasure, revealed explicitly in Chapter 33. Treat as a later-review question or use Reader-based Practice without that spoiler. The answer's hunting and oyster-catching are marked \"presumably\"."
+        },
+        {
+          "id": "tg-ch15-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            15
+          ],
+          "question": "What does Ben Gunn want in return for helping the squire and his men?",
+          "sourcePdfPages": [
+            47
+          ],
+          "response": "He wants 1,000 pounds of the treasure and a trip home (page 105).",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 4,
+      "substantivePrintedStudyResponseCount": 4,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        117,
+        119
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 6,
+        "fillA": 6,
+        "fillB": 5
+      }
+    },
+    {
+      "n": 16,
+      "title": "How the Ship Was Abandoned",
+      "part": "IV",
+      "readerPages": [
+        126,
+        133
+      ],
+      "guideChapterGroup": [
+        16,
+        17,
+        18
+      ],
+      "guideSectionPdfPages": [
+        48,
+        50
+      ],
+      "studyQuestionPdfPages": [
+        50,
+        50
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch16-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            16,
+            17,
+            18
+          ],
+          "question": "Who is the narrator in chapter 16? Why do you think that Stevenson changed narrators?",
+          "sourcePdfPages": [
+            50
+          ],
+          "response": "The doctor narrates because otherwise Stevenson wouldn't have a way to tell the readers why and how the good guys abandoned ship and moved to the blockhouse. Students could try to think of other ways the author might have handled this problem--like having Jim report what the doctor has told him.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch16-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            16,
+            17,
+            18
+          ],
+          "question": "What makes Abraham Gray decide to remain loyal?",
+          "sourcePdfPages": [
+            50
+          ],
+          "response": "He hears the death cries of Alan and knows these pirates to be ruthless. He's not a bad man by habit, and the Captain's words bring him back to his conscience.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 2,
+      "substantivePrintedStudyResponseCount": 2,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        120,
+        122
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 5,
+        "fillA": 5,
+        "fillB": 5
+      }
+    },
+    {
+      "n": 17,
+      "title": "The Jolly Boat’s Last Trip",
+      "part": "IV",
+      "readerPages": [
+        134,
+        139
+      ],
+      "guideChapterGroup": [
+        16,
+        17,
+        18
+      ],
+      "guideSectionPdfPages": [
+        48,
+        50
+      ],
+      "studyQuestionPdfPages": [
+        50,
+        50
+      ],
+      "originalQuestionNumbers": [
+        3,
+        4
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch17-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            16,
+            17,
+            18
+          ],
+          "question": "How many trips does the jolly boat make? Why so many?",
+          "sourcePdfPages": [
+            50
+          ],
+          "response": "It makes 5 trips to bring supplies for a long stay in the blockhouse. They need enough food and drink for seven men and weapons and ammunition as well.",
+          "responseStatus": "printed-response",
+          "note": "Assigned here because Chapter 17 opens \"On this fifth trip\" (Reader printed p.118); the preparation in Chapter 16 provides context."
+        },
+        {
+          "id": "tg-ch17-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            16,
+            17,
+            18
+          ],
+          "question": "How does the jolly boat sink?",
+          "sourcePdfPages": [
+            50
+          ],
+          "response": "The men on board try to avoid a cannonball and the stern goes underwater. They slowly sink in a few feet of water.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 2,
+      "substantivePrintedStudyResponseCount": 2,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        120,
+        122
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 5,
+        "fillA": 5,
+        "fillB": 5
+      }
+    },
+    {
+      "n": 18,
+      "title": "End of the First Day’s Fighting",
+      "part": "IV",
+      "readerPages": [
+        140,
+        146
+      ],
+      "guideChapterGroup": [
+        16,
+        17,
+        18
+      ],
+      "guideSectionPdfPages": [
+        48,
+        50
+      ],
+      "studyQuestionPdfPages": [
+        50,
+        50
+      ],
+      "originalQuestionNumbers": [
+        5,
+        6
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch18-q5",
+          "originalQuestionNumber": 5,
+          "guideChapterGroup": [
+            16,
+            17,
+            18
+          ],
+          "question": "Why does the doctor agree that even though the flag gives the pirates something to aim at, the Union Jack should not be taken down?",
+          "sourcePdfPages": [
+            50
+          ],
+          "response": "It shows their enemies how brave they are--that they are not afraid of their cannonade.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch18-q6",
+          "originalQuestionNumber": 6,
+          "guideChapterGroup": [
+            16,
+            17,
+            18
+          ],
+          "question": "What words of comfort does the captain have about the death of Tom Redruth?",
+          "sourcePdfPages": [
+            50
+          ],
+          "response": "He says \"No fear for a hand that's been shot down in his duty.\"",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 2,
+      "substantivePrintedStudyResponseCount": 2,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        120,
+        122
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 5,
+        "fillA": 5,
+        "fillB": 5
+      }
+    },
+    {
+      "n": 19,
+      "title": "The Garrison in the Stockade",
+      "part": "IV",
+      "readerPages": [
+        147,
+        154
+      ],
+      "guideChapterGroup": [
+        19,
+        20
+      ],
+      "guideSectionPdfPages": [
+        51,
+        53
+      ],
+      "studyQuestionPdfPages": [
+        53,
+        53
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch19-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            19,
+            20
+          ],
+          "question": "What gift does the doctor have for Ben Gunn?",
+          "sourcePdfPages": [
+            53
+          ],
+          "response": "He has a chunk of parmesan cheese because cheese is what Gunn seems most to have missed in his three years alone on the island.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch19-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            19,
+            20
+          ],
+          "question": "How does the captain keep the garrison in the stockade from becoming \"blue\" or depressed by their situation?",
+          "sourcePdfPages": [
+            53
+          ],
+          "response": "He divides them into \"watches\" or work parties, thus keeping them busy; they gather firewood, dig Redruth's grave, act as sentry.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch19-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            19,
+            20
+          ],
+          "question": "What does Jim mean when he says that they have \"two able allies--rum and climate\"?",
+          "sourcePdfPages": [
+            53
+          ],
+          "response": "He means that, as the doctor has said, the buccaneers will either incapacitate themselves by drinking too much or they will die of malaria, since they don't know better than to camp in a swamp.Students may be interested in researching a bit about malaria, its symptoms, its causes, its cure.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        120,
+        122
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 5,
+        "fillA": 5,
+        "fillB": 5
+      }
+    },
+    {
+      "n": 20,
+      "title": "Silver’s Embassy",
+      "part": "IV",
+      "readerPages": [
+        155,
+        162
+      ],
+      "guideChapterGroup": [
+        19,
+        20
+      ],
+      "guideSectionPdfPages": [
+        51,
+        53
+      ],
+      "studyQuestionPdfPages": [
+        53,
+        53
+      ],
+      "originalQuestionNumbers": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch20-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            19,
+            20
+          ],
+          "question": "What does Silver want from the party inside the Stockade?",
+          "sourcePdfPages": [
+            53
+          ],
+          "response": "He wants the treasure map and in return says that he'll let them live and even give them a ride back to England.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch20-q5",
+          "originalQuestionNumber": 5,
+          "guideChapterGroup": [
+            19,
+            20
+          ],
+          "question": "How does Captain Smollett show his distrust and disrespect of Long John Silver?",
+          "sourcePdfPages": [
+            53
+          ],
+          "response": "He refuses even to entertain his bargain, and he refuses to help him up from the sand even though he's handicapped. His only offer is to let the pirates do the right thing –their duty– like honest men.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch20-q6",
+          "originalQuestionNumber": 6,
+          "guideChapterGroup": [
+            19,
+            20
+          ],
+          "question": "Who really attacked the pirates' camp when they were drunk?",
+          "sourcePdfPages": [
+            53
+          ],
+          "response": "Ben Gunn apparently sneaked into their camp and killed one of the men, reducing their number to 14.",
+          "responseStatus": "printed-response",
+          "note": "Guide says \"apparently\"; Reader printed p.142 says Jim \"began to suppose\" Ben Gunn attacked. Preserve inference, not certainty."
+        },
+        {
+          "id": "tg-ch20-q7",
+          "originalQuestionNumber": 7,
+          "guideChapterGroup": [
+            19,
+            20
+          ],
+          "question": "Do you think that the captain should have been nicer to Long John Silver? Why?",
+          "sourcePdfPages": [
+            53
+          ],
+          "response": "Answers will vary.",
+          "responseStatus": "printed-discussion-guidance",
+          "note": "The only printed response is \"Answers will vary.\" No substantive official model; write a Reader-evidenced sample if used."
+        }
+      ],
+      "printedStudyResponseCount": 4,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        120,
+        122
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 5,
+        "fillA": 5,
+        "fillB": 5
+      }
+    },
+    {
+      "n": 21,
+      "title": "The Attack",
+      "part": "IV",
+      "readerPages": [
+        163,
+        171
+      ],
+      "guideChapterGroup": [
+        21
+      ],
+      "guideSectionPdfPages": [
+        54,
+        55
+      ],
+      "studyQuestionPdfPages": [
+        55,
+        55
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch21-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            21
+          ],
+          "question": "How many are left on each side after the battle?",
+          "sourcePdfPages": [
+            55
+          ],
+          "response": "The captain says that they are now 4 against 9.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch21-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            21
+          ],
+          "question": "How does Jim escape from being slashed by Anderson's raised cutlass?",
+          "sourcePdfPages": [
+            55
+          ],
+          "response": "He leaps to the side and rolls down the hill.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch21-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            21
+          ],
+          "question": "What is the captain's role in the battle?",
+          "sourcePdfPages": [
+            55
+          ],
+          "response": "He gives orders, tells his men what to expect, and warns them of enemy positions. He and Jim help load the guns.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch21-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            21
+          ],
+          "question": "What does Doctor Livesey do during the fight?",
+          "sourcePdfPages": [
+            55
+          ],
+          "response": "He gets rid of at least two pirates apparently with his cutlass.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch21-q5",
+          "originalQuestionNumber": 5,
+          "guideChapterGroup": [
+            21
+          ],
+          "question": "Does Jim wound any of his adversaries?",
+          "sourcePdfPages": [
+            55
+          ],
+          "response": "No. (Only in the next chapter does he become an action hero.)",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 5,
+      "substantivePrintedStudyResponseCount": 5,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        120,
+        122
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 5,
+        "fillA": 5,
+        "fillB": 5
+      }
+    },
+    {
+      "n": 22,
+      "title": "How I Began My Sea Adventure",
+      "part": "V",
+      "readerPages": [
+        172,
+        177
+      ],
+      "guideChapterGroup": [
+        22
+      ],
+      "guideSectionPdfPages": [
+        56,
+        57
+      ],
+      "studyQuestionPdfPages": [
+        57,
+        57
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch22-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            22
+          ],
+          "question": "How is the captain wounded ?",
+          "sourcePdfPages": [
+            57
+          ],
+          "response": "He is wounded in the shoulder and the calf by Job Anderson, who is subsequently killed by Gray.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch22-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            22
+          ],
+          "question": "Jim describes his leaving the stockade as his \"second folly\" and says that it is worse than the first. What was his first folly? Why is this one worse?",
+          "sourcePdfPages": [
+            57
+          ],
+          "response": "Jim's first folly was leaving the Hispaniola, jumping aboard the gigs as they left for shore. This time it is worse since he knows that the pirates are ruthless, and he is leaving only two men to defend the fort, whereas the first time, he knew that there were enough good guys to hold the ship against the buccaneers.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch22-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            22
+          ],
+          "question": "What is Jim's plan?",
+          "sourcePdfPages": [
+            57
+          ],
+          "response": "He is going to take Gunn's coracle and row out to the Hispaniola. He will cut her loose and let her drift ashore. That way he will prevent the mutineers from escaping (and leaving the captain's party marooned on the island).",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch22-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            22
+          ],
+          "question": "What are the pirates doing after the battle?",
+          "sourcePdfPages": [
+            57
+          ],
+          "response": "They have lit a huge fire on the beach and are drinking.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 4,
+      "substantivePrintedStudyResponseCount": 4,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        123,
+        126
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 9,
+        "fillA": 8,
+        "fillB": 8
+      }
+    },
+    {
+      "n": 23,
+      "title": "The Ebb-Tide Runs",
+      "part": "V",
+      "readerPages": [
+        178,
+        183
+      ],
+      "guideChapterGroup": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "guideSectionPdfPages": [
+        58,
+        63
+      ],
+      "studyQuestionPdfPages": [
+        62,
+        63
+      ],
+      "originalQuestionNumbers": [
+        1
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch23-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "question": "What are Hands and \"red nightcap\" doing as Jim peeks into the cabin?",
+          "sourcePdfPages": [
+            62
+          ],
+          "response": "They are wrestling, each with a hand on the other's throat, and have not even noticed that the boat is adrift from her anchor and staggering in her course.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 1,
+      "substantivePrintedStudyResponseCount": 1,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        123,
+        126
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 9,
+        "fillA": 8,
+        "fillB": 8
+      }
+    },
+    {
+      "n": 24,
+      "title": "The Cruise of the Coracle",
+      "part": "V",
+      "readerPages": [
+        184,
+        190
+      ],
+      "guideChapterGroup": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "guideSectionPdfPages": [
+        58,
+        63
+      ],
+      "studyQuestionPdfPages": [
+        62,
+        63
+      ],
+      "originalQuestionNumbers": [
+        2
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch24-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "question": "Why does Jim paddle to the Hispaniola and how does he board her?",
+          "sourcePdfPages": [
+            62
+          ],
+          "response": "He wants to try to return the vessel to her captain. As the coracle reaches the peak of a wave he stands and leaps, catching the jib-boom. The ship hits the coracle and it sinks.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 1,
+      "substantivePrintedStudyResponseCount": 1,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        123,
+        126
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 9,
+        "fillA": 8,
+        "fillB": 8
+      }
+    },
+    {
+      "n": 25,
+      "title": "I Strike the Jolly Roger",
+      "part": "V",
+      "readerPages": [
+        191,
+        196
+      ],
+      "guideChapterGroup": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "guideSectionPdfPages": [
+        58,
+        63
+      ],
+      "studyQuestionPdfPages": [
+        62,
+        63
+      ],
+      "originalQuestionNumbers": [
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch25-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "question": "What does Jim tell Israel Hands to call him?",
+          "sourcePdfPages": [
+            62
+          ],
+          "response": "Captain Hawkins--like Silver, Jim enjoys that lofty title.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 1,
+      "substantivePrintedStudyResponseCount": 1,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        123,
+        126
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 9,
+        "fillA": 8,
+        "fillB": 8
+      }
+    },
+    {
+      "n": 26,
+      "title": "Israel Hands",
+      "part": "V",
+      "readerPages": [
+        197,
+        206
+      ],
+      "guideChapterGroup": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "guideSectionPdfPages": [
+        58,
+        63
+      ],
+      "studyQuestionPdfPages": [
+        62,
+        63
+      ],
+      "originalQuestionNumbers": [
+        4,
+        5,
+        6
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch26-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "question": "What signs are there in chapter 26 that Israel Hands is not very smart?",
+          "sourcePdfPages": [
+            62
+          ],
+          "response": "(1) he tells Jim that the brandy's too strong, and that he wants wine. When Jim asks whether he wants white or red, he says he doesn't care, as long as it's strong. (2) he acts so guilty and embarrassed that Jim says \"even a child could have told that he was bent on deception.\" (3) when he tries to think as Jim points his pistols at him, his expression of \"perplexity\" is so extreme that Jim laughs.",
+          "responseStatus": "printed-response",
+          "note": "The guide frames Hands as \"not very smart\". Any reworded respectful analytical question must be labeled Practice rather than verbatim TG."
+        },
+        {
+          "id": "tg-ch26-q5",
+          "originalQuestionNumber": 5,
+          "guideChapterGroup": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "question": "How is Jim wounded?",
+          "sourcePdfPages": [
+            62
+          ],
+          "response": "Israel Hands pins him with his dagger to the mast.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch26-q6",
+          "originalQuestionNumber": 6,
+          "guideChapterGroup": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "question": "Does Jim deliberately shoot Israel Hands?",
+          "sourcePdfPages": [
+            63
+          ],
+          "response": "Answers will vary. He certainly had his pistols ready to shoot, but they went off without his consciously aiming them, and he drops them after they fire.",
+          "responseStatus": "printed-discussion-guidance",
+          "note": "The guide says answers will vary; Reader printed p.190 explicitly reports \"without a conscious aim\". Preserve that wording and support any sample with evidence."
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        123,
+        126
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 9,
+        "fillA": 8,
+        "fillB": 8
+      }
+    },
+    {
+      "n": 27,
+      "title": "Pieces of Eight",
+      "part": "V",
+      "readerPages": [
+        207,
+        215
+      ],
+      "guideChapterGroup": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "guideSectionPdfPages": [
+        58,
+        63
+      ],
+      "studyQuestionPdfPages": [
+        62,
+        63
+      ],
+      "originalQuestionNumbers": [
+        7,
+        8
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch27-q7",
+          "originalQuestionNumber": 7,
+          "guideChapterGroup": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "question": "How does Jim get free from the mast?",
+          "sourcePdfPages": [
+            63
+          ],
+          "response": "He shudders violently, and the bit of skin pulls away. His coat and shirt tear away too, and he climbs down.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch27-q8",
+          "originalQuestionNumber": 8,
+          "guideChapterGroup": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "question": "What clues indicate that Jim’s friends no longer control the stockade?",
+          "sourcePdfPages": [
+            63
+          ],
+          "response": "They have built a huge, wasteful fire. No one is standing guard. Finally the voice of the parrot Captain Flint lets him know that he is in enemy territory.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 2,
+      "substantivePrintedStudyResponseCount": 2,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        123,
+        126
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 9,
+        "fillA": 8,
+        "fillB": 8
+      }
+    },
+    {
+      "n": 28,
+      "title": "In the Enemy’s Camp",
+      "part": "VI",
+      "readerPages": [
+        216,
+        224
+      ],
+      "guideChapterGroup": [
+        28
+      ],
+      "guideSectionPdfPages": [
+        64,
+        66
+      ],
+      "studyQuestionPdfPages": [
+        66,
+        66
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch28-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            28
+          ],
+          "question": "How does Silver keep Tom Morgan from killing Jim Hawkins?",
+          "sourcePdfPages": [
+            66
+          ],
+          "response": "First he draws his knife and warns them that he'll \"see the color of his inside\" and then when no one is brave enough to fight \"as gentlemen o' fortune should\" he commands them to obey.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch28-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            28
+          ],
+          "question": "Why do the pirates want to have a council?",
+          "sourcePdfPages": [
+            66
+          ],
+          "response": "They want to \"throw Silver off\"--mutiny against him, and then presumably they'll kill Jim.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch28-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            28
+          ],
+          "question": "What deal does Silver make with Jim?",
+          "sourcePdfPages": [
+            66
+          ],
+          "response": "Long John will save Jim from the other buccaneers if Jim will save Long John Silver from \"swinging,\" I.e. from being hanged for piracy.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch28-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            28
+          ],
+          "question": "How did Silver get the chart?",
+          "sourcePdfPages": [
+            66
+          ],
+          "response": "The doctor gave it to him, but Silver cannot figure out why. We learn later that the chart is useless since the treasure has been moved.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 4,
+      "substantivePrintedStudyResponseCount": 4,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        127,
+        129
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 7,
+        "fillA": 7,
+        "fillB": 7
+      }
+    },
+    {
+      "n": 29,
+      "title": "The Black Spot Again",
+      "part": "VI",
+      "readerPages": [
+        225,
+        232
+      ],
+      "guideChapterGroup": [
+        29
+      ],
+      "guideSectionPdfPages": [
+        67,
+        69
+      ],
+      "studyQuestionPdfPages": [
+        69,
+        69
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch29-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            29
+          ],
+          "question": "Where do the pirates get the paper to make the black spot?",
+          "sourcePdfPages": [
+            69
+          ],
+          "response": "They cut it from Dick's bible.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch29-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            29
+          ],
+          "question": "What does Long John Silver say about their having cut up a Bible?",
+          "sourcePdfPages": [
+            69
+          ],
+          "response": "That it's unlucky.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch29-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            29
+          ],
+          "question": "How does Long John Silver convince the conspirators that they still want him for captain?",
+          "sourcePdfPages": [
+            69
+          ],
+          "response": "First he defends himself against their charges that he's bungled things, and finally to prove it, he shows them the treasure map that he got from Dr. Livesey.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        127,
+        129
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 7,
+        "fillA": 7,
+        "fillB": 7
+      }
+    },
+    {
+      "n": 30,
+      "title": "On Parole",
+      "part": "VI",
+      "readerPages": [
+        233,
+        240
+      ],
+      "guideChapterGroup": [
+        30
+      ],
+      "guideSectionPdfPages": [
+        70,
+        72
+      ],
+      "studyQuestionPdfPages": [
+        72,
+        72
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch30-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            30
+          ],
+          "question": "Why does Doctor Livesey come to take care of the enemy pirates?",
+          "sourcePdfPages": [
+            72
+          ],
+          "response": "Apparently that is part of the bargain they made when the Squire and friends left the stockade. Furthermore, the doctor says that it is a point of honor to save them so that they receive their just punishment under the law (the gallows).",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch30-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            30
+          ],
+          "question": "Why does Jim return to Long John Silver instead of running for it, as the doctor suggests?",
+          "sourcePdfPages": [
+            72
+          ],
+          "response": "He has given Silver his word of honor.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch30-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            30
+          ],
+          "question": "What advice does the doctor give Silver before he leaves the stockade?",
+          "sourcePdfPages": [
+            72
+          ],
+          "response": "First he tells him not to look for the treasure, then to expect a fight when he finds it, and finally to keep Jim close to him at all times.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        127,
+        129
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 7,
+        "fillA": 7,
+        "fillB": 7
+      }
+    },
+    {
+      "n": 31,
+      "title": "Flint’s Pointer",
+      "part": "VI",
+      "readerPages": [
+        241,
+        247
+      ],
+      "guideChapterGroup": [
+        31
+      ],
+      "guideSectionPdfPages": [
+        73,
+        74
+      ],
+      "studyQuestionPdfPages": [
+        74,
+        74
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch31-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            31
+          ],
+          "question": "What does the title of this chapter mean? What is Flint's pointer?",
+          "sourcePdfPages": [
+            74
+          ],
+          "response": "It is the skeleton place pointing out the direction of the treasure.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch31-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            31
+          ],
+          "question": "What do the mutineers begin to worry about after they find the skeleton?",
+          "sourcePdfPages": [
+            74
+          ],
+          "response": "They worry about being haunted by the ghost of Captain Flint; because he had such a bad death, they figure his spirit is likely to walk.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch31-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            31
+          ],
+          "question": "What does Jim mean when he says that Silver has \"a foot in either camp\"?",
+          "sourcePdfPages": [
+            74
+          ],
+          "response": "If the mutineers find the treasure, Silver will stick with the plan to kill the honest men, probably including Jim, and get away with the money. If that fails, he'll throw in his lot with the Squire's party, and return home with the rescue ship and remind the doctor and Jim of how they promised to testify on his behalf.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        127,
+        129
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 7,
+        "fillA": 7,
+        "fillB": 7
+      }
+    },
+    {
+      "n": 32,
+      "title": "The Voice Among the Trees",
+      "part": "VI",
+      "readerPages": [
+        248,
+        255
+      ],
+      "guideChapterGroup": [
+        32
+      ],
+      "guideSectionPdfPages": [
+        75,
+        76
+      ],
+      "studyQuestionPdfPages": [
+        76,
+        76
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch32-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            32
+          ],
+          "question": "How do the pirates react to the voice singing \"Fifteen men on the dead man's chest\"?",
+          "sourcePdfPages": [
+            76
+          ],
+          "response": "They are scared to death. They think that it must be Captain Flint, a man who was very frightening in life and whose ghost they don't want to cross.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch32-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            32
+          ],
+          "question": "How does Silver convince them that the voice is not that of a spirit?",
+          "sourcePdfPages": [
+            76
+          ],
+          "response": "He points out that the voice has an echo, and spirits don't have shadows, so they shouldn't have echoes either.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch32-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            32
+          ],
+          "question": "What is inside the excavation?",
+          "sourcePdfPages": [
+            76
+          ],
+          "response": "A broken pick and some boards, one bearing the name Walrus, are all that they find.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 3,
+      "substantivePrintedStudyResponseCount": 3,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        127,
+        129
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 7,
+        "fillA": 7,
+        "fillB": 7
+      }
+    },
+    {
+      "n": 33,
+      "title": "The Fall of a Chieftain",
+      "part": "VI",
+      "readerPages": [
+        256,
+        264
+      ],
+      "guideChapterGroup": [
+        33
+      ],
+      "guideSectionPdfPages": [
+        77,
+        79
+      ],
+      "studyQuestionPdfPages": [
+        79,
+        79
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch33-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            33
+          ],
+          "question": "Why is this chapter called \"The Fall of a Chieftain?” Who is the chieftain? In what scene does he fall?",
+          "sourcePdfPages": [
+            79
+          ],
+          "response": "Some may think that George Merry, who tried to take over as captain, is the chieftain, since he dies in this chapter. Others may think that the title refers to Long John Silver, now no longer \"Cap'n Silver\" but a \"polite, obsequious seaman.\"",
+          "responseStatus": "printed-discussion-guidance",
+          "note": "The guide allows either George Merry or Long John Silver as an interpretation of \"chieftain\"; do not force one as an exclusive scored answer."
+        },
+        {
+          "id": "tg-ch33-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            33
+          ],
+          "question": "Why had the doctor given Silver the map?",
+          "sourcePdfPages": [
+            79
+          ],
+          "response": "It was no longer valuable since the treasure was now in Ben Gunn's cave.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch33-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            33
+          ],
+          "question": "Why had the squire's party wanted to leave the stockade?",
+          "sourcePdfPages": [
+            79
+          ],
+          "response": "They wanted to get away from the malaria swamps and they wanted to guard the treasure.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch33-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            33
+          ],
+          "question": "How does Long John change once they discover that the treasure is already gone?",
+          "sourcePdfPages": [
+            79
+          ],
+          "response": "He's back on Jim's side and shoots George Merry gladly.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch33-q5",
+          "originalQuestionNumber": 5,
+          "guideChapterGroup": [
+            33
+          ],
+          "question": "Why had the doctor not made arrangements for Jim when they left the stockade?",
+          "sourcePdfPages": [
+            79
+          ],
+          "response": "Jim had not stayed to do his duty.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch33-q6",
+          "originalQuestionNumber": 6,
+          "guideChapterGroup": [
+            33
+          ],
+          "question": "Why does Silver say he has he come to Ben Gunn's cave?",
+          "sourcePdfPages": [
+            79
+          ],
+          "response": "He says he's come back to do his duty.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 6,
+      "substantivePrintedStudyResponseCount": 6,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        127,
+        129
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 7,
+        "fillA": 7,
+        "fillB": 7
+      }
+    },
+    {
+      "n": 34,
+      "title": "And Last",
+      "part": "VI",
+      "readerPages": [
+        265,
+        271
+      ],
+      "guideChapterGroup": [
+        34
+      ],
+      "guideSectionPdfPages": [
+        80,
+        85
+      ],
+      "studyQuestionPdfPages": [
+        81,
+        81
+      ],
+      "originalQuestionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "studyQuestions": [
+        {
+          "id": "tg-ch34-q1",
+          "originalQuestionNumber": 1,
+          "guideChapterGroup": [
+            34
+          ],
+          "question": "How do the men treat Long John Silver while they move the treasure to the ship?",
+          "sourcePdfPages": [
+            81
+          ],
+          "response": "Though he is really polite and tries hard to make them like him, they are rude to him. Only Ben Gunn and Jim are halfway nice to him-Gunn out of fear, and Jim because Silver had saved his life. Jim admits, however, that he has cause to think worst of all about the sea cook since he had seen him plotting his own death on the plateau before they found the treasure.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch34-q2",
+          "originalQuestionNumber": 2,
+          "guideChapterGroup": [
+            34
+          ],
+          "question": "What happens to the three pirates left alive?",
+          "sourcePdfPages": [
+            81
+          ],
+          "response": "They are left marooned on the island because the captain and squire do not want to risk another mutiny. Besides they would be taking them home only to face the gallows.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch34-q3",
+          "originalQuestionNumber": 3,
+          "guideChapterGroup": [
+            34
+          ],
+          "question": "How does Silver get away?",
+          "sourcePdfPages": [
+            81
+          ],
+          "response": "Ben Gunn helps him to leave in a shore boat while the Jim, the squire, and the doctor are ashore.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch34-q4",
+          "originalQuestionNumber": 4,
+          "guideChapterGroup": [
+            34
+          ],
+          "question": "What does Ben Gunn do with his thousand pounds?",
+          "sourcePdfPages": [
+            81
+          ],
+          "response": "He spends it all in nineteen days, and must beg on the twentieth.",
+          "responseStatus": "printed-response"
+        },
+        {
+          "id": "tg-ch34-q5",
+          "originalQuestionNumber": 5,
+          "guideChapterGroup": [
+            34
+          ],
+          "question": "What are Jim's feelings about the possibility of returning to Treasure Island for the bar silver?",
+          "sourcePdfPages": [
+            81
+          ],
+          "response": "He will never do it. He still has nightmares about his time there.",
+          "responseStatus": "printed-response"
+        }
+      ],
+      "printedStudyResponseCount": 5,
+      "substantivePrintedStudyResponseCount": 5,
+      "officialScoringKeyCount": 0,
+      "vocabularyExercisePdfPages": [
+        127,
+        129
+      ],
+      "vocabularyExerciseItemCounts": {
+        "matching": 7,
+        "fillA": 7,
+        "fillB": 7
+      }
+    }
+  ],
+  "studyQuestionCount": 113,
+  "printedStudyResponseCount": 111,
+  "substantivePrintedStudyResponseCount": 110
+}

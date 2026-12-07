@@ -1,0 +1,341 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Whom did Emperor Alexius I ask for help?
+     Saladin
+     King Richard
+   * Pope Urban II
+     Ibn Sina
+   evidence: Near the end of the 1000s, the Byzantine emperor, Alexius I, asked Pope Urban II for help.
+   explanation shown to the child: The Byzantine emperor asked Pope Urban II for help. (p. 34)
+[mc-2] Who does the book say had once lived in the Holy Land?
+   * Jesus
+     Richard
+     Urban II
+     Alexius I
+   evidence: The Holy Land (present-day Israel and Palestine) was the place in the Middle East where Jesus had once lived.
+   explanation shown to the child: The Holy Land was the place where Jesus had once lived. (p. 34)
+[mc-3] In what year did Pope Urban II give his speech?
+     1140
+   * 1095
+     1453
+     1187
+   evidence: He delivered a stirring speech in 1095, urging all Christians to free the Holy Land.
+   explanation shown to the child: He delivered a stirring speech in 1095. (p. 36)
+[mc-4] What does the Latin word crux mean?
+     King
+     Ship
+     Desert
+   * Cross
+   evidence: The word “crusade” comes from the Latin word crux meaning “cross.”
+   explanation shown to the child: The word “crusade” comes from crux, meaning “cross.” (p. 37)
+[mc-5] How did Muslims see the Christian armies?
+     As teachers of Arabic
+   * As invaders of their land
+     As friendly traders
+     As lost travelers
+   evidence: Muslims saw the Christian armies as invaders of their land.
+   explanation shown to the child: Muslims saw them as invaders of their land. (p. 37)
+[mc-6] Which Crusade brought the Europeans military success?
+   * The First Crusade
+     The Third Crusade
+     The Fifth Crusade
+     The Eighth Crusade
+   evidence: Only the First Crusade brought the Europeans military success.
+   explanation shown to the child: Only the First Crusade brought the Europeans military success. (p. 38)
+[mc-7] Who led the Muslims in the Third Crusade?
+     Alexius I
+     Urban II
+   * Saladin
+     Richard I
+   evidence: The Muslims were led by Saladin, the sultan, or ruler, of Egypt and Syria.
+   explanation shown to the child: Saladin was the sultan of Egypt and Syria. (p. 39)
+[mc-8] What did Saladin do with Jerusalem’s shrines and churches?
+     He sold them
+     He moved them to Egypt
+     He turned them into markets
+   * He left them unharmed
+   evidence: He left the holy city’s shrines and churches unharmed.
+   explanation shown to the child: He left the holy city’s shrines and churches unharmed. (p. 40)
+[mc-9] How is it said that Richard raised money for the Third Crusade?
+     He found buried gold
+   * He put everything he owned up for sale
+     He borrowed it from Saladin
+     He taught at a university
+   evidence: It is said that he put everything he owned up for sale to raise money for the Third Crusade.
+   explanation shown to the child: It is said that he put everything he owned up for sale. (p. 40)
+[mc-10] How did Christian pilgrims have to come to the Holy Land after the agreement?
+   * Unarmed
+     By ship
+     On horseback
+     At night
+   evidence: Saladin permitted Christians to make pilgrimages to the Holy Land, provided they came unarmed.
+   explanation shown to the child: Saladin permitted pilgrimages, provided the Christians came unarmed. (p. 41)
+[mc-11] What does the book say universities in western Europe taught by 1140?
+     The history of China
+     How to build ships
+   * The Arabic language
+     How to make tiles
+   evidence: By 1140, universities in western Europe taught the Arabic language.
+   explanation shown to the child: By 1140, they taught the Arabic language. (p. 41)
+[mc-12] What new name did the Ottomans give Constantinople?
+     Vienna
+     Baghdad
+     Damascus
+   * Istanbul
+   evidence: They changed its name to Istanbul, from a Greek word meaning “into the city.”
+   explanation shown to the child: They changed its name to Istanbul. (p. 43)
+[mc-13] Where were the Ottomans halted first in 1529?
+   * Vienna
+     Jerusalem
+     Mecca
+     England
+   evidence: They were halted first in 1529 at Vienna, in present-day Austria.
+   explanation shown to the child: They were halted at Vienna, in present-day Austria. (p. 43)
+[mc-unit-q10] Who urged Christians to free the shrines of the Holy Land from the Muslims?
+     Saladin
+     Avicenna
+   * Pope Urban II
+     Genghis Khan
+   evidence: (official item)
+   explanation shown to the child: Pope Urban II urged all Christians to free the Holy Land. (p. 36)
+[mc-unit-q11] In 1453, the Ottoman Turks succeeded in capturing
+     Medina.
+   * Constantinople.
+     Spain.
+     Mecca.
+   evidence: (official item)
+   explanation shown to the child: The Ottomans captured Constantinople on May 29, 1453. (pp. 41–43)
+[mc-unit-q15] Match the word to its meaning: heretic
+     to change from one belief or religion to another
+     a high tower on a mosque, from which Muslims may be called to prayer
+     related to religion; holy
+     to think quietly or carefully about something
+     a religious official who calls Muslims to prayer
+     a place of worship for Muslims
+     a journey undertaken for a religious purpose
+   * a person who does not accept or follow the ideas of a particular religion
+     someone chosen by God to bring a message to people
+   evidence: (official item)
+   explanation shown to the child: The crusaders considered Jews and eastern Christians heretics. (p. 37)
+
+== FACT OR FIB ==
+[tf-1] Turkish conquests made traveling to the Holy Land difficult.  -> True   evidence: But Turkish conquests had made traveling to the Holy Land difficult.
+[tf-2] It took ten years for the first crusaders to march off to war.  -> False   evidence: Within a month, crusaders from western Europe were marching off to war.
+[tf-3] The Europeans sent eight Crusades.  -> True   evidence: The Europeans sent eight Crusades from Europe.
+[tf-4] Saladin founded schools and universities.  -> True   evidence: He founded Islamic schools and universities.
+[tf-5] King Richard I was the king of France.  -> False   evidence: King Richard I of England, known as Richard the Lionhearted.
+[tf-6] Richard and Saladin admired each other’s bravery.  -> True   evidence: But they admired each other’s bravery and skill in battle.
+[tf-7] The crusaders under Richard captured Jerusalem.  -> False   evidence: The crusaders under Richard never did retake Jerusalem.
+[tf-8] The navies of western Europe defeated the Ottomans in 1453.  -> False   evidence: In 1571 the navies of western Europe dealt the Ottomans a decisive defeat.
+
+== ORDER ==
+  Pope Urban II gives his speech.
+     evidence: He delivered a stirring speech in 1095, urging all Christians to free the Holy Land.
+  Saladin becomes sultan of Egypt and Syria.
+     evidence: Saladin became sultan of Egypt and Syria in 1169.
+  A truce fails, and Saladin begins to reconquer the Holy Land.
+     evidence: After a truce with the crusaders failed in 1187, Saladin began to reconquer areas of the Holy Land.
+  The Ottomans capture Constantinople.
+     evidence: On May 29, 1453, the Ottomans captured this prize of the Byzantine Empire.
+  The navies of western Europe defeat the Ottomans.
+     evidence: In 1571 the navies of western Europe dealt the Ottomans a decisive defeat.
+
+== CAUSE -> EFFECT ==
+  Turkish conquests  =>  Traveling to the Holy Land was difficult.
+     evidence: But Turkish conquests had made traveling to the Holy Land difficult.
+  A truce with the crusaders failed.  =>  Saladin began to reconquer areas of land.
+     evidence: After a truce with the crusaders failed in 1187, Saladin began to reconquer areas of the Holy Land.
+  Years of brutal warfare  =>  Muslims and Christians were suspicious and distrustful of each other.
+     evidence: Years of brutal warfare left Muslims and Christians suspicious and distrustful of each other.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank fill-bank-1: words = ['chapter', 'garden', 'leader', 'schools', 'speech']
+bank fill-bank-2: words = ['Europe', 'agreement', 'art', 'language', 'winter']
+[fill-1-1] (book, p. 36) He delivered a stirring ___ in 1095, urging all Christians to free the Holy Land.
+   -> ['speech']
+[fill-1-2] (book, p. 37) These clashes, from 1095 to 1272, were a sad ___ in history.
+   -> ['chapter']
+[fill-1-3] (book, p. 39) He was a courageous and skillful ___.
+   -> ['leader']
+[fill-1-4] (book, p. 39) He founded Islamic ___ and universities.
+   -> ['schools']
+[fill-2-1] (book, p. 41) However, the two sides came to an ___.
+   -> ['agreement']
+[fill-2-2] (book, p. 41) By 1140, universities in western Europe taught the Arabic ___.
+   -> ['language']
+[fill-2-3] (book, p. 43) The Ottomans stopped expanding into ___.
+   -> ['Europe']
+[fill-2-4] (book, p. 43) We still marvel at the riches of its ___.
+   -> ['art']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) Why did Pope Urban II call for war against the Muslims?
+   model: The Byzantine emperor asked for help in turning back the Seljuk Turks, who were conquering parts of the Byzantine Empire and making it difficult for Christians to visit the Holy Land.
+   mention: The emperor asked for help. (p. 34)
+   mention: Traveling to the Holy Land was difficult. (p. 34)
+[qa-2] (tg) Who were the Crusaders?
+   model: The Crusaders were European Christians who went to the Middle East to try to take back control of the Holy Land and other territories from the Muslims.
+   mention: Where they came from. (p. 37)
+   mention: What they wanted to control. (p. 37)
+[qa-3] CORE (tg) Did the Crusades succeed in freeing the Holy Land from Muslim rule?
+   model: The Crusades succeeded for only a short time. By the time they ended, the Muslims had regained control of the Holy Land.
+   mention: The success of the First Crusade. (p. 38)
+   mention: What the Muslims gained back. (p. 38)
+[qa-4] CORE (tg) Who were Richard the Lionhearted and Saladin?
+   model: In the Third Crusade, Richard was the leader of the Crusaders (Christians). Saladin was leader of the Muslims. Richard was king of England, and Saladin was the Sultan of Egypt and Syria.
+   mention: Who Richard was. (p. 38-39)
+   mention: Who Saladin was. (p. 39)
+[qa-5] CORE (tg) What was the outcome of the Third Crusade?
+   model: The Crusaders did not recapture Jerusalem, but Christian pilgrims were allowed to visit Jerusalem as long as they did not carry any weapons.
+   mention: The crusaders never did retake Jerusalem. (p. 41)
+   mention: Pilgrims came unarmed. (p. 41)
+[qa-6] (tg) What did the Ottoman Turks accomplish in 1453?
+   model: They captured Constantinople, which had been the center of the Byzantine Empire for more than 1,100 years.
+   mention: The city they captured. (p. 41-43)
+   mention: It had been the center of the Byzantine Empire. (p. 41)
+
+== DEEP QUESTIONS ==
+[why] Why did the emperor ask Christians from the west to help?
+   premise: Seljuk Turks were conquering parts of the Byzantine Empire. (p. 34)
+   premise: He cleverly stressed the need for all Christians, whether they were from the west or the east, to unite against Muslims. (p. 34)
+   starter: The emperor asked for help because...
+   checklist: The Seljuk Turks were conquering parts of his empire. (p. 34)
+   checklist: He wanted all Christians to unite. (p. 34)
+   talk: When is it smart to ask for help?
+[compare] How were Richard and Saladin alike, and how were they different?
+   premise: Both Richard and Saladin were men of courage and were willing to fight for their religions. (p. 40)
+   premise: They admired each other’s bravery and skill in battle. (p. 40)
+   starter: Both leaders... But Richard... and Saladin...
+   checklist: Both were men of courage. (p. 40)
+   checklist: They led different sides and followed different religions. (p. 39-40)
+   talk: Can you admire someone you disagree with?
+[whatif] What might have happened if Richard and Saladin had not come to an agreement?
+   premise: The two sides came to an agreement. (p. 41)
+   premise: Saladin permitted Christians to make pilgrimages to the Holy Land, provided they came unarmed. (p. 41)
+   starter: Without an agreement, the two sides might...
+   checklist: Maybe the fighting would go on. (p. 41)
+   checklist: Maybe pilgrims could not visit the Holy Land. (p. 41)
+   talk: What does each side give up in a fair agreement?
+[judge] Which effect of the Crusades mattered more: the distrust or the learning?
+   premise: Years of brutal warfare left Muslims and Christians suspicious and distrustful of each other. (p. 41)
+   premise: The Crusades allowed European nobles and Muslim leaders to learn from each other. (p. 41)
+   starter: I think... mattered more because...
+   checklist: Use a fact about the distrust. (p. 41)
+   checklist: Use a fact about learning. Either opinion can work. (p. 41)
+   talk: How can people learn from each other without a war?
+
+== PANELS ==
+--- panel 1 (Reader p. 34)
+  caption: Near the end of the 1000s, Seljuk Turks were conquering parts of the Byzantine Empire. The emperor, Alexius I, asked Pope Urban II for help.
+  alt text: Emperor Alexius gives urgent instructions to a messenger.
+  Alexius: Ask the pope to help us!
+--- panel 2 (Reader p. 34)
+  caption: Muslims controlled Jerusalem and Palestine, known as the Holy Land. Jesus had once lived there. The emperor asked Christians to unite and conquer it.
+  alt text: A map with the Holy Land shaded and pins for Jerusalem and Constantinople.
+  Map guide: Find Jerusalem at pin 1.
+--- panel 3 (Reader p. 34)
+  caption: For hundreds of years, Christian pilgrims had traveled to the Holy Land to pray. Now Turkish conquests made the journey difficult.
+  alt text: Four tired pilgrims pause on a rocky road.
+  Pilgrim: This journey is much harder now.
+--- panel 4 (Reader p. 36)
+  caption: In 1095, Pope Urban II gave a stirring speech in a field. He urged all Christians to free the Holy Land. It was a powerful call for war.
+  alt text: Pope Urban II speaks to a crowd in a field.
+  Pope Urban II: I call on all Christians to free the Holy Land!
+--- panel 5 (Reader p. 36-37)
+  caption: Many people were eager to take up this cause. Within a month, crusaders from western Europe were marching off to war.
+  alt text: A long line of crusaders marches down a country road.
+  Crusader: It is a long march to the Holy Land.
+--- panel 6 (Reader p. 37)
+  caption: In Europe, these wars were called the Crusades. The word comes from crux, the Latin word for “cross.”
+  alt text: A woman sews a red cloth cross onto a white cloak.
+  Seamstress: The word crusade comes from the word for cross.
+--- panel 7 (Reader p. 37)
+  caption: Muslims had a different name for the wars: “the Frankish invasions.” They saw the Christian armies as invaders of their land.
+  alt text: Three people on a city wall watch dust rise on the horizon.
+  Guard: An army is coming. They want our land.
+--- panel 8 (Reader p. 37)
+  caption: The fighting lasted nearly two hundred years. The crusaders attacked Muslims, Jews, and eastern Christians, whom they called heretics. It was a sad chapter in history.
+  alt text: An empty town street at dusk with one small lamp burning.
+  Storyteller: So many people suffered in these wars.
+--- panel 9 (Reader p. 38)
+  caption: Europeans sent eight Crusades. Only the First Crusade brought them military success. They gained Jerusalem, but over time the Muslims gained back all the land they had lost.
+  alt text: Wooden ships with plain sails cross the sea.
+  Storyteller: Europe sent one Crusade after another.
+--- panel 10 (Reader p. 38-39)
+  caption: The Third Crusade had famous leaders on both sides. The Muslims were led by Saladin, the sultan, or ruler, of Egypt and Syria. He was courageous and skillful, and he united Muslims from many lands.
+  alt text: Saladin speaks with four leaders outside a tent.
+  Saladin: We must stand together.
+--- panel 11 (Reader p. 39)
+  caption: Saladin did more than lead armies. He founded Islamic schools and universities.
+  alt text: Saladin visits a teacher and three students in a school courtyard.
+  Saladin: I am glad to found new schools.
+--- panel 12 (Reader p. 39-40)
+  caption: In 1187, a truce failed, and Saladin soon recaptured Jerusalem. He did not let his soldiers kill the people who lived there. He left its shrines and churches unharmed.
+  alt text: Saladin holds out his hand to stop his soldiers as a family stands safe in a doorway.
+  Saladin: Do not kill the people of this city.
+--- panel 13 (Reader p. 38-40)
+  caption: The pope called for a new Crusade. King Richard I of England answered. People called him Richard the Lionhearted. He was brave, and men were willing to follow him into battle.
+  alt text: King Richard sits on his horse in front of his knights.
+  Richard: Who will follow me?
+--- panel 14 (Reader p. 40)
+  caption: A Crusade cost a lot of money. It is said that Richard put everything he owned up for sale to pay for it.
+  alt text: Merchants look over King Richard’s cups, cloth, and chest.
+  Richard: Sell it all! We need money for the Crusade.
+--- panel 15 (Reader p. 40)
+  caption: Each leader thought the other was an infidel. Each believed the Holy Land should be his. But they admired each other’s bravery and skill.
+  alt text: Saladin looks across a valley at the campfires of a distant army.
+  Saladin: Richard is my enemy, but he is brave.
+--- panel 16 (Reader p. 41)
+  caption: Richard never did retake Jerusalem. But the two sides came to an agreement. Christians could make pilgrimages to the Holy Land if they came unarmed, without weapons.
+  alt text: Unarmed pilgrims walk through a gate of Jerusalem past a calm guard.
+  Pilgrim: We carry no weapons. We came to pray.
+--- panel 17 (Reader p. 41)
+  caption: The wars left Muslims and Christians distrustful of each other. But they also learned from each other. By 1140, universities in western Europe taught the Arabic language.
+  alt text: A teacher speaks to four students in a stone classroom.
+  Professor: Today we will learn a new word in Arabic.
+--- panel 18 (Reader p. 41-43)
+  caption: Another group of Turks, the Ottomans, grew powerful. They gathered many ships and warriors. On May 29, 1453, they captured Constantinople and changed its name to Istanbul.
+  alt text: A large fleet of ships gathers in front of the walls of Constantinople.
+  Storyteller: So many ships! The Ottomans are ready.
+--- panel 19 (Reader p. 43)
+  caption: The Ottomans pushed into southeastern Europe. They were halted at Vienna in 1529. In 1571, the navies of western Europe defeated them. They stopped expanding into Europe.
+  alt text: Tents are packed up on a muddy plain outside the walls of Vienna.
+  Storyteller: The army had to stop at Vienna.
+--- panel 20 (Reader p. 43)
+  caption: Islam influenced people around the world. We still use its advances in science and mathematics. We still marvel at its art.
+  alt text: An astrolabe, a book, a painted bowl, and star-shaped tiles on a table.
+  Storyteller: We still enjoy these gifts today.
+--- vocabulary cause: something that a group of people believe in or fight for
+--- vocabulary crusader: someone who participated in religious wars during the Middle Ages in which Christians from Europe attempted to take back the Holy Land and other territories from Muslims in the Middle East
+--- vocabulary heretic: a person who does not accept or follow the ideas of a particular religion
+--- vocabulary infidel: someone who does not believe in a certain religion or rejects its teachings
+--- map holyland title: Map key: the Holy Land (the shaded area; the outline is approximate)
+--- map holyland pin 1: Jerusalem, in the Holy Land
+--- map holyland pin 2: Constantinople, the center of the Byzantine Empire
+--- true/false 1: Turkish conquests made traveling to the Holy Land difficult. True. Many Christian pilgrims had traveled there to pray. (p. 34)
+--- true/false 2: It took ten years for the first crusaders to march off to war. Fib. They were marching within a month. (p. 37)
+--- true/false 3: The Europeans sent eight Crusades. True. Only the First Crusade brought them military success. (p. 38)
+--- true/false 4: Saladin founded schools and universities. True. He also strengthened the army. (p. 39)
+--- true/false 5: King Richard I was the king of France. Fib. He was King Richard I of England. (pp. 38–39)
+--- true/false 6: Richard and Saladin admired each other’s bravery. True. They admired each other’s bravery and skill in battle. (p. 40)
+--- true/false 7: The crusaders under Richard captured Jerusalem. Fib. They never did retake Jerusalem. (p. 41)
+--- true/false 8: The navies of western Europe defeated the Ottomans in 1453. Fib. That defeat was in 1571. (p. 43)
+--- big question: Seljuk Turks were conquering parts of the Byzantine Empire. Muslims also controlled the Holy Land, and traveling there had become difficult. The Byzantine emperor asked the pope for help, and Pope Urban II called on Christians to go to war.
+--- big question reason: The emperor asked for help Seljuk Turks were conquering parts of the Byzantine Empire.
+--- big question reason: The journey was difficult Turkish conquests made it hard for pilgrims to reach the Holy Land.
+--- big question reason: The pope’s speech In 1095, Pope Urban II urged all Christians to free the Holy Land.
+--- timeline: 1096–1099 The First Crusade. Pope Urban II had called for it in 1095.
+--- timeline: 1187 Saladin reclaimed Jerusalem.
+--- timeline: 1192 At the end of the Third Crusade, Richard the Lionhearted and Saladin arrived at a compromise regarding the Holy Land.
+--- timeline: 1453 The Ottoman Turks captured Constantinople and renamed it Istanbul.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  book saladindidnotallowhissol-aef5528b: Read by eye: the sentence runs from p. 39 to p. 40 and is split by the picture caption at the foot of p. 39.
+  comicSays speakers (confirm each is one person): Alexius, Guard, Pilgrim, Pope Urban II, Richard, Saladin
+  count pictures: The user chose about 20 pictures per chapter for this unit (2026-12-06) to limit picture-making cost; every Reader section is still covered, and the questions and games keep the full standard.
+  num 1096: Date printed on the official Timeline Card (TL PDF12).
+  num 1099: Date printed on the official Timeline Card (TL PDF12).

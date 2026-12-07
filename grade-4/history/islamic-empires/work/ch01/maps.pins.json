@@ -1,0 +1,21 @@
+{
+ "mecca": {
+  "title": "Map key: Mecca, on the Arabian Peninsula (the shaded area; the outline is approximate)",
+  "pins": [
+   [
+    1,
+    72,
+    62.2,
+    "Mecca, the holiest city in Islam, in present-day Saudi Arabia",
+    true
+   ],
+   [
+    2,
+    52.3,
+    37.7,
+    "Cairo, Egypt, where Khalid and Yusuf live",
+    false
+   ]
+  ]
+ }
+}

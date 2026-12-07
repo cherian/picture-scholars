@@ -1,0 +1,29 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "fb77f172d291052ef639c2707b5ee470f2dc18e239e6b738059df0aa9ba6fa11",
+ "reviewed_at": "2026-12-06T13:38:01",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "mc-unit-q8 | mc-unit-q17",
+   "problem": "Likelihood 5/5; impact 2/5. Both items claim Unit test provenance, but tg.txt contains neither assessment question. keys.json records external provenance without supplying the source text required to verify these labels.",
+   "quote": "Muhammad’s successors were called caliphs",
+   "page": "p. 23",
+   "fix": "Add the cited assessment questions from Teacher Guide printed pp. 51–52 to tg.txt so their wording, options, and attribution can be verified.",
+   "id": "F1",
+   "status": "rejected",
+   "reason": "These are the publisher's real Unit Assessment items (TG PDF55-57, official key PDF74), transcribed and checked in this chapter's assessment.txt and keys.json, and kept word for word; tg.txt holds only the chapter lesson pages."
+  },
+  {
+   "severity": "low",
+   "item": "panel 6",
+   "problem": "Likelihood 5/5; impact 2/5. The bubble asserts that the homes are empty. The book describes what happened to the Jewish people of Medina but does not state that their homes remained empty.",
+   "quote": "Eventually, the Jewish people of Medina were either driven out, killed, or enslaved.",
+   "page": "pp. 20–21",
+   "fix": "Replace “These homes are empty now.” with “The Jewish people of Medina were driven out, killed, or enslaved.”",
+   "id": "F2",
+   "status": "open"
+  }
+ ]
+}

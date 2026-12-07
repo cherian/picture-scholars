@@ -1,0 +1,212 @@
+{
+ "01-cooling-drinks": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:37:22"
+ },
+ "02-plea-for-rum": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:18:01"
+ },
+ "03-trembling-fingers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:18:01"
+ },
+ "04-quiet-for-father": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:30:41"
+ },
+ "05-one-glass-only": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:30:41"
+ },
+ "06-a-week-in-bed": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:30:41"
+ },
+ "07-too-weak-to-rise": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:30:41"
+ },
+ "08-worse-than-black-dog": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:30:41"
+ },
+ "09-sea-chest-target": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:30:41"
+ },
+ "10-when-to-seek-help": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:30:41"
+ },
+ "11-flints-first-mate": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "12-savannah-secret": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "13-summons-and-promise": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "14-heavy-sleep": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "15-father-dies": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "16-busy-with-grief": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "17-downstairs-again": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "18-song-before-funeral": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "19-climbing-the-stairs": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "20-cutlass-on-table": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "21-day-after-funeral": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "22-tapping-stick": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "23-tattered-sea-cloak": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "24-asking-the-way": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "25-jim-answers": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "26-request-for-a-hand": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:33:50"
+ },
+ "27-grip-like-a-vise": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:35:53"
+ },
+ "28-a-cruel-threat": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:35:53"
+ },
+ "29-a-friend-for-bill": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:35:53"
+ },
+ "30-captain-cannot-rise": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:35:53"
+ },
+ "31-something-in-his-palm": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:35:53"
+ },
+ "32-quick-departure": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:35:53"
+ },
+ "33-six-hours": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:35:53"
+ },
+ "34-captain-falls": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:35:53"
+ },
+ "35-jim-in-tears": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:35:53"
+ }
+}

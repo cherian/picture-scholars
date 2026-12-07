@@ -1,0 +1,13 @@
+vocab|gamekeeper|Definition written for this comic and checked against the Reader context on p. 46.
+vocab|schooner|Definition written for this comic and checked against the Reader context on p. 47.
+vocab|public-house|Definition written for this comic and checked against the Reader context on p. 47.
+vocab|old-salts|Definition written for this comic and checked against the Reader context on p. 48.
+vocab|competent|Definition written for this comic and checked against the Reader context on p. 48.
+vocab|glee|Definition written for this comic and checked against the Reader context on p. 49.
+vocab|apprentice|Definition written for this comic and checked against the Reader context on p. 49.
+vocab|superintend|Definition written for this comic and checked against the Reader context on p. 49.
+vocab|quay|Definition written for this comic and checked against the Reader context on p. 49.
+vocab|figurehead|Definition written for this comic and checked against the Reader context on p. 51.
+neg|mc-9|The condition says if we do not turn up by the end of August. The answer names the deadline accurately.
+neg|mc-14|Not at all of the home describes Jim’s earlier outlook; seeing the apprentice makes him think about leaving it.
+neg|tf-7|The earlier not at all contrasts with Jim’s later tears. The true statement describes the later realization.

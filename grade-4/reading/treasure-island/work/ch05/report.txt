@@ -1,0 +1,9 @@
+== Treasure Island, Chapter 5: The Last of the Blind Man ==
+Reader text: 133 lines (pdf p46-52); heading check: OK
+
+Teacher's Guide verified by treasureisland profile: Alice R. Marshall, 2003.
+Guide section PDF pp. 19–20; assigned original question(s): 1, 2, 3, 4.
+Study questions: 4; printed responses: 4; official machine-scoring keys: 0.
+No CKLA-style activity-page answer key, timeline cards, or numbered Unit Assessment occurs in this Core Classics guide.
+Part I vocabulary: unkeyed exercises PDF pp. 106–110.
+Full guide coverage and source cautions: work/readme-sources.md and work/guide-audit.json.

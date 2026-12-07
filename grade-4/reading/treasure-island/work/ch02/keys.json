@@ -1,0 +1,51 @@
+{
+  "source": "Alice R. Marshall (2003), Treasure Island Teacher Guide, PDF pp. 11–11; original numbered questions 1, 2, 3.",
+  "answers": {},
+  "scoringKeyNote": "No official numbered MC/TF assessment or vocabulary exercise answer key is printed. Open responses below are verbatim guide text, not machine-scoring keys. Do not infer option indexes or fill answers.",
+  "studyResponses": {
+    "tg-ch02-q1": {
+      "id": "tg-ch02-q1",
+      "originalQuestionNumber": 1,
+      "guideChapterGroup": [
+        2
+      ],
+      "question": "What is unusual about Black Dog's physical appearance?",
+      "sourcePdfPages": [
+        11
+      ],
+      "response": "He is missing two fingers.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch02-q2": {
+      "id": "tg-ch02-q2",
+      "originalQuestionNumber": 2,
+      "guideChapterGroup": [
+        2
+      ],
+      "question": "How do the captain and Black Dog feel about each other?",
+      "sourcePdfPages": [
+        11
+      ],
+      "response": "Each is afraid of the other.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch02-q3": {
+      "id": "tg-ch02-q3",
+      "originalQuestionNumber": 3,
+      "guideChapterGroup": [
+        2
+      ],
+      "question": "What causes the captain's stroke?",
+      "sourcePdfPages": [
+        11
+      ],
+      "response": "He fights and then hotly pursues Black Dog; he aims a \"tremendous cut\" at him but hits the signboard instead. Whether these exertions or the fears aroused by Black Dog's appearance caused the stroke is unclear.",
+      "responseStatus": "printed-response"
+    }
+  },
+  "unansweredStudyQuestions": [],
+  "studyQuestionCount": 3,
+  "printedStudyResponseCount": 3,
+  "substantivePrintedStudyResponseCount": 3,
+  "officialScoringKeyCount": 0
+}

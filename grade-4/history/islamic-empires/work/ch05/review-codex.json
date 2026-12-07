@@ -1,0 +1,19 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "dd62db1289266ff238fe8863905a85f08b1e99372979d65988ed1fc6600ac4ee",
+ "reviewed_at": "2026-12-06T13:43:31",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "timeline:1096–1099",
+   "problem": "Likelihood 5/5; impact 3/5. The First Crusade’s 1096–1099 date range comes from the timeline-card metadata, not read.txt. The book-only rule does not permit adding these dates.",
+   "quote": "He delivered a stirring speech in 1095, urging all Christians to free the Holy Land.",
+   "page": "p. 36",
+   "fix": "Replace this timeline entry with {\"year\":\"1095\",\"text\":\"Pope Urban II urged all Christians to free the Holy Land.\"}.",
+   "id": "F1",
+   "status": "rejected",
+   "reason": "The dates 1096-1099 are printed on the publisher's official Chapter 5 Timeline Card (TL PDF12, recorded in keys.json). The entry also keeps the Reader's date, 1095, for the pope's call."
+  }
+ ]
+}

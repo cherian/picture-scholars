@@ -1,0 +1,116 @@
+{
+ "01-the-emperor-needs-help": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "03-a-difficult-journey": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "04-the-popes-speech": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "05-marching-off": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "06-a-word-for-the-wars": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "07-invaders": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "08-a-sad-chapter": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "09-eight-crusades": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "10-saladin": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "11-a-builder-too": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "12-jerusalem-unharmed": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "13-richard-the-lionhearted": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "14-everything-for-sale": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "15-brave-enemies": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "16-an-agreement": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "17-learning-from-each-other": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "18-constantinople-falls": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "19-stopped-in-europe": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ },
+ "20-gifts-that-last": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:42:46"
+ }
+}

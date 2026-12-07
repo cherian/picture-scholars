@@ -1,0 +1,78 @@
+{
+  "source": "Alice R. Marshall (2003), Treasure Island Teacher Guide, PDF pp. 15–15; original numbered questions 1, 2, 3, 4, 5.",
+  "answers": {},
+  "scoringKeyNote": "No official numbered MC/TF assessment or vocabulary exercise answer key is printed. Open responses below are verbatim guide text, not machine-scoring keys. Do not infer option indexes or fill answers.",
+  "studyResponses": {
+    "tg-ch03-q1": {
+      "id": "tg-ch03-q1",
+      "originalQuestionNumber": 1,
+      "guideChapterGroup": [
+        3
+      ],
+      "question": "What is the black spot?",
+      "sourcePdfPages": [
+        15
+      ],
+      "response": "The captain says that it is a summons.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch03-q2": {
+      "id": "tg-ch03-q2",
+      "originalQuestionNumber": 2,
+      "guideChapterGroup": [
+        3
+      ],
+      "question": "What does the captain promise if Jim will help him?",
+      "sourcePdfPages": [
+        15
+      ],
+      "response": "He says that he will \"share with you equals, upon my honor.\" He has referred to something in his sea chest, which he received from Flint when he lay dying in Savannah.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch03-q3": {
+      "id": "tg-ch03-q3",
+      "originalQuestionNumber": 3,
+      "guideChapterGroup": [
+        3
+      ],
+      "question": "Which pirate is most frightening so far? Why?",
+      "sourcePdfPages": [
+        15
+      ],
+      "response": "Answers will vary, but probably Pew, with his cold cruel voice, his harsh grip, and his arm-wrenching threats. Like the one-legged man of Jim's nightmares, Pew can run accurately and nimbly despite his disability.",
+      "responseStatus": "printed-discussion-guidance",
+      "note": "The guide says answers will vary. An authored model is a sample, not a fixed official answer."
+    },
+    "tg-ch03-q4": {
+      "id": "tg-ch03-q4",
+      "originalQuestionNumber": 4,
+      "guideChapterGroup": [
+        3
+      ],
+      "question": "Why is 10:00 important? What time is it when the captain dies?",
+      "sourcePdfPages": [
+        15
+      ],
+      "response": "The paper from Pew says 10:00 o’clock. It is 4:00 o’clock when the captain dies, because he says he has six hours.",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch03-q5": {
+      "id": "tg-ch03-q5",
+      "originalQuestionNumber": 5,
+      "guideChapterGroup": [
+        3
+      ],
+      "question": "Why does Jim burst into tears when the captain dies?",
+      "sourcePdfPages": [
+        15
+      ],
+      "response": "It was the second death he had ever seen, and he was still freshly grieving for his father.",
+      "responseStatus": "printed-response"
+    }
+  },
+  "unansweredStudyQuestions": [],
+  "studyQuestionCount": 5,
+  "printedStudyResponseCount": 5,
+  "substantivePrintedStudyResponseCount": 5,
+  "officialScoringKeyCount": 0
+}

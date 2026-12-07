@@ -33,8 +33,10 @@ The current units are derived from Core Knowledge Foundation materials:
 | Unit | Source series | License and manifest |
 | --- | --- | --- |
 | Medieval Europe | Core Knowledge History and Geography (CKHG) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [unit.json](grade-4/history/medieval-europe/unit.json) |
+| Medieval Islamic Empires | Core Knowledge History and Geography (CKHG) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [unit.json](grade-4/history/islamic-empires/unit.json) |
 | Robin Hood | Core Knowledge Core Classics | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [unit.json](grade-4/reading/robin-hood/unit.json) |
 | Robinson Crusoe | Core Knowledge Core Classics | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [unit.json](grade-4/reading/robinson-crusoe/unit.json) |
+| Treasure Island | Core Knowledge Core Classics | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [unit.json](grade-4/reading/treasure-island/unit.json) |
 | Investigating Waves | Core Knowledge Science (CKSci) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [unit.json](grade-4/science/investigating-waves/unit.json) |
 | Structures and Functions of Living Things | Core Knowledge Science (CKSci) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [unit.json](grade-4/science/structures-and-functions/unit.json) |
 
@@ -53,5 +55,9 @@ Study questions, and the vocabulary words and exercise sentences marked as from 
 ### Robinson Crusoe
 
 Teacher&rsquo;s Guide study questions, adapted Teacher&rsquo;s Guide model answers and reproduced vocabulary exercises are drawn from the <i>Teacher&rsquo;s Guide to the Core Classics Edition of Daniel Defoe&rsquo;s Robinson Crusoe</i> by Kathy Sublette (copyright 2003 Core Knowledge Foundation), a free resource for teachers and families. These Teacher&rsquo;s Guide contributions are not covered by the Creative Commons license above. Original sample answers and added Reader-based exercises are identified separately.
+
+### Treasure Island
+
+The Reader is <i>Treasure Island</i> by Robert Louis Stevenson, abridged by Rebecca Beall Barns (copyright 2000 Core Knowledge Foundation). Guide questions, printed study answers, vocabulary lists and exercises come from <i>Teacher&rsquo;s Guide to The Core Classics Edition of Robert Louis Stevenson&rsquo;s Treasure Island</i> by Alice R. Marshall (copyright 2003 Core Knowledge Foundation). The guide is provided as a free resource for Core Knowledge teachers and others using this edition; resale of its pages is strictly prohibited. The guide material is not covered by the Creative Commons license above. Any answers or practice questions written for this comic will be identified as such.
 
 For a rights concern, see [the takedown page](https://picturescholars.com/takedown/) or email [hello@picturescholars.com](mailto:hello@picturescholars.com).

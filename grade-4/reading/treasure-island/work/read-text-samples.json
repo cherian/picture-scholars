@@ -1,0 +1,30 @@
+[
+  {
+    "chapter": 1,
+    "pdfPage": 17,
+    "printedPage": 1,
+    "comparison": "PASS: read.txt narrative equals pdftotext -layout body crop after whitespace/drop-cap/line-break-hyphen normalization",
+    "words": 80
+  },
+  {
+    "chapter": 18,
+    "pdfPage": 140,
+    "printedPage": 124,
+    "comparison": "PASS: read.txt narrative equals pdftotext -layout body crop after whitespace/drop-cap/line-break-hyphen normalization",
+    "words": 57
+  },
+  {
+    "chapter": 34,
+    "pdfPage": 265,
+    "printedPage": 249,
+    "comparison": "PASS: read.txt narrative equals pdftotext -layout body crop after whitespace/drop-cap/line-break-hyphen normalization",
+    "words": 105
+  },
+  {
+    "chapter": 34,
+    "pdfPage": 271,
+    "printedPage": 255,
+    "comparison": "PASS: read.txt narrative equals pdftotext -layout body crop after whitespace/drop-cap/line-break-hyphen normalization",
+    "words": 186
+  }
+]

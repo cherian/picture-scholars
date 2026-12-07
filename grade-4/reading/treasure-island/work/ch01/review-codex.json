@@ -1,0 +1,19 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "31b91c90fd46f11fe6f82141597b87b42f79f82e09e959712cce858701c19c6f",
+ "reviewed_at": "2026-12-06T18:22:59",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "qa-2",
+   "problem": "Likelihood 5/5; impact 2/5. The model and checklist answer only whom the captain avoids. The required answer to 'Why is he hiding?' appears only in the separate note, leaving the model incomplete.",
+   "quote": "At first we thought he wanted company of his own kind, but at last we began to see he wanted to avoid them.",
+   "page": "p. 3",
+   "fix": "Set qa-2.model to 'The captain is hiding from other seafaring men, especially a man with one leg. This chapter does not explain why he is hiding.' Set modelSrc to 'sample'. Add a look point: 'Explain that this chapter does not reveal why he is hiding.' with pg: 3. Replace qa.intro with 'All four questions are word for word from Alice R. Marshall’s Teacher’s Guide. The first and third models are its printed answers, including the original wording. The second and fourth are samples written for this comic. Your opinion may differ when you explain it with the book.'",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "The approved source decision preserves the printed guide model verbatim and identifies it as a Teacher Guide answer. qa-2.note explicitly says this chapter does not yet explain why he is hiding. template.html line883 renders that note immediately below the question, before the answer box, so the complete child-facing item addresses both parts without inventing a motive or silently replacing the official model. The printed model agrees with the Reader; its limitation and the separate comic-written note are documented in readme-rows.md and AUTHORING-BRIEF.md. Replacing it with a sample would reopen the settled provenance decision, not correct a false claim."
+  }
+ ]
+}

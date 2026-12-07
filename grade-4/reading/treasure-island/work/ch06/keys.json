@@ -1,0 +1,66 @@
+{
+  "source": "Alice R. Marshall (2003), Treasure Island Teacher Guide, PDF pp. 22–22; original numbered questions 1, 2, 3, 4.",
+  "answers": {},
+  "scoringKeyNote": "No official numbered MC/TF assessment or vocabulary exercise answer key is printed. Open responses below are verbatim guide text, not machine-scoring keys. Do not infer option indexes or fill answers.",
+  "studyResponses": {
+    "tg-ch06-q1": {
+      "id": "tg-ch06-q1",
+      "originalQuestionNumber": 1,
+      "guideChapterGroup": [
+        6
+      ],
+      "question": "How do the doctor and the squire show their approval of Jim's mother's courage and determination?",
+      "sourcePdfPages": [
+        22
+      ],
+      "response": "The doctor slaps his thigh and the squire cries, \"Bravo!\"",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch06-q2": {
+      "id": "tg-ch06-q2",
+      "originalQuestionNumber": 2,
+      "guideChapterGroup": [
+        6
+      ],
+      "question": "What are some of the outstanding features of the island on the map?",
+      "sourcePdfPages": [
+        22
+      ],
+      "response": "A safe anchorage, a hill called \"The Spyglass,\" three crosses of red ink, the notation \"Bulk of treasure here.\"",
+      "responseStatus": "printed-response"
+    },
+    "tg-ch06-q3": {
+      "id": "tg-ch06-q3",
+      "originalQuestionNumber": 3,
+      "guideChapterGroup": [
+        6
+      ],
+      "question": "What will be Jim Hawkins' role in the project?",
+      "sourcePdfPages": [
+        22
+      ],
+      "response": "He'll be the cabin boy.",
+      "responseStatus": "printed-response"
+    }
+  },
+  "unansweredStudyQuestions": [
+    {
+      "id": "tg-ch06-q4",
+      "originalQuestionNumber": 4,
+      "guideChapterGroup": [
+        6
+      ],
+      "question": "Why must they keep the map and their planned voyage a secret?",
+      "sourcePdfPages": [
+        22
+      ],
+      "response": null,
+      "responseStatus": "no-printed-answer",
+      "note": "No printed answer. Any model must be a Reader-evidenced sample."
+    }
+  ],
+  "studyQuestionCount": 4,
+  "printedStudyResponseCount": 3,
+  "substantivePrintedStudyResponseCount": 3,
+  "officialScoringKeyCount": 0
+}

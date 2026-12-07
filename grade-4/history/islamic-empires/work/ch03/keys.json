@@ -1,0 +1,438 @@
+{
+  "source": "Core Knowledge History and Geography, Medieval Islamic Empires Teacher Guide: Unit Assessment printed pp.50–52 (PDF55–57); Answer Key printed p.69 (PDF74). All question choices and answer letters checked against rendered PDF pages. See work/setup/assessment-audit.md and assessment-transcript.json.",
+  "answers": {
+    "mc-unit-q8": 3,
+    "mc-unit-q17": 0
+  },
+  "answerProvenance": {
+    "mc-unit-q8": {
+      "officialLetter": "d",
+      "officialAnswerText": "caliphs.",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 51,
+        "pdfPage": 56
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          23
+        ],
+        "pdfPages": [
+          26
+        ]
+      },
+      "mappingReason": "Chapter 3 introduces the succession and defines caliph."
+    },
+    "mc-unit-q17": {
+      "officialLetter": "a",
+      "officialAnswerText": "to change from one belief or religion to another",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 52,
+        "pdfPage": 57
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          18
+        ],
+        "pdfPages": [
+          21
+        ]
+      },
+      "mappingReason": "Chapter 3 vocabulary definition."
+    }
+  },
+  "officialActivityKeys": {
+    "ap3.1-q1": {
+      "activity": "AP 3.1",
+      "title": "Islamic Expansion",
+      "type": "map-response",
+      "question": "Which areas were under Muslim rule by 750 CE?",
+      "officialAnswer": "Spain, North Africa, Egypt, Persia, Arabia",
+      "questionSource": {
+        "printedPage": 60,
+        "pdfPage": 65
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Activity title is “Islamic Expansion”; the answer-key heading is “The Spread of Islam.” Both refer to AP3.1, printed p.60/PDF65.",
+        "Official answer6 is preserved verbatim, but 6,000/2,700 is greater than two; do not teach “almost twice” as an accurate arithmetic comparison."
+      ]
+    },
+    "ap3.1-q2": {
+      "activity": "AP 3.1",
+      "title": "Islamic Expansion",
+      "type": "map-response",
+      "question": "What was the northernmost area controlled by the Muslims in 750 CE?",
+      "officialAnswer": "Spain and the area near the Black and Caspian seas",
+      "questionSource": {
+        "printedPage": 60,
+        "pdfPage": 65
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Activity title is “Islamic Expansion”; the answer-key heading is “The Spread of Islam.” Both refer to AP3.1, printed p.60/PDF65.",
+        "Official answer6 is preserved verbatim, but 6,000/2,700 is greater than two; do not teach “almost twice” as an accurate arithmetic comparison."
+      ]
+    },
+    "ap3.1-q3": {
+      "activity": "AP 3.1",
+      "title": "Islamic Expansion",
+      "type": "map-response",
+      "question": "What was the southernmost area?",
+      "officialAnswer": "the southern tip of Arabia",
+      "questionSource": {
+        "printedPage": 60,
+        "pdfPage": 65
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Activity title is “Islamic Expansion”; the answer-key heading is “The Spread of Islam.” Both refer to AP3.1, printed p.60/PDF65.",
+        "Official answer6 is preserved verbatim, but 6,000/2,700 is greater than two; do not teach “almost twice” as an accurate arithmetic comparison."
+      ]
+    },
+    "ap3.1-q4": {
+      "activity": "AP 3.1",
+      "title": "Islamic Expansion",
+      "type": "map-response",
+      "question": "What was the westernmost area?",
+      "officialAnswer": "Spain and North Africa",
+      "questionSource": {
+        "printedPage": 61,
+        "pdfPage": 66
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Activity title is “Islamic Expansion”; the answer-key heading is “The Spread of Islam.” Both refer to AP3.1, printed p.60/PDF65.",
+        "Official answer6 is preserved verbatim, but 6,000/2,700 is greater than two; do not teach “almost twice” as an accurate arithmetic comparison."
+      ]
+    },
+    "ap3.1-q5": {
+      "activity": "AP 3.1",
+      "title": "Islamic Expansion",
+      "type": "map-response",
+      "question": "Using the map scale, estimate the distance between Mecca and Medina.",
+      "officialAnswer": "accept answers between 200 and 300 miles",
+      "questionSource": {
+        "printedPage": 61,
+        "pdfPage": 66
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Activity title is “Islamic Expansion”; the answer-key heading is “The Spread of Islam.” Both refer to AP3.1, printed p.60/PDF65.",
+        "Official answer6 is preserved verbatim, but 6,000/2,700 is greater than two; do not teach “almost twice” as an accurate arithmetic comparison."
+      ]
+    },
+    "ap3.1-q6": {
+      "activity": "AP 3.1",
+      "title": "Islamic Expansion",
+      "type": "map-response",
+      "question": "The United States is about 2,700 miles across from east to west. Using the map scale, estimate the distance between the westernmost areas controlled by Muslims and the easternmost area controlled by Muslims. How does it compare to the width of the United States?",
+      "officialAnswer": "The distance is about 6,000 miles, which makes it almost twice as wide as the United States.",
+      "questionSource": {
+        "printedPage": 61,
+        "pdfPage": 66
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Activity title is “Islamic Expansion”; the answer-key heading is “The Spread of Islam.” Both refer to AP3.1, printed p.60/PDF65.",
+        "Official answer6 is preserved verbatim, but 6,000/2,700 is greater than two; do not teach “almost twice” as an accurate arithmetic comparison."
+      ]
+    },
+    "ap3.2-q1": {
+      "activity": "AP 3.2",
+      "title": "Domain Vocabulary: Chapters 1–3",
+      "type": "fill",
+      "question": "Even before he received the revelations, Muhammad often went off by himself to ______.",
+      "officialAnswer": "meditate",
+      "questionSource": {
+        "printedPage": 62,
+        "pdfPage": 67
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Word bank in printed order: convert, clan, minaret, vision, meditate, pilgrimage, mosque, revelation, caliph, Ramadan. Blank rule lengths normalized as six underscores.",
+        "Keep this cumulative review with Chapter3 per its official label. Underlying vocabulary origins: Q1/Q5 Chapter2; Q2/Q4/Q7 Chapter3; Q3/Q6/Q8/Q9/Q10 Chapter1. No duplicate question keys were invented for earlier chapters."
+      ]
+    },
+    "ap3.2-q2": {
+      "activity": "AP 3.2",
+      "title": "Domain Vocabulary: Chapters 1–3",
+      "type": "fill",
+      "question": "The first Muslims hoped to ______ other people to Islam.",
+      "officialAnswer": "convert",
+      "questionSource": {
+        "printedPage": 62,
+        "pdfPage": 67
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Word bank in printed order: convert, clan, minaret, vision, meditate, pilgrimage, mosque, revelation, caliph, Ramadan. Blank rule lengths normalized as six underscores.",
+        "Keep this cumulative review with Chapter3 per its official label. Underlying vocabulary origins: Q1/Q5 Chapter2; Q2/Q4/Q7 Chapter3; Q3/Q6/Q8/Q9/Q10 Chapter1. No duplicate question keys were invented for earlier chapters."
+      ]
+    },
+    "ap3.2-q3": {
+      "activity": "AP 3.2",
+      "title": "Domain Vocabulary: Chapters 1–3",
+      "type": "fill",
+      "question": "The ______ of the mosque rose high above the building.",
+      "officialAnswer": "minaret",
+      "questionSource": {
+        "printedPage": 62,
+        "pdfPage": 67
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Word bank in printed order: convert, clan, minaret, vision, meditate, pilgrimage, mosque, revelation, caliph, Ramadan. Blank rule lengths normalized as six underscores.",
+        "Keep this cumulative review with Chapter3 per its official label. Underlying vocabulary origins: Q1/Q5 Chapter2; Q2/Q4/Q7 Chapter3; Q3/Q6/Q8/Q9/Q10 Chapter1. No duplicate question keys were invented for earlier chapters."
+      ]
+    },
+    "ap3.2-q4": {
+      "activity": "AP 3.2",
+      "title": "Domain Vocabulary: Chapters 1–3",
+      "type": "fill",
+      "question": "Abu Bakr was the first ______ to rule after the death of Muhammad.",
+      "officialAnswer": "caliph",
+      "questionSource": {
+        "printedPage": 62,
+        "pdfPage": 67
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Word bank in printed order: convert, clan, minaret, vision, meditate, pilgrimage, mosque, revelation, caliph, Ramadan. Blank rule lengths normalized as six underscores.",
+        "Keep this cumulative review with Chapter3 per its official label. Underlying vocabulary origins: Q1/Q5 Chapter2; Q2/Q4/Q7 Chapter3; Q3/Q6/Q8/Q9/Q10 Chapter1. No duplicate question keys were invented for earlier chapters."
+      ]
+    },
+    "ap3.2-q5": {
+      "activity": "AP 3.2",
+      "title": "Domain Vocabulary: Chapters 1–3",
+      "type": "fill",
+      "question": "Eventually, even Muhammad’s ______ turned against him.",
+      "officialAnswer": "clan",
+      "questionSource": {
+        "printedPage": 62,
+        "pdfPage": 67
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Word bank in printed order: convert, clan, minaret, vision, meditate, pilgrimage, mosque, revelation, caliph, Ramadan. Blank rule lengths normalized as six underscores.",
+        "Keep this cumulative review with Chapter3 per its official label. Underlying vocabulary origins: Q1/Q5 Chapter2; Q2/Q4/Q7 Chapter3; Q3/Q6/Q8/Q9/Q10 Chapter1. No duplicate question keys were invented for earlier chapters."
+      ]
+    },
+    "ap3.2-q6": {
+      "activity": "AP 3.2",
+      "title": "Domain Vocabulary: Chapters 1–3",
+      "type": "fill",
+      "question": "Muhammad believed that an angel appeared to him in a ______.",
+      "officialAnswer": "vision",
+      "questionSource": {
+        "printedPage": 62,
+        "pdfPage": 67
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Word bank in printed order: convert, clan, minaret, vision, meditate, pilgrimage, mosque, revelation, caliph, Ramadan. Blank rule lengths normalized as six underscores.",
+        "Keep this cumulative review with Chapter3 per its official label. Underlying vocabulary origins: Q1/Q5 Chapter2; Q2/Q4/Q7 Chapter3; Q3/Q6/Q8/Q9/Q10 Chapter1. No duplicate question keys were invented for earlier chapters."
+      ]
+    },
+    "ap3.2-q7": {
+      "activity": "AP 3.2",
+      "title": "Domain Vocabulary: Chapters 1–3",
+      "type": "fill",
+      "question": "The Koran contains each ______ that Muslims believe Muhammad received from God.",
+      "officialAnswer": "revelation",
+      "questionSource": {
+        "printedPage": 62,
+        "pdfPage": 67
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Word bank in printed order: convert, clan, minaret, vision, meditate, pilgrimage, mosque, revelation, caliph, Ramadan. Blank rule lengths normalized as six underscores.",
+        "Keep this cumulative review with Chapter3 per its official label. Underlying vocabulary origins: Q1/Q5 Chapter2; Q2/Q4/Q7 Chapter3; Q3/Q6/Q8/Q9/Q10 Chapter1. No duplicate question keys were invented for earlier chapters."
+      ]
+    },
+    "ap3.2-q8": {
+      "activity": "AP 3.2",
+      "title": "Domain Vocabulary: Chapters 1–3",
+      "type": "fill",
+      "question": "Every Friday Muslims gather together in the ______ to pray.",
+      "officialAnswer": "mosque",
+      "questionSource": {
+        "printedPage": 62,
+        "pdfPage": 67
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Word bank in printed order: convert, clan, minaret, vision, meditate, pilgrimage, mosque, revelation, caliph, Ramadan. Blank rule lengths normalized as six underscores.",
+        "Keep this cumulative review with Chapter3 per its official label. Underlying vocabulary origins: Q1/Q5 Chapter2; Q2/Q4/Q7 Chapter3; Q3/Q6/Q8/Q9/Q10 Chapter1. No duplicate question keys were invented for earlier chapters."
+      ]
+    },
+    "ap3.2-q9": {
+      "activity": "AP 3.2",
+      "title": "Domain Vocabulary: Chapters 1–3",
+      "type": "fill",
+      "question": "During ______ Muslims fast during the day.",
+      "officialAnswer": "Ramadan",
+      "questionSource": {
+        "printedPage": 62,
+        "pdfPage": 67
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Word bank in printed order: convert, clan, minaret, vision, meditate, pilgrimage, mosque, revelation, caliph, Ramadan. Blank rule lengths normalized as six underscores.",
+        "Keep this cumulative review with Chapter3 per its official label. Underlying vocabulary origins: Q1/Q5 Chapter2; Q2/Q4/Q7 Chapter3; Q3/Q6/Q8/Q9/Q10 Chapter1. No duplicate question keys were invented for earlier chapters."
+      ]
+    },
+    "ap3.2-q10": {
+      "activity": "AP 3.2",
+      "title": "Domain Vocabulary: Chapters 1–3",
+      "type": "fill",
+      "question": "Many Muslims hope to make a ______ to Mecca.",
+      "officialAnswer": "pilgrimage",
+      "questionSource": {
+        "printedPage": 62,
+        "pdfPage": 67
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Word bank in printed order: convert, clan, minaret, vision, meditate, pilgrimage, mosque, revelation, caliph, Ramadan. Blank rule lengths normalized as six underscores.",
+        "Keep this cumulative review with Chapter3 per its official label. Underlying vocabulary origins: Q1/Q5 Chapter2; Q2/Q4/Q7 Chapter3; Q3/Q6/Q8/Q9/Q10 Chapter1. No duplicate question keys were invented for earlier chapters."
+      ]
+    }
+  },
+  "notes": [
+    "answers uses the standard item-ID schema read by study.js and align.py. All indexes are zero-based; matching Unit Assessment Q12–20 retain the original nine a–i definition choices.",
+    "officialActivityKeys preserves official source answers for later authoring; it is metadata, not an assertion that these free responses, picture labels, or cumulative activities have already been converted into scored data.js items. If an official activity is authored as a scored item, copy the matching official key into answers using the authored item ID and original option order."
+  ],
+  "vocab": [
+    "convert",
+    "revelation",
+    "caliph"
+  ],
+  "vocabSource": {
+    "guide": "Core Knowledge Foundation, Early Islamic Civilization and African Kingdoms Teacher Guide, Medieval Islamic Empires section, 2017",
+    "pdfPages": [
+      32,
+      33
+    ],
+    "printedWords": [
+      "convert",
+      "revelation",
+      "caliph"
+    ]
+  },
+  "officialTimelineCards": [
+    {
+      "pdfPage": 9,
+      "chapter": 3,
+      "introduction": false,
+      "printedDate": "632 CE–750 CE",
+      "placement": "700s",
+      "placementSource": "TG PDF p36",
+      "text": "Between 632 CE and 750 CE, Islam spread to the borders of India and China in the east, through northern Africa, and into Spain."
+    }
+  ],
+  "timelineYears": [
+    "632",
+    "750"
+  ],
+  "timelineSource": "Official event captions, Teacher/IslamicEmpires_TL.pdf; per-card PDF pages and TG placement references are in officialTimelineCards. No exact date inferred for undated cards.",
+  "bigQuestionSource": {
+    "guidePdfPage": 36,
+    "note": "Official prose response, not a numbered point key; no bqPoints inferred."
+  }
+}

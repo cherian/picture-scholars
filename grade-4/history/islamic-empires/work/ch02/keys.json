@@ -1,0 +1,181 @@
+{
+  "source": "Core Knowledge History and Geography, Medieval Islamic Empires Teacher Guide: Unit Assessment printed pp.50–52 (PDF55–57); Answer Key printed p.69 (PDF74). All question choices and answer letters checked against rendered PDF pages. See work/setup/assessment-audit.md and assessment-transcript.json.",
+  "answers": {
+    "mc-unit-q5": 1,
+    "mc-unit-q6": 1,
+    "mc-unit-q7": 1,
+    "mc-unit-q14": 3,
+    "mc-unit-q18": 2
+  },
+  "answerProvenance": {
+    "mc-unit-q5": {
+      "officialLetter": "b",
+      "officialAnswerText": "clan.",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 50,
+        "pdfPage": 55
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          14
+        ],
+        "pdfPages": [
+          17
+        ]
+      },
+      "mappingReason": "Chapter 2 introduces and defines clan in the Kaaba stone episode."
+    },
+    "mc-unit-q6": {
+      "officialLetter": "b",
+      "officialAnswerText": "Muhammad",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 50,
+        "pdfPage": 55
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          12,
+          15
+        ],
+        "pdfPages": [
+          15,
+          18
+        ]
+      },
+      "mappingReason": "Assigned to Chapter 2’s biographical section “Muhammad: The Prophet,” consistent with the assessment’s Q5–7 sequence. Chapter 1 also names Muhammad as the prophet and defines prophet on printed p.4; Q20 covers that Chapter 1 vocabulary definition."
+    },
+    "mc-unit-q7": {
+      "officialLetter": "b",
+      "officialAnswerText": "Muhammad’s escape to Medina.",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 51,
+        "pdfPage": 56
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          16,
+          17
+        ],
+        "pdfPages": [
+          19,
+          20
+        ]
+      },
+      "mappingReason": "Chapter 2 tells and names the escape to Medina. Chapter 3 reviews this event before discussing its consequences."
+    },
+    "mc-unit-q14": {
+      "officialLetter": "d",
+      "officialAnswerText": "to think quietly or carefully about something",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 52,
+        "pdfPage": 57
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          15
+        ],
+        "pdfPages": [
+          18
+        ]
+      },
+      "mappingReason": "Chapter 2 vocabulary definition."
+    },
+    "mc-unit-q18": {
+      "officialLetter": "c",
+      "officialAnswerText": "related to religion; holy",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 52,
+        "pdfPage": 57
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          14
+        ],
+        "pdfPages": [
+          17
+        ]
+      },
+      "mappingReason": "Chapter 2 vocabulary definition. Chapter 5 and cumulative AP5.1 reuse the word."
+    }
+  },
+  "officialActivityKeys": {},
+  "notes": [
+    "answers uses the standard item-ID schema read by study.js and align.py. All indexes are zero-based; matching Unit Assessment Q12–20 retain the original nine a–i definition choices.",
+    "officialActivityKeys preserves official source answers for later authoring; it is metadata, not an assertion that these free responses, picture labels, or cumulative activities have already been converted into scored data.js items. If an official activity is authored as a scored item, copy the matching official key into answers using the authored item ID and original option order."
+  ],
+  "vocab": [
+    "sacred",
+    "clan",
+    "meditate"
+  ],
+  "vocabSource": {
+    "guide": "Core Knowledge Foundation, Early Islamic Civilization and African Kingdoms Teacher Guide, Medieval Islamic Empires section, 2017",
+    "pdfPages": [
+      27
+    ],
+    "printedWords": [
+      "sacred",
+      "clan",
+      "meditate"
+    ]
+  },
+  "officialTimelineCards": [
+    {
+      "pdfPage": 8,
+      "chapter": 2,
+      "introduction": false,
+      "printedDate": "622 CE",
+      "placement": "600s",
+      "placementSource": "TG PDF p31",
+      "text": "In 622 CE, Muhammad and his followers escaped to Medina (the Hegira)."
+    }
+  ],
+  "timelineYears": [
+    "622"
+  ],
+  "timelineSource": "Official event captions, Teacher/IslamicEmpires_TL.pdf; per-card PDF pages and TG placement references are in officialTimelineCards. No exact date inferred for undated cards.",
+  "bigQuestionSource": {
+    "guidePdfPage": 31,
+    "note": "Official prose response, not a numbered point key; no bqPoints inferred."
+  }
+}

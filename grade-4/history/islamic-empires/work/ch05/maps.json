@@ -1,0 +1,4 @@
+[{"name":"02-holy-land-map","key":"holyland","title":"Map key: the Holy Land (the shaded area; the outline is approximate)","bbox":[-4,27,48,49],"parallels":[32,44],"rotate":[-22,0],
+"outline":[[34.2,31.3],[34.9,29.5],[35.4,31.0],[35.6,32.7],[35.7,33.3],[35.1,33.1],[34.9,32.4]],
+"medallion":"med-compass","medPos":[128,762,84],"labels":[{"t":"EUROPE","x":560,"y":300,"cls":"cty"}],
+"pins":[{"n":1,"lon":35.21,"lat":31.78,"text":"Jerusalem, in the Holy Land","cap":true},{"n":2,"lon":28.97,"lat":41.01,"text":"Constantinople, the center of the Byzantine Empire"}]}]

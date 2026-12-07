@@ -1,0 +1,195 @@
+{
+ "01-waiting": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:26:18"
+ },
+ "02-doctor-london": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:30:34"
+ },
+ "03-redruth-at-hall": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:30:34"
+ },
+ "04-remembering-map": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:30:34"
+ },
+ "05-imagined-adventures": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:30:34"
+ },
+ "06-letter-arrives": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:30:34"
+ },
+ "07-hispaniola": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:33:08"
+ },
+ "08-blandlys-help": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:30:34"
+ },
+ "09-treasure-news": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:33:08"
+ },
+ "10-finding-crew": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:33:08"
+ },
+ "11-meeting-silver": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:33:08"
+ },
+ "12-hired-as-cook": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:33:08"
+ },
+ "13-reported-leg-loss": {
+  "note": "Jim is READING an already OPENED letter: he must hold one large UNFOLDED rectangular sheet of paper, not an envelope. Show its entirely blank reverse to the viewer, with no triangular flap and NO wax seal. Only Jim and the old gamekeeper Redruth sit together at the Hall; no battle or Silver. For illustration continuity Redruth has the same short grey beard as his earlier Hall scenes, and both faces stay below the upper 30 percent.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "14-tough-old-salts": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:36:38"
+ },
+ "15-two-men-dismissed": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:36:38"
+ },
+ "16-eager-to-sail": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-11-29T17:36:38"
+ },
+ "17-backup-plan": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:53:58"
+ },
+ "18-captain-and-mate": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:53:58"
+ },
+ "19-silver-at-home": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:53:58"
+ },
+ "20-jims-glee": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:53:58"
+ },
+ "21-home-again": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "22-new-armchair": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "23-apprentice": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "24-first-tears": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "25-goodbye": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "26-mail-coach": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "27-dockside-inn": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "28-ships-at-quays": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "29-sailors-working": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "30-tar-and-salt": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "31-figureheads-and-sailors": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:13:36"
+ },
+ "32-sail-tomorrow": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:13:36"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "teacherGuide": {
+  "state": "found",
+  "url": "https://www.coreknowledge.org/wp-content/uploads/2017/01/Core-Classics-Treasure-Island-Teacher-Guide.pdf",
+  "bytes": 246426,
+  "pages": 133,
+  "page1": "Teacher’s Guide to The Core Classics Edition of Robert Louis Stevenson’s Treasure Island By Alice R. Marshall Copyright 2003 Core Knowledge Foundation",
+  "checked": "2026-11-29",
+  "installed": "Teacher/Core-Classics-Treasure-Island-Teacher-Guide.pdf",
+  "note": "Installed and validated by hand from the coordinator-provided zip; no source search run. This zip contains one guide: Teacher’s Guide to The Core Classics Edition of Robert Louis Stevenson’s Treasure Island, Alice R. Marshall, copyright 2003 Core Knowledge Foundation (Teacher/Core-Classics-Treasure-Island-Teacher-Guide.pdf). Page 1 provides a free educational resource and prohibits resale; it does not grant a Creative Commons license."
+ },
+ "reader": {
+  "url": "https://www.coreknowledge.org/wp-content/uploads/2024/04/CC_TreasureIsland_Reader_W1.pdf",
+  "bytes": 9705744,
+  "pages": 276,
+  "installed": "Reader/CC_TreasureIsland_Reader_W1.pdf",
+  "copyrightYear": 2000,
+  "license": "CC BY-NC-SA 4.0",
+  "licensePage": 2,
+  "creditsPage": 4
+ },
+ "validation": {
+  "method": "Local zip entries begin %PDF; pdfinfo page counts and pdftotext front matter pages 1–4 checked. The download URLs are the coordinator’s chosen sources; no new network request was needed.",
+  "guidesInZip": [
+   "Teacher/Core-Classics-Treasure-Island-Teacher-Guide.pdf"
+  ]
+ }
+}

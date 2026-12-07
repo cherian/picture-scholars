@@ -1,0 +1,434 @@
+{
+  "source": "Core Knowledge History and Geography, Medieval Islamic Empires Teacher Guide: Unit Assessment printed pp.50–52 (PDF55–57); Answer Key printed p.69 (PDF74). All question choices and answer letters checked against rendered PDF pages. See work/setup/assessment-audit.md and assessment-transcript.json.",
+  "answers": {
+    "mc-unit-q1": 2,
+    "mc-unit-q2": 3,
+    "mc-unit-q3": 1,
+    "mc-unit-q4": 3,
+    "mc-unit-q12": 4,
+    "mc-unit-q13": 5,
+    "mc-unit-q16": 6,
+    "mc-unit-q19": 1,
+    "mc-unit-q20": 8
+  },
+  "answerProvenance": {
+    "mc-unit-q1": {
+      "officialLetter": "c",
+      "officialAnswerText": "muezzin.",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 50,
+        "pdfPage": 55
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          2,
+          4
+        ],
+        "pdfPages": [
+          5,
+          7
+        ]
+      },
+      "mappingReason": "The call to prayer and muezzin definition are introduced in Chapter 1."
+    },
+    "mc-unit-q2": {
+      "officialLetter": "d",
+      "officialAnswerText": "holy book for Muslims.",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 50,
+        "pdfPage": 55
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          6
+        ],
+        "pdfPages": [
+          9
+        ]
+      },
+      "mappingReason": "Chapter 1 introduces the Koran as the sacred scripture of Islam. Chapter 3 later explains its collection after Muhammad’s death."
+    },
+    "mc-unit-q3": {
+      "officialLetter": "b",
+      "officialAnswerText": "crusade",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 50,
+        "pdfPage": 55
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          9,
+          10,
+          11
+        ],
+        "pdfPages": [
+          12,
+          13,
+          14
+        ]
+      },
+      "mappingReason": "The Five Pillars are taught together in Chapter 1; crusade is a later Chapter 5 term used here as a distractor."
+    },
+    "mc-unit-q4": {
+      "officialLetter": "d",
+      "officialAnswerText": "God.",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 50,
+        "pdfPage": 55
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          8,
+          9
+        ],
+        "pdfPages": [
+          11,
+          12
+        ]
+      },
+      "mappingReason": "Chapter 1 states belief in God alone; Chapter 3 also calls the Koran the final word of God."
+    },
+    "mc-unit-q12": {
+      "officialLetter": "e",
+      "officialAnswerText": "a religious official who calls Muslims to prayer",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 52,
+        "pdfPage": 57
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          2
+        ],
+        "pdfPages": [
+          5
+        ]
+      },
+      "mappingReason": "Chapter 1 vocabulary definition; also used in Chapter 3’s account of Medina."
+    },
+    "mc-unit-q13": {
+      "officialLetter": "f",
+      "officialAnswerText": "a place of worship for Muslims",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 52,
+        "pdfPage": 57
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          4
+        ],
+        "pdfPages": [
+          7
+        ]
+      },
+      "mappingReason": "Chapter 1 vocabulary definition. The cumulative AP5.1 revisits it but does not change its primary chapter."
+    },
+    "mc-unit-q16": {
+      "officialLetter": "g",
+      "officialAnswerText": "a journey undertaken for a religious purpose",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 52,
+        "pdfPage": 57
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          4
+        ],
+        "pdfPages": [
+          7
+        ]
+      },
+      "mappingReason": "Chapter 1 vocabulary definition and Fifth Pillar; later reused for Christian pilgrimages in Chapter 5."
+    },
+    "mc-unit-q19": {
+      "officialLetter": "b",
+      "officialAnswerText": "a high tower on a mosque, from which Muslims may be called to prayer",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 52,
+        "pdfPage": 57
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          2
+        ],
+        "pdfPages": [
+          5
+        ]
+      },
+      "mappingReason": "Chapter 1 vocabulary definition; later architectural examples do not change its primary chapter."
+    },
+    "mc-unit-q20": {
+      "officialLetter": "i",
+      "officialAnswerText": "someone chosen by God to bring a message to people",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 52,
+        "pdfPage": 57
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          4
+        ],
+        "pdfPages": [
+          7
+        ]
+      },
+      "mappingReason": "Chapter 1 vocabulary definition. Chapter 2 develops Muhammad’s role, but this matching item tests the definition first introduced in Chapter 1."
+    }
+  },
+  "officialActivityKeys": {
+    "ap1.2-q1": {
+      "activity": "AP 1.2",
+      "title": "The Five Pillars of Islam",
+      "type": "open-response",
+      "question": "What is the first Pillar of Islam?",
+      "officialAnswer": "The first Pillar of Islam is the shahadah, the declaration of faith: There is no god but God, and Muhammad is the Messenger of God.",
+      "questionSource": {
+        "printedPage": 59,
+        "pdfPage": 64
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Printed Answer Key cites activity starting page58; all five prompts are on printed p.59/PDF64. The source passage conditions hajj on affordability and good health, matching the Reader’s “If we are able”; retain that condition when teaching."
+      ]
+    },
+    "ap1.2-q2": {
+      "activity": "AP 1.2",
+      "title": "The Five Pillars of Islam",
+      "type": "open-response",
+      "question": "How many times do Muslims pray each day? Why do you think it is not necessary to perform these prayers in a mosque?",
+      "officialAnswer": "Muslims pray five times a day. Sometimes a mosque is not nearby or a person cannot get to a mosque. What is important is that a person pray, not where the person prays.",
+      "questionSource": {
+        "printedPage": 59,
+        "pdfPage": 64
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Printed Answer Key cites activity starting page58; all five prompts are on printed p.59/PDF64. The source passage conditions hajj on affordability and good health, matching the Reader’s “If we are able”; retain that condition when teaching."
+      ]
+    },
+    "ap1.2-q3": {
+      "activity": "AP 1.2",
+      "title": "The Five Pillars of Islam",
+      "type": "open-response",
+      "question": "How can Muslims express their concern for the poor?",
+      "officialAnswer": "Muslims show concern for the poor by donating a percentage of their money or performing voluntary acts of charity or kindness.",
+      "questionSource": {
+        "printedPage": 59,
+        "pdfPage": 64
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Printed Answer Key cites activity starting page58; all five prompts are on printed p.59/PDF64. The source passage conditions hajj on affordability and good health, matching the Reader’s “If we are able”; retain that condition when teaching."
+      ]
+    },
+    "ap1.2-q4": {
+      "activity": "AP 1.2",
+      "title": "The Five Pillars of Islam",
+      "type": "open-response",
+      "question": "What do Muslims do during Ramadan? Why?",
+      "officialAnswer": "During the month of Ramadan, Muslims fast from sunup to sundown. They do this to purify themselves and think about their faith.",
+      "questionSource": {
+        "printedPage": 59,
+        "pdfPage": 64
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Printed Answer Key cites activity starting page58; all five prompts are on printed p.59/PDF64. The source passage conditions hajj on affordability and good health, matching the Reader’s “If we are able”; retain that condition when teaching."
+      ]
+    },
+    "ap1.2-q5": {
+      "activity": "AP 1.2",
+      "title": "The Five Pillars of Islam",
+      "type": "open-response",
+      "question": "How many times are Muslims encouraged to make the pilgrimage to Mecca? What are some important things Muslims do during the hajj?",
+      "officialAnswer": "A Muslim should try to make the pilgrimage at least once during his or her lifetime. During the hajj, Muslims wear special clothes, walk around the Kaaba, and stand on the plain of Arafat.",
+      "questionSource": {
+        "printedPage": 59,
+        "pdfPage": 64
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Printed Answer Key cites activity starting page58; all five prompts are on printed p.59/PDF64. The source passage conditions hajj on affordability and good health, matching the Reader’s “If we are able”; retain that condition when teaching."
+      ]
+    }
+  },
+  "notes": [
+    "answers uses the standard item-ID schema read by study.js and align.py. All indexes are zero-based; matching Unit Assessment Q12–20 retain the original nine a–i definition choices.",
+    "officialActivityKeys preserves official source answers for later authoring; it is metadata, not an assertion that these free responses, picture labels, or cumulative activities have already been converted into scored data.js items. If an official activity is authored as a scored item, copy the matching official key into answers using the authored item ID and original option order."
+  ],
+  "vocab": [
+    "minaret",
+    "muezzin",
+    "mosque",
+    "prophet",
+    "pilgrimage",
+    "vision",
+    "verse",
+    "idol",
+    "shrine",
+    "ramadan"
+  ],
+  "vocabSource": {
+    "guide": "Core Knowledge Foundation, Early Islamic Civilization and African Kingdoms Teacher Guide, Medieval Islamic Empires section, 2017",
+    "pdfPages": [
+      20,
+      21
+    ],
+    "printedWords": [
+      "minaret",
+      "muezzin",
+      "mosque",
+      "prophet",
+      "pilgrimage",
+      "vision",
+      "verse",
+      "idol",
+      "shrine",
+      "Ramadan"
+    ]
+  },
+  "officialTimelineCards": [
+    {
+      "pdfPage": 7,
+      "chapter": 1,
+      "introduction": false,
+      "printedDate": "610 CE",
+      "placement": "600s",
+      "placementSource": "TG PDF p26",
+      "text": "In 610 CE, Muhammad had his first vision of an angel speaking to him as God’s messenger."
+    }
+  ],
+  "timelineYears": [
+    "610"
+  ],
+  "timelineSource": "Official event captions, Teacher/IslamicEmpires_TL.pdf; per-card PDF pages and TG placement references are in officialTimelineCards. No exact date inferred for undated cards.",
+  "introductoryTimelineCards": [
+    {
+      "pdfPage": 4,
+      "chapter": 1,
+      "introduction": true,
+      "printedDate": null,
+      "placement": "500s",
+      "placementSource": "TG PDF p22; p7 background says Mid–500s",
+      "text": "After the collapse of the Western Roman Empire, the power of the pope increased throughout medieval Europe."
+    },
+    {
+      "pdfPage": 5,
+      "chapter": 1,
+      "introduction": true,
+      "printedDate": "500s CE",
+      "placement": "500s",
+      "placementSource": "TG PDF p22",
+      "text": "Hagia Sophia, or Church of the Holy Wisdom, was built in the 500s CE in Constantinople as the main cathedral for the Eastern Empire."
+    },
+    {
+      "pdfPage": 6,
+      "chapter": 1,
+      "introduction": true,
+      "printedDate": "1054 CE",
+      "placement": "1000s",
+      "placementSource": "TG PDF p22",
+      "text": "In 1054 CE, a split occurred in the Church in the Eastern and Western Empires."
+    }
+  ],
+  "bigQuestionSource": {
+    "guidePdfPage": 26,
+    "note": "Official prose response, not a numbered point key; no bqPoints inferred."
+  }
+}
