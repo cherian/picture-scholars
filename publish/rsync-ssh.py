@@ -40,8 +40,15 @@ def run_ssh(args, startup_timeout=60):
             if not data:
                 return child.wait()
             greeted = True
-            sys.stdout.buffer.write(data)
-            sys.stdout.buffer.flush()
+            # ssh can make the socket it shares with us non-blocking, so a full
+            # buffer means wait for rsync to read, not fail.
+            while data:
+                try:
+                    data = data[os.write(sys.stdout.fileno(), data):]
+                except BlockingIOError:
+                    if os.getppid() != parent:
+                        return 1
+                    select.select([], [sys.stdout.fileno()], [], 1)
     except BrokenPipeError:
         return 1
     finally:
