@@ -1,0 +1,28 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "1ae013cd1f4857e96cd17ba0041b3120a3c9d89a1ace1fd234081dce99a897a6",
+ "reviewed_at": "2026-11-29T17:28:00",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "qa-1",
+   "problem": "Likelihood 4/5; impact 2/5. “They don’t care” presents the guide’s interpretation as fact. The book explicitly describes surprise, which the answer and checklist omit.",
+   "quote": "There was a cry of surprise, and a shout from the house: “Bill’s dead.”",
+   "page": "p. 31",
+   "fix": "Add note: \"Reading note written for this comic: ‘They don’t care’ is the guide’s interpretation. The book describes a cry of surprise, followed by Pew’s search orders.\" Change the first checklist point to \"The men cry out in surprise and announce that Bill is dead.\"",
+   "id": "F1",
+   "status": "open"
+  },
+  {
+   "severity": "low",
+   "item": "fill-27",
+   "problem": "Likelihood 5/5; impact 1/5. The citation includes page 35, but this entire sentence appears on page 34.",
+   "quote": "They were horrified at the accident.",
+   "page": "p. 34",
+   "fix": "Change fill-27.pg from \"34-35\" to 34.",
+   "id": "F2",
+   "status": "open"
+  }
+ ]
+}

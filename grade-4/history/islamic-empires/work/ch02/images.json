@@ -1,0 +1,120 @@
+{
+ "01-mecca-long-ago": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:26:14"
+ },
+ "02-raised-by-his-uncle": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:26:14"
+ },
+ "03-a-respected-trader": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:26:14"
+ },
+ "04-the-flood": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:26:14"
+ },
+ "05-the-loose-stone": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:26:14"
+ },
+ "06-the-clans-argue": {
+  "note": "Bright daytime in an open sandy courtyard, with the rough gray stone wall of a large building behind. No cave, no hillside, no night sky and no stars.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T13:35:52"
+ },
+ "07-who-will-decide": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:26:14"
+ },
+ "08-the-stone-on-the-cloak": {
+  "note": "x",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 3,
+  "ts": "2026-12-06T13:37:05"
+ },
+ "09-lifting-together": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:26:14"
+ },
+ "10-back-in-its-place": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:26:14"
+ },
+ "11-a-quiet-place": {
+  "note": "An open, bare hilltop with a far view over empty desert. No cave and no opening in the rock.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T13:35:52"
+ },
+ "12-kind-words-at-home": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:30:48"
+ },
+ "13-equal-in-gods-eyes": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:30:48"
+ },
+ "14-share-your-wealth": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:30:48"
+ },
+ "15-worried-merchants": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:30:48"
+ },
+ "16-followers-leave": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:30:48"
+ },
+ "18-the-secret-road": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:30:48"
+ },
+ "19-welcome-to-medina": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T13:30:48"
+ },
+ "20-a-new-calendar": {
+  "note": "The street, doorways, mats and rooftops are completely empty. There is not a single person in the picture: no man, no child, nobody sitting or standing.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T13:35:52"
+ }
+}

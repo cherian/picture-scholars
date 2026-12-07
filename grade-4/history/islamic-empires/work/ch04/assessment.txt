@@ -1,0 +1,13 @@
+Medieval Islamic Empires — Chapter 4: Islamic Culture
+Verified chapter allocation from all 20 Unit Assessment items. Questions: TG PDF55–57 / printed50–52; official key: PDF74 / printed69.
+All stems, choices, and key letters checked against the rendered PDF. Full canonical unit: work/setup/assessment-all.txt and assessment-transcript.json.
+Matching Q12–20 retain the original a–i definition bank and zero-based option indexes.
+
+Q9 (mc-unit-q9; TG PDF56) [multiple-choice]
+In the field of medicine, the Islamic Empire was
+  a. behind Europe.
+  b. ahead of Europe.
+  c. about the same as Europe.
+  d. without any doctors at all.
+OFFICIAL ANSWER: b — ahead of Europe. (index 1; TG PDF74)
+Chapter assignment: Chapter 4 states that Muslim doctors were far ahead of those in western Europe.

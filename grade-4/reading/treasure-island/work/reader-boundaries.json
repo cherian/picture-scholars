@@ -1,0 +1,932 @@
+{
+  "reader": "Treasure Island by Robert Louis Stevenson, abridged by Rebecca Beall Barns; Core Classics",
+  "pdf": "work/source-audit/CC_TreasureIsland_Reader_W1.pdf",
+  "offset": 16,
+  "range_convention": "Inclusive PDF pages. Every chapter start is a fresh page. End = next chapter start minus 1; Chapter 34 ends at PDF 271, before Biography. Blank pages and part dividers remain in page ranges but are not narrative.",
+  "evidence": {
+    "method": "Read all 34 heading pages and all final pages with pdftotext -layout, then read the last narrative page where blank/divider/caption pages end the inclusive range. Compared cached layout with fresh direct pdftotext extraction for each audited boundary.",
+    "boundary_pages_directly_compared": 75,
+    "bbox_audit": "Full PDF pages 17–271 scanned by word height. Body 10.3–10.4; five opening small-cap words in Chapter 13 are 11.0; drop caps 60.0 and 64.1. Sidebar 8.3, with New Testament at 8.7. Printer marks 6.2; captions 6.7/8.9; running heads 7.4/9.9; page numbers 11.9; chapter/narrator/part markers 13.9; part names 19.5; chapter titles 22.5.",
+    "line_definition": "first_line and last_line are boundary story lines with drop caps joined and line-break hyphens rejoined. first_text/last_text are short context excerpts. Chapters 4, 14 and 25 preserve the word space after standalone pronoun I, and Chapter 30 restores its printed word spacing; raw extraction is retained for these four known normalization repairs.",
+    "opening_punctuation_audit": {
+      "pages_checked": [
+        17,
+        24,
+        32,
+        39,
+        46,
+        53,
+        62,
+        68,
+        74,
+        81,
+        88,
+        95,
+        104,
+        110,
+        116,
+        126,
+        134,
+        140,
+        147,
+        155,
+        163,
+        172,
+        178,
+        184,
+        191,
+        197,
+        207,
+        216,
+        225,
+        233,
+        241,
+        248,
+        256,
+        265
+      ],
+      "bbox_check": "On all 34 opening pages, every word box within the first narrative baseline/drop-cap band is either body height 10.3–11.0 or the drop capital; zero boxes or punctuation marks are omitted by the height filter.",
+      "visual_check": "Original PDF pages 88 and 241 rendered with pdftoppm and visually inspected. Both printed pages omit the opening quotation mark before their drop capital but retain the closing mark after the opening quoted phrase. No files were created for the in-memory inspection.",
+      "decision": "Do not insert opening quotation marks into the extracted Reader text for Chapters 11 or 31; that would add punctuation absent from the source. The four previously documented word-spacing repairs remain the only opening-line repairs."
+    }
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "title": "The Old Sea Dog at the “Admiral Benbow”",
+      "start": 17,
+      "end": 23,
+      "readerPages": [
+        17,
+        23
+      ],
+      "printedPages": [
+        1,
+        7
+      ],
+      "first_line": "Squire Trelawney, Dr. Livesey, and the other gentlemen having asked me to write down the whole",
+      "last_line": "held his peace that evening, and for many evenings to come.",
+      "first_text": "Squire Trelawney, Dr. Livesey, and the other gentlemen having asked me to write down the whole",
+      "last_text": "rode away, but the captain held his peace that evening, and for many evenings to come.",
+      "body_first_page": 17,
+      "body_last_page": 23,
+      "part": "Part I The Old Buccaneer",
+      "notes": [
+        "Part I The Old Buccaneer.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Black Dog Appears and Disappears",
+      "start": 24,
+      "end": 31,
+      "readerPages": [
+        24,
+        31
+      ],
+      "printedPages": [
+        8,
+        15
+      ],
+      "first_line": "Not long after this came the first of the mysterious events that rid us at last of the captain,",
+      "last_line": "Another stroke would finish him.”",
+      "first_text": "Not long after this came the first of the mysterious events that rid us at last",
+      "last_text": "he said. “He should lie for a week where he is. Another stroke would finish him.”",
+      "body_first_page": 24,
+      "body_last_page": 31,
+      "part": "Part I The Old Buccaneer",
+      "notes": [
+        "Part I The Old Buccaneer.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 3,
+      "title": "The Black Spot",
+      "start": 32,
+      "end": 38,
+      "readerPages": [
+        32,
+        38
+      ],
+      "printedPages": [
+        16,
+        22
+      ],
+      "first_line": "About noon I brought the captain some cooling",
+      "last_line": "sorrow of the first was still fresh in my heart.",
+      "first_text": "About noon I brought the captain some cooling drinks and medicines. He was lying very much",
+      "last_text": "death I had known, and the sorrow of the first was still fresh in my heart.",
+      "body_first_page": 32,
+      "body_last_page": 38,
+      "part": "Part I The Old Buccaneer",
+      "notes": [
+        "Part I The Old Buccaneer.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 4,
+      "title": "The Sea Chest",
+      "start": 39,
+      "end": 45,
+      "readerPages": [
+        39,
+        45
+      ],
+      "printedPages": [
+        23,
+        29
+      ],
+      "first_line": "I lost no time telling my mother all that I knew,",
+      "last_line": "within earshot of the inn.",
+      "first_text": "I lost no time telling my mother all that I knew, and we saw ourselves in a",
+      "last_text": "her down a little way under the arch. There we stayed, within earshot of the inn.",
+      "body_first_page": 39,
+      "body_last_page": 45,
+      "part": "Part I The Old Buccaneer",
+      "notes": [
+        "Part I The Old Buccaneer.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "The drop capital is the standalone pronoun “I”. The current read-text.py concatenates it to the following whole word; the audit restores the required word space and preserves the raw extraction in first_line_pdf_extraction."
+      ],
+      "first_line_pdf_extraction": "Ilost no time telling my mother all that I knew,"
+    },
+    {
+      "n": 5,
+      "title": "The Last of the Blind Man",
+      "start": 46,
+      "end": 52,
+      "readerPages": [
+        46,
+        52
+      ],
+      "printedPages": [
+        30,
+        36
+      ],
+      "first_line": "My curiosity was stronger than my fear.",
+      "last_line": "to Dr. Livesey’s house.",
+      "first_text": "My curiosity was stronger than my fear. I crept back to the bank, where I could",
+      "last_text": "purpose. Soon we struck out at a bouncing trot on the road to Dr. Livesey’s house.",
+      "body_first_page": 46,
+      "body_last_page": 52,
+      "part": "Part I The Old Buccaneer",
+      "notes": [
+        "Part I The Old Buccaneer.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 6,
+      "title": "The Captain’s Papers",
+      "start": 53,
+      "end": 61,
+      "readerPages": [
+        53,
+        61
+      ],
+      "printedPages": [
+        37,
+        45
+      ],
+      "first_line": "We rode hard till we drew up before Dr.",
+      "last_line": "“I’ll be as silent as the grave,” said the squire.",
+      "first_text": "We rode hard till we drew up before Dr. Livesey’s door. His maid told us that",
+      "last_text": "a word of what we’ve found.” “I’ll be as silent as the grave,” said the squire.",
+      "body_first_page": 53,
+      "body_last_page": 59,
+      "part": "Part I The Old Buccaneer",
+      "notes": [
+        "Part I The Old Buccaneer.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "Inclusive range retains blank PDF 60 (printed 44) and Part II The Sea-Cook divider PDF 61 (printed 45); narrative ends on PDF 59 (printed 43). Exclude blank/divider furniture from story text.",
+        "The Part II divider spells its name “The Sea Cook”; the TOC and approved part label use “The Sea-Cook”."
+      ]
+    },
+    {
+      "n": 7,
+      "title": "I Go To Bristol",
+      "start": 62,
+      "end": 67,
+      "readerPages": [
+        62,
+        67
+      ],
+      "printedPages": [
+        46,
+        51
+      ],
+      "first_line": "It was longer than the squire imagined before we",
+      "last_line": "night from London. Bravo! The ship’s company is complete! We sail tomorrow!”",
+      "first_text": "It was longer than the squire imagined before we were ready for the sea. The doctor",
+      "last_text": "the doctor came last night from London. Bravo! The ship’s company is complete! We sail tomorrow!”",
+      "body_first_page": 62,
+      "body_last_page": 67,
+      "part": "Part II The Sea-Cook",
+      "notes": [
+        "Part II The Sea-Cook.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "Heading capitalization is “I Go To Bristol”; the TOC uses “I Go to Bristol”."
+      ]
+    },
+    {
+      "n": 8,
+      "title": "At the Sign of the “Spyglass”",
+      "start": 68,
+      "end": 73,
+      "readerPages": [
+        68,
+        73
+      ],
+      "printedPages": [
+        52,
+        57
+      ],
+      "first_line": "When I had finished breakfast, the squire",
+      "last_line": "me.”",
+      "first_text": "When I had finished breakfast, the squire gave me a note addressed to John Silver at",
+      "last_text": "“I don’t put much faith in your discoveries, as a rule, but John Silver suits me.”",
+      "body_first_page": 68,
+      "body_last_page": 73,
+      "part": "Part II The Sea-Cook",
+      "notes": [
+        "Part II The Sea-Cook.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Powder and Arms",
+      "start": 74,
+      "end": 80,
+      "readerPages": [
+        74,
+        80
+      ],
+      "printedPages": [
+        58,
+        64
+      ],
+      "first_line": "As we stepped aboard the Hispaniola, we",
+      "last_line": "deeply.",
+      "first_text": "As we stepped aboard the Hispaniola, we were saluted by the mate, Mr. Arrow, an old",
+      "last_text": "have no favorites on my ship.” I agreed with the squire, and hated the captain deeply.",
+      "body_first_page": 74,
+      "body_last_page": 80,
+      "part": "Part II The Sea-Cook",
+      "notes": [
+        "Part II The Sea-Cook.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 10,
+      "title": "The Voyage",
+      "start": 81,
+      "end": 87,
+      "readerPages": [
+        81,
+        87
+      ],
+      "printedPages": [
+        65,
+        71
+      ],
+      "first_line": "That night we stowed things in their place,",
+      "last_line": "depended upon me alone.",
+      "first_text": "That night we stowed things in their place, and the squire’s friends came to wish him",
+      "last_text": "conversation I realized that the lives of all the honest men aboard depended upon me alone.",
+      "body_first_page": 81,
+      "body_last_page": 86,
+      "part": "Part II The Sea-Cook",
+      "notes": [
+        "Part II The Sea-Cook.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "PDF 87 (printed 71) is a full-page illustration with a caption duplicating the narrative. Narrative ends on PDF 86 (printed 70); the inclusive chapter range retains the illustration page."
+      ]
+    },
+    {
+      "n": 11,
+      "title": "What I Heard in the Apple Barrel",
+      "start": 88,
+      "end": 94,
+      "readerPages": [
+        88,
+        94
+      ],
+      "printedPages": [
+        72,
+        78
+      ],
+      "first_line": "No, not I,” said Silver. “Flint was cap’n, I",
+      "last_line": "the lookout shouted, “Land ho!”",
+      "first_text": "No, not I,” said Silver. “Flint was cap’n, I was quartermaster. The same broadside I lost",
+      "last_text": "up, I found the moon had risen. Soon the voice of the lookout shouted, “Land ho!”",
+      "body_first_page": 88,
+      "body_last_page": 94,
+      "part": "Part II The Sea-Cook",
+      "notes": [
+        "Part II The Sea-Cook.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "Opening quotation mark is absent in the printed Reader itself, verified visually in the original PDF and against unfiltered bbox text. Preserve this source typography; do not add an opening mark to the extracted text. The closing quotation mark in the opening phrase is printed and retained."
+      ],
+      "opening_quote_in_source": false
+    },
+    {
+      "n": 12,
+      "title": "Council of War",
+      "start": 95,
+      "end": 103,
+      "readerPages": [
+        95,
+        103
+      ],
+      "printedPages": [
+        79,
+        87
+      ],
+      "first_line": "There was a rush of feet across the deck. Slipping out of my barrel, I dived behind a sail",
+      "last_line": "was a boy.",
+      "first_text": "There was a rush of feet across the deck. Slipping out of my barrel, I dived",
+      "last_text": "on whom we knew we could rely, and out of these seven, one was a boy.",
+      "body_first_page": 95,
+      "body_last_page": 101,
+      "part": "Part II The Sea-Cook",
+      "notes": [
+        "Part II The Sea-Cook.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "Inclusive range retains blank PDF 102 (printed 86) and Part III My Shore Adventure divider PDF 103 (printed 87); narrative ends on PDF 101 (printed 85). Exclude blank/divider furniture from story text."
+      ]
+    },
+    {
+      "n": 13,
+      "title": "How I Began My Shore Adventure",
+      "start": 104,
+      "end": 109,
+      "readerPages": [
+        104,
+        109
+      ],
+      "printedPages": [
+        88,
+        93
+      ],
+      "first_line": "WE WERE NOW LYING BECALMED about half a",
+      "last_line": "could run no longer.",
+      "first_text": "WE WERE NOW LYING BECALMED about half a mile southeast of the low eastern coast. The",
+      "last_text": "paid no heed. Jumping, ducking, and breaking through, I ran till I could run no longer.",
+      "body_first_page": 104,
+      "body_last_page": 109,
+      "part": "Part III My Shore Adventure",
+      "notes": [
+        "Part III My Shore Adventure.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 14,
+      "title": "The First Blow",
+      "start": 110,
+      "end": 115,
+      "readerPages": [
+        110,
+        115
+      ],
+      "printedPages": [
+        94,
+        99
+      ],
+      "first_line": "I was so pleased at having given the slip to Long",
+      "last_line": "thumping heart.",
+      "first_text": "I was so pleased at having given the slip to Long John that I began to enjoy",
+      "last_text": "like forest trees. Here a fresh alarm brought me to a standstill with a thumping heart.",
+      "body_first_page": 110,
+      "body_last_page": 115,
+      "part": "Part III My Shore Adventure",
+      "notes": [
+        "Part III My Shore Adventure.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "The drop capital is the standalone pronoun “I”. The current read-text.py concatenates it to the following whole word; the audit restores the required word space and preserves the raw extraction in first_line_pdf_extraction."
+      ],
+      "first_line_pdf_extraction": "Iwas so pleased at having given the slip to Long"
+    },
+    {
+      "n": 15,
+      "title": "The Man of the Island",
+      "start": 116,
+      "end": 125,
+      "readerPages": [
+        116,
+        125
+      ],
+      "printedPages": [
+        100,
+        109
+      ],
+      "first_line": "From the side of the hill, which was steep and",
+      "last_line": "Union Jack flutter in the air above a wood.",
+      "first_text": "From the side of the hill, which was steep and stony, gravel was dislodged, and fell",
+      "last_text": "in front of me, I beheld the Union Jack flutter in the air above a wood.",
+      "body_first_page": 116,
+      "body_last_page": 123,
+      "part": "Part III My Shore Adventure",
+      "notes": [
+        "Part III My Shore Adventure.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "Inclusive range retains blank PDF 124 (printed 108) and Part IV The Stockade divider PDF 125 (printed 109); narrative ends on PDF 123 (printed 107). Exclude blank/divider furniture from story text."
+      ]
+    },
+    {
+      "n": 16,
+      "title": "How the Ship Was Abandoned",
+      "start": 126,
+      "end": 133,
+      "readerPages": [
+        126,
+        133
+      ],
+      "printedPages": [
+        110,
+        117
+      ],
+      "first_line": "It was about half-past one when the two gigs",
+      "last_line": "off.",
+      "first_text": "It was about half-past one when the two gigs went ashore. The captain, the squire, and",
+      "last_text": "And the next moment he and the captain had dropped aboard, and we had shoved off.",
+      "body_first_page": 126,
+      "body_last_page": 133,
+      "part": "Part IV The Stockade",
+      "notes": [
+        "Part IV The Stockade.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "The chapter heading explicitly says “Narrative Continued by the Doctor:”. The narrator is Dr. Livesey, not Jim Hawkins."
+      ]
+    },
+    {
+      "n": 17,
+      "title": "The Jolly Boat’s Last Trip",
+      "start": 134,
+      "end": 139,
+      "readerPages": [
+        134,
+        139
+      ],
+      "printedPages": [
+        118,
+        123
+      ],
+      "first_line": "On this fifth trip the little boat was gravely",
+      "last_line": "powder and provisions.",
+      "first_text": "On this fifth trip the little boat was gravely overloaded. Five grown men, and three of",
+      "last_text": "fast as we could, leaving behind us the jolly boat, and half our powder and provisions.",
+      "body_first_page": 134,
+      "body_last_page": 139,
+      "part": "Part IV The Stockade",
+      "notes": [
+        "Part IV The Stockade.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "The chapter heading explicitly says “Narrative Continued by the Doctor:”. The narrator is Dr. Livesey, not Jim Hawkins."
+      ]
+    },
+    {
+      "n": 18,
+      "title": "End of the First Day’s Fighting",
+      "start": 140,
+      "end": 146,
+      "readerPages": [
+        140,
+        146
+      ],
+      "printedPages": [
+        124,
+        130
+      ],
+      "first_line": "We made our best speed across the strip of",
+      "last_line": "and sound, climbing over the stockade.",
+      "first_text": "We made our best speed across the strip of wood that now divided us from the",
+      "last_text": "to the door in time to see Jim Hawkins, safe and sound, climbing over the stockade.",
+      "body_first_page": 140,
+      "body_last_page": 146,
+      "part": "Part IV The Stockade",
+      "notes": [
+        "Part IV The Stockade.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "The chapter heading explicitly says “Narrative Continued by the Doctor:”. The narrator is Dr. Livesey, not Jim Hawkins."
+      ]
+    },
+    {
+      "n": 19,
+      "title": "The Garrison in the Stockade",
+      "start": 147,
+      "end": 154,
+      "readerPages": [
+        147,
+        154
+      ],
+      "printedPages": [
+        131,
+        138
+      ],
+      "first_line": "As soon as Ben Gunn saw the colors he came",
+      "last_line": "to an opening in the wall.",
+      "first_text": "As soon as Ben Gunn saw the colors he came to a halt, stopped me by",
+      "last_text": "at that, I jumped up, and rubbing my eyes, ran to an opening in the wall.",
+      "body_first_page": 147,
+      "body_last_page": 154,
+      "part": "Part IV The Stockade",
+      "notes": [
+        "Part IV The Stockade.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "The chapter heading explicitly says “Narrative Resumed by Jim Hawkins:”."
+      ]
+    },
+    {
+      "n": 20,
+      "title": "Silver’s Embassy",
+      "start": 155,
+      "end": 162,
+      "readerPages": [
+        155,
+        162
+      ],
+      "printedPages": [
+        139,
+        146
+      ],
+      "first_line": "Sure enough, there were two men just outside the",
+      "last_line": "among the trees.",
+      "first_text": "Sure enough, there were two men just outside the stockade, one of them waving a white",
+      "last_text": "or five failures, by the man with the flag of truce, and disappeared among the trees.",
+      "body_first_page": 155,
+      "body_last_page": 162,
+      "part": "Part IV The Stockade",
+      "notes": [
+        "Part IV The Stockade.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 21,
+      "title": "The Attack",
+      "start": 163,
+      "end": 171,
+      "readerPages": [
+        163,
+        171
+      ],
+      "printedPages": [
+        147,
+        155
+      ],
+      "first_line": "As soon as Silver disappeared, the captain",
+      "last_line": "we had at starting.”",
+      "first_text": "As soon as Silver disappeared, the captain turned towards the interior of the house, and found",
+      "last_text": "Five against three leaves us four to nine. That’s better odds than we had at starting.”",
+      "body_first_page": 163,
+      "body_last_page": 169,
+      "part": "Part IV The Stockade",
+      "notes": [
+        "Part IV The Stockade.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "Inclusive range retains blank PDF 170 (printed 154) and Part V My Sea Adventure divider PDF 171 (printed 155); narrative ends on PDF 169 (printed 153). Exclude blank/divider furniture from story text."
+      ]
+    },
+    {
+      "n": 22,
+      "title": "How I Began My Sea Adventure",
+      "start": 172,
+      "end": 177,
+      "readerPages": [
+        172,
+        177
+      ],
+      "printedPages": [
+        156,
+        161
+      ],
+      "first_line": "There was no return of the mutineers. They",
+      "last_line": "water, I set my coracle on the surface.",
+      "first_text": "There was no return of the mutineers. They had had enough, and we had time to",
+      "last_text": "the ship. Wading a little way into the water, I set my coracle on the surface.",
+      "body_first_page": 172,
+      "body_last_page": 177,
+      "part": "Part V My Sea Adventure",
+      "notes": [
+        "Part V My Sea Adventure.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 23,
+      "title": "The Ebb-Tide Runs",
+      "start": 178,
+      "end": 183,
+      "readerPages": [
+        178,
+        183
+      ],
+      "printedPages": [
+        162,
+        167
+      ],
+      "first_line": "The coracle was a very safe boat for a person my size, but she was the most lopsided craft to",
+      "last_line": "Benbow.”",
+      "first_text": "The coracle was a very safe boat for a person my size, but she was the",
+      "last_text": "at last overcame me, and in my sea-tossed coracle I dreamed of the old “Admiral Benbow.”",
+      "body_first_page": 178,
+      "body_last_page": 183,
+      "part": "Part V My Sea Adventure",
+      "notes": [
+        "Part V My Sea Adventure.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 24,
+      "title": "The Cruise of the Coracle",
+      "start": 184,
+      "end": 190,
+      "readerPages": [
+        184,
+        190
+      ],
+      "printedPages": [
+        168,
+        174
+      ],
+      "first_line": "It was broad day when I awoke and found myself",
+      "last_line": "Hispaniola.",
+      "first_text": "It was broad day when I awoke and found myself tossing at the southwest end of",
+      "last_text": "the schooner had struck the coracle, and that I was left without retreat on the Hispaniola.",
+      "body_first_page": 184,
+      "body_last_page": 190,
+      "part": "Part V My Sea Adventure",
+      "notes": [
+        "Part V My Sea Adventure.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 25,
+      "title": "I Strike the Jolly Roger",
+      "start": 191,
+      "end": 196,
+      "readerPages": [
+        191,
+        196
+      ],
+      "printedPages": [
+        175,
+        180
+      ],
+      "first_line": "I had scarce gained a position on the bowsprit,",
+      "last_line": "also the shadow of treachery.",
+      "first_text": "I had scarce gained a position on the bowsprit, when the flying jib flapped and filled on",
+      "last_text": "It was a smile of pain and weakness, but there was also the shadow of treachery.",
+      "body_first_page": 191,
+      "body_last_page": 196,
+      "part": "Part V My Sea Adventure",
+      "notes": [
+        "Part V My Sea Adventure.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "The actual chapter heading is “I Strike the Jolly Roger”; the TOC and supplied list omit the opening “I”. Use the heading as the book’s own chapter title.",
+        "The drop capital is the standalone pronoun “I”. The current read-text.py concatenates it to the following whole word; the audit restores the required word space and preserves the raw extraction in first_line_pdf_extraction."
+      ],
+      "first_line_pdf_extraction": "Ihad scarce gained a position on the bowsprit,"
+    },
+    {
+      "n": 26,
+      "title": "Israel Hands",
+      "start": 197,
+      "end": 206,
+      "readerPages": [
+        197,
+        206
+      ],
+      "printedPages": [
+        181,
+        190
+      ],
+      "first_line": "The wind now hauled into the west. We could",
+      "last_line": "headfirst into the water.",
+      "first_text": "The wind now hauled into the west. We could run easy from the northeast corner of",
+      "last_text": "They did not fall alone. With a choked cry, the coxswain plunged headfirst into the water.",
+      "body_first_page": 197,
+      "body_last_page": 206,
+      "part": "Part V My Sea Adventure",
+      "notes": [
+        "Part V My Sea Adventure.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 27,
+      "title": "Pieces of Eight",
+      "start": 207,
+      "end": 215,
+      "readerPages": [
+        207,
+        215
+      ],
+      "printedPages": [
+        191,
+        199
+      ],
+      "first_line": "Owing to the lean of the vessel, the masts",
+      "last_line": "returned with a lighted brand.",
+      "first_text": "Owing to the lean of the vessel, the masts hung far out over the water, and",
+      "last_text": "assured. One of the men left the log house and presently returned with a lighted brand.",
+      "body_first_page": 207,
+      "body_last_page": 213,
+      "part": "Part V My Sea Adventure",
+      "notes": [
+        "Part V My Sea Adventure.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "Inclusive range retains blank PDF 214 (printed 198) and Part VI Captain Silver divider PDF 215 (printed 199); narrative ends on PDF 213 (printed 197). Exclude blank/divider furniture from story text."
+      ]
+    },
+    {
+      "n": 28,
+      "title": "In the Enemy’s Camp",
+      "start": 216,
+      "end": 224,
+      "readerPages": [
+        216,
+        224
+      ],
+      "printedPages": [
+        200,
+        208
+      ],
+      "first_line": "The glare of the torch lighting up the interior of the blockhouse revealed the pirates in",
+      "last_line": "worst.",
+      "first_text": "The glare of the torch lighting up the interior of the blockhouse revealed the pirates in",
+      "last_text": "swallow of the brandy, shaking his head like a man who looks forward to the worst.",
+      "body_first_page": 216,
+      "body_last_page": 224,
+      "part": "Part VI Captain Silver",
+      "notes": [
+        "Part VI Captain Silver.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 29,
+      "title": "The Black Spot Again",
+      "start": 225,
+      "end": 232,
+      "readerPages": [
+        225,
+        232
+      ],
+      "printedPages": [
+        209,
+        216
+      ],
+      "first_line": "The council had lasted some time, when",
+      "last_line": "on the dark perils that awaited him.",
+      "first_text": "The council had lasted some time, when one of them re-entered the house and begged for",
+      "last_text": "sore for him, wicked as he was, to think on the dark perils that awaited him.",
+      "body_first_page": 225,
+      "body_last_page": 232,
+      "part": "Part VI Captain Silver",
+      "notes": [
+        "Part VI Captain Silver.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "Revelation sidebar on PDF 231 (printed 215) has “New Testament” at 8.7-point word height, while the surrounding sidebar text is 8.3."
+      ]
+    },
+    {
+      "n": 30,
+      "title": "On Parole",
+      "start": 233,
+      "end": 240,
+      "readerPages": [
+        233,
+        240
+      ],
+      "printedPages": [
+        217,
+        224
+      ],
+      "first_line": "We were wakened by a clear, hearty",
+      "last_line": "stockade, nodded to Silver, and set off.",
+      "first_text": "We were wakened by a clear, hearty voice hailing us from the margin of the wood:",
+      "last_text": "Jim.” Dr. Livesey shook hands with me through the stockade, nodded to Silver, and set off.",
+      "body_first_page": 233,
+      "body_last_page": 240,
+      "part": "Part VI Captain Silver",
+      "notes": [
+        "Part VI Captain Silver.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "The first line has letter-spaced typography encoded as “We w e r e wa k e n e d”. The normalized boundary line restores “We were wakened”; the original extraction is retained in first_line_pdf_extraction. This is the only body line with such a spaced-letter run in PDF 17–271."
+      ],
+      "first_line_pdf_extraction": "We w e r e wa k e n e d by a clear, hearty"
+    },
+    {
+      "n": 31,
+      "title": "Flint’s Pointer",
+      "start": 241,
+      "end": 247,
+      "readerPages": [
+        241,
+        247
+      ],
+      "printedPages": [
+        225,
+        231
+      ],
+      "first_line": "Jim,” said Silver, when we were alone, “if I saved",
+      "last_line": "had fallen on their spirits.",
+      "first_text": "Jim,” said Silver, when we were alone, “if I saved your life, you saved mine, and",
+      "last_text": "They kept side by side. The terror of the dead buccaneer had fallen on their spirits.",
+      "body_first_page": 241,
+      "body_last_page": 247,
+      "part": "Part VI Captain Silver",
+      "notes": [
+        "Part VI Captain Silver.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "Opening quotation mark is absent in the printed Reader itself, verified visually in the original PDF and against unfiltered bbox text. Preserve this source typography; do not add an opening mark to the extracted text. The closing quotation mark in the opening phrase is printed and retained."
+      ],
+      "opening_quote_in_source": false
+    },
+    {
+      "n": 32,
+      "title": "The Voice Among the Trees",
+      "start": 248,
+      "end": 255,
+      "readerPages": [
+        248,
+        255
+      ],
+      "printedPages": [
+        232,
+        239
+      ],
+      "first_line": "Partly from the influence of this alarm, partly to rest Silver and the sick folk, the whole",
+      "last_line": "hundred thousand pounds were gone!",
+      "first_text": "Partly from the influence of this alarm, partly to rest Silver and the sick folk, the",
+      "last_text": "Flint’s ship. The cache had been found and rifled. The seven hundred thousand pounds were gone!",
+      "body_first_page": 248,
+      "body_last_page": 255,
+      "part": "Part VI Captain Silver",
+      "notes": [
+        "Part VI Captain Silver.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 33,
+      "title": "The Fall of a Chieftain",
+      "start": 256,
+      "end": 264,
+      "readerPages": [
+        256,
+        264
+      ],
+      "printedPages": [
+        240,
+        248
+      ],
+      "first_line": "Each of these six men seemed struck by a blow.",
+      "last_line": "joining quietly in our laughter – the same polite, obsequious seaman of the voyage out.",
+      "first_text": "Each of these six men seemed struck by a blow. But with Silver the blow passed",
+      "last_text": "even joining quietly in our laughter – the same polite, obsequious seaman of the voyage out.",
+      "body_first_page": 256,
+      "body_last_page": 264,
+      "part": "Part VI Captain Silver",
+      "notes": [
+        "Part VI Captain Silver.",
+        "All chapter headings begin on a new page; no mid-page cut is needed."
+      ]
+    },
+    {
+      "n": 34,
+      "title": "And Last",
+      "start": 265,
+      "end": 271,
+      "readerPages": [
+        265,
+        271
+      ],
+      "printedPages": [
+        249,
+        255
+      ],
+      "first_line": "The next morning we fell to work early, for",
+      "last_line": "eight! Pieces of eight!”",
+      "first_text": "The next morning we fell to work early, for the transportation of this great mass of",
+      "last_text": "with the voice of Captain Flint ringing in my ears: “Pieces of eight! Pieces of eight!”",
+      "body_first_page": 265,
+      "body_last_page": 271,
+      "part": "Part VI Captain Silver",
+      "notes": [
+        "Part VI Captain Silver.",
+        "All chapter headings begin on a new page; no mid-page cut is needed.",
+        "The story ends on PDF 271 (printed 255), before the Robert Louis Stevenson Biography begins on PDF 272 (printed 256)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+ "01-dangerous-position": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:38:13"
+ },
+ "02-stay-together": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:38:13"
+ },
+ "03-frosty-fog": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:38:13"
+ },
+ "04-listening-on-road": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:38:13"
+ },
+ "05-flints-name": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "06-no-defenders": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "07-mothers-resolve": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "08-limited-help": {
+  "note": "It is night: dark blue sky or a dark window, warm candle or lamp light, no daylight.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:47:43"
+ },
+ "09-lad-rides": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "10-rising-moon": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "11-candle-in-parlor": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "12-round-black-paper": {
+  "note": "It is night: dark blue sky or a dark window, warm candle or lamp light, no daylight.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:47:43"
+ },
+ "13-clock-strikes-six": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "14-empty-search": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "15-key-on-string": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "16-worn-sea-chest": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "17-lid-open": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:40:57"
+ },
+ "18-unused-clothes": {
+  "note": "It is night: dark blue sky or a dark window, warm candle or lamp light, no daylight.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:47:43"
+ },
+ "19-chest-belongings": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "20-salt-white-cloak": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "21-bundle-and-bag": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "22-honest-dues": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "23-scarce-guineas": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "24-tapping-nears": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "25-rattling-bolt": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "26-tapping-fades": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "27-jims-warning": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "28-mother-insists": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "29-low-whistle": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "30-take-what-i-have": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "31-oilskin-packet": {
+  "note": "There is only ONE packet, the one in Jim's hands. The chest below it holds only a folded dark cloak.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T15:47:43"
+ },
+ "32-leave-the-candle": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:27"
+ },
+ "33-footsteps-and-light": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:28"
+ },
+ "34-mother-feels-faint": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:28"
+ },
+ "35-bridge-and-bank": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:28"
+ },
+ "36-under-the-arch": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:45:28"
+ }
+}

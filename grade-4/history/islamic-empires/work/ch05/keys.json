@@ -1,0 +1,1105 @@
+{
+  "source": "Core Knowledge History and Geography, Medieval Islamic Empires Teacher Guide: Unit Assessment printed pp.50–52 (PDF55–57); Answer Key printed p.69 (PDF74). All question choices and answer letters checked against rendered PDF pages. See work/setup/assessment-audit.md and assessment-transcript.json.",
+  "answers": {
+    "mc-unit-q10": 2,
+    "mc-unit-q11": 1,
+    "mc-unit-q15": 7
+  },
+  "answerProvenance": {
+    "mc-unit-q10": {
+      "officialLetter": "c",
+      "officialAnswerText": "Pope Urban II",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 51,
+        "pdfPage": 56
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          34,
+          36
+        ],
+        "pdfPages": [
+          37,
+          39
+        ]
+      },
+      "mappingReason": "Chapter 5 describes Pope Urban II’s call for the First Crusade."
+    },
+    "mc-unit-q11": {
+      "officialLetter": "b",
+      "officialAnswerText": "Constantinople.",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 51,
+        "pdfPage": 56
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          41,
+          42,
+          43
+        ],
+        "pdfPages": [
+          44,
+          45,
+          46
+        ]
+      },
+      "mappingReason": "Chapter 5’s Ottoman Turks section identifies the conquerors and date. Chapter 3 foreshadows the conquest on printed p.24 but does not name the Ottoman Turks there."
+    },
+    "mc-unit-q15": {
+      "officialLetter": "h",
+      "officialAnswerText": "a person who does not accept or follow the ideas of a particular religion",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 52,
+        "pdfPage": 57
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          37
+        ],
+        "pdfPages": [
+          40
+        ]
+      },
+      "mappingReason": "Chapter 5 vocabulary definition."
+    }
+  },
+  "officialActivityKeys": {
+    "ap5.1-q1": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "a place of worship for Muslims",
+      "officialAnswer": "h",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 7,
+      "officialAnswerText": "mosque",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q2": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "the act of planning and directing the movement of a ship, plane, or other vehicle",
+      "officialAnswer": "i",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 8,
+      "officialAnswerText": "navigation",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q3": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "something that a group of people believe in or fight for",
+      "officialAnswer": "c",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 2,
+      "officialAnswerText": "cause",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q4": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "related to religion; holy",
+      "officialAnswer": "j",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 9,
+      "officialAnswerText": "sacred",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q5": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "a person whose job is copying written information",
+      "officialAnswer": "k",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 10,
+      "officialAnswerText": "scribe",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q6": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "someone who does not believe in a certain religion or rejects its teachings",
+      "officialAnswer": "f",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 5,
+      "officialAnswerText": "infidel",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q7": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "a type of rough plaster; a material used to make walls",
+      "officialAnswer": "l",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 11,
+      "officialAnswerText": "stucco",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q8": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "a type of advanced mathematics",
+      "officialAnswer": "a",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 0,
+      "officialAnswerText": "algebra",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q9": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "a person who does not accept or follow the ideas of a particular religion",
+      "officialAnswer": "e",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 4,
+      "officialAnswerText": "heretic",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q10": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "someone who participated in religious wars during the Middle Ages in which Christians from Europe attempted to recover territory, or the “Holy Land (Jerusalem),” from Muslims in the Middle East attempted to recover the Holy Land from Muslims",
+      "officialAnswer": "d",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 3,
+      "officialAnswerText": "crusader",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q11": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "a high tower on a mosque, from which Muslims may be called to prayer",
+      "officialAnswer": "g",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 6,
+      "officialAnswerText": "minaret",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.1-q12": {
+      "activity": "AP 5.1",
+      "title": "Domain Vocabulary: Chapters 4–5",
+      "type": "matching",
+      "question": "artistic handwriting",
+      "officialAnswer": "b",
+      "questionSource": {
+        "printedPage": 65,
+        "pdfPage": 70
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "officialAnswerIndex": 1,
+      "officialAnswerText": "calligraphy",
+      "choices": [
+        {
+          "letter": "a",
+          "text": "algebra"
+        },
+        {
+          "letter": "b",
+          "text": "calligraphy"
+        },
+        {
+          "letter": "c",
+          "text": "cause"
+        },
+        {
+          "letter": "d",
+          "text": "crusader"
+        },
+        {
+          "letter": "e",
+          "text": "heretic"
+        },
+        {
+          "letter": "f",
+          "text": "infidel"
+        },
+        {
+          "letter": "g",
+          "text": "minaret"
+        },
+        {
+          "letter": "h",
+          "text": "mosque"
+        },
+        {
+          "letter": "i",
+          "text": "navigation"
+        },
+        {
+          "letter": "j",
+          "text": "sacred"
+        },
+        {
+          "letter": "k",
+          "text": "scribe"
+        },
+        {
+          "letter": "l",
+          "text": "stucco"
+        }
+      ],
+      "notes": [
+        "Keep this cumulative review with Chapter5 per its official label. Vocabulary origins: Q1/Q11 Chapter1; Q4 Chapter2; Q2/Q5/Q7/Q8/Q12 Chapter4; Q3/Q6/Q9/Q10 Chapter5.",
+        "Item10’s duplicated trailing wording is present in the printed PDF and preserved here. Use the Reader’s clean crusader definition on printed p.37/PDF40 when writing instruction."
+      ]
+    },
+    "ap5.2-q4": {
+      "activity": "AP 5.2",
+      "title": "The Crusades",
+      "type": "map-response",
+      "question": "Use the scale of miles to answer this question: About how long was the westernmost route of the First Crusade that went from northern France south to Rome, then east to Constantinople, and south to Jerusalem?",
+      "officialAnswer": "about 2500 miles",
+      "questionSource": {
+        "printedPage": 68,
+        "pdfPage": 73
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Only items4,7,8 have answer-key entries. Items1–3 and5–6 are map-marking tasks; do not invent answer-key entries for them.",
+        "The second map (printed67/PDF72) incorrectly labels the Third Crusade “1189–1991”; the Reader says1189–1192 on printed38/PDF41. Use the Reader’s dates in authored content."
+      ]
+    },
+    "ap5.2-q7": {
+      "activity": "AP 5.2",
+      "title": "The Crusades",
+      "type": "map-response",
+      "question": "Which of these two Crusades began in England?",
+      "officialAnswer": "the Third Crusade",
+      "questionSource": {
+        "printedPage": 68,
+        "pdfPage": 73
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Only items4,7,8 have answer-key entries. Items1–3 and5–6 are map-marking tasks; do not invent answer-key entries for them.",
+        "The second map (printed67/PDF72) incorrectly labels the Third Crusade “1189–1991”; the Reader says1189–1192 on printed38/PDF41. Use the Reader’s dates in authored content."
+      ]
+    },
+    "ap5.2-q8": {
+      "activity": "AP 5.2",
+      "title": "The Crusades",
+      "type": "map-response",
+      "question": "Did the English crusaders travel to the Holy Land mostly by land or by sea?",
+      "officialAnswer": "by sea",
+      "questionSource": {
+        "printedPage": 68,
+        "pdfPage": 73
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Only items4,7,8 have answer-key entries. Items1–3 and5–6 are map-marking tasks; do not invent answer-key entries for them.",
+        "The second map (printed67/PDF72) incorrectly labels the Third Crusade “1189–1991”; the Reader says1189–1192 on printed38/PDF41. Use the Reader’s dates in authored content."
+      ]
+    }
+  },
+  "notes": [
+    "answers uses the standard item-ID schema read by study.js and align.py. All indexes are zero-based; matching Unit Assessment Q12–20 retain the original nine a–i definition choices.",
+    "officialActivityKeys preserves official source answers for later authoring; it is metadata, not an assertion that these free responses, picture labels, or cumulative activities have already been converted into scored data.js items. If an official activity is authored as a scored item, copy the matching official key into answers using the authored item ID and original option order."
+  ],
+  "vocab": [
+    "cause",
+    "crusader",
+    "heretic",
+    "infidel"
+  ],
+  "vocabSource": {
+    "guide": "Core Knowledge Foundation, Early Islamic Civilization and African Kingdoms Teacher Guide, Medieval Islamic Empires section, 2017",
+    "pdfPages": [
+      47,
+      48
+    ],
+    "printedWords": [
+      "cause",
+      "crusader",
+      "heretic",
+      "infidel"
+    ]
+  },
+  "officialTimelineCards": [
+    {
+      "pdfPage": 12,
+      "chapter": 5,
+      "introduction": false,
+      "printedDate": "1096–1099 CE",
+      "placement": "1000s",
+      "placementSource": "TG PDF p52",
+      "text": "Pope Urban II called on Christians to recapture the Holy Land during the First Crusade (1096–1099 CE)."
+    },
+    {
+      "pdfPage": 13,
+      "chapter": 5,
+      "introduction": false,
+      "printedDate": "1187 CE",
+      "placement": "1100s",
+      "placementSource": "TG PDF p52",
+      "text": "In 1187 CE, Saladin reclaimed Jerusalem."
+    },
+    {
+      "pdfPage": 14,
+      "chapter": 5,
+      "introduction": false,
+      "printedDate": "1192 CE",
+      "placement": "1100s",
+      "placementSource": "TG PDF p52",
+      "text": "In 1192 CE, at the end of the Third Crusade, Richard the Lionhearted and Saladin arrived at a compromise regarding the Holy Land."
+    },
+    {
+      "pdfPage": 15,
+      "chapter": 5,
+      "introduction": false,
+      "printedDate": "1453 CE",
+      "placement": "1400s",
+      "placementSource": "TG PDF p52",
+      "text": "In 1453 CE, the Ottoman Turks captured Constantinople and renamed it Istanbul. They converted the church Hagia Sophia into a mosque."
+    }
+  ],
+  "timelineYears": [
+    "1096",
+    "1099",
+    "1187",
+    "1192",
+    "1453"
+  ],
+  "timelineSource": "Official event captions, Teacher/IslamicEmpires_TL.pdf; per-card PDF pages and TG placement references are in officialTimelineCards. No exact date inferred for undated cards.",
+  "bigQuestionSource": {
+    "guidePdfPage": 52,
+    "note": "Official prose response, not a numbered point key; no bqPoints inferred."
+  }
+}

@@ -1,0 +1,135 @@
+{
+ "grade": 4,
+ "subject": "history",
+ "unit": "Medieval Islamic Empires",
+ "unitNumber": 4,
+ "series": "Core Knowledge History and Geography (CKHG)",
+ "publisher": "Core Knowledge Foundation",
+ "source": "Early Islamic Civilization and African Kingdoms Reader (Medieval Islamic Empires section), Core Knowledge History and Geography, 2017, Core Knowledge Foundation, https://www.coreknowledge.org/wp-content/uploads/2017/08/CKHG_G4_B2_IslamicCivilizationAfricanKingdoms.zip",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "noticeHtml": "This work is based on an original work of the Core Knowledge&reg; Foundation (<a href=\"https://www.coreknowledge.org\">www.coreknowledge.org</a>) made available through licensing under a <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. <b>This does not in any way imply that the Core Knowledge Foundation endorses this work.</b>",
+  "extraHtml": "The <i>Early Islamic Civilization and African Kingdoms Reader</i>, <i>Early Islamic Civilization and African Kingdoms Teacher Guide</i> (Medieval Islamic Empires section), and <i>Early Islamic Civilization and African Kingdoms Timeline Cards</i> (Medieval Islamic Empires cards) are by the Core Knowledge Foundation (copyright 2017), each licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. The bundled Terms of Use applies to these Core Knowledge Curriculum Series materials. This unit uses only the Medieval Islamic Empires part of the combined Reader and guide."
+ },
+ "zip": "source/islamic-empires.zip",
+ "pdfs": {
+  "reader": "Reader/CKHG_G4_B2_IslamicCivilizationsAfricanKingdoms_SR_ONLINE.pdf",
+  "teacher": "Teacher/IslamicEmpires_TG.pdf",
+  "teacherGuide": "Teacher/IslamicEmpires_TG.pdf",
+  "timeline": "Teacher/IslamicEmpires_TL.pdf",
+  "terms": "Core-Knowledge-Curriculum-Series-CCL-Terms-of-Use.pdf"
+ },
+ "sectionWord": "Chapter",
+ "readerName": "Student Reader",
+ "readText": {
+  "mode": "layout",
+  "offset": 3,
+  "runningHeads": [],
+  "repairNote": "After read-text.py, run python3 work/repair-reader-order.py from the unit folder. This unit-local repair keeps Poppler raw bbox reading order and word spaces, moves the inspected out-of-order blocks on PDF28,34,37, removes only printed footers, and checks all 42 pages against pdftotext -layout character inventories. Original layout files remain as sr.layout.txt/read.layout.txt. Shared extraction tools are unchanged."
+ },
+ "teacherGuide": {
+  "profile": null,
+  "citation": "Core Knowledge Foundation, Early Islamic Civilization and African Kingdoms Teacher Guide, Medieval Islamic Empires section, 2017",
+  "extraction": "extract.py via pdfs.teacher; no novel-specific tg-text.py profile"
+ },
+ "qaEvidence": "required",
+ "alignCommonWords": true,
+ "readingLevel": "Grade 4. Text written for this comic uses short sentences (about 20 words or fewer), defines every new word, and uses a warm teacher voice. Quotations keep the Student Reader’s own wording. Present religious beliefs respectfully as the Reader describes them.",
+ "style": {
+  "look": "Serious graphic-novel illustration for a children's history book, rich muted earth tones, warm desert light, confident ink linework, dignified people and carefully observed places; painted edge to edge, not cartoonish",
+  "era": "Arabia and the Islamic world, chiefly the 600s–1400s CE; use the exact place and date of each Reader passage. The biography begins around 570 CE and the final chapter reaches 1529 and 1571.",
+  "bans": [
+   "any face or figure of the Prophet Muhammad, including portraits, silhouettes, back views, or hands attributed to him; show settings, light, other people’s hands, or calligraphy-free architecture instead",
+   "any text, letters, numbers, labels, captions, signs or calligraphy",
+   "modern objects, clothing or buildings; architecture, clothing or equipment from a later period than the scene; generic later palaces or mosques substituted for an early Arabian setting",
+   "gore, blood, wounds, bones, skulls or dead bodies on screen",
+   "a frame, border, inset box or blank band around or above the picture (the scene itself fills the whole image edge to edge; only a split scene may have one thin divider)",
+   "people, animals or buildings other than the ones the scene describes",
+   "white margins, paper edges, torn edges or a vignette around the scene"
+  ],
+  "composition": "COMPOSITION: one natural, continuous scene, like a single photograph, painted to every edge of the image. Keep faces and the main action below the upper quarter of the picture; the upper part simply shows more of the same place (sky, tree canopy, timbered ceiling or town wall) flowing into the scene with no line, edge, frame, margin, strip or band separating it. Never draw a border, a second panel or a box inside the picture.",
+  "imageProvider": "codex",
+  "refs": []
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Pillars of Islam",
+   "slug": "ch01-pillars-of-islam",
+   "status": "ready",
+   "readerPages": [
+    5,
+    14
+   ],
+   "tgPages": [
+    20,
+    26
+   ],
+   "cover": "02-the-call.webp"
+  },
+  {
+   "n": 2,
+   "title": "Muhammad",
+   "slug": "ch02-muhammad",
+   "status": "ready",
+   "readerPages": [
+    15,
+    20
+   ],
+   "tgPages": [
+    27,
+    31
+   ],
+   "cover": "09-lifting-together.webp"
+  },
+  {
+   "n": 3,
+   "title": "Islamic Expansion",
+   "slug": "ch03-islamic-expansion",
+   "status": "ready",
+   "readerPages": [
+    21,
+    28
+   ],
+   "tgPages": [
+    32,
+    38
+   ],
+   "cover": "16-damascus.webp"
+  },
+  {
+   "n": 4,
+   "title": "Islamic Culture",
+   "slug": "ch04-islamic-culture",
+   "status": "ready",
+   "readerPages": [
+    29,
+    36
+   ],
+   "tgPages": [
+    39,
+    46
+   ],
+   "cover": "17-patterns-everywhere.webp"
+  },
+  {
+   "n": 5,
+   "title": "The Crusades",
+   "slug": "ch05-crusades",
+   "status": "ready",
+   "readerPages": [
+    37,
+    46
+   ],
+   "tgPages": [
+    47,
+    53
+   ],
+   "cover": "10-saladin.webp"
+  }
+ ],
+ "author": "Core Knowledge Foundation",
+ "trim": false,
+ "pageRangeNote": "readerPages and tgPages are inclusive PDF ranges checked by hand. The 120-page Reader is the WHOLE combined book: PDF page = printed page +3. Use only PDF5–46 for this unit; the Islamic glossary starts on PDF47 and the African part starts on PDF48. Do not run extract.py --index --write: the African part repeats Chapter1–8. Chapters1–5 start on new pages at PDF5,15,21,29,37, so ends are14,20,28,36,46. The Teacher Guide is already limited to the Islamic part (75 PDF pages including shared front matter and final blank page): PDF = printed +5. Chapter teaching ranges are20–26,27–31,32–38,39–46,47–53; Teacher Resources startsPDF54. The timeline PDF includes shared front matter and only Islamic-unit cards. Use extract.py with pdfs.teacher, then read-text.py; no tg-text.py profile is needed for CKHG. Assessment questions and activity keys require the verified manual repairs recorded in work/readme-sources.md."
+}

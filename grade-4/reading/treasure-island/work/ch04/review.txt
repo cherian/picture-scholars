@@ -1,0 +1,451 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Where do Jim and his mother go to seek help?
+   * The neighboring hamlet
+     Bristol docks
+     A ship at sea
+     The squire’s hall
+   evidence: We decided to seek help in the neighboring hamlet and ran out at once in the frosty fog.
+   explanation shown to the child: They go to the neighboring hamlet. (p. 23-24).
+[mc-2] Whose name frightens the villagers?
+     Dr. Livesey’s
+   * Captain Flint’s
+     Jim Hawkins’s
+     The gardener’s
+   evidence: The name of Captain Flint carried a great weight of terror.
+   explanation shown to the child: The name of Captain Flint carries a great weight of terror. (p. 24).
+[mc-3] What do some men take the strangers on the road to be?
+     Farmers
+     Doctors
+   * Smugglers
+     Gardeners
+   evidence: Some of the men saw several strangers on the road, and taking them to be smugglers, had bolted away.
+   explanation shown to the child: They take the strangers to be smugglers. (p. 24).
+[mc-4] Why does Jim’s mother insist on going back?
+     To find a new coat
+     To meet the doctor
+     To sing with the captain
+   * To get money belonging to her fatherless boy
+   evidence: She would not, she declared, lose money that belonged to her fatherless boy. “Back we will go, and small thanks to you chicken-hearted men.”
+   explanation shown to the child: She will not lose money that belongs to her fatherless boy. (p. 24).
+[mc-5] What do the villagers give Jim in case they are attacked?
+   * A loaded pistol
+     A brass telescope
+     A tin of tobacco
+     A gold watch
+   evidence: All they would do was give me a loaded pistol, in case we were attacked, and to promise to have horses saddled, in case we were pursued on our return.
+   explanation shown to the child: They give Jim a loaded pistol. (p. 24-25).
+[mc-6] Who rides to the doctor’s for help?
+     The captain
+   * One lad
+     Jim’s mother
+     The blind man
+   evidence: One lad rode to the doctor’s for help.
+   explanation shown to the child: One lad rides to the doctor’s for help. (p. 25).
+[mc-7] What makes Jim and his mother hurry on their return?
+     A storm breaking
+     A ship sailing
+   * A full moon rising
+     A bell at the hamlet
+   evidence: A full moon was rising and this increased our haste, for soon it would be as bright as day.
+   explanation shown to the child: The rising full moon increases their haste because it will soon be bright as day. (p. 25).
+[mc-8] What is one side of the round paper like?
+     Covered with gold
+     Striped with red
+     Folded into a boat
+   * Black
+   evidence: Close to his hand was a round of paper, black on one side.
+   explanation shown to the child: The round paper is black on one side. (p. 25).
+[mc-9] What hour does the old clock strike?
+   * Six
+     Two
+     Four
+     Eight
+   evidence: Just then, our old clock struck six.
+   explanation shown to the child: The old clock strikes six. (p. 25).
+[mc-10] Where is the key found?
+     In a tobacco tin
+   * Hanging to a bit of tarry string at his neck
+     Under a table
+     Inside a sea shell
+   evidence: “Perhaps it’s round his neck,” suggested my mother. Overcoming a strong repugnance, I tore open his shirt, and there, sure enough, hanging to a bit of tarry string, which I cut with his knife, we found the key.
+   explanation shown to the child: The key hangs from tarry string round the captain’s neck. (p. 26).
+[mc-11] What lies on top inside the sea chest?
+     A canvas bag
+     A loaf of bread
+   * A suit of clothes, never worn
+     An old fishing net
+   evidence: On the top was a suit of clothes, never worn.
+   explanation shown to the child: A suit of clothes, never worn, lies on top. (p. 26).
+[mc-12] What has whitened the old cloak?
+     Flour
+     Snow
+     Chalk
+   * Sea salt
+   evidence: Underneath was an old cloak, whitened with sea salt.
+   explanation shown to the child: The old cloak is whitened with sea salt. (p. 26).
+[mc-13] What makes a jingling sound at the bottom of the chest?
+   * A canvas bag of gold
+     A broken clock
+     A shell filled with pebbles
+     An iron chain
+   evidence: My mother pulled it up, and at the bottom lay a bundle tied up in oilcloth and a canvas bag that gave forth the jingle of gold.
+   explanation shown to the child: A canvas bag gives forth the jingle of gold. (p. 26).
+[mc-14] Which coins does Jim’s mother know how to count?
+     Doubloons
+   * Guineas
+     Pieces of eight
+     Louis-d’ors
+   evidence: The guineas were the scarcest, and it was with these only that my mother knew how to make her count.
+   explanation shown to the child: The guineas are the only coins with which she knows how to make her count. (p. 28).
+[mc-15] What sound does Jim hear from the frozen road?
+     A drum beating
+     A bell ringing
+   * The tap-tapping of the blind man’s stick
+     A child singing
+   evidence: Suddenly I heard the tap-tapping of the blind man’s stick upon the frozen road.
+   explanation shown to the child: Jim hears the tap-tapping of the blind man’s stick. (p. 28).
+[mc-16] What rattles as the blind man tries to enter?
+     A chest lid
+     A watch chain
+     A window blind
+   * The bolt
+   evidence: Then it struck the inn door, and we could hear the bolt rattling as he tried to enter.
+   explanation shown to the child: They hear the bolt rattling as he tries to enter. (p. 28).
+[mc-17] What new sound comes from the hill?
+   * A low whistle
+     A church bell
+     A barking dog
+     A sea song
+   evidence: She was arguing with me when a low whistle sounded on the hill. That was enough.
+   explanation shown to the child: A low whistle sounds on the hill. (p. 28).
+[mc-18] What does Jim take from the chest?
+     The silver bar
+   * The oilskin packet
+     The Spanish watch
+     The old cloak
+   evidence: “And I’ll take this to square the count,” said I, picking up the oilskin packet.
+   explanation shown to the child: Jim picks up the oilskin packet. (p. 28).
+[mc-19] What do they leave by the chest?
+     Their money
+     Jim’s mother
+   * The candle
+     Their shoes
+   evidence: We groped downstairs, leaving the candle by the chest.
+   explanation shown to the child: They leave the candle by the chest as they go downstairs. (p. 28-29).
+[mc-20] Where do Jim and his mother stay at the end of the chapter?
+     In the hamlet
+     On the ship
+     In the captain’s room
+   * Under the arch
+   evidence: I managed to drag her down a little way under the arch. There we stayed, within earshot of the inn.
+   explanation shown to the child: They stay under the arch, within earshot of the inn. (p. 29).
+
+== FACT OR FIB ==
+[tf-1] Jim and his mother seek help in the neighboring hamlet.  -> True   evidence: We decided to seek help in the neighboring hamlet and ran out at once in the frosty fog.
+[tf-2] Several villagers offer to defend the inn.  -> False   evidence: While several were willing enough to ride to Dr. Livesey’s, not one would help defend the inn.
+[tf-3] One lad rides to the doctor’s for help.  -> True   evidence: One lad rode to the doctor’s for help.
+[tf-4] The old clock strikes eight.  -> False   evidence: Just then, our old clock struck six.
+[tf-5] An unworn suit of clothes lies on top in the chest.  -> True   evidence: On the top was a suit of clothes, never worn.
+[tf-6] The old cloak is whitened with flour.  -> False   evidence: Underneath was an old cloak, whitened with sea salt.
+[tf-7] Jim hears the blind man’s stick tapping on the frozen road.  -> True   evidence: Suddenly I heard the tap-tapping of the blind man’s stick upon the frozen road.
+[tf-8] A loud drum sounds on the hill.  -> False   evidence: She was arguing with me when a low whistle sounded on the hill. That was enough.
+[tf-9] Jim takes the oilskin packet.  -> True   evidence: “And I’ll take this to square the count,” said I, picking up the oilskin packet.
+[tf-10] Jim and his mother carry the candle downstairs.  -> False   evidence: We groped downstairs, leaving the candle by the chest.
+
+== ORDER ==
+  The blind man’s tapping draws nearer.
+     evidence: Suddenly I heard the tap-tapping of the blind man’s stick upon the frozen road. It drew nearer, while we held our breath.
+  He tries the bolted inn door.
+     evidence: Then it struck the inn door, and we could hear the bolt rattling as he tried to enter.
+  The tapping fades away.
+     evidence: There was a long silence. At last the tapping began again, and, to our joy, died slowly away until it ceased to be heard.
+  A low whistle sounds on the hill.
+     evidence: She was arguing with me when a low whistle sounded on the hill. That was enough.
+  Jim picks up the oilskin packet.
+     evidence: “And I’ll take this to square the count,” said I, picking up the oilskin packet.
+  Jim and his mother go downstairs, leaving the candle.
+     evidence: We groped downstairs, leaving the candle by the chest. In a moment we had opened the door and were in full retreat.
+  They stay under the bridge arch.
+     evidence: I managed to drag her down a little way under the arch. There we stayed, within earshot of the inn.
+
+== CAUSE -> EFFECT ==
+  A full moon is rising.  =>  Their haste increases, for soon it will be bright as day.
+     evidence: A full moon was rising and this increased our haste, for soon it would be as bright as day.
+  The coins are of all countries and sizes.  =>  The count is difficult.
+     evidence: It was difficult, for the coins were of all countries and sizes – doubloons, and louis-d’ors, and guineas, and pieces of eight.
+  A low whistle sounds on the hill.  =>  His mother jumps to her feet, taking what is already counted.
+     evidence: She was arguing with me when a low whistle sounded on the hill. That was enough. “I’ll take what I have,” she said, jumping to her feet.”
+
+== BOOK QUOTES ("real words") ==
+[quote-mother-honest] "I’m an honest woman," said by My mother (p. 26)
+   attribution sentence: “I’m an honest woman,” said my mother.
+[quote-mother-key] "Perhaps it’s round his neck," said by My mother (p. 26)
+   attribution sentence: “Perhaps it’s round his neck,” suggested my mother.
+[quote-mother-faint] "run on with the money. I am going to faint." said by My mother (p. 29)
+   attribution sentence: “My dear,” said my mother suddenly, “run on with the money. I am going to faint.”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank fill-bank-1: words = ['hamlet', 'key', 'salt', 'six', 'tobacco']
+bank fill-bank-2: words = ['candle', 'earshot', 'oilskin', 'stick', 'whistle']
+[fill-3] (book, p. 23-24) We decided to seek help in the neighboring ___ and ran out at once in the frosty fog.
+   -> ['hamlet']
+[fill-13] (book, p. 25) Just then, our old clock struck ___.
+   -> ['six']
+[fill-15] (book, p. 26) Overcoming a strong repugnance, I tore open his shirt, and there, sure enough, hanging to a bit of tarry string, which I cut with his knife, we found the ___.
+   -> ['key']
+[fill-20] (book, p. 26) Underneath was an old cloak, whitened with sea ___.
+   -> ['salt']
+[fill-24] (book, p. 28) Suddenly I heard the tap-tapping of the blind man’s ___ upon the frozen road.
+   -> ['stick']
+[fill-29] (book, p. 28) She was arguing with me when a low ___ sounded on the hill.
+   -> ['whistle']
+[fill-31] (book, p. 28) “And I’ll take this to square the count,” said I, picking up the ___ packet.
+   -> ['oilskin']
+[fill-36] (book, p. 29) There we stayed, within ___ of the inn.
+   -> ['earshot']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) Why won't the villagers help Jim and his mother?
+   model: Even the name "Captain Flint" scares them; besides, they've already seen smugglers around.
+   mention: The fear caused by Captain Flint’s name. (p. 24)
+   mention: The strangers the villagers take for smugglers. (p. 24)
+   TEACHER GUIDE ORIGINAL: 1. Why won't the villagers help Jim and his mother? Even the name "Captain Flint" scares them; besides, they've already seen smugglers around.
+[qa-2] CORE (tg) Where does Jim find the key to the dead man's chest?
+   model: On a tarry string around Billy Bones's neck.
+   mention: The key hangs from tarry string round the captain’s neck. (p. 26)
+   mention: Jim cut the string with the captain’s knife. (p. 26)
+   TEACHER GUIDE ORIGINAL: 2. Where does Jim find the key to the dead man's chest? On a tarry string around Billy Bones's neck.
+[qa-3] (tg) What is the piece of paper near the captain's hand? What does it say? What does it look like?
+   model: It is the black spot. One side is colored black and the other says "You have till ten tonight."
+   mention: A round paper, black on one side. (p. 25)
+   mention: The paper says ten that night. (p. 25)
+   TEACHER GUIDE ORIGINAL: 3. What is the piece of paper near the captain's hand? What does it say? What does it look like? It is the black spot. One side is colored black and the other says "You have till ten tonight."
+[qa-4] CORE (sample) Why does Jim's mother take so long to count the money?
+   model: The coins come from many countries and are different sizes. The guineas are the scarcest, and they are the only coins she knows how to count.
+   mention: Coins from many countries and in different sizes. (p. 28)
+   mention: She knows how to count only the scarce guineas. (p. 28)
+   TEACHER GUIDE ORIGINAL: 4. Why does Jim's mother take so long to count the money? The coins are from all the countries of the world. She can count only the English coins, so that she must search through the moneybag.
+[qa-5] CORE (tg) What does Jim take from the captain's chest?
+   model: He takes an oilskin packet, which he thinks must be valuable, though he doesn't yet know what is inside of it.
+   mention: Jim picks up the oilskin packet. (p. 28)
+   mention: He says it will square the count. (p. 28)
+   TEACHER GUIDE ORIGINAL: 5. What does Jim take from the captain's chest? He takes an oilskin packet, which he thinks must be valuable, though he doesn't yet know what is inside of it. Theme In chapter 3 Stevenson explores the limits of courage and desire for money and notes that both must be accompanied by strength or luck. Courage and the Golden Mean The philosopher Aristotle said that every good quality was a mid-point between two bad extremes. Too much of a good thing is as bad as too little. To illustrate this mid-point, which he called "The Golden Mean," Aristotle used courage as his example. He thought that courage was arguably the most important virtue, because without it, a person isn't capable of being good in any difficult situation. Of course courage is also, almost by definition, the cardinal virtue in an adventure novel. But it is possible to have too much of a good thing. Too much courage is recklessness, or being "foolhardy" as the villagers call Jim and his mother, but too little is cowardice, or being "chicken-hearted" as Mrs. Hawkins terms her neighbors. Who was closer to achieving the golden mean in this case? The Greek ideal of moderation can also be applied to desire for money, or the "treasure theme." Jim's mother goes back to the inn at great risk to herself and her son to get money. But she wants only what she is owed, saying "I'm an honest woman. . . . I'll have my dues and not a farthing over" (p. 26). She will not cheat even a dead man or the pirates coming to loot his chest. Students should consider whether in the subsequent quest for money other characters are as honest as Jim's mother. How much love of money is practicality and how much is greed? Was Jim wrong to take the map? Who is really entitled to the treasure? Aristotle drew a diagram like the one below to show what he meant about every virtue (good quality) being a golden mean between two extremes. Students can see if Aristotle's idea holds true for other virtues, for example generosity, or honesty, or loyalty. See if they can name or describe the two bad extremes these good qualities become if taken too far. cowardice___________________courage____________________recklessness
+
+== DEEP QUESTIONS ==
+[why] Why does counting the money slow Jim’s mother down?
+   premise: It was difficult, for the coins were of all countries and sizes – doubloons, and louis-d’ors, and guineas, and pieces of eight. The guineas were the scarcest, and it was with these only that my mother knew how to make her count. (p. 28)
+   premise: My mother, frightened as she was, would not take a fraction more or less than was due her. (p. 28)
+   starter: The count is difficult because...
+   checklist: The different coins and the scarce guineas. (p. 28)
+   checklist: Her wish to take exactly what is due. (p. 28)
+   talk: How do both the kinds of coins and her choice affect the time she takes?
+[compare] How do Jim’s mother and the villagers respond differently to danger?
+   premise: While several were willing enough to ride to Dr. Livesey’s, not one would help defend the inn. (p. 24)
+   premise: She would not, she declared, lose money that belonged to her fatherless boy. “Back we will go, and small thanks to you chicken-hearted men.” (p. 24)
+   starter: The villagers... while Jim’s mother...
+   checklist: The help villagers offer and the help they refuse. (p. 24)
+   checklist: Her decision to return for money owed to her son. (p. 24)
+   talk: Explain each choice before giving your view of it.
+[whatif] What might change if Jim’s mother could quickly count every kind of coin?
+   premise: It was difficult, for the coins were of all countries and sizes – doubloons, and louis-d’ors, and guineas, and pieces of eight. The guineas were the scarcest, and it was with these only that my mother knew how to make her count. (p. 28)
+   premise: She was arguing with me when a low whistle sounded on the hill. That was enough. (p. 28)
+   starter: If she could count every kind quickly, they might...
+   checklist: You used the difficult count to explain what might change. (p. 28)
+   checklist: You considered whether they might leave before the whistle. (p. 28)
+   talk: Keep your prediction separate from the events the book actually tells.
+[judge] Was Jim’s mother right to insist on the exact amount owed? Support your view with two details.
+   premise: “I’m an honest woman,” said my mother. “I’ll have my dues, and not a farthing over.” And she began to count the money into a bag. (p. 26)
+   premise: Suddenly I heard the tap-tapping of the blind man’s stick upon the frozen road. It drew nearer, while we held our breath. (p. 28)
+   premise: My mother, frightened as she was, would not take a fraction more or less than was due her. (p. 28)
+   starter: I think her choice was... because...
+   checklist: Her wish to be honest about the money. (p. 26)
+   checklist: The danger as the tapping draws nearer. (p. 28)
+   talk: Either view can work. Explain how you weigh honesty and danger.
+
+== PANELS ==
+--- panel 1 (Reader p. 23)
+  caption: Jim tells his mother what he knows. They realize they are in danger.
+  alt text: Jim tells his mother about the danger.
+  Jim: Mother needs to know everything.
+--- panel 2 (Reader p. 23)
+  caption: Riding for the doctor would leave Jim’s mother alone. Jim will not leave her unprotected.
+  alt text: Jim stays close to his mother at the inn.
+  Jim: I cannot leave her alone.
+--- panel 3 (Reader p. 23-24)
+  caption: They run out into the frosty fog to seek help in the neighboring hamlet, a small village.
+  alt text: Jim and his mother hurry along the road in fog.
+  Jim: We must find help.
+--- panel 4 (Reader p. 24)
+  caption: On the road they stop and hold each other. They listen, but hear only water rippling.
+  alt text: Jim and his mother stop to listen beside rippling water.
+  Jim: Only the wash of ripples.
+--- panel 5 (Reader p. 24)
+  caption: The name of Captain Flint frightens the villagers. Some think strangers on the road are smugglers.
+  alt text: Two worried villagers speak to Jim and his mother.
+  Jim: Even Flint’s name frightened them.
+--- panel 6 (Reader p. 24)
+  caption: Several villagers will ride to Dr. Livesey’s. None will return to defend the inn.
+  alt text: Villagers refuse to return to the inn with Jim and his mother.
+  Jim: No one would defend the inn.
+--- panel 7 (Reader p. 24)
+  caption: Jim’s mother will not lose money owed to her fatherless son. She declares that they will go back.
+  alt text: Jim’s mother firmly announces her decision to return.
+  Jim’s mother: We will go back for what is owed.
+--- panel 8 (Reader p. 24-25)
+  caption: The villagers give Jim a loaded pistol and promise saddled horses if he and his mother are pursued.
+  alt text: A villager gives Jim a pistol while his mother stands nearby.
+  Jim: They gave only limited help.
+--- panel 9 (Reader p. 25)
+  caption: One lad rides to the doctor’s for help.
+  alt text: A village lad rides away for the doctor.
+  Jim: One lad went for the doctor.
+--- panel 10 (Reader p. 25)
+  caption: The rising full moon makes them hurry. Soon the road will be bright.
+  alt text: Jim and his mother hurry under a rising full moon.
+  Jim: Soon the moon will light the road.
+--- panel 11 (Reader p. 25)
+  caption: Back inside, Jim bolts the door. His mother gets a candle, and they enter the parlor holding hands.
+  alt text: Jim and his mother enter the dim parlor by candlelight.
+  Jim: We entered the parlor together.
+--- panel 12 (Reader p. 25)
+  caption: Near the captain’s hand, Jim finds a round paper. One side is black; the other reads, “You have till ten tonight.”
+  alt text: Jim picks up a black paper disk beside the captain’s hand.
+  Jim: The paper gave a deadline.
+--- panel 13 (Reader p. 25)
+  caption: The old clock strikes six. The paper’s deadline is ten that night.
+  alt text: Jim listens as the old inn clock strikes.
+  Jim: Our old clock struck six.
+--- panel 14 (Reader p. 25-26)
+  caption: Jim searches the captain’s pockets. He finds small belongings, but the key is elsewhere.
+  alt text: The captain’s small pocket belongings lie on the floor.
+  Jim: The key was not in his pockets.
+--- panel 15 (Reader p. 26)
+  caption: His mother suggests the captain’s neck. Jim finds the key on a tarry string and cuts the string with the knife.
+  alt text: Jim holds the key with its cut piece of tarry string.
+  Jim: We found the key!
+--- panel 16 (Reader p. 26)
+  caption: They hurry upstairs with hope. The sea chest’s corners show long, rough use.
+  alt text: A damaged corner of the captain’s old wooden sea chest.
+  Jim: The chest was worn from long use.
+--- panel 17 (Reader p. 26)
+  caption: Jim’s mother quickly throws back the lid.
+  alt text: Jim’s mother opens the sea chest while Jim looks on.
+  Jim: Mother opened the chest quickly.
+--- panel 18 (Reader p. 26)
+  caption: A suit of unworn clothes lies on top. Tobacco and tar smell strongly inside.
+  alt text: An unworn suit of clothes sits at the top of the open chest.
+  Jim: A suit of clothes lay on top.
+--- panel 19 (Reader p. 26)
+  caption: Under the clothes are instruments, pistols, silver, a watch, and shells. Jim notices many different belongings.
+  alt text: Instruments, pistols, a silver bar, a watch, and shells fill a layer of the chest.
+  Jim: There was much more underneath.
+--- panel 20 (Reader p. 26)
+  caption: Below these belongings lies an old cloak whitened by sea salt.
+  alt text: An old cloak with pale salt patches lies in the chest.
+  Jim: An old sea-salt cloak lay below.
+--- panel 21 (Reader p. 26)
+  caption: When his mother lifts the cloak, they find an oilcloth bundle and a canvas bag that jingles with gold.
+  alt text: Two wrapped objects are revealed beneath the cloak.
+  Jim: A bundle and a jingling bag!
+--- panel 22 (Reader p. 26)
+  caption: His mother says she will take only what is owed, not one farthing more.
+  alt text: Jim’s mother carefully counts the money owed to her.
+  Jim’s mother: I will take only what we are owed.
+--- panel 23 (Reader p. 28)
+  caption: The coins come from many countries and vary in size. She can count only the scarce guineas.
+  alt text: Jim’s mother sorts coins of several sizes.
+  Jim: She had to search for guineas.
+--- panel 24 (Reader p. 28)
+  caption: Jim hears the blind man’s stick tapping along the frozen road. The sound draws nearer.
+  alt text: Jim and his mother stop counting and listen in fear.
+  Jim: His tapping was coming nearer.
+--- panel 25 (Reader p. 28)
+  caption: The stick reaches the inn door. Jim hears the bolt rattle as the blind man tries to enter.
+  alt text: The blind man tries the closed door of the inn.
+  Jim: The bolt kept the door closed.
+--- panel 26 (Reader p. 28)
+  caption: After a long silence, the tapping starts again. To their relief, it slowly fades away.
+  alt text: The blind man walks away along the road.
+  Jim: At last the tapping faded away.
+--- panel 27 (Reader p. 28)
+  caption: Jim urges his mother to take all the money. He fears the bolted door will bring more danger.
+  alt text: Jim urgently asks his mother to stop counting.
+  Jim: Please, take it all so we can go.
+--- panel 28 (Reader p. 28)
+  caption: Frightened as she is, his mother refuses to take more or less than the amount owed.
+  alt text: Jim’s mother keeps counting despite her fear.
+  Jim’s mother: The count must be right.
+--- panel 29 (Reader p. 28)
+  caption: A low whistle sounds on the hill while they argue. That is enough to make his mother stop.
+  alt text: Jim and his mother react to a whistle outside.
+  Jim: A low whistle changed her mind.
+--- panel 30 (Reader p. 28)
+  caption: His mother jumps to her feet. She decides to leave with the money already counted.
+  alt text: Jim’s mother gets up with the money she has counted.
+  Jim’s mother: I will take what I have.
+--- panel 31 (Reader p. 28)
+  caption: Jim picks up the oilskin packet to “square the count.” Its contents are still hidden.
+  alt text: Jim picks up the closed oilskin packet.
+  Jim: I will take this to square the count.
+--- panel 32 (Reader p. 28-29)
+  caption: They feel their way downstairs, leaving the candle by the chest. Then they open the door and retreat.
+  alt text: Jim and his mother descend the dark stairs with packet and money.
+  Jim: We left the candle upstairs.
+--- panel 33 (Reader p. 29)
+  caption: Outside, the fog clears and the moon shines. They hear running feet and see a light coming quickly toward them.
+  alt text: Jim and his mother look back at an approaching light.
+  Jim: Footsteps and a light were following.
+--- panel 34 (Reader p. 29)
+  caption: His mother suddenly feels faint. She tells Jim to run on with the money.
+  alt text: Jim’s mother falters and tells him she feels faint.
+  Jim’s mother: Run on. I am going to faint.
+--- panel 35 (Reader p. 29)
+  caption: Jim stays with her. They cross the little bridge, and he helps her to the bank before she falls on his shoulder.
+  alt text: Jim supports his fainting mother beside the little bridge.
+  Jim: I helped her to the bank.
+--- panel 36 (Reader p. 29)
+  caption: Jim drags her a little way under the bridge’s arch. They hide close enough to hear the inn.
+  alt text: Jim and his mother shelter beneath the bridge arch.
+  Jim: We could still hear the inn.
+--- vocabulary hamlet: A small village.
+--- vocabulary smugglers: People who secretly bring goods past the law’s controls.
+--- vocabulary foolhardiness: Taking a risk without enough care for the danger.
+--- vocabulary repugnance: A strong feeling of disgust or dislike.
+--- vocabulary quadrant: An instrument a sailor used to measure angles in finding a position at sea.
+--- vocabulary dues: Money that is owed to someone.
+--- vocabulary farthing: An old British coin worth one quarter of a penny.
+--- vocabulary guineas: Old British gold coins.
+--- vocabulary oilskin: Cloth treated with oil to keep water out.
+--- vocabulary dispersing: Spreading apart and clearing away.
+--- vocabulary earshot: Close enough to hear a sound.
+--- true/false 1: Jim and his mother seek help in the neighboring hamlet. True. They decide to seek help in the neighboring hamlet. (p. 23-24).
+--- true/false 2: Several villagers offer to defend the inn. Fib. Several will ride to the doctor’s, but not one will defend the inn. (p. 24).
+--- true/false 3: One lad rides to the doctor’s for help. True. One lad rides to the doctor’s. (p. 25).
+--- true/false 4: The old clock strikes eight. Fib. The old clock strikes six. (p. 25).
+--- true/false 5: An unworn suit of clothes lies on top in the chest. True. The suit of clothes has never been worn. (p. 26).
+--- true/false 6: The old cloak is whitened with flour. Fib. The cloak is whitened with sea salt. (p. 26).
+--- true/false 7: Jim hears the blind man’s stick tapping on the frozen road. True. He hears the tap-tapping of the stick. (p. 28).
+--- true/false 8: A loud drum sounds on the hill. Fib. A low whistle sounds on the hill. (p. 28).
+--- true/false 9: Jim takes the oilskin packet. True. Jim picks up the oilskin packet. (p. 28).
+--- true/false 10: Jim and his mother carry the candle downstairs. Fib. They leave the candle by the chest. (p. 28-29).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab hamlet: Meaning written for this comic and checked in Reader context, printed p. 23-24.
+  vocab smugglers: Meaning written for this comic and checked in Reader context, printed p. 24.
+  vocab foolhardiness: Meaning written for this comic and checked in Reader context, printed p. 24.
+  vocab repugnance: Meaning written for this comic and checked in Reader context, printed p. 26.
+  vocab quadrant: Meaning written for this comic and checked in Reader context, printed p. 26.
+  vocab dues: Meaning written for this comic and checked in Reader context, printed p. 26.
+  vocab farthing: Meaning written for this comic and checked in Reader context, printed p. 26.
+  vocab guineas: Meaning written for this comic and checked in Reader context, printed p. 28.
+  vocab oilskin: Meaning written for this comic and checked in Reader context, printed p. 28.
+  vocab dispersing: Meaning written for this comic and checked in Reader context, printed p. 29.
+  vocab earshot: Meaning written for this comic and checked in Reader context, printed p. 29.
+  neg mc-4: Will not lose money that belongs to her son explains her positive purpose: recovering what is owed.
+  neg tf-5: Never worn means unworn. The true statement preserves the qualification.
+  comicSays speakers (confirm each is one person): Jim, Mrs. Hawkins

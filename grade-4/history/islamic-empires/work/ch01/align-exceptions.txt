@@ -1,0 +1,2 @@
+neg|tf-1|The sentence says Khalid no longer counted the steps; its first half states plainly that there were 175 steps in all.
+num|610|Date printed on the official Chapter 1 Timeline Card (TL PDF7).

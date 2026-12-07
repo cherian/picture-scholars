@@ -1,0 +1,47 @@
+== Medieval Islamic Empires, Chapter 1: The Pillars of Islam ==
+Reader text: 215 lines (pdf p5-14); heading check: OK
+Teacher text: 472 lines (pdf p20-26)
+
+BIG QUESTION: Within the religion of Islam, who is Muhammad?
+OBJECTIVES: ✓ ✓ Describe the role of mosques in Islam. (RI.4.2) ✓ ✓ Explain the significance of Mecca. (RI.4.2) ✓ ✓ Identify Muhammad. (RI.4.2) ✓ ✓ Identify and explain the Five Pillars of Islam. (RI.4.2) ✓ ✓ Understand the meaning of the following domain-specific vocabulary: minaret,muezzin,mosque, prophet,pilgrimage,vision,verse,idol,shrine,and Ramadan. (RI.4.4)
+
+
+VERIFIED SETUP REPAIRS (supersede original parser counts):
+Original extraction report retained in work/setup/extract-chNN.log. These notes use the hand-checked guide and assessment audits.
+Reader: read-text.py layout, offset3, followed by work/repair-reader-order.py; all 10 pages preserve the PDF character inventory.
+GUIDE STUDY QUESTIONS: 9 labeled blocks with official responses on TG PDF[23, 24, 25]; Big Question response PDF26.
+Optional art question blocks: 0; see work/setup/guide-audit.md. No chapter lacks study questions.
+
+CORE VOCABULARY (complete verified list; TG PDF[20, 21]):
+  minaret (n.): a high tower on a mosque, from which Muslims may be called to prayer
+  muezzin (n.): a religious official who calls Muslims to prayer
+  mosque (n.): a place of worship for Muslims
+  prophet (n.): someone chosen by God to bring a message to people
+  pilgrimage (hajj in Arabic) (n.): a journey undertaken for a religious purpose
+  vision (n.): an image in one’s mind or imagination that others cannot see
+  verse (n.): a part of a poem, song, or religious text, such as the Bible, or rhymed prose, such as the Koran
+  idol (n.): an object, such as a statue or carving, that represents a god and is worshipped
+  shrine (n.): a place considered holy because it is associated with a religious person or saint
+  Ramadan (n.): a holy month in the Islamic calendar when Muslims fast from sunrise to sunset
+  Verified 10 entries; parser omissions repaired: pilgrimage
+
+ACTIVITY PAGES AND OFFICIAL ANSWERS (all key entries: TG PDF74 / printed69):
+  AP1.1 World Map, TG PDF62: shared reference map, no numbered question key.
+  ap1.2-q1: The Five Pillars of Islam; question PDF64; OFFICIAL ANSWER: The first Pillar of Islam is the shahadah, the declaration of faith: There is no god but God, and Muhammad is the Messenger of God.
+  ap1.2-q2: The Five Pillars of Islam; question PDF64; OFFICIAL ANSWER: Muslims pray five times a day. Sometimes a mosque is not nearby or a person cannot get to a mosque. What is important is that a person pray, not where the person prays.
+  ap1.2-q3: The Five Pillars of Islam; question PDF64; OFFICIAL ANSWER: Muslims show concern for the poor by donating a percentage of their money or performing voluntary acts of charity or kindness.
+  ap1.2-q4: The Five Pillars of Islam; question PDF64; OFFICIAL ANSWER: During the month of Ramadan, Muslims fast from sunup to sundown. They do this to purify themselves and think about their faith.
+  ap1.2-q5: The Five Pillars of Islam; question PDF64; OFFICIAL ANSWER: A Muslim should try to make the pilgrimage at least once during his or her lifetime. During the hajj, Muslims wear special clothes, walk around the Kaaba, and stand on the plain of Arafat.
+
+TIMELINE CARDS (clean event captions; no map labels, Big Question, or unit footer):
+  TL PDF4 [INTRODUCTORY BACKGROUND; printed date: none; TG placement: 500s, TG PDF p22; p7 background says Mid–500s]: After the collapse of the Western Roman Empire, the power of the pope increased throughout medieval Europe.
+  TL PDF5 [INTRODUCTORY BACKGROUND; printed date: 500s CE; TG placement: 500s, TG PDF p22]: Hagia Sophia, or Church of the Holy Wisdom, was built in the 500s CE in Constantinople as the main cathedral for the Eastern Empire.
+  TL PDF6 [INTRODUCTORY BACKGROUND; printed date: 1054 CE; TG placement: 1000s, TG PDF p22]: In 1054 CE, a split occurred in the Church in the Eastern and Western Empires.
+  TL PDF7 [CHAPTER CARD; printed date: 610 CE; TG placement: 600s, TG PDF p26]: In 610 CE, Muhammad had his first vision of an angel speaking to him as God’s messenger.
+
+UNIT ASSESSMENT: 20 verified items across the unit; 9 assigned to this chapter.
+Chapter items: Q1 [official c], Q2 [official d], Q3 [official b], Q4 [official d], Q12 [official e], Q13 [official f], Q16 [official g], Q19 [official b], Q20 [official i]
+All options and chapter-mapping reasons are in assessment.txt; scored indexes and per-item sources are in keys.json.
+KEY COUNTS: 9 scored Unit Assessment keys; 5 numbered activity-key entries.
+
+SOURCE CAUTIONS: read work/readme-sources.md and work/AUTHORING-BRIEF.md before authoring. Preserve source errors in transcripts; do not turn them into new facts.

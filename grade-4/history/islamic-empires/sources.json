@@ -1,0 +1,53 @@
+{
+ "checked": "2026-11-29",
+ "teacherGuide": {
+  "state": "found",
+  "source": "chosen guide supplied by coordinator in curriculum zip; installed by hand",
+  "url": "https://www.coreknowledge.org/wp-content/uploads/2017/08/CKHG_G4_B2_IslamicCivilizationAfricanKingdoms.zip",
+  "member": "Teacher/IslamicEmpires_TG.pdf",
+  "bytes": 15065802,
+  "title": "Early Islamic Civilization and African Kingdoms Teacher Guide",
+  "author": "Core Knowledge Foundation",
+  "year": 2017,
+  "license": "CC BY-NC-SA 4.0",
+  "pages": 75,
+  "validation": {
+   "zipMemberExists": true,
+   "pdfMagic": "%PDF",
+   "page1": "History and Geography\n\n\nEarly Islamic\n                                                                 Muslim physician\n\n\n\n\nCivilization and\nAfrican Kingdoms\nTeacher Guide\n\n               Gold jewelry\n\n\n\n\n                                              Kushite pyramids\n\n\n\n\n                                                                      Mansa Musa\n      Minaret of a mosque"
+  },
+  "note": "Every guide in this zip: Teacher/IslamicEmpires_TG.pdf — Early Islamic Civilization and African Kingdoms Teacher Guide, Medieval Islamic Empires section; Teacher/IslamicEmpires_TL.pdf — Early Islamic Civilization and African Kingdoms Timeline Cards, Medieval Islamic Empires cards. Both are by the Core Knowledge Foundation, copyright 2017, CC BY-NC-SA 4.0. The TG and timeline have been limited to this unit; the Reader remains the complete combined book."
+ },
+ "reader": {
+  "source": "bundled in curriculum zip",
+  "url": "https://www.coreknowledge.org/wp-content/uploads/2017/08/CKHG_G4_B2_IslamicCivilizationAfricanKingdoms.zip",
+  "member": "Reader/CKHG_G4_B2_IslamicCivilizationsAfricanKingdoms_SR_ONLINE.pdf",
+  "bytes": 12740893,
+  "pages": 120,
+  "title": "Early Islamic Civilization and African Kingdoms Reader",
+  "author": "Core Knowledge Foundation",
+  "year": 2017,
+  "license": "CC BY-NC-SA 4.0",
+  "usedPdfPages": [
+   5,
+   46
+  ]
+ },
+ "timeline": {
+  "source": "bundled in curriculum zip",
+  "url": "https://www.coreknowledge.org/wp-content/uploads/2017/08/CKHG_G4_B2_IslamicCivilizationAfricanKingdoms.zip",
+  "member": "Teacher/IslamicEmpires_TL.pdf",
+  "bytes": 2266821,
+  "pages": 15,
+  "title": "Early Islamic Civilization and African Kingdoms Timeline Cards",
+  "author": "Core Knowledge Foundation",
+  "year": 2017,
+  "license": "CC BY-NC-SA 4.0"
+ },
+ "terms": {
+  "member": "Core-Knowledge-Curriculum-Series-CCL-Terms-of-Use.pdf",
+  "bytes": 104685,
+  "pages": 1,
+  "license": "CC BY-NC-SA 4.0"
+ }
+}

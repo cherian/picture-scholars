@@ -1,0 +1,36 @@
+Medieval Islamic Empires — Chapter 5: The Crusades
+Verified chapter allocation from all 20 Unit Assessment items. Questions: TG PDF55–57 / printed50–52; official key: PDF74 / printed69.
+All stems, choices, and key letters checked against the rendered PDF. Full canonical unit: work/setup/assessment-all.txt and assessment-transcript.json.
+Matching Q12–20 retain the original a–i definition bank and zero-based option indexes.
+
+Q10 (mc-unit-q10; TG PDF56) [multiple-choice]
+Who urged Christians to free the shrines of the Holy Land from the Muslims?
+  a. Saladin
+  b. Avicenna
+  c. Pope Urban II
+  d. Genghis Khan
+OFFICIAL ANSWER: c — Pope Urban II (index 2; TG PDF74)
+Chapter assignment: Chapter 5 describes Pope Urban II’s call for the First Crusade.
+
+Q11 (mc-unit-q11; TG PDF56) [multiple-choice]
+In 1453, the Ottoman Turks succeeded in capturing
+  a. Medina.
+  b. Constantinople.
+  c. Spain.
+  d. Mecca.
+OFFICIAL ANSWER: b — Constantinople. (index 1; TG PDF74)
+Chapter assignment: Chapter 5’s Ottoman Turks section identifies the conquerors and date. Chapter 3 foreshadows the conquest on printed p.24 but does not name the Ottoman Turks there.
+
+Q15 (mc-unit-q15; TG PDF57) [matching]
+heretic
+  a. to change from one belief or religion to another
+  b. a high tower on a mosque, from which Muslims may be called to prayer
+  c. related to religion; holy
+  d. to think quietly or carefully about something
+  e. a religious official who calls Muslims to prayer
+  f. a place of worship for Muslims
+  g. a journey undertaken for a religious purpose
+  h. a person who does not accept or follow the ideas of a particular religion
+  i. someone chosen by God to bring a message to people
+OFFICIAL ANSWER: h — a person who does not accept or follow the ideas of a particular religion (index 7; TG PDF74)
+Chapter assignment: Chapter 5 vocabulary definition.

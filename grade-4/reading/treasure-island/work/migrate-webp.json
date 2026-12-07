@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "unit": "grade-4/reading/treasure-island",
+  "chapters": {
+    "ch01-old-sea-dog": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 0
+    },
+    "ch02-black-dog": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 0
+    },
+    "ch03-black-spot": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 0
+    },
+    "ch04-sea-chest": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 0
+    },
+    "ch05-last-blind-man": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 0
+    },
+    "ch06-captains-papers": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 33
+    },
+    "ch07-go-to-bristol": {
+      "before": "fresh",
+      "after": "fresh",
+      "converted": 0
+    }
+  },
+  "checks": {
+    "ch06-captains-papers": {
+      "qa.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "ok   light 1280 {\"imgs\":33,\"panels\":33,\"bubbles\":33,\"scripts\":0}\nok   light 740 {\"imgs\":33,\"panels\":33,\"bubbles\":33,\"scripts\":0}\nok   light 660 {\"imgs\":33,\"panels\":33,\"bubbles\":0,\"scripts\":33}\nok   light 390 {\"imgs\":33,\"panels\":33,\"bubbles\":0,\"scripts\":33}\nok   dark 1280 {\"imgs\":33,\"panels\":33,\"bubbles\":33,\"scripts\":0}\nok   dark 740 {\"imgs\":33,\"panels\":33,\"bubbles\":33,\"scripts\":0}\nok   dark 660 {\"imgs\":33,\"panels\":33,\"bubbles\":0,\"scripts\":33}\nok   dark 390 {\"imgs\":33,\"panels\":33,\"bubbles\":0,\"scripts\":33}\nQA PASSED\n"
+      },
+      "study.js": {
+        "passed": true,
+        "exit_code": 0,
+        "output": "v2 study checks: 38 questions (0 choose-all), 15 game questions, 4 deep, badge tested\nscience extras: 0 try-its, lab n/a, quick path 14 core panels\nfill: 2 bank(s), 8 blanks; both tap orders, keyboard by Tab, reload, Start over (blanks, feedback, selection) checked\nqa: 4 core + 0 more; empty/short answers, reveal, ticks, checklist text, reload, Start over (Q&A and Think deep kept), grown-up view and Clear, blocked storage checked\nnav: line + Contents checked (5 section(s), 33 panels, quick path)\npath: header, line at the top, Contents path and chapter end checked (next: Chapter 7)\nSTUDY CHECK PASSED\n"
+      }
+    }
+  },
+  "complete": true
+}

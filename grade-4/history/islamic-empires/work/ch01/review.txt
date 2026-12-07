@@ -1,0 +1,401 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] In which city did Khalid climb the tower?
+     Mecca
+   * Cairo
+     Medina
+     Paris
+   evidence: The city was Cairo, Egypt, and the year was 1082 CE.
+   explanation shown to the child: The book says the city was Cairo, Egypt. (p. 2)
+[mc-2] What did the worshippers do before they entered the covered area?
+     They rang a large bell
+     They lit many lamps
+   * They removed their shoes and covered their heads
+     They washed the courtyard floor
+   evidence: Before entering the area, worshippers removed their shoes, covered their heads, and carefully took their places facing a small arch cut into the wall.
+   explanation shown to the child: They removed their shoes, covered their heads, and took their places. (p. 2)
+[mc-3] Where do Muslims believe prayer can take place?
+     Only at the top of a minaret
+     Only inside a school
+     Only in Cairo
+   * Anywhere
+   evidence: Muslims, however, believe prayer can take place anywhere.
+   explanation shown to the child: Many Muslims pray in a mosque, but they believe prayer can take place anywhere. (p. 4)
+[mc-4] Why is Mecca the holiest city for Muslims?
+   * It is the birthplace of Muhammad
+     It has the tallest tower
+     It is where Khalid works
+     It is the largest city in Egypt
+   evidence: For Muslims, Mecca is the holiest city because it is the birthplace of Muhammad, the prophet of Islam.
+   explanation shown to the child: Mecca is the birthplace of Muhammad, the prophet of Islam. (p. 4)
+[mc-5] What is a madrasa?
+     A tall tower
+     A holy month
+   * An Islamic school
+     A long journey
+   evidence: There his son, Yusuf, could attend a madrasa (ma-dra-sah), or Islamic school.
+   explanation shown to the child: A madrasa is an Islamic school. Yusuf attended one in Cairo. (p. 6)
+[mc-6] What did Yusuf say about how Muslims think of Muhammad?
+     They think he was a king of Egypt
+   * They honor him as God’s greatest messenger
+     They think he was an angel
+     They believe he built the minaret
+   evidence: We honor him as God’s greatest messenger, but we worship God alone.”
+   explanation shown to the child: Muslims honor Muhammad as God’s greatest messenger, but they worship God alone. (p. 6)
+[mc-7] Who believed Muhammad at first?
+     Everyone in Mecca
+     All the teachers in Cairo
+     Nearly all the people
+   * A few of his family and friends
+   evidence: “At first only a few people among Muhammad’s family and friends believed what he said.
+   explanation shown to the child: At first only a few people among his family and friends believed what he said. (p. 8)
+[mc-8] What was the Kaaba when Muhammad first began to share his message?
+   * A shrine where various gods were worshipped
+     A school for young boys
+     A tower for calling people
+     A market for travelers
+   evidence: “It was a shrine where various gods and idols were worshipped.”
+   explanation shown to the child: Ali says it was a shrine where various gods and idols were worshipped. (p. 8)
+[mc-9] How many times a day do Muslims pray, according to Hassan?
+     Once
+     Twice
+   * Five times
+     Ten times
+   evidence: Five times a day we Muslims pray toward the Kaaba in Mecca.
+   explanation shown to the child: Prayer is the second pillar. Muslims pray five times a day. (p. 9)
+[mc-10] What is zakat?
+     Reading the Koran aloud
+   * Sharing wealth with the poor
+     Climbing a minaret
+     Traveling to Cairo
+   evidence: “The third pillar,” Hassan continued, “is sharing wealth with the poor. It is called zakat.
+   explanation shown to the child: Zakat is the third pillar, sharing wealth with the poor. (p. 9)
+[mc-11] During which month do Muslims fast?
+   * The month of Ramadan
+     The month of the hajj
+     The first month of school
+     Every month of the year
+   evidence: “We Muslims fast during the month of Ramadan.
+   explanation shown to the child: Fasting during Ramadan is the fourth pillar. (p. 10)
+[mc-unit-q1] The person who calls Muslims to prayer is a
+     minaret.
+     madrasa.
+   * muezzin.
+     mosque.
+   evidence: (official item)
+   explanation shown to the child: A muezzin calls Muslims to prayer. A minaret is the tower. (pp. 2, 4)
+[mc-unit-q2] The Koran is the
+     place of prayer for Muslims.
+     leader of prayer for Muslims.
+     mosque schoolteacher.
+   * holy book for Muslims.
+   evidence: (official item)
+   explanation shown to the child: The Koran is the sacred scripture, or holy book, of Islam. (p. 6)
+[mc-unit-q3] Which is not one of the Five Pillars of Islam?
+     helping the poor
+   * crusade
+     pilgrimage
+     prayer
+   evidence: (official item)
+   explanation shown to the child: The five pillars are belief in one God, prayer, giving to the poor, fasting, and pilgrimage. (pp. 9–11)
+[mc-unit-q4] Muslims follow only the word of
+     Gabriel.
+     Jesus.
+     Abraham.
+   * God.
+   evidence: (official item)
+   explanation shown to the child: Yusuf says Muslims worship God alone. (p. 6)
+[mc-unit-q12] Match the word to its meaning: muezzin
+     to change from one belief or religion to another
+     a high tower on a mosque, from which Muslims may be called to prayer
+     related to religion; holy
+     to think quietly or carefully about something
+   * a religious official who calls Muslims to prayer
+     a place of worship for Muslims
+     a journey undertaken for a religious purpose
+     a person who does not accept or follow the ideas of a particular religion
+     someone chosen by God to bring a message to people
+   evidence: (official item)
+   explanation shown to the child: Khalid is a muezzin. He calls people to prayer. (pp. 2, 4)
+[mc-unit-q13] Match the word to its meaning: mosque
+     to change from one belief or religion to another
+     a high tower on a mosque, from which Muslims may be called to prayer
+     related to religion; holy
+     to think quietly or carefully about something
+     a religious official who calls Muslims to prayer
+   * a place of worship for Muslims
+     a journey undertaken for a religious purpose
+     a person who does not accept or follow the ideas of a particular religion
+     someone chosen by God to bring a message to people
+   evidence: (official item)
+   explanation shown to the child: Many Muslims pray in a mosque. (p. 4)
+[mc-unit-q16] Match the word to its meaning: pilgrimage
+     to change from one belief or religion to another
+     a high tower on a mosque, from which Muslims may be called to prayer
+     related to religion; holy
+     to think quietly or carefully about something
+     a religious official who calls Muslims to prayer
+     a place of worship for Muslims
+   * a journey undertaken for a religious purpose
+     a person who does not accept or follow the ideas of a particular religion
+     someone chosen by God to bring a message to people
+   evidence: (official item)
+   explanation shown to the child: The pilgrimage to Mecca is called the hajj. (p. 4)
+[mc-unit-q19] Match the word to its meaning: minaret
+     to change from one belief or religion to another
+   * a high tower on a mosque, from which Muslims may be called to prayer
+     related to religion; holy
+     to think quietly or carefully about something
+     a religious official who calls Muslims to prayer
+     a place of worship for Muslims
+     a journey undertaken for a religious purpose
+     a person who does not accept or follow the ideas of a particular religion
+     someone chosen by God to bring a message to people
+   evidence: (official item)
+   explanation shown to the child: Khalid calls from the top of a minaret. (pp. 2, 4)
+[mc-unit-q20] Match the word to its meaning: prophet
+     to change from one belief or religion to another
+     a high tower on a mosque, from which Muslims may be called to prayer
+     related to religion; holy
+     to think quietly or carefully about something
+     a religious official who calls Muslims to prayer
+     a place of worship for Muslims
+     a journey undertaken for a religious purpose
+     a person who does not accept or follow the ideas of a particular religion
+   * someone chosen by God to bring a message to people
+   evidence: (official item)
+   explanation shown to the child: Muhammad is the prophet of Islam. (p. 4)
+
+== FACT OR FIB ==
+[tf-1] The tower had 175 steps in all.  -> True   evidence: There were 175 steps in all, but Khalid no longer thought to count them.
+[tf-2] “Allahu Akbar” means “Peace be upon you.”  -> False   evidence: Like Khalid, they raised their hands beside their heads, palms forward, and prayed in Arabic, “Allahu Akbar” (“God is great!”)—Allah being the Arabic word for God.
+[tf-3] When Muslims pray, they face toward Mecca.  -> True   evidence: When they pray, Muslims face toward Mecca, an important city in Islam.
+[tf-4] Yusuf learned how to read Greek at the madrasa.  -> False   evidence: There, Yusuf learned how to read Arabic and how to live according to the Koran, the sacred scripture of Islam.
+[tf-5] Yusuf said the angel who came to Muhammad was Gabriel.  -> True   evidence: the angel Gabriel came to him in a vision and told him to recite a verse.
+[tf-6] Belief in one God is the third pillar of Islam.  -> False   evidence: That is the first pillar, or foundation, of our faith.
+[tf-7] During Ramadan, Muslims fast between sunset and sunrise.  -> False   evidence: it means that we do not eat or drink between sunrise and sunset for the whole month.”
+[tf-8] Muslims who are able should visit Mecca at least once in their lives.  -> True   evidence: “If we are able,” Ishaq continued, “we should visit Mecca at least once in our lives.”
+
+== ORDER ==
+  Khalid climbs the stairs around the tower.
+     evidence: Khalid ibn Zayd climbed the stairs that circled the outside of the tower.
+  He reaches the top and looks down.
+     evidence: When he reached the top step of the tower, he turned and looked down on the courtyard below.
+  He raises his hands and calls his neighbors.
+     evidence: Then, he raised his hands beside his head, palms forward, took a deep breath, and called his neighbors to prayer.
+  The worshippers raise their hands and pray in Arabic.
+     evidence: Like Khalid, they raised their hands beside their heads, palms forward, and prayed in Arabic, “Allahu Akbar” (“God is great!”)—Allah being the Arabic word for God.
+  They kneel and bow their heads to the ground.
+     evidence: The worshippers then knelt down and bowed their heads to the ground, while praising God for his goodness.
+
+== CAUSE -> EFFECT ==
+  Mecca is the birthplace of Muhammad.  =>  Mecca is the holiest city for Muslims.
+     evidence: For Muslims, Mecca is the holiest city because it is the birthplace of Muhammad, the prophet of Islam.
+  They had put lots of statues in the Kaaba.  =>  The people did not like being told to stop worshipping other gods.
+     evidence: He told them they should not worship other gods or idols. The people did not like that because they had lots of gods and put statues of them in the Kaaba.
+  The angel came again and again.  =>  Muhammad began to preach.
+     evidence: But the angel came to him again and again until he began to preach God’s message.”
+
+== BOOK QUOTES ("real words") ==
+[bq1] "Peace be upon you," said by The teacher (p. 6)
+   attribution sentence: “Peace be upon you,” the teacher greeted the students.
+[bq2] "It is the holiest place in Islam," said by Ali (p. 8)
+   attribution sentence: “It is the holiest place in Islam,” answered Ali, adding quickly, “and today only God is worshipped there.”
+[bq3] "we should visit Mecca at least once in our lives." said by Ishaq (p. 11)
+   attribution sentence: “If we are able,” Ishaq continued, “we should visit Mecca at least once in our lives.”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank fill-bank-1: words = ['prayer', 'proud', 'river', 'stairs', 'trick']
+bank fill-bank-2: words = ['castle', 'fasting', 'foundation', 'shrine', 'wealth']
+[fill-1-1] (book, p. 2) Khalid ibn Zayd climbed the ___ that circled the outside of the tower.
+   -> ['stairs']
+[fill-1-2] (book, p. 4) Muslims, however, believe ___ can take place anywhere.
+   -> ['prayer']
+[fill-1-3] (book, p. 4) Khalid ibn Zayd was ___ of the service he performed.
+   -> ['proud']
+[fill-1-4] (book, p. 6) Yusuf knew it was a ___ question.
+   -> ['trick']
+[fill-2-1] (book, p. 8) “It was a ___ where various gods and idols were worshipped.”
+   -> ['shrine']
+[fill-2-2] (book, p. 9) That is the first pillar, or ___, of our faith.
+   -> ['foundation']
+[fill-2-3] (book, p. 9) “The third pillar,” Hassan continued, “is sharing ___ with the poor.
+   -> ['wealth']
+[fill-2-4] (book, p. 10) “The fourth pillar is ___,” Ishaq said.
+   -> ['fasting']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] (tg) What is Khalid ibn Zayd’s job?
+   model: Khalid ibn Zayd is a muezzin. He calls people to prayer.
+   mention: The name of his job. (p. 4)
+   mention: The call he gives five times a day. (p. 4)
+[qa-2] CORE (tg) Why do Muslims consider Mecca a holy city?
+   model: Mecca is the birthplace of Muhammad, the prophet of Islam.
+   mention: Mecca is the birthplace of Muhammad. (p. 4)
+   mention: You could also mention the Kaaba. (p. 4)
+[qa-3] CORE (tg) Who is Muhammad?
+   model: In Islam, Muhammad is considered God’s, or Allah’s, greatest messenger.
+   mention: Muslims honor him as God’s messenger. (p. 6)
+   mention: Muslims worship God alone. (p. 6)
+[qa-4] (tg) What was the Kaaba when Muhammad first started to spread his message? What is the Kaaba today?
+   model: The Kaaba was first a shrine where many gods were worshipped. Today it is the holiest place in Islam.
+   mention: What it was at first. (p. 8)
+   mention: What it is today. (p. 8)
+[qa-5] CORE (sample) Why was Muhammad’s message so unpopular at first?
+   model: He told people that there was only one God, Allah, and that they should not worship other gods or idols. The people did not like that because they had lots of gods and put statues of them in the Kaaba.
+   mention: What he said about God. (p. 8)
+   mention: What the people worshipped. (p. 8)
+[qa-6] CORE (tg) What are the Five Pillars of Islam?
+   model: The Five Pillars are: belief that there is only one God; prayer five times a day; giving to the poor; fasting during Ramadan; and making a pilgrimage to Mecca, or hajj.
+   mention: Belief, prayer, and giving to the poor. (p. 9)
+   mention: Fasting and pilgrimage. (p. 10-11)
+
+== DEEP QUESTIONS ==
+[why] Why did many people dislike what Muhammad told them about God?
+   premise: He told them they should not worship other gods or idols. (p. 8)
+   premise: The people did not like that because they had lots of gods and put statues of them in the Kaaba. (p. 8)
+   starter: Many people disliked his message because...
+   checklist: He said there was only one God. (p. 8)
+   checklist: The people had lots of gods and statues. (p. 8)
+   talk: Why can it be hard for people to change what they believe?
+[compare] How was the Kaaba different before and after it became the holiest place in Islam?
+   premise: It was a shrine where various gods and idols were worshipped. (p. 8)
+   premise: Today only God is worshipped there. (p. 8)
+   starter: Before, the Kaaba was... Today, it is...
+   checklist: Various gods were worshipped there before. (p. 8)
+   checklist: Only God is worshipped there today. (p. 8)
+   talk: Can you think of another place that is used in a new way today?
+[whatif] What might have changed for Khalid’s neighbors if nobody had called them to prayer?
+   premise: Five times a day he climbed the tall tower and called people to prayer. (p. 4)
+   premise: Muslims believe prayer can take place anywhere. (p. 4)
+   starter: Without the call, his neighbors might...
+   checklist: Maybe they would need another way to know when to pray. (p. 4)
+   checklist: Maybe they would still pray, because prayer can take place anywhere. (p. 4)
+   talk: What sounds or signals tell you what time it is?
+[judge] What helped Yusuf more in class: listening well or speaking with confidence?
+   premise: “You have listened well, Yusuf,” said the teacher. (p. 8)
+   premise: Yusuf answered with confidence. (p. 6)
+   starter: I think... helped him more because...
+   checklist: Use the teacher’s praise for listening. (p. 8)
+   checklist: Use how Yusuf answered. Either opinion can work. (p. 6)
+   talk: Which one is harder for you? Why?
+
+== PANELS ==
+--- panel 1 (Reader p. 2)
+  caption: It is just after noon in Cairo, Egypt, in the year 1082 CE. Khalid ibn Zayd climbs the stairs that circle the outside of a tall tower.
+  alt text: Khalid climbs the stairs around the outside of a tall tower above Cairo.
+  Khalid: 175 steps! I do not count them anymore.
+--- panel 2 (Reader p. 2)
+  caption: Khalid reaches the top. He raises his hands beside his head, takes a deep breath, and calls his neighbors to prayer. The tower is a minaret, and Khalid is a muezzin.
+  alt text: Khalid stands at the top of the minaret with his hands raised beside his head and calls out.
+  Khalid: Neighbors, come to prayer!
+--- panel 3 (Reader p. 2)
+  caption: The worshippers get ready with care. They take off their shoes, cover their heads, and face a small arch cut into the wall.
+  alt text: Barefoot worshippers with covered heads stand in a row facing a small arch in the wall.
+  A worshipper: Shoes off, heads covered. Now we are ready.
+--- panel 4 (Reader p. 4)
+  caption: The worshippers pray in Arabic, “Allahu Akbar,” which means “God is great!” Then they kneel and bow their heads to the ground.
+  alt text: Worshippers kneel in a row and bow their heads to the ground.
+  The worshippers: Allahu Akbar. God is great!
+--- panel 5 (Reader p. 4)
+  caption: Many Muslims pray in a mosque. But Muslims believe they can pray anywhere. Wherever they are, they face toward Mecca.
+  alt text: Two travelers kneel in prayer in the open desert beside a resting camel.
+  A traveler: No mosque is near, but we can still pray.
+--- panel 6 (Reader p. 4)
+  caption: Find Mecca on the map. It is on the Arabian Peninsula, in the country we now call Saudi Arabia.
+  alt text: A map of the Arabian Peninsula with pins for Mecca and Cairo.
+  Map guide: Find pin 1. That is Mecca!
+--- panel 7 (Reader p. 4)
+  caption: Mecca is the holiest city for Muslims because Muhammad, the prophet of Islam, was born there. The Kaaba is there too. Muslims make a pilgrimage, or hajj, to it.
+  alt text: Pilgrims in white walk around the Kaaba in Mecca.
+  A pilgrim: I have come so far to see the Kaaba.
+--- panel 8 (Reader p. 6)
+  caption: Khalid’s son, Yusuf, goes to a madrasa, or Islamic school. He learns to read Arabic and to live by the Koran, the sacred scripture of Islam.
+  alt text: Yusuf walks into his schoolroom carrying a closed book as his teacher welcomes him.
+  Yusuf: Noon prayers are over. Back to class!
+--- panel 9 (Reader p. 6)
+  caption: The teacher greets the class with a wish for peace. The students answer together.
+  alt text: The teacher greets four boys sitting on a mat in the schoolroom.
+  The teacher: Peace be upon you.
+  The students: And on you be peace.
+--- panel 10 (Reader p. 6)
+  caption: The teacher asks why Muslims worship Muhammad. It is a trick question! Yusuf explains that Muslims honor Muhammad as God’s greatest messenger, but they worship God alone.
+  alt text: Yusuf confidently answers his smiling teacher.
+  The teacher: Why do we Muslims worship Muhammad, peace be upon him?
+  Yusuf: We honor him, sir. We worship God alone.
+--- panel 11 (Reader p. 6-7)
+  caption: Yusuf says the angel Gabriel came to Muhammad in a vision and told him to recite a verse. Muslims believe the angel visited Muhammad in a cave outside of Mecca.
+  alt text: Soft light glows from an empty cave on a desert hillside at night.
+  Yusuf: He was afraid. But the angel said he was God’s messenger.
+--- panel 12 (Reader p. 8)
+  caption: Did Muhammad begin right away? No. Yusuf says the angel came again and again until Muhammad began to preach God’s message. The teacher praises Yusuf for listening well.
+  alt text: Yusuf bows slightly and smiles as his teacher praises him.
+  The teacher: You have listened well, Yusuf.
+--- panel 13 (Reader p. 8)
+  caption: Next, the teacher asks Ali whether people listened to Muhammad. Ali says only a few of Muhammad’s family and friends believed him at first.
+  alt text: Tall Ali speaks thoughtfully while Yusuf listens beside him.
+  Ali: At first, only a few people believed him.
+--- panel 14 (Reader p. 8)
+  caption: Muhammad said there was only one God, Allah. Many people did not like that. They had lots of gods and kept statues of them in the Kaaba. Today only God is worshipped there.
+  alt text: Five old carved statues stand along the wall of a dim shrine.
+  Ali: The people kept statues of their gods in the Kaaba.
+--- panel 15 (Reader p. 9)
+  caption: A pillar holds something up. Muslims have five pillars, or foundations, of their faith. The first is belief in one God, with Muhammad as God’s last messenger.
+  alt text: The teacher holds up one finger as he explains the first pillar.
+  The teacher: We believe only in God. That is the first pillar.
+--- panel 16 (Reader p. 9)
+  caption: Hassan names the second pillar: prayer. Muslims pray five times a day, from before sunrise until night.
+  alt text: A man kneels in prayer on a rooftop before sunrise.
+  Hassan: The second pillar is prayer, five times a day.
+--- panel 17 (Reader p. 9)
+  caption: The third pillar is sharing wealth with the poor. It is called zakat. Muhammad taught that Muslims must help people in need.
+  alt text: A merchant gives coins to an older woman in need.
+  Hassan: The third pillar is sharing wealth with the poor.
+--- panel 18 (Reader p. 10)
+  caption: Ishaq names the fourth pillar: fasting. During the month of Ramadan, Muslims do not eat or drink between sunrise and sunset.
+  alt text: A family waits beside food that nobody has touched while the sun is still up.
+  Ishaq: In Ramadan we do not eat or drink until sunset.
+--- panel 19 (Reader p. 10-11)
+  caption: Ishaq thinks hard, and then he remembers! The fifth pillar is a pilgrimage to Mecca. Muslims should go at least once in their lives, if they are able.
+  alt text: Travelers with camels cross the desert on a pilgrimage.
+  Ishaq: If we are able, we should visit Mecca once in our lives.
+--- panel 20 (Reader p. 11)
+  caption: The teacher is proud of his students. Today, Islamic schools much like this one are found in many parts of the world, including Egypt, Nigeria, India, France, and the United States.
+  alt text: The proud teacher sits with his four smiling students.
+  The teacher: You all have answered well today.
+--- vocabulary minaret: a high tower on a mosque, from which Muslims may be called to prayer
+--- vocabulary muezzin: a religious official who calls Muslims to prayer
+--- vocabulary mosque: a place of worship for Muslims
+--- vocabulary prophet: someone chosen by God to bring a message to people
+--- vocabulary pilgrimage: a journey undertaken for a religious purpose
+--- vocabulary vision: an image in one’s mind or imagination that others cannot see
+--- vocabulary verse: a part of a poem, song, or religious text, such as the Bible, or rhymed prose, such as the Koran
+--- vocabulary idol: an object, such as a statue or carving, that represents a god and is worshipped
+--- vocabulary shrine: a place considered holy because it is associated with a religious person or saint
+--- vocabulary ramadan: a holy month in the Islamic calendar when Muslims fast from sunrise to sunset
+--- map mecca title: Map key: Mecca, on the Arabian Peninsula (the shaded area; the outline is approximate)
+--- map mecca pin 1: Mecca, the holiest city in Islam, in present-day Saudi Arabia
+--- map mecca pin 2: Cairo, Egypt, where Khalid and Yusuf live
+--- true/false 1: The tower had 175 steps in all. True. There were 175 steps in all. (p. 2)
+--- true/false 2: “Allahu Akbar” means “Peace be upon you.” Fib. “Allahu Akbar” means “God is great!” (p. 4)
+--- true/false 3: When Muslims pray, they face toward Mecca. True. Mecca is an important city in Islam. (p. 4)
+--- true/false 4: Yusuf learned how to read Greek at the madrasa. Fib. He learned how to read Arabic. (p. 6)
+--- true/false 5: Yusuf said the angel who came to Muhammad was Gabriel. True. The angel Gabriel came to him in a vision. (p. 6)
+--- true/false 6: Belief in one God is the third pillar of Islam. Fib. It is the first pillar. The third pillar is sharing wealth with the poor. (p. 9)
+--- true/false 7: During Ramadan, Muslims fast between sunset and sunrise. Fib. They fast between sunrise and sunset. (p. 10)
+--- true/false 8: Muslims who are able should visit Mecca at least once in their lives. True. The pilgrimage to Mecca is the fifth pillar. (pp. 10–11)
+--- big question: Muhammad is the prophet of Islam. Muslims believe he was God’s messenger, and the last of God’s messengers. They honor him, but they worship God alone.
+--- big question reason: The prophet of Islam He was born in Mecca, the holiest city for Muslims.
+--- big question reason: God’s messenger Muslims honor him as God’s greatest messenger. They worship God alone.
+--- big question reason: The last messenger Muslims believe he is the last messenger of God.
+--- timeline: 610 In 610 CE, Muhammad had his first vision of an angel speaking to him as God’s messenger.
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  neg tf-1: The sentence says Khalid no longer counted the steps; its first half states plainly that there were 175 steps in all.
+  comicSays speakers (confirm each is one person): Ali, Hassan, Ishaq, Khalid, The teacher, Yusuf
+  count pictures: The user chose about 20 pictures per chapter for this unit (2026-12-06) to limit picture-making cost; every Reader section is still covered, and the questions and games keep the full standard.
+  num 610: Date printed on the official Chapter 1 Timeline Card (TL PDF7).

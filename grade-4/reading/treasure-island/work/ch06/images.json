@@ -1,0 +1,209 @@
+{
+ "01-doctor-at-hall": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:55:07"
+ },
+ "02-library-fire": {
+  "note": "The squire has curly light-grey hair and a burgundy-red coat.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "03-moving-eyebrows": {
+  "note": "The squire has curly light-grey hair and a burgundy-red coat.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "04-dance-tells-story": {
+  "note": "The squire has curly light-grey hair and a burgundy-red coat.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "05-bravo-for-mother": {
+  "note": "The squire has curly light-grey hair and a burgundy-red coat.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "06-jim-has-packet": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:59:30"
+ },
+ "07-pigeon-pie": {
+  "note": "The squire has curly light-grey hair and a burgundy-red coat.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "08-flints-reputation": {
+  "note": "The squire has curly light-grey hair and a burgundy-red coat.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "09-offer-of-a-ship": {
+  "note": "The squire has curly light-grey hair and a burgundy-red coat.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "10-cutting-stitches": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:59:30"
+ },
+ "11-book-and-paper": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:59:30"
+ },
+ "12-over-the-shoulder": {
+  "note": "The squire has curly light-grey hair and a burgundy-red coat.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "13-scraps-of-writing": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:59:30"
+ },
+ "14-dates-and-sums": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:59:30"
+ },
+ "15-one-account-entry": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T15:59:30"
+ },
+ "16-places-and-positions": {
+  "note": "The squire has curly light-grey hair and a burgundy-red coat.",
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "17-nearly-twenty-years": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "18-bones-his-pile": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "19-squires-explanation": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "20-rank-and-money": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 2,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "21-paper-opened": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "22-safe-anchorage": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "23-shape-and-size": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "24-harbors-and-spyglass": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "25-three-red-crosses": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "26-directions-on-back": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "27-delight-and-confusion": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "28-bristol-tomorrow": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "29-voyage-roles": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "30-three-more-companions": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "31-one-worry": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "32-others-want-treasure": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ },
+ "33-silent-promise": {
+  "provider": "unit",
+  "status": "accepted",
+  "tries": 1,
+  "ts": "2026-12-06T16:09:37"
+ }
+}

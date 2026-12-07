@@ -1,0 +1,431 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Where has Dr. Livesey gone for the evening?
+   * To the Hall with the squire
+     To the inn
+     To Bristol docks
+     To a ship at sea
+   evidence: His maid told us that he had gone to the Hall to pass the evening with the squire.
+   explanation shown to the child: He has gone to the Hall to pass the evening with the squire. (p. 37).
+[mc-2] Where are the doctor and squire sitting?
+     In a kitchen
+   * On either side of a bright fire in the library
+     On a ship’s deck
+     Under a bridge
+   evidence: When we arrived there, the servant showed us into the library where the squire and Dr. Livesey sat on either side of a bright fire.
+   explanation shown to the child: They sit in the library on either side of a bright fire. (p. 37).
+[mc-3] What does Dr. Livesey do when he hears about Jim’s mother?
+     Draws his sword
+     Rings a bell
+   * Slaps his thigh
+     Runs outside
+   evidence: When they heard how my mother went back to the inn, Dr. Livesey slapped his thigh, and the squire cried, “Bravo!”
+   explanation shown to the child: Dr. Livesey slaps his thigh in approval. (p. 38).
+[mc-4] What does Jim eat for supper?
+     Fish soup
+     Roast beef
+     Bread and cheese
+   * A big pigeon pie
+   evidence: A big pigeon pie was brought in and I made a hearty supper, while Mr. Dance was further complimented and dismissed.
+   explanation shown to the child: Jim makes a hearty supper of pigeon pie. (p. 38).
+[mc-5] Where does the squire offer to fit out a ship?
+   * Bristol
+     The hamlet
+     Caracas
+     Black Hill Cove
+   evidence: “If we have the clue you talk about,” said the squire, “I will fit out a ship in Bristol, and take you and Hawkins along, and have that treasure if I search a year.”
+   explanation shown to the child: He offers to fit out a ship in Bristol if they have a clue. (p. 39).
+[mc-6] What does the doctor use to cut the packet’s stitches?
+     A pocket knife
+   * His medical scissors
+     A sword
+     A broken shell
+   evidence: It was sewn together, and the doctor had to cut the stitches with his medical scissors.
+   explanation shown to the child: The doctor cut the stitches with his medical scissors. (p. 39).
+[mc-7] Which two things are inside the packet?
+     A watch and compass
+     A key and a knife
+   * A book and a sealed paper
+     A coin and a shell
+   evidence: It contained two things – a book and a sealed paper.
+   explanation shown to the child: It contains a book and a sealed paper. (p. 39).
+[mc-8] What appears between the dates and sums in the entries?
+     A row of letters
+     Pictures of birds
+     Names of doctors
+   * A varying number of crosses
+   evidence: There was a date at one end of the line and at the other a sum of money, with a varying number of crosses between the two.
+   explanation shown to the child: There is a varying number of crosses between the date and sum of money. (p. 39).
+[mc-9] About how long does the account record last?
+   * Nearly twenty years
+     One week
+     Three months
+     Two days
+   evidence: The record lasted over nearly twenty years, the amount of the separate entries growing larger as time went on, and at the end a grand total had been made out and these words appended: “Bones, his pile.”
+   explanation shown to the child: The record lasts over nearly twenty years. (p. 40).
+[mc-10] What has been made out at the end of the record?
+     A recipe
+   * A grand total
+     A song
+     A ship’s portrait
+   evidence: The record lasted over nearly twenty years, the amount of the separate entries growing larger as time went on, and at the end a grand total had been made out and these words appended: “Bones, his pile.”
+   explanation shown to the child: A grand total has been made out at the end. (p. 40).
+[mc-11] What does the squire say the account crosses stand for?
+     Birthday gifts
+     Doctor’s visits
+   * Ships or towns they sank or plundered
+     Meals bought at the inn
+   evidence: “This is his account book,” cried the squire. “These crosses stand for the ships or towns they sank or plundered.
+   explanation shown to the child: The squire says the crosses stand for ships or towns they sank or plundered. (p. 40).
+[mc-12] What falls out when the doctor opens the paper?
+     A gold necklace
+     A pistol
+     A compass
+   * The map of an island
+   evidence: The doctor opened the paper with great care, and there fell out the map of an island, with latitude and longitude, soundings, names of hills, bays, and inlets, and every particular needed to bring a ship to a safe anchorage upon its shores.
+   explanation shown to the child: The map of an island falls out. (p. 40).
+[mc-13] About how large is the island?
+   * Nine miles long and five across
+     One mile from tip to tip
+     A hundred miles from coast to coast
+     The size of a small garden
+   evidence: It was about nine miles long and five across, shaped like a fat dragon standing up, had two fine landlocked harbors, and a hill in the center marked the Spyglass.
+   explanation shown to the child: It is about nine miles long and five across. (p. 40).
+[mc-14] What is the hill in the center marked?
+     The Hall
+   * The Spyglass
+     The Admiral Benbow
+     Caracas
+   evidence: It was about nine miles long and five across, shaped like a fat dragon standing up, had two fine landlocked harbors, and a hill in the center marked the Spyglass.
+   explanation shown to the child: The central hill is marked the Spyglass. (p. 40).
+[mc-15] Where are the three red crosses?
+     All beside the southern shore
+     All around the central hill
+   * Two in the north and one in the southwest
+     Two in the east and one in the southeast
+   evidence: There were several additions of a later date, but above all, three crosses of red ink – two on the north part of the island, one in the southwest, and, beside this last, in the same red ink, and in a small, neat hand, very different from the captain’s tottery characters, these words: Bulk of treasure here.
+   explanation shown to the child: Two crosses are in the north and one is in the southwest. (p. 40-42).
+[mc-16] How does the writing seem to Jim?
+     Plain and familiar
+     Funny
+     Boring
+   * Incomprehensible
+   evidence: Brief as it was, and to me, incomprehensible, it filled the squire and Dr. Livesey with delight.
+   explanation shown to the child: Jim finds it incomprehensible while the gentlemen are delighted. (p. 42).
+[mc-17] When does the squire say he will start for Bristol?
+   * Tomorrow
+     After a month
+     At once before supper
+     Next winter
+   evidence: “Tomorrow I start for Bristol,” said the squire.
+   explanation shown to the child: The squire says he will start tomorrow. (p. 42).
+[mc-18] What role does the squire assign to Jim?
+     Admiral
+   * Cabin boy
+     Ship’s doctor
+     Gamekeeper
+   evidence: Hawkins shall come as cabin boy.
+   explanation shown to the child: Hawkins shall come as cabin boy. (p. 42).
+[mc-19] Which three people does the squire say they will take?
+     Dance, Pew, and Black Dog
+     The maid, Taylor, and Jim’s mother
+   * Redruth, Joyce, and Hunter
+     Flint, Blackbeard, and Bones
+   evidence: We’ll take Redruth, Joyce, and Hunter.
+   explanation shown to the child: He names Redruth, Joyce, and Hunter. (p. 42).
+[mc-20] Who does the doctor say will stick together?
+     The squire and Flint
+     Dance and the maid
+     Hunter and Pew
+   * Jim and Dr. Livesey
+   evidence: Jim and I shall stick together.
+   explanation shown to the child: The doctor says that Jim and he shall stick together. (p. 43).
+
+== FACT OR FIB ==
+[tf-1] The squire and doctor sit in the Hall’s library.  -> True   evidence: When we arrived there, the servant showed us into the library where the squire and Dr. Livesey sat on either side of a bright fire.
+[tf-2] The squire cries “Bravo!” when he hears about Jim’s mother.  -> True   evidence: When they heard how my mother went back to the inn, Dr. Livesey slapped his thigh, and the squire cried, “Bravo!”
+[tf-3] The doctor opens the sewn packet with a sword.  -> False   evidence: The doctor laid the bundle before him on the table. It was sewn together, and the doctor had to cut the stitches with his medical scissors.
+[tf-4] The packet contains a book and a sealed paper.  -> True   evidence: It contained two things – a book and a sealed paper.
+[tf-5] The account record covers nearly twenty years.  -> True   evidence: The record lasted over nearly twenty years, the amount of the separate entries growing larger as time went on, and at the end a grand total had been made out and these words appended: “Bones, his pile.”
+[tf-6] The island is about five miles long and nine across.  -> False   evidence: It was about nine miles long and five across, shaped like a fat dragon standing up, had two fine landlocked harbors, and a hill in the center marked the Spyglass.
+[tf-7] Two red crosses are in the north and one in the southwest.  -> True   evidence: There were several additions of a later date, but above all, three crosses of red ink – two on the north part of the island, one in the southwest, and, beside this last, in the same red ink, and in a small, neat hand, very different from the captain’s tottery characters, these words: Bulk of treasure here.
+[tf-8] The squire assigns Jim the role of ship’s doctor.  -> False   evidence: Hawkins shall come as cabin boy. You, Livesey, are ship’s doctor. I am admiral.
+[tf-9] The squire plans to take Redruth, Joyce, and Hunter.  -> True   evidence: We’ll take Redruth, Joyce, and Hunter.
+[tf-10] The squire promises to tell everyone about the discovery.  -> False   evidence: “I’ll be as silent as the grave,” said the squire.
+
+== ORDER ==
+  The maid tells them the doctor is at the Hall.
+     evidence: We rode hard till we drew up before Dr. Livesey’s door. His maid told us that he had gone to the Hall to pass the evening with the squire.
+  Dance tells the two gentlemen his story.
+     evidence: The supervisor stood straight and stiff and told his story. The two gentlemen leaned forward and forgot to smoke their pipes in their interest.
+  Jim eats pigeon pie.
+     evidence: A big pigeon pie was brought in and I made a hearty supper, while Mr. Dance was further complimented and dismissed.
+  The doctor cuts the packet’s stitches.
+     evidence: The doctor laid the bundle before him on the table. It was sewn together, and the doctor had to cut the stitches with his medical scissors.
+  They look through the book.
+     evidence: The squire and I peered over the doctor’s shoulder as he opened the book.
+  The doctor opens the sealed paper.
+     evidence: The doctor opened the paper with great care, and there fell out the map of an island, with latitude and longitude, soundings, names of hills, bays, and inlets, and every particular needed to bring a ship to a safe anchorage upon its shores.
+  The squire promises to keep silent.
+     evidence: “I’ll be as silent as the grave,” said the squire.
+
+== CAUSE -> EFFECT ==
+  The squire’s eyebrows move readily.  =>  This gives him a look of temper.
+     evidence: His eyebrows moved readily, and this gave him a look of temper.
+  They hear how Jim’s mother went back to the inn.  =>  The doctor slaps his thigh and the squire cries Bravo.
+     evidence: When they heard how my mother went back to the inn, Dr. Livesey slapped his thigh, and the squire cried, “Bravo!”
+  The bundle is sewn together.  =>  The doctor has to cut the stitches with medical scissors.
+     evidence: It was sewn together, and the doctor had to cut the stitches with his medical scissors.
+
+== BOOK QUOTES ("real words") ==
+[quote-squire-tomorrow] "Tomorrow I start for Bristol," said by The squire (p. 42)
+   attribution sentence: “Tomorrow I start for Bristol,” said the squire.
+[quote-doctor-agrees] "I’ll go with you," said by The doctor (p. 42)
+   attribution sentence: “I’ll go with you,” said the doctor.
+[quote-squire-silent] "I’ll be as silent as the grave," said by The squire (p. 43)
+   attribution sentence: “I’ll be as silent as the grave,” said the squire.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank fill-bank-1: words = ['book', 'fire', 'library', 'scissors', 'total']
+bank fill-bank-2: words = ['Bristol', 'alone', 'boy', 'pigeon', 'silent']
+[fill-2] (book, p. 37) When we arrived there, the servant showed us into the ___ where the squire and Dr. Livesey sat on either side of a bright fire.
+   -> ['library']
+[fill-10] (book, p. 39) It was sewn together, and the doctor had to cut the stitches with his medical ___.
+   -> ['scissors']
+[fill-11] (book, p. 39) It contained two things – a ___ and a sealed paper.
+   -> ['book']
+[fill-17] (book, p. 40) The record lasted over nearly twenty years, the amount of the separate entries growing larger as time went on, and at the end a grand ___ had been made out and these words appended: “Bones, his pile.”
+   -> ['total']
+[fill-28] (book, p. 42) “Tomorrow I start for ___,” said the squire.
+   -> ['Bristol']
+[fill-29] (book, p. 42) Hawkins shall come as cabin ___.
+   -> ['boy']
+[fill-32] (book, p. 43) None of us should go ___.
+   -> ['alone']
+[fill-33] (book, p. 43) “I’ll be as ___ as the grave,” said the squire.
+   -> ['silent']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) How do the doctor and the squire show their approval of Jim's mother's courage and determination?
+   model: The doctor slaps his thigh and the squire cries, "Bravo!"
+   mention: The doctor slaps his thigh. (p. 38)
+   mention: The squire cries Bravo. (p. 38)
+   TEACHER GUIDE ORIGINAL: 1. How do the doctor and the squire show their approval of Jim's mother's courage and determination? The doctor slaps his thigh and the squire cries, "Bravo!"
+[qa-2] CORE (tg) What are some of the outstanding features of the island on the map?
+   model: A safe anchorage, a hill called "The Spyglass," three crosses of red ink, the notation "Bulk of treasure here."
+   mention: A safe anchorage and the Spyglass hill. (p. 40)
+   mention: The three red crosses and the treasure words. (p. 40-42)
+   TEACHER GUIDE ORIGINAL: 2. What are some of the outstanding features of the island on the map? A safe anchorage, a hill called "The Spyglass," three crosses of red ink, the notation "Bulk of treasure here."
+[qa-3] CORE (tg) What will be Jim Hawkins' role in the project?
+   model: He'll be the cabin boy.
+   mention: Jim will come as cabin boy. (p. 42)
+   mention: The squire names the role for Hawkins. (p. 42)
+   TEACHER GUIDE ORIGINAL: 3. What will be Jim Hawkins' role in the project? He'll be the cabin boy.
+[qa-4] CORE (sample) Why must they keep the map and their planned voyage a secret?
+   model: Other men know about the paper and are determined to get the money. The doctor says none of the party should go alone or tell what they have found. He is afraid the squire will talk too much.
+   mention: Other men know about the paper and want the money. (p. 42-43)
+   mention: The doctor says to go together and keep silent. (p. 43)
+   TEACHER GUIDE ORIGINAL: 4. Why must they keep the map and their planned voyage a secret?
+
+== DEEP QUESTIONS ==
+[why] Why does the doctor insist on secrecy and staying together?
+   premise: These fellows who attacked the inn tonight, and the rest who stayed aboard the lugger, are bound that they’ll get that money. None of us should go alone. Jim and I shall stick together. You take Joyce and Hunter to Bristol, and not one of us must breathe a word of what we’ve found.” (p. 42-43)
+   starter: The doctor is worried because...
+   checklist: Others know of the paper and want the money. (p. 42-43)
+   checklist: The doctor’s plans for going together and staying silent. (p. 43)
+   talk: Explain how each precaution responds to the danger he names.
+[compare] How do Jim and the two gentlemen respond differently to the map’s directions?
+   premise: it filled the squire and Dr. Livesey with delight. (p. 42)
+   starter: To Jim the writing is... while the gentlemen...
+   checklist: Jim cannot understand the writing. (p. 42)
+   checklist: The squire and doctor are delighted. (p. 42)
+   talk: What does this difference show about what Jim understands at this moment?
+[whatif] What might happen if the squire talks openly about the map?
+   premise: “You,” replied the doctor, “for you cannot hold your tongue. Others know of this paper. (p. 42)
+   premise: These fellows who attacked the inn tonight, and the rest who stayed aboard the lugger, are bound that they’ll get that money. None of us should go alone. Jim and I shall stick together. You take Joyce and Hunter to Bristol, and not one of us must breathe a word of what we’ve found.” (p. 42-43)
+   starter: If the squire tells people, the other men might...
+   checklist: You considered what the men who want the money might learn. (p. 42-43)
+   checklist: You used the doctor’s warning to support a possibility. (p. 42-43)
+   talk: This is a prediction. The chapter ends with a promise, not proof of what will happen.
+[judge] Is the squire wise to promise that finding the treasure will be easy? Use two details.
+   premise: We’ll take Redruth, Joyce, and Hunter. We’ll have no difficulty in finding the spot, and money to roll in, ever after.” (p. 42)
+   premise: These fellows who attacked the inn tonight, and the rest who stayed aboard the lugger, are bound that they’ll get that money. None of us should go alone. Jim and I shall stick together. You take Joyce and Hunter to Bristol, and not one of us must breathe a word of what we’ve found.” (p. 42-43)
+   starter: I think his promise is... because...
+   checklist: The squire’s confident promise about finding the spot. (p. 42)
+   checklist: The doctor’s warning about other men who want the money. (p. 42-43)
+   talk: You may be hopeful or doubtful. Keep the squire’s promise separate from a guaranteed result.
+
+== PANELS ==
+--- panel 1 (Reader p. 37)
+  caption: At the doctor’s door, Jim and Dance learn that Dr. Livesey has gone to the Hall to visit the squire.
+  alt text: The doctor’s maid directs Jim and Dance to the Hall.
+  Jim: The doctor is at the Hall.
+--- panel 2 (Reader p. 37)
+  caption: A servant shows them into the Hall’s library. The squire and doctor sit on either side of a bright fire.
+  alt text: A servant brings Jim and Dance into the library.
+  Jim: They were beside a bright fire.
+--- panel 3 (Reader p. 37)
+  caption: The tall squire has a rough-and-ready face. His moving eyebrows give him a look of temper.
+  alt text: The squire’s moving eyebrows give his face an expressive look.
+  Jim: His eyebrows gave him a look of temper.
+--- panel 4 (Reader p. 38)
+  caption: Dance stands straight and stiff to tell his story. The two gentlemen lean forward, absorbed in listening.
+  alt text: Dance tells his story to the interested doctor and squire.
+  Jim: They leaned forward to listen.
+--- panel 5 (Reader p. 38)
+  caption: They approve of Jim’s mother returning to the inn. The doctor slaps his own thigh, and the squire cries “Bravo!”
+  alt text: The doctor and squire warmly approve of Jim’s mother’s courage.
+  The squire: Bravo!
+--- panel 6 (Reader p. 38)
+  caption: Dr. Livesey asks whether Jim has what the men wanted. Jim answers that he does.
+  alt text: Jim shows the doctor the closed packet.
+  Jim: Here it is, sir.
+--- panel 7 (Reader p. 38)
+  caption: Jim eats a hearty supper of pigeon pie. Dance is praised again and dismissed.
+  alt text: Jim eats pie while Dance prepares to leave.
+  Jim: I made a hearty supper.
+--- panel 8 (Reader p. 39)
+  caption: The squire has heard of Flint and calls him the most bloodthirsty buccaneer that sailed. He says even Blackbeard was a child beside him.
+  alt text: The squire tells Jim and the doctor about Flint’s reputation.
+  The squire: Flint was a terrible buccaneer.
+--- panel 9 (Reader p. 39)
+  caption: If the packet holds a clue, the squire promises to fit out a ship in Bristol and seek the treasure.
+  alt text: The squire eagerly promises a ship if they have the clue.
+  The squire: If we have the clue, I will fit out a ship.
+--- panel 10 (Reader p. 39)
+  caption: The packet is sewn shut. The doctor uses his medical scissors to cut the stitches.
+  alt text: The doctor cuts the packet’s stitches with scissors.
+  Jim: The doctor cut the stitches.
+--- panel 11 (Reader p. 39)
+  caption: Inside are two things: a book and a sealed paper.
+  alt text: The packet contains a closed book and one sealed paper.
+  Jim: A book and a sealed paper.
+--- panel 12 (Reader p. 39)
+  caption: The doctor opens the book. Jim and the squire peer over his shoulder.
+  alt text: Jim and the squire look over the doctor’s shoulder at the book.
+  Jim: We peered over his shoulder.
+--- panel 13 (Reader p. 39)
+  caption: The first page has scraps of writing, including “Billy Bones his fancy.” Most words are hard to understand.
+  alt text: Jim studies the captain’s difficult writing.
+  Jim: Most words were hard to understand.
+--- panel 14 (Reader p. 39)
+  caption: The following pages contain dates, sums of money, and crosses between them.
+  alt text: The doctor turns a page while Jim studies the account book.
+  Jim: Dates, sums, and crosses filled the pages.
+--- panel 15 (Reader p. 39-40)
+  caption: One entry is dated June 12, 1745. It records seventy pounds and six crosses; this is an old account date.
+  alt text: The doctor points to one entry in the account book.
+  Jim: One entry had six crosses.
+--- panel 16 (Reader p. 40)
+  caption: A few entries name a place, such as “Off Caracas.” Others include latitude and longitude.
+  alt text: The squire and doctor study the place information in the record.
+  Jim: Some entries gave a place or position.
+--- panel 17 (Reader p. 40)
+  caption: The record covers nearly twenty years. The separate amounts grow larger over time.
+  alt text: Jim watches the doctor examine the long record.
+  Jim: The record covered nearly twenty years.
+--- panel 18 (Reader p. 40)
+  caption: At the end is a grand total with the words “Bones, his pile.”
+  alt text: The doctor reaches the end of the account book.
+  Jim: A grand total ended the record.
+--- panel 19 (Reader p. 40)
+  caption: The squire calls it an account book. He says the crosses stand for ships or towns they sank or plundered.
+  alt text: The squire explains what he thinks the account crosses mean.
+  The squire: I take the crosses to mean raids.
+--- panel 20 (Reader p. 40)
+  caption: The squire thinks the rising sums show Bones rising in rank. Then he is ready for the other thing in the packet, the sealed paper.
+  alt text: The squire turns attention from the book to the sealed paper.
+  The squire: And now, the other.
+--- panel 21 (Reader p. 40)
+  caption: The doctor carefully opens the paper. An island map falls out.
+  alt text: The doctor carefully opens the sealed paper.
+  Jim: An island map fell out.
+--- panel 22 (Reader p. 40)
+  caption: The map gives positions, depths, and coastal features. It has details for bringing a ship to a safe anchorage.
+  alt text: The doctor examines the map’s navigation information.
+  Jim: The map could guide a ship safely.
+--- panel 23 (Reader p. 40)
+  caption: Jim describes the island as about nine miles long and five across, shaped like a fat dragon standing up.
+  alt text: Jim considers the island’s shape and size.
+  Jim: About nine miles long and five across.
+--- panel 24 (Reader p. 40)
+  caption: It has two fine landlocked harbors and a central hill marked the Spyglass.
+  alt text: The two gentlemen study the island’s main features.
+  Jim: Two harbors and the Spyglass hill.
+--- panel 25 (Reader p. 40-42)
+  caption: There are three red crosses: two in the north and one in the southwest. The southwest one marks the bulk of the treasure.
+  alt text: Jim and the squire follow the doctor’s pointing hand.
+  Jim: The southwest cross marked the main treasure.
+--- panel 26 (Reader p. 42)
+  caption: Directions on the back refer to the north cache of silver and the arms in a sandhill. Jim cannot understand them.
+  alt text: Jim looks puzzled as the doctor studies the paper’s reverse.
+  Jim: I could not understand the directions.
+--- panel 27 (Reader p. 42)
+  caption: The writing is incomprehensible to Jim. It fills the squire and doctor with delight.
+  alt text: Jim is puzzled while the doctor and squire are delighted.
+  Jim: They were delighted; I was puzzled.
+--- panel 28 (Reader p. 42)
+  caption: The squire plans to leave for Bristol tomorrow. He boasts that they will have the best ship and crew in ten days.
+  alt text: The squire excitedly announces his plan to go to Bristol.
+  The squire: Tomorrow I will start for Bristol.
+--- panel 29 (Reader p. 42)
+  caption: He assigns Jim the cabin-boy role and Livesey the ship’s-doctor role. He calls himself admiral.
+  alt text: The squire assigns roles for the planned voyage.
+  The squire: Hawkins will come as cabin boy.
+--- panel 30 (Reader p. 42)
+  caption: The squire says they will take Redruth, Joyce, and Hunter. He expects the treasure search to be easy.
+  alt text: The squire names three more people for the expedition.
+  The squire: We will take Redruth, Joyce, and Hunter.
+--- panel 31 (Reader p. 42)
+  caption: The doctor agrees to go, but worries about the squire. He says the squire cannot hold his tongue.
+  alt text: The doctor warns the squire about speaking too freely.
+  Dr. Livesey: You must keep this secret.
+--- panel 32 (Reader p. 42-43)
+  caption: The doctor warns that the inn’s attackers and their companions want the money. He says nobody should go alone.
+  alt text: The doctor explains why they must stay together and keep the discovery secret.
+  Dr. Livesey: Stay together, and keep quiet about this.
+--- panel 33 (Reader p. 43)
+  caption: The squire promises to be as silent as the grave. Their plan now depends on keeping the discovery secret.
+  alt text: The squire promises the doctor that he will keep silent.
+  The squire: I promise to keep silent.
+--- vocabulary buccaneer: A pirate.
+--- vocabulary clue: A piece of information that helps solve a mystery.
+--- vocabulary sealed: Closed so the contents stay inside until it is opened.
+--- vocabulary latitude-longitude: Numbers that describe a position on Earth.
+--- vocabulary account-book: A book that records money received or owed.
+--- vocabulary plundered: Took goods by force.
+--- vocabulary anchorage: A place where a ship can anchor.
+--- vocabulary soundings: Measurements of water depth.
+--- vocabulary landlocked: Almost surrounded by land; here, the harbors are sheltered by land.
+--- vocabulary cache: A hidden store of supplies or valuables.
+--- vocabulary arms: Weapons.
+--- vocabulary incomprehensible: Impossible to understand.
+--- vocabulary cabin-boy: A young helper aboard a ship.
+--- true/false 1: The squire and doctor sit in the Hall’s library. True. They sit in the library on either side of a bright fire. (p. 37).
+--- true/false 2: The squire cries “Bravo!” when he hears about Jim’s mother. True. The squire cries “Bravo!” (p. 38).
+--- true/false 3: The doctor opens the sewn packet with a sword. Fib. He cut the stitches with his medical scissors. (p. 39).
+--- true/false 4: The packet contains a book and a sealed paper. True. It contains these two things. (p. 39).
+--- true/false 5: The account record covers nearly twenty years. True. The record lasts over nearly twenty years. (p. 40).
+--- true/false 6: The island is about five miles long and nine across. Fib. It is about nine miles long and five across. (p. 40).
+--- true/false 7: Two red crosses are in the north and one in the southwest. True. That is where the three red crosses appear. (p. 40-42).
+--- true/false 8: The squire assigns Jim the role of ship’s doctor. Fib. He says Hawkins will come as cabin boy; Livesey is ship’s doctor. (p. 42).
+--- true/false 9: The squire plans to take Redruth, Joyce, and Hunter. True. He names all three. (p. 42).
+--- true/false 10: The squire promises to tell everyone about the discovery. Fib. He promises to be as silent as the grave. (p. 43).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab buccaneer: Meaning written for this comic and checked in Reader context, printed p. 39.
+  vocab clue: Meaning written for this comic and checked in Reader context, printed p. 39.
+  vocab sealed: Meaning written for this comic and checked in Reader context, printed p. 39.
+  vocab latitude-longitude: Meaning written for this comic and checked in Reader context, printed p. 40.
+  vocab account-book: Meaning written for this comic and checked in Reader context, printed p. 40.
+  vocab plundered: Meaning written for this comic and checked in Reader context, printed p. 40.
+  vocab anchorage: Meaning written for this comic and checked in Reader context, printed p. 40.
+  vocab soundings: Meaning written for this comic and checked in Reader context, printed p. 40.
+  vocab landlocked: Meaning written for this comic and checked in Reader context, printed p. 40.
+  vocab cache: Meaning written for this comic and checked in Reader context, printed p. 42.
+  vocab cabin-boy: Meaning written for this comic and checked in Reader context, printed p. 42.
+  comicSays speakers (confirm each is one person): Dr. Livesey, Jim, Squire Trelawney

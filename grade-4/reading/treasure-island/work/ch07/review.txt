@@ -1,0 +1,398 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] Why does Dr. Livesey go to London?
+     To buy a larger schooner
+   * For a physician to take charge of his practice
+     To search for an old sailor
+     To collect a treasure map
+   evidence: The doctor had to go to London for a physician to take charge of his practice.
+   explanation shown to the child: A physician will take charge of his practice. (p. 46).
+[mc-2] Who looks after Jim at the Hall?
+     Blandly
+     Long John Silver
+   * Old Redruth, the gamekeeper
+     The squire’s mate
+   evidence: The squire was hard at work at Bristol, and I lived at the Hall under the charge of old Redruth, the gamekeeper, full of sea dreams.
+   explanation shown to the child: Jim lives under the charge of old Redruth, the gamekeeper. (p. 46).
+[mc-3] What does Jim remember in detail?
+     The crew’s wages
+     The doctor’s office
+     A song from Bristol
+   * The map
+   evidence: I brooded over the map, all the details of which I well remembered.
+   explanation shown to the child: Jim remembers all the details of the map. (p. 46).
+[mc-4] What is the schooner called?
+   * Hispaniola
+     Royal George
+     Admiral Benbow
+     Spyglass
+   evidence: Her name is Hispaniola.
+   explanation shown to the child: Her name is Hispaniola. (p. 47).
+[mc-5] Who helps Trelawney get the ship?
+     The apprentice
+   * His old friend Blandly
+     Jim’s mother
+     Redruth
+   evidence: I got her through my old friend Blandly.
+   explanation shown to the child: Trelawney got her through his old friend Blandly. (p. 47).
+[mc-6] How many men does the squire want for his crew?
+     Two men
+     Ten men
+   * Twenty men
+     A hundred men
+   evidence: At first, finding a crew troubled me. I wanted twenty men, and I had difficulty finding half a dozen, till fortune brought me the man I required.
+   explanation shown to the child: The squire writes that he wanted twenty men. (p. 47).
+[mc-7] What job does Trelawney give Silver?
+     Gamekeeper
+     Physician
+     Captain
+   * Ship’s cook
+   evidence: I was monstrously touched, and engaged him on the spot to be ship’s cook.
+   explanation shown to the child: The squire engages Silver as ship’s cook. (p. 47-48).
+[mc-8] How many already hired men does Silver get rid of?
+   * Two men
+     Twenty men
+     Half a dozen men
+     Every man
+   evidence: Long John even got rid of two men I had already engaged, showing me that they were just the sort of freshwater swabs we had to fear in an adventure of importance.
+   explanation shown to the child: Silver got rid of two men the squire had already engaged. (p. 48).
+[mc-9] When must they return to avoid Blandly sending another ship?
+     By the first spring storm
+   * By the end of August
+     Before the next full moon
+     At Christmas
+   evidence: P.S. Blandly is to send another ship after us if we don’t turn up by the end of August.
+   explanation shown to the child: Blandly is to send another ship if they do not turn up by the end of August. (p. 48).
+[mc-10] Who finds a competent mate?
+     The doctor
+     Jim
+   * Long John Silver
+     Redruth
+   evidence: Long John Silver unearthed a very competent mate.
+   explanation shown to the child: Long John Silver unearthed a very competent mate. (p. 48).
+[mc-11] Who will manage Silver’s inn?
+     The squire
+     Blandly
+     The captain
+   * His wife
+   evidence: He leaves his wife – a woman of color – to manage the inn.
+   explanation shown to the child: Silver leaves his wife to manage the inn. (p. 48).
+[mc-12] What does the squire add for Jim’s mother?
+   * A beautiful armchair
+     A brass telescope
+     A large sea chest
+     A new sailing boat
+   evidence: The squire had had everything repaired, and added a beautiful armchair for mother.
+   explanation shown to the child: The squire added a beautiful armchair for her. (p. 49).
+[mc-13] Whom does the squire find to help while Jim is away?
+     A physician
+   * An apprentice
+     A ship’s mate
+     An old pirate
+   evidence: He found her an apprentice to help while I was gone.
+   explanation shown to the child: He finds her an apprentice to help. (p. 49).
+[mc-14] What does seeing the apprentice make Jim think about?
+     The treasure’s weight
+     The price of the ship
+   * The home he is leaving
+     The captain’s commands
+   evidence: On seeing that boy I understood, for the first time, my situation. I had thought up to that moment of the adventures before me, not at all of the home that I was leaving. And now, at the sight of this clumsy stranger who was to stay here in my place, I had my first attack of tears.
+   explanation shown to the child: Jim thinks of the home he is leaving. (p. 49).
+[mc-15] How do Jim and Redruth travel to Bristol?
+     On foot the whole way
+     In a sailing boat
+     On horseback
+   * In the mail coach
+   evidence: The mail coach picked us up about dusk at the “Royal George” on the heath, and we arrived in Bristol after daybreak.
+   explanation shown to the child: The mail coach picks them up at dusk and they arrive after daybreak. (p. 49).
+[mc-16] What new smells does Jim notice?
+   * Tar and salt
+     Roses and apples
+     Smoke and spices
+     Rain and grass
+   evidence: The smell of tar and salt was something new.
+   explanation shown to the child: The smell of tar and salt is something new to him. (p. 51).
+[mc-17] When does Trelawney say they will sail?
+     At the end of August
+   * Tomorrow
+     After another month
+     That same night
+   evidence: While I was still in this delightful dream, we met Squire Trelawney, dressed like a sea officer, in stout blue cloth, with an excellent imitation of a sailor’s walk. “Here you are,” he cried, “and the doctor came last night from London. Bravo! The ship’s company is complete! We sail tomorrow!”
+   explanation shown to the child: Trelawney says they sail tomorrow. (p. 51).
+
+== FACT OR FIB ==
+[tf-1] Jim stays at the Hall under Redruth’s charge.  -> True   evidence: The squire was hard at work at Bristol, and I lived at the Hall under the charge of old Redruth, the gamekeeper, full of sea dreams.
+[tf-2] The schooner is called the Royal George.  -> False   evidence: The ship lies at anchor, ready for sea. You never imagined a sweeter schooner. A child might sail her. Her name is Hispaniola.
+[tf-3] Silver is hired as ship’s cook.  -> True   evidence: I was monstrously touched, and engaged him on the spot to be ship’s cook.
+[tf-4] Silver gets rid of twenty men already hired by the squire.  -> False   evidence: Long John even got rid of two men I had already engaged, showing me that they were just the sort of freshwater swabs we had to fear in an adventure of importance.
+[tf-5] Silver’s wife will manage the inn.  -> True   evidence: He leaves his wife – a woman of color – to manage the inn.
+[tf-6] The squire adds a beautiful sea chest for Jim’s mother.  -> False   evidence: The squire had had everything repaired, and added a beautiful armchair for mother.
+[tf-7] Seeing the apprentice makes Jim cry about leaving home.  -> True   evidence: On seeing that boy I understood, for the first time, my situation. I had thought up to that moment of the adventures before me, not at all of the home that I was leaving. And now, at the sight of this clumsy stranger who was to stay here in my place, I had my first attack of tears.
+[tf-8] Jim and Redruth arrive in Bristol after daybreak.  -> True   evidence: The mail coach picked us up about dusk at the “Royal George” on the heath, and we arrived in Bristol after daybreak.
+[tf-9] Trelawney is dressed in stout red cloth at Bristol.  -> False   evidence: While I was still in this delightful dream, we met Squire Trelawney, dressed like a sea officer, in stout blue cloth, with an excellent imitation of a sailor’s walk. “Here you are,” he cried, “and the doctor came last night from London. Bravo! The ship’s company is complete! We sail tomorrow!”
+[tf-10] The squire announces that they will sail tomorrow.  -> True   evidence: While I was still in this delightful dream, we met Squire Trelawney, dressed like a sea officer, in stout blue cloth, with an excellent imitation of a sailor’s walk. “Here you are,” he cried, “and the doctor came last night from London. Bravo! The ship’s company is complete! We sail tomorrow!”
+
+== ORDER ==
+  After weeks, a letter comes for Dr. Livesey.
+     evidence: So the weeks passed, till a letter came for Dr. Livesey, with a note to open it in his absence:
+  The next morning, Jim and Redruth go to the Admiral Benbow.
+     evidence: The next morning Redruth and I set out on foot for the “Admiral Benbow.” There I found my mother in good health and spirits.
+  The next day after dinner, Jim says goodbye.
+     evidence: The next day, after dinner, I said goodbye to mother and the cove where I had lived since I was born, and the dear old “Admiral Benbow.”
+  The coach picks them up at dusk and reaches Bristol after daybreak.
+     evidence: The mail coach picked us up about dusk at the “Royal George” on the heath, and we arrived in Bristol after daybreak.
+  In Bristol the squire announces that they sail tomorrow.
+     evidence: While I was still in this delightful dream, we met Squire Trelawney, dressed like a sea officer, in stout blue cloth, with an excellent imitation of a sailor’s walk. “Here you are,” he cried, “and the doctor came last night from London. Bravo! The ship’s company is complete! We sail tomorrow!”
+
+== CAUSE -> EFFECT ==
+  The letter brings exciting news.  =>  Jim is beside himself with glee.
+     evidence: You can fancy the excitement the letter brought me. I was beside myself with glee.
+  Jim sees the stranger who will stay in his place.  =>  He has his first attack of tears.
+     evidence: And now, at the sight of this clumsy stranger who was to stay here in my place, I had my first attack of tears.
+  If they do not turn up by the end of August...  =>  Blandly is to send another ship after them.
+     evidence: P.S. Blandly is to send another ship after us if we don’t turn up by the end of August.
+
+== BOOK QUOTES ("real words") ==
+[quote-squire-departure] "We sail tomorrow!" said by Squire Trelawney (p. 51)
+   attribution sentence: While I was still in this delightful dream, we met Squire Trelawney, dressed like a sea officer, in stout blue cloth, with an excellent imitation of a sailor’s walk. “Here you are,” he cried, “and the doctor came last night from London. Bravo! The ship’s company is complete! We sail tomorrow!”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank fill-bank-1: words = ['Hispaniola', 'competent', 'glee', 'physician', 'twenty']
+bank fill-bank-2: words = ['apprentice', 'armchair', 'captain', 'salt', 'superintend']
+[fill-7] (book, p. 47) Her name is ___.
+   -> ['Hispaniola']
+[fill-10] (book, p. 47) I wanted ___ men, and I had difficulty finding half a dozen, till fortune brought me the man I required.
+   -> ['twenty']
+[fill-18] (book, p. 48) Long John Silver unearthed a very ___ mate.
+   -> ['competent']
+[fill-20] (book, p. 49) I was beside myself with ___.
+   -> ['glee']
+[fill-22] (book, p. 49) The squire had had everything repaired, and added a beautiful ___ for mother.
+   -> ['armchair']
+[fill-23] (book, p. 49) He found her an ___ to help while I was gone.
+   -> ['apprentice']
+[fill-27] (book, p. 49) Mr. Trelawney had stayed at an inn along the docks to ___ the work on the schooner.
+   -> ['superintend']
+[fill-30] (book, p. 51) The smell of tar and ___ was something new.
+   -> ['salt']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (sample) How does Jim spend his time at the Hall while waiting for the squire to send for him and the doctor?
+   model: Jim remembers the map’s details and imagines exploring every acre of the island. He has sea dreams while Redruth looks after him.
+   mention: Jim remembers the map in detail. (p. 46)
+   mention: He imagines exploring the island. (p. 46-47)
+   TEACHER GUIDE ORIGINAL: 1. How does Jim spend his time at the Hall while waiting for the squire to send for him and the doctor? He studies the map of Treasure Island in detail and imagines the savage men and wild animals he'll encounter there. This knowledge helps Jim later when he leaves the stockade and sails out alone in the coracle.
+[qa-2] CORE (tg) According to the squire's letter, how did Long John Silver lose his leg?
+   model: He was wounded while serving his country.
+   mention: The letter says he lost a leg in his country’s service. (p. 48)
+   mention: This is what the squire tells the doctor. (p. 48)
+   TEACHER GUIDE ORIGINAL: 2. According to the squire's letter, how did Long John Silver lose his leg? He was wounded while serving his country.
+[qa-3] CORE (tg) What does Long John Silver do for a living?
+   model: He runs an inn or public house.
+   mention: Silver keeps a public house. (p. 47)
+   mention: He runs an inn. (p. 48)
+   TEACHER GUIDE ORIGINAL: 3. What does Long John Silver do for a living? He runs an inn or public house.
+[qa-4] CORE (sample) Why does Jim cry when he sees the apprentice?
+   model: The apprentice will stay in Jim’s place. Seeing him makes Jim think about the home he is leaving, instead of only the adventures before him.
+   mention: The boy will stay in Jim’s place. (p. 49)
+   mention: Jim now thinks about leaving home. (p. 49)
+
+== DEEP QUESTIONS ==
+[why] Why does the same voyage bring Jim both glee and tears?
+   premise: You can fancy the excitement the letter brought me. I was beside myself with glee. (p. 49)
+   premise: On seeing that boy I understood, for the first time, my situation. I had thought up to that moment of the adventures before me, not at all of the home that I was leaving. And now, at the sight of this clumsy stranger who was to stay here in my place, I had my first attack of tears. (p. 49)
+   starter: Jim feels glee because... but he cries when...
+   checklist: The excitement the letter brings. (p. 49)
+   checklist: The sight of the boy who will stay in Jim’s place. (p. 49)
+   talk: Can you look forward to something and still feel sad about leaving?
+[compare] Compare Jim’s sea dreams at the Hall with his delight in Bristol.
+   premise: I brooded over the map, all the details of which I well remembered. (p. 46)
+   premise: I saw the most wonderful figureheads, and old sailors with rings in their ears, and tarry pigtails, and their swaggering, clumsy sea walk. If I had seen as many kings, I could not have been more delighted. (p. 51)
+   starter: At the Hall Jim imagines... In Bristol he sees...
+   checklist: His remembered map and imagined adventures. (p. 46-47)
+   checklist: The figureheads and old sailors he actually sees. (p. 51)
+   talk: Which details come from Jim’s imagination, and which does he see?
+[whatif] What might Jim have felt if he had left home before meeting the apprentice?
+   premise: On seeing that boy I understood, for the first time, my situation. I had thought up to that moment of the adventures before me, not at all of the home that I was leaving. And now, at the sight of this clumsy stranger who was to stay here in my place, I had my first attack of tears. (p. 49)
+   starter: Without seeing the boy, Jim might...
+   checklist: He might keep thinking mainly of the coming adventures. (p. 49)
+   checklist: He might still miss home later; explain your possibility. (p. 49)
+   talk: A prediction is your idea, not an extra event in the book.
+[judge] Does the squire seem ready for the voyage? Use two details and explain your view.
+   premise: The ship lies at anchor, ready for sea. You never imagined a sweeter schooner. A child might sail her. Her name is Hispaniola. (p. 47)
+   premise: The fellow literally slaved in my interest, and so did every one in Bristol, as soon as they got wind of the port we sailed for – treasure, I mean. (p. 47)
+   premise: P.S. Blandly is to send another ship after us if we don’t turn up by the end of August. (p. 48)
+   starter: I think he seems... because...
+   checklist: The ready ship and the backup plan. (p. 47-48)
+   checklist: News of the treasure spreading through Bristol. (p. 47)
+   talk: You may weigh the preparations and the shared news differently. Support either view with the chapter.
+
+== PANELS ==
+--- panel 1 (Reader p. 46)
+  caption: Getting ready for sea takes longer than the squire expected.
+  alt text: Getting ready for sea takes longer than the squire expected.
+  Jim: We had to wait longer.
+--- panel 2 (Reader p. 46)
+  caption: Dr. Livesey goes to London to find a physician to take over his work while he is away.
+  alt text: Dr. Livesey goes to London to find a physician to take over his work while he is away.
+  Jim: The doctor needed someone to take his place.
+--- panel 3 (Reader p. 46)
+  caption: Jim stays at the Hall with Redruth, the gamekeeper. His mind is full of the coming voyage.
+  alt text: Jim stays at the Hall with Redruth, the gamekeeper. His mind is full of the coming voyage.
+  Jim: Redruth looked after me at the Hall.
+--- panel 4 (Reader p. 46)
+  caption: Jim thinks about the map. He remembers all its details.
+  alt text: Jim thinks about the map. He remembers all its details.
+  Jim: I remembered the map’s details.
+--- panel 5 (Reader p. 46-47)
+  caption: Jim explores the island in his imagination. The real adventures will be stranger and more tragic.
+  alt text: Jim explores the island in his imagination. The real adventures will be stranger and more tragic.
+  Jim: I could only imagine what lay ahead.
+--- panel 6 (Reader p. 47)
+  caption: After weeks of waiting, a letter comes for Dr. Livesey. A note says it may be opened while he is away.
+  alt text: After weeks of waiting, a letter comes for Dr. Livesey. A note says it may be opened while he is away.
+  Jim: At last, a letter from Bristol!
+--- panel 7 (Reader p. 47)
+  caption: The squire’s letter says the Hispaniola is a schooner, lying at anchor and ready for sea.
+  alt text: The squire’s letter says the Hispaniola is a schooner, lying at anchor and ready for sea.
+  Jim: Our ship was called Hispaniola.
+--- panel 8 (Reader p. 47)
+  caption: Trelawney writes that his old friend Blandly helped him get the ship.
+  alt text: Trelawney writes that his old friend Blandly helped him get the ship.
+  Squire Trelawney: Blandly helped me find her.
+--- panel 9 (Reader p. 47)
+  caption: The letter reveals that people in Bristol have heard about the treasure voyage.
+  alt text: The letter reveals that people in Bristol have heard about the treasure voyage.
+  Jim: Bristol had heard about the treasure.
+--- panel 10 (Reader p. 47)
+  caption: At first, Trelawney struggles to find sailors. He wants twenty men.
+  alt text: At first, Trelawney struggles to find sailors. He wants twenty men.
+  Squire Trelawney: Finding a crew was difficult.
+--- panel 11 (Reader p. 47)
+  caption: On the dock, Trelawney meets a man who keeps a public house and knows Bristol’s sailors.
+  alt text: On the dock, Trelawney meets a man who keeps a public house and knows Bristol’s sailors.
+  Squire Trelawney: He knew the seafaring men in Bristol.
+--- panel 12 (Reader p. 47-48)
+  caption: The squire feels for Silver and hires him as the ship’s cook.
+  alt text: The squire feels for Silver and hires him as the ship’s cook.
+  Squire Trelawney: You shall be our ship’s cook.
+--- panel 13 (Reader p. 48)
+  caption: The letter says Silver lost a leg serving his country. That is what Trelawney reports, not proof of how it happened.
+  alt text: The letter says Silver lost a leg serving his country. That is what Trelawney reports, not proof of how it happened.
+  Jim: That was the squire’s account.
+--- panel 14 (Reader p. 48)
+  caption: Trelawney and Silver gather a crew of experienced sailors. The squire boasts about their strength.
+  alt text: Trelawney and Silver gather a crew of experienced sailors. The squire boasts about their strength.
+  Squire Trelawney: What a crew of old salts!
+--- panel 15 (Reader p. 48)
+  caption: Silver gets rid of two men already hired. He tells Trelawney they are the wrong sort for the voyage.
+  alt text: Silver gets rid of two men already hired. He tells Trelawney they are the wrong sort for the voyage.
+  Jim: Silver rejected two of the squire’s men.
+--- panel 16 (Reader p. 48)
+  caption: Trelawney says he is healthy and cheerful. Still, he is impatient to get under way.
+  alt text: Trelawney says he is healthy and cheerful. Still, he is impatient to get under way.
+  Squire Trelawney: I long to get under way.
+--- panel 17 (Reader p. 48)
+  caption: If the party has not returned by the end of August, Blandly is to send another ship after them.
+  alt text: If the party has not returned by the end of August, Blandly is to send another ship after them.
+  Jim: Blandly had a plan if we were late.
+--- panel 18 (Reader p. 48)
+  caption: Blandly finds the captain. Silver finds the mate, whom Trelawney calls very competent.
+  alt text: Blandly finds the captain. Silver finds the mate, whom Trelawney calls very competent.
+  Squire Trelawney: We have a captain and a mate.
+--- panel 19 (Reader p. 48)
+  caption: The letter mentions Silver’s bank account. His wife will manage their inn while he is away.
+  alt text: The letter mentions Silver’s bank account. His wife will manage their inn while he is away.
+  Jim: His wife would manage the inn.
+--- panel 20 (Reader p. 49)
+  caption: The letter fills Jim with glee: great joy.
+  alt text: The letter fills Jim with glee: great joy.
+  Jim: I was beside myself with glee!
+--- panel 21 (Reader p. 49)
+  caption: The next morning, Jim and Redruth walk to the Admiral Benbow. Jim finds his mother well and cheerful.
+  alt text: The next morning, Jim and Redruth walk to the Admiral Benbow. Jim finds his mother well and cheerful.
+  Jim: Mother was in good health and spirits.
+--- panel 22 (Reader p. 49)
+  caption: The squire has repaired the inn and added a beautiful armchair for Jim’s mother.
+  alt text: The squire has repaired the inn and added a beautiful armchair for Jim’s mother.
+  Jim: The squire had added an armchair for her.
+--- panel 23 (Reader p. 49)
+  caption: The squire also finds an apprentice to help Jim’s mother while Jim is away.
+  alt text: The squire also finds an apprentice to help Jim’s mother while Jim is away.
+  Jim: Another boy would help Mother.
+--- panel 24 (Reader p. 49)
+  caption: Seeing the apprentice makes Jim think about the home he is leaving. For the first time, he cries about going.
+  alt text: Seeing the apprentice makes Jim think about the home he is leaving. For the first time, he cries about going.
+  Jim: I was leaving my home behind.
+--- panel 25 (Reader p. 49)
+  caption: The next day after dinner, Jim says goodbye to his mother, the cove, and the old inn.
+  alt text: The next day after dinner, Jim says goodbye to his mother, the cove, and the old inn.
+  Jim: Goodbye, Mother. Goodbye, dear old inn.
+--- panel 26 (Reader p. 49)
+  caption: The mail coach picks up Jim and Redruth at dusk. They reach Bristol after daybreak.
+  alt text: The mail coach picks up Jim and Redruth at dusk. They reach Bristol after daybreak.
+  Jim: We traveled through the night.
+--- panel 27 (Reader p. 49)
+  caption: Trelawney has stayed at an inn beside the docks so he can oversee work on the schooner.
+  alt text: Trelawney has stayed at an inn beside the docks so he can oversee work on the schooner.
+  Jim: The squire had watched over the work.
+--- panel 28 (Reader p. 49)
+  caption: Ships of many sizes and kinds line Bristol’s quays.
+  alt text: Ships of many sizes and kinds line Bristol’s quays.
+  Jim: So many ships, so many kinds!
+--- panel 29 (Reader p. 49)
+  caption: Jim hears sailors singing. On another ship, men work high in the rigging, the ropes that support the masts and sails.
+  alt text: Jim hears sailors singing. On another ship, men work high in the rigging, the ropes that support the masts and sails.
+  Jim: Men worked high above the deck.
+--- panel 30 (Reader p. 51)
+  caption: Jim has lived by the shore all his life, but Bristol makes the sea seem new. He notices the smell of tar and salt.
+  alt text: Jim has lived by the shore all his life, but Bristol makes the sea seem new. He notices the smell of tar and salt.
+  Jim: Even the smell felt new to me.
+--- panel 31 (Reader p. 51)
+  caption: Figureheads and old sailors delight Jim. He notices earrings, tarry pigtails, and the sailors’ clumsy walk.
+  alt text: Figureheads and old sailors delight Jim. He notices earrings, tarry pigtails, and the sailors’ clumsy walk.
+  Jim: I could hardly have been more delighted.
+--- panel 32 (Reader p. 51)
+  caption: The squire appears in blue cloth, dressed like a sea officer. The doctor is back, and they will sail tomorrow.
+  alt text: The squire appears in blue cloth, dressed like a sea officer. The doctor is back, and they will sail tomorrow.
+  Squire Trelawney: We sail tomorrow!
+--- vocabulary gamekeeper: A person who looks after wild animals kept for hunting.
+--- vocabulary schooner: A sailing ship with two or more masts.
+--- vocabulary public-house: An inn or tavern where people can buy drinks.
+--- vocabulary old-salts: Sailors with much experience at sea.
+--- vocabulary competent: Able to do a job well.
+--- vocabulary glee: Great joy.
+--- vocabulary apprentice: A young person who learns a job by helping someone do it.
+--- vocabulary superintend: To watch over work and be in charge of it.
+--- vocabulary quay: A place beside the water where ships load and unload.
+--- vocabulary figurehead: A carved figure at the front of a ship.
+--- true/false 1: Jim stays at the Hall under Redruth’s charge. True. Redruth is the gamekeeper who looks after Jim. (p. 46).
+--- true/false 2: The schooner is called the Royal George. Fib. The schooner’s name is Hispaniola. (p. 47).
+--- true/false 3: Silver is hired as ship’s cook. True. Trelawney engages him on the spot as cook. (p. 47-48).
+--- true/false 4: Silver gets rid of twenty men already hired by the squire. Fib. He gets rid of two men. (p. 48).
+--- true/false 5: Silver’s wife will manage the inn. True. The letter says his wife will manage it. (p. 48).
+--- true/false 6: The squire adds a beautiful sea chest for Jim’s mother. Fib. He adds a beautiful armchair. (p. 49).
+--- true/false 7: Seeing the apprentice makes Jim cry about leaving home. True. Jim thinks of the home he is leaving and has his first attack of tears. (p. 49).
+--- true/false 8: Jim and Redruth arrive in Bristol after daybreak. True. The mail coach picked them up about dusk; they arrive after daybreak. (p. 49).
+--- true/false 9: Trelawney is dressed in stout red cloth at Bristol. Fib. He is dressed in stout blue cloth. (p. 51).
+--- true/false 10: The squire announces that they will sail tomorrow. True. He says the company is complete and they sail tomorrow. (p. 51).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab gamekeeper: Definition written for this comic and checked against the Reader context on p. 46.
+  vocab schooner: Definition written for this comic and checked against the Reader context on p. 47.
+  vocab public-house: Definition written for this comic and checked against the Reader context on p. 47.
+  vocab old-salts: Definition written for this comic and checked against the Reader context on p. 48.
+  vocab competent: Definition written for this comic and checked against the Reader context on p. 48.
+  vocab glee: Definition written for this comic and checked against the Reader context on p. 49.
+  vocab apprentice: Definition written for this comic and checked against the Reader context on p. 49.
+  vocab superintend: Definition written for this comic and checked against the Reader context on p. 49.
+  vocab quay: Definition written for this comic and checked against the Reader context on p. 49.
+  vocab figurehead: Definition written for this comic and checked against the Reader context on p. 51.
+  neg mc-9: The condition says if we do not turn up by the end of August. The answer names the deadline accurately.
+  neg mc-14: Not at all of the home describes Jim’s earlier outlook; seeing the apprentice makes him think about leaving it.
+  neg tf-7: The earlier not at all contrasts with Jim’s later tears. The true statement describes the later realization.
+  comicSays speakers (confirm each is one person): Jim, Squire Trelawney

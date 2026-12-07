@@ -1,0 +1,41 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "b9c38adcbc0c1b5936a91958acc1a52d32651b7d4dc09ae6c78767e8435836a8",
+ "reviewed_at": "2026-12-06T13:22:26",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "timeline:610",
+   "problem": "Likelihood 5/5; impact 3/5. The timeline adds the date 610 CE, which read.txt does not state. Its provenance in keys.json does not satisfy the book-only factual-source rule.",
+   "quote": "“Once, when Muhammad was asleep,” Yusuf answered with confidence, “the angel Gabriel came to him in a vision and told him to recite a verse.”",
+   "page": "p. 6",
+   "fix": "Replace the timeline array with [].",
+   "id": "R1",
+   "status": "rejected",
+   "reason": "The date is printed on the publisher's official Chapter 1 Timeline Card (TL PDF7, recorded in keys.json officialTimelineCards). Timeline entries are the official card captions."
+  },
+  {
+   "severity": "medium",
+   "item": "mc-unit-q4",
+   "problem": "Likelihood 5/5; impact 3/5. The question changes worshipping God alone into following only God's word. The cited passage supports the former, not the latter.",
+   "quote": "We honor him as God’s greatest messenger, but we worship God alone.",
+   "page": "p. 6",
+   "fix": "Change q to “According to Yusuf, whom do Muslims worship alone?” Keep the existing options and answer index 3, and change src to “Practice”.",
+   "id": "R2",
+   "status": "rejected",
+   "reason": "Official Unit Assessment question 4 (TG PDF55, key PDF74), kept word for word; its official answer is God."
+  },
+  {
+   "severity": "medium",
+   "item": "mc:source labels",
+   "problem": "Likelihood 5/5; impact 2/5. Nine questions are labelled “Unit test”, but tg.txt contains no unit assessment. keys.json records external provenance; the claimed source is not present in tg.txt as required.",
+   "quote": "The Big Question\nWithin the religion\nof Islam, who is\nMuhammad?",
+   "page": "p. 2",
+   "fix": "Change src to “Practice” for mc-unit-q1, mc-unit-q2, mc-unit-q3, mc-unit-q4, mc-unit-q12, mc-unit-q13, mc-unit-q16, mc-unit-q19, and mc-unit-q20. Replace mc.intro with “Practice questions based on the book.”",
+   "id": "R3",
+   "status": "rejected",
+   "reason": "These are the publisher's real Unit Assessment items (TG PDF55-57, key PDF74), transcribed and checked in work/ch01/assessment.txt and keys.json; tg.txt holds only the chapter lesson pages."
+  }
+ ]
+}

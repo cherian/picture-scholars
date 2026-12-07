@@ -1,0 +1,21 @@
+{
+ "holyland": {
+  "title": "Map key: the Holy Land (the shaded area; the outline is approximate)",
+  "pins": [
+   [
+    1,
+    113.8,
+    79.8,
+    "Jerusalem, in the Holy Land",
+    true
+   ],
+   [
+    2,
+    95.8,
+    53.9,
+    "Constantinople, the center of the Byzantine Empire",
+    false
+   ]
+  ]
+ }
+}

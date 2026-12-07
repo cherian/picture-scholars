@@ -1,0 +1,9 @@
+== Treasure Island, Chapter 3: The Black Spot ==
+Reader text: 144 lines (pdf p32-38); heading check: OK
+
+Teacher's Guide verified by treasureisland profile: Alice R. Marshall, 2003.
+Guide section PDF pp. 14–15; assigned original question(s): 1, 2, 3, 4, 5.
+Study questions: 5; printed responses: 5; official machine-scoring keys: 0.
+No CKLA-style activity-page answer key, timeline cards, or numbered Unit Assessment occurs in this Core Classics guide.
+Part I vocabulary: unkeyed exercises PDF pp. 106–110.
+Full guide coverage and source cautions: work/readme-sources.md and work/guide-audit.json.

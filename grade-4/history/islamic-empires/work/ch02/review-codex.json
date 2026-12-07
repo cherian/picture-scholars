@@ -1,0 +1,40 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "0ab20a0bc9b6fd4366c54dd7626192ee4b9fc8b135c2495d50fdff6f95e471d9",
+ "reviewed_at": "2026-12-06T13:37:54",
+ "findings": [
+  {
+   "severity": "medium",
+   "item": "mc-unit-q5 | mc-unit-q6 | mc-unit-q7 | mc-unit-q14 | mc-unit-q18",
+   "problem": "Likelihood 5/5; impact 3/5. These items claim 'Unit test' provenance, but none appears in tg.txt. keys.json records assessment references but does not supply the assessment text needed to verify that attribution.",
+   "quote": "No corresponding unit-assessment questions appear in the supplied tg.txt.",
+   "page": "TG pp. 22–26",
+   "fix": "Supply the cited assessment pages in tg.txt before retaining these source labels and the introduction's claim that some questions come from the unit test.",
+   "id": "F1",
+   "status": "rejected",
+   "reason": "These are the publisher's real Unit Assessment items (TG PDF55-57, official key PDF74), transcribed and checked in this chapter's assessment.txt and keys.json, and kept word for word; tg.txt holds only the chapter lesson pages."
+  },
+  {
+   "severity": "medium",
+   "item": "mc-unit-q6",
+   "problem": "Likelihood 5/5; impact 2/5. The question adds the ranking 'main prophet of Islam'; the cited book passage identifies Muhammad as a prophet without ranking prophets.",
+   "quote": "They told him he was meant to be a prophet who spoke on behalf of God.",
+   "page": "p. 15",
+   "fix": "Change the question to 'Who was told by his wife, some family members, and friends that he was meant to be a prophet?' and label the revised item 'Practice'. Keep Muhammad as the answer.",
+   "id": "F2",
+   "status": "rejected",
+   "reason": "These are the publisher's real Unit Assessment items (TG PDF55-57, official key PDF74), transcribed and checked in this chapter's assessment.txt and keys.json, and kept word for word; tg.txt holds only the chapter lesson pages."
+  },
+  {
+   "severity": "low",
+   "item": "qa-2 | bq",
+   "problem": "Likelihood 4/5; impact 2/5. Evaluations such as 'creative', 'intelligent', and 'fair', and the inference that everyone was happy, are presented as facts rather than interpretations. qa-2 accurately quotes the guide, but the user requires opinion parts to be phrased as opinion.",
+   "quote": "He found a unique solution. ... The clan leaders praised him for his solution to a difficult problem.",
+   "page": "pp. 14–15",
+   "fix": "Replace qa-2.model with 'I think the story shows that Muhammad was thoughtful, creative, and fair because his solution let all the clan leaders help. Their praise suggests that they liked his solution.' Set modelSrc to 'sample'. Change the bq reason 'He was fair' to 'I think he was fair' and its summary to 'I think the story shows that Muhammad was thoughtful and fair. His solution let every clan help, and the clan leaders praised him for it.'",
+   "id": "F3",
+   "status": "open"
+  }
+ ]
+}

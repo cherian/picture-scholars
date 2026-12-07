@@ -1,0 +1,35 @@
+{
+ "spread": {
+  "title": "Map key: lands under Muslim rule by 750 CE (the shaded area; the outline is approximate)",
+  "pins": [
+   [
+    1,
+    92.2,
+    75.2,
+    "Mecca, the center of Islam",
+    false
+   ],
+   [
+    2,
+    86.5,
+    57.7,
+    "Damascus, which became the capital of an Islamic empire",
+    true
+   ],
+   [
+    3,
+    40.3,
+    43.4,
+    "Spain, in the west",
+    false
+   ],
+   [
+    4,
+    125.5,
+    57,
+    "The east, toward the borders of India and China",
+    false
+   ]
+  ]
+ }
+}

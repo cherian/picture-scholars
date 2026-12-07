@@ -1,0 +1,14 @@
+vocab|hamlet|Meaning written for this comic and checked in Reader context, printed p. 23-24.
+vocab|smugglers|Meaning written for this comic and checked in Reader context, printed p. 24.
+vocab|foolhardiness|Meaning written for this comic and checked in Reader context, printed p. 24.
+vocab|repugnance|Meaning written for this comic and checked in Reader context, printed p. 26.
+vocab|quadrant|Meaning written for this comic and checked in Reader context, printed p. 26.
+vocab|dues|Meaning written for this comic and checked in Reader context, printed p. 26.
+vocab|farthing|Meaning written for this comic and checked in Reader context, printed p. 26.
+vocab|guineas|Meaning written for this comic and checked in Reader context, printed p. 28.
+vocab|oilskin|Meaning written for this comic and checked in Reader context, printed p. 28.
+vocab|dispersing|Meaning written for this comic and checked in Reader context, printed p. 29.
+vocab|earshot|Meaning written for this comic and checked in Reader context, printed p. 29.
+neg|mc-4|Will not lose money that belongs to her son explains her positive purpose: recovering what is owed.
+neg|mc-11|Never worn qualifies the suit of clothes. The positive answer repeats that exact qualification and correctly identifies the top layer.
+neg|tf-5|Never worn means unworn. The true statement preserves the qualification.

@@ -1,0 +1,155 @@
+{
+  "source": "Core Knowledge History and Geography, Medieval Islamic Empires Teacher Guide: Unit Assessment printed pp.50–52 (PDF55–57); Answer Key printed p.69 (PDF74). All question choices and answer letters checked against rendered PDF pages. See work/setup/assessment-audit.md and assessment-transcript.json.",
+  "answers": {
+    "mc-unit-q9": 1
+  },
+  "answerProvenance": {
+    "mc-unit-q9": {
+      "officialLetter": "b",
+      "officialAnswerText": "ahead of Europe.",
+      "questionSource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Unit Assessment: Medieval Islamic Empires",
+        "printedPage": 51,
+        "pdfPage": 56
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "readerEvidence": {
+        "printedPages": [
+          30
+        ],
+        "pdfPages": [
+          33
+        ]
+      },
+      "mappingReason": "Chapter 4 states that Muslim doctors were far ahead of those in western Europe."
+    }
+  },
+  "officialActivityKeys": {
+    "ap4.1-q1": {
+      "activity": "AP 4.1",
+      "title": "Islamic Art and Architecture",
+      "type": "picture-labels",
+      "question": "Dome of the Rock (Jerusalem): label the left and right pictures using words from the box.",
+      "officialAnswer": "left: dome right: calligraphy (and floral designs)",
+      "questionSource": {
+        "printedPage": 63,
+        "pdfPage": 68
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Question descriptions combine the exact printed building captions with the page’s label instruction; photographs were visually inspected.",
+        "Word bank: calligraphy, dome, floral designs, heretic, animal statues, minarets, pointed arch. Three numbered responses cover six photographs.",
+        "These are labels for the supplied photographs, not permission to test incidental details in generated artwork. The unit’s no-text/no-calligraphy image ban remains in force."
+      ]
+    },
+    "ap4.1-q2": {
+      "activity": "AP 4.1",
+      "title": "Islamic Art and Architecture",
+      "type": "picture-labels",
+      "question": "Court of the Lions (Spain): label the left and right pictures using words from the box.",
+      "officialAnswer": "left: pointed arch right: animal statues",
+      "questionSource": {
+        "printedPage": 63,
+        "pdfPage": 68
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Question descriptions combine the exact printed building captions with the page’s label instruction; photographs were visually inspected.",
+        "Word bank: calligraphy, dome, floral designs, heretic, animal statues, minarets, pointed arch. Three numbered responses cover six photographs.",
+        "These are labels for the supplied photographs, not permission to test incidental details in generated artwork. The unit’s no-text/no-calligraphy image ban remains in force."
+      ]
+    },
+    "ap4.1-q3": {
+      "activity": "AP 4.1",
+      "title": "Islamic Art and Architecture",
+      "type": "picture-labels",
+      "question": "Taj Mahal (India): label the left and right pictures using words from the box.",
+      "officialAnswer": "left: floral designs right: minarets (and dome)",
+      "questionSource": {
+        "printedPage": 64,
+        "pdfPage": 69
+      },
+      "keySource": {
+        "guide": "Medieval Islamic Empires Teacher Guide",
+        "section": "Answer Key: Medieval Islamic Empires",
+        "printedPage": 69,
+        "pdfPage": 74
+      },
+      "notes": [
+        "Question descriptions combine the exact printed building captions with the page’s label instruction; photographs were visually inspected.",
+        "Word bank: calligraphy, dome, floral designs, heretic, animal statues, minarets, pointed arch. Three numbered responses cover six photographs.",
+        "These are labels for the supplied photographs, not permission to test incidental details in generated artwork. The unit’s no-text/no-calligraphy image ban remains in force."
+      ]
+    }
+  },
+  "notes": [
+    "answers uses the standard item-ID schema read by study.js and align.py. All indexes are zero-based; matching Unit Assessment Q12–20 retain the original nine a–i definition choices.",
+    "officialActivityKeys preserves official source answers for later authoring; it is metadata, not an assertion that these free responses, picture labels, or cumulative activities have already been converted into scored data.js items. If an official activity is authored as a scored item, copy the matching official key into answers using the authored item ID and original option order."
+  ],
+  "vocab": [
+    "scribe",
+    "navigation",
+    "algebra",
+    "stucco",
+    "calligraphy"
+  ],
+  "vocabSource": {
+    "guide": "Core Knowledge Foundation, Early Islamic Civilization and African Kingdoms Teacher Guide, Medieval Islamic Empires section, 2017",
+    "pdfPages": [
+      39,
+      40
+    ],
+    "printedWords": [
+      "scribe",
+      "navigation",
+      "algebra",
+      "stucco",
+      "calligraphy"
+    ]
+  },
+  "officialTimelineCards": [
+    {
+      "pdfPage": 10,
+      "chapter": 4,
+      "introduction": false,
+      "printedDate": "750–1200 CE",
+      "placement": "1000s",
+      "placementSource": "TG PDF p43",
+      "text": "750–1200 CE: Europeans became aware of Islamic knowledge, especially in medicine and mathematics."
+    },
+    {
+      "pdfPage": 11,
+      "chapter": 4,
+      "introduction": false,
+      "printedDate": null,
+      "placement": "1000s",
+      "placementSource": "TG PDF p43",
+      "text": "The distinctive features of Islamic art and architecture were introduced to Europeans."
+    }
+  ],
+  "timelineYears": [
+    "750",
+    "1200"
+  ],
+  "timelineSource": "Official event captions, Teacher/IslamicEmpires_TL.pdf; per-card PDF pages and TG placement references are in officialTimelineCards. No exact date inferred for undated cards.",
+  "bigQuestionSource": {
+    "guidePdfPage": 43,
+    "note": "Official prose response, not a numbered point key; no bqPoints inferred."
+  }
+}

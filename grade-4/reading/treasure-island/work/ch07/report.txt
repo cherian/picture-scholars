@@ -1,0 +1,9 @@
+== Treasure Island, Chapter 7: I Go to Bristol ==
+Reader text: 107 lines (pdf p62-67); heading check: OK
+
+Teacher's Guide verified by treasureisland profile: Alice R. Marshall, 2003.
+Guide section PDF pp. 23–24; assigned original question(s): 1, 2, 3.
+Study questions: 3; printed responses: 3; official machine-scoring keys: 0.
+No CKLA-style activity-page answer key, timeline cards, or numbered Unit Assessment occurs in this Core Classics guide.
+Part II vocabulary: unkeyed exercises PDF pp. 111–116.
+Full guide coverage and source cautions: work/readme-sources.md and work/guide-audit.json.

@@ -1,0 +1,432 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What does Jim bring the captain at noon?
+   * Cooling drinks and medicines
+     A map and a compass
+     Gold coins and a bag
+     A rope and a sail
+   evidence: About noon I brought the captain some cooling drinks and medicines. He was lying very much as we had left him.
+   explanation shown to the child: Jim brings cooling drinks and medicines. (p. 16).
+[mc-2] Why does the captain’s excitement alarm Jim?
+     The road is flooded
+   * His father needs quiet
+     The inn is on fire
+     His boat is missing
+   evidence: He was growing more excited, and this alarmed me for my father, who needed quiet. Besides, I was assured by the doctor’s words, now quoted to me.
+   explanation shown to the child: Jim is alarmed for his father, who needs quiet. (p. 17).
+[mc-3] How much rum does Jim agree to bring?
+     A whole bottle
+     Three mugs
+   * One glass
+     A large barrel
+   evidence: “I’ll get you one glass, and no more.” When I brought it, he seized it greedily, and drank it out.
+   explanation shown to the child: Jim agrees to bring one glass, and no more. (p. 17).
+[mc-4] How long does Jim say the captain must stay in bed?
+     Until sunset
+     Two hours
+     One morning
+   * A week at least
+   evidence: “A week at least,” said I.
+   explanation shown to the child: Jim says a week at least. (p. 17).
+[mc-5] What does the captain say the men are after?
+   * His old sea chest
+     The inn’s roof tiles
+     Jim’s shoes
+     A gardener’s tools
+   evidence: “Jim,” he said, at length, “you saw Black Dog? He’s a bad ‘un, but there’s worse that put him on. Now, if I can’t get away and they tip me the black spot, it’s my old sea chest they’re after.
+   explanation shown to the child: The captain says they are after his old sea chest. (p. 18).
+[mc-6] What position does the captain say he held under Flint?
+     Cook
+   * First mate
+     Gardener
+     Cabin boy
+   evidence: I was Flint’s first mate, and I’m the only one knows the place.
+   explanation shown to the child: He says he was Flint’s first mate. (p. 18).
+[mc-7] Where does the captain say Flint gave it to him?
+     Bristol
+     London
+   * Savannah
+     Black Hill Cove
+   evidence: He gave it to me at Savannah, when he lay dying, like as if I was to now.
+   explanation shown to the child: He says Flint gave it to him at Savannah. (p. 18).
+[mc-8] What does the captain call the black spot?
+     A joke
+     A prize
+     A storm
+   * A summons
+   evidence: “That’s a summons, mate. Keep your weather-eye open, Jim, and I’ll share with you equals, upon my honor.”
+   explanation shown to the child: He calls the black spot a summons. (p. 18).
+[mc-9] What happens to Jim’s father that evening?
+   * He dies quite suddenly
+     He goes to sea
+     He visits Bristol
+     He opens another inn
+   evidence: Probably I should have told the whole story to the doctor, but my poor father died quite suddenly that evening, which put aside all other matters.
+   explanation shown to the child: Jim’s father dies quite suddenly that evening. (p. 18).
+[mc-10] When does the drunken captain sing in the house of mourning?
+     During breakfast after the funeral
+   * On the night before the funeral
+     A month after the funeral
+     At noon before Jim brings medicines
+   evidence: On the night before the funeral he was drunk, and it was shocking in that house of mourning to hear him singing away at his ugly old sea song. But, weak as he was, we were all in the fear of death for him.
+   explanation shown to the child: He sings on the night before the funeral. (p. 19).
+[mc-11] What does the captain hold while climbing the stairs?
+     A silver rail
+     Jim’s coat
+   * The walls
+     A rope ladder
+   evidence: He clambered up and down stairs, holding on to the walls, and breathing hard like a man on a steep mountain. His temper was worse than ever.
+   explanation shown to the child: He holds on to the walls and breathes hard. (p. 19).
+[mc-12] What does the drunken captain lay on the table?
+     A telescope
+     A crown
+     A fishing net
+   * His cutlass
+   evidence: When he was drunk he drew his cutlass and lay it on the table.
+   explanation shown to the child: He puts his cutlass on the table. (p. 19).
+[mc-13] What covers the blind man’s eyes and nose?
+   * A green shade
+     A red scarf
+     A blue hat
+     A silver mask
+   evidence: He tapped before him with a stick, and wore a green shade over his eyes and nose.
+   explanation shown to the child: He wears a green shade over his eyes and nose. (p. 19).
+[mc-14] Where does Jim tell the stranger he is?
+     At Bristol docks
+   * At the Admiral Benbow, Black Hill Cove
+     At Flint’s house in Savannah
+     At a doctor’s house in London
+   evidence: “You are at the ‘Admiral Benbow,’ Black Hill Cove,” said I.
+   explanation shown to the child: Jim names the Admiral Benbow at Black Hill Cove. (p. 20).
+[mc-15] What does the stranger do when Jim offers his hand?
+     Gives him a penny
+     Lets it fall
+   * Grips it like a vise and pulls Jim close
+     Hands him a telescope
+   evidence: I held out my hand, and the horrible creature gripped it like a vise. I struggled to withdraw, but the blind man pulled me close to him.
+   explanation shown to the child: The stranger grips Jim’s hand like a vise and pulls him close. (p. 20).
+[mc-16] Where does the blind man put something?
+     Under the inn’s sign
+     In Jim’s pocket
+     Beside the fireplace
+   * Into the captain’s palm
+   evidence: Then I saw the blind man pass something into the captain’s palm, which closed upon it instantly.
+   explanation shown to the child: He passes something into the captain’s palm. (p. 21).
+[mc-17] How many hours does the captain say are left?
+   * Six hours
+     Two days
+     One week
+     Three minutes
+   evidence: When we gathered our senses, the captain drew in his hand and looked into the palm. “Ten o’clock!” he cried. “Six hours. We’ll do them yet.”
+   explanation shown to the child: He cries out that there are six hours left. (p. 21-22).
+[mc-18] Why is the captain’s death especially painful for Jim?
+     Jim has lost the inn’s key
+   * The sorrow of his first loss is still fresh
+     Jim has missed a ship
+     The captain has taken his wage
+   evidence: I ran to him at once, but haste was in vain. The captain was dead. As soon as I saw that he was dead, I burst into tears. It was the second death I had known, and the sorrow of the first was still fresh in my heart.
+   explanation shown to the child: The sorrow of the first death is still fresh in Jim’s heart. (p. 22).
+
+== FACT OR FIB ==
+[tf-1] Jim brings cooling drinks and medicines at noon.  -> True   evidence: About noon I brought the captain some cooling drinks and medicines. He was lying very much as we had left him.
+[tf-2] The doctor says the captain needs only one day in bed.  -> False   evidence: “A week at least,” said I. “Thunder!” he cried. “A week! I can’t do that – they’d have the black spot on me by then. The lubbers couldn’t keep what they got, and want mine.”
+[tf-3] The captain says he was Flint’s first mate.  -> True   evidence: I was Flint’s first mate, and I’m the only one knows the place.
+[tf-4] The captain calls the black spot a reward.  -> False   evidence: “That’s a summons, mate. Keep your weather-eye open, Jim, and I’ll share with you equals, upon my honor.”
+[tf-5] The captain sings on the night before the funeral.  -> True   evidence: On the night before the funeral he was drunk, and it was shocking in that house of mourning to hear him singing away at his ugly old sea song. But, weak as he was, we were all in the fear of death for him.
+[tf-6] The blind man arrives on the day before the funeral.  -> False   evidence: The day after the funeral, I was standing at the door full of sad thoughts about my father, when I saw a blind man coming slowly along the road.
+[tf-7] The blind man wears a green shade over his eyes and nose.  -> True   evidence: He tapped before him with a stick, and wore a green shade over his eyes and nose.
+[tf-8] Jim says the stranger is at Bristol docks.  -> False   evidence: “You are at the ‘Admiral Benbow,’ Black Hill Cove,” said I.
+[tf-9] The captain closes his palm around what the stranger gives him.  -> True   evidence: Then I saw the blind man pass something into the captain’s palm, which closed upon it instantly.
+[tf-10] The captain cries that there are two hours left.  -> False   evidence: When we gathered our senses, the captain drew in his hand and looked into the palm. “Ten o’clock!” he cried. “Six hours. We’ll do them yet.”
+
+== ORDER ==
+  Jim tells the stranger where he is.
+     evidence: “You are at the ‘Admiral Benbow,’ Black Hill Cove,” said I.
+  The stranger asks Jim to lead him inside.
+     evidence: “I hear a young voice,” said he. “Will you give me your hand and lead me in?”
+  The stranger grips Jim’s hand and pulls him close.
+     evidence: I held out my hand, and the horrible creature gripped it like a vise. I struggled to withdraw, but the blind man pulled me close to him.
+  Jim announces a friend for Bill at the parlor door.
+     evidence: “Lead me straight to him, and when I’m in view, cry out, ‘Here’s a friend for you, Bill.’” As I opened the parlor door, I cried out the words in a trembling voice.
+  The stranger passes something into the captain’s palm.
+     evidence: Then I saw the blind man pass something into the captain’s palm, which closed upon it instantly.
+  The stranger leaves, his stick tapping away.
+     evidence: “Now that’s done,” said the blind man. And with incredible accuracy and nimbleness, he skipped out of the parlor and into the road, where I could hear his stick tapping in the distance.
+  The captain looks into his palm and cries Ten o’clock.
+     evidence: When we gathered our senses, the captain drew in his hand and looked into the palm. “Ten o’clock!” he cried. “Six hours. We’ll do them yet.”
+
+== CAUSE -> EFFECT ==
+  The captain grows more excited.  =>  Jim is alarmed for his father, who needs quiet.
+     evidence: He was growing more excited, and this alarmed me for my father, who needed quiet. Besides, I was assured by the doctor’s words, now quoted to me.
+  Distress, neighbors’ visits, funeral arrangements and the inn’s work keep Jim busy.  =>  Jim has scarcely time to think of the captain.
+     evidence: Our distress, the visits of the neighbors, the arranging of the funeral, and all the work of the inn kept me so busy that I had scarcely time to think of the captain.
+  Jim sees that the captain is dead.  =>  Jim bursts into tears.
+     evidence: As soon as I saw that he was dead, I burst into tears.
+
+== BOOK QUOTES ("real words") ==
+[quote-captain-plea] "you know I’ve been good to you." said by Captain (p. 16)
+   attribution sentence: About noon I brought the captain some cooling drinks and medicines. He was lying very much as we had left him. “Jim,” he said, “you know I’ve been good to you. I’m pretty low, and deserted by all. You’ll bring me one noggin of rum, won’t you?”
+[quote-captain-time] "Ten o’clock!" said by Captain (p. 21)
+   attribution sentence: When we gathered our senses, the captain drew in his hand and looked into the palm. “Ten o’clock!” he cried. “Six hours. We’ll do them yet.”
+[quote-blind-done] "Now that’s done," said by Blind man (p. 21)
+   attribution sentence: “Now that’s done,” said the blind man.
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank fill-bank-1: words = ['cutlass', 'mate', 'medicines', 'quiet', 'walls']
+bank fill-bank-2: words = ['green', 'palm', 'rum', 'sleep', 'tears']
+[fill-1] (book, p. 16) About noon I brought the captain some cooling drinks and ___.
+   -> ['medicines']
+[fill-4] (book, p. 17) He was growing more excited, and this alarmed me for my father, who needed ___.
+   -> ['quiet']
+[fill-11] (book, p. 18) I was Flint’s first ___, and I’m the only one knows the place.
+   -> ['mate']
+[fill-19] (book, p. 19) He clambered up and down stairs, holding on to the ___, and breathing hard like a man on a steep mountain.
+   -> ['walls']
+[fill-14] (book, p. 18) His voice grew weaker, and soon he fell into a heavy ___.
+   -> ['sleep']
+[fill-22] (book, p. 19) He tapped before him with a stick, and wore a ___ shade over his eyes and nose.
+   -> ['green']
+[fill-31] (book, p. 21) Then I saw the blind man pass something into the captain’s ___, which closed upon it instantly.
+   -> ['palm']
+[fill-35] (book, p. 22) As soon as I saw that he was dead, I burst into ___.
+   -> ['tears']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) What is the black spot?
+   model: The captain says that it is a summons.
+   mention: The captain calls it a summons. (p. 18)
+   mention: He says this when Jim asks what the black spot is. (p. 18)
+   TEACHER GUIDE ORIGINAL: 1. What is the black spot? The captain says that it is a summons.
+[qa-2] CORE (sample) What does the captain promise if Jim will help him?
+   model: The captain promises to share equally with Jim if Jim keeps watch.
+   mention: His promise to share with Jim equally. (p. 18)
+   mention: Jim should keep watch. (p. 18)
+   TEACHER GUIDE ORIGINAL: 2. What does the captain promise if Jim will help him? He says that he will "share with you equals, upon my honor." He has referred to something in his sea chest, which he received from Flint when he lay dying in Savannah.
+[qa-3] (sample) Which pirate is most frightening so far? Why?
+   model: I think the blind man is most frightening because he threatens to break Jim’s arm and forces him to obey. His threats and actions frighten me. Another answer can work with reasons from the story.
+   mention: Your pirate and a reason from the story. (p. 21)
+   mention: An action or threat from the book. (p. 21)
+   TEACHER GUIDE ORIGINAL: 3. Which pirate is most frightening so far? Why? Answers will vary, but probably Pew, with his cold cruel voice, his harsh grip, and his arm-wrenching threats. Like the one-legged man of Jim's nightmares, Pew can run accurately and nimbly despite his disability.
+[qa-4] CORE (sample) Why is 10:00 important? What time is it when the captain dies?
+   model: Ten o’clock is important because the captain seems to have only six hours before then. He looks into his palm, cries “Ten o’clock!” and says “Six hours.” Six hours before ten o’clock is four o’clock, so I think it is about four when he dies.
+   mention: The captain seems to have only six hours before ten o’clock. He cries Ten o’clock and Six hours. (p. 21)
+   mention: Four o’clock is worked out from the captain’s words. (p. 21)
+   TEACHER GUIDE ORIGINAL: 4. Why is 10:00 important? What time is it when the captain dies? The paper from Pew says 10:00 o’clock. It is 4:00 o’clock when the captain dies, because he says he has six hours.
+[qa-5] CORE (sample) Why does Jim burst into tears when the captain dies?
+   model: It was the second death Jim had known, and his sorrow for his father was still fresh.
+   mention: The second death Jim has known. (p. 22)
+   mention: His first sorrow is still fresh. (p. 22)
+   TEACHER GUIDE ORIGINAL: 5. Why does Jim burst into tears when the captain dies? It was the second death he had ever seen, and he was still freshly grieving for his father.
+
+== DEEP QUESTIONS ==
+[why] Why does Jim have so little time to think about the captain after his father dies?
+   premise: Probably I should have told the whole story to the doctor, but my poor father died quite suddenly that evening, which put aside all other matters. (p. 18)
+   premise: Our distress, the visits of the neighbors, the arranging of the funeral, and all the work of the inn kept me so busy that I had scarcely time to think of the captain. (p. 18-19)
+   starter: Jim is busy and grieving because...
+   checklist: His father’s death and the family’s distress. (p. 18)
+   checklist: The visits, funeral arrangements and work of the inn. (p. 18-19)
+   talk: How do sorrow and ordinary jobs compete for Jim’s attention?
+[compare] How does the stranger’s request for help differ from his treatment of Jim?
+   premise: “I hear a young voice,” said he. “Will you give me your hand and lead me in?” (p. 20)
+   premise: I held out my hand, and the horrible creature gripped it like a vise. I struggled to withdraw, but the blind man pulled me close to him. (p. 20)
+   premise: “Now, boy,” he said, “take me to the captain.” “Sir, upon my word I dare not.” “Take me in straight, or I’ll break your arm.” And he gave it a wrench that made me cry out. (p. 20-21)
+   starter: At first he asks... but when Jim gives him a hand...
+   checklist: The request to take Jim’s hand and be led inside. (p. 20)
+   checklist: The harsh grip and threat to Jim’s arm. (p. 20-21)
+   talk: What does that change in behavior reveal about the visitor’s purpose?
+[whatif] What might change if Jim could tell the doctor the captain’s warning sooner?
+   premise: You get on a horse and go to that doctor and tell him to pipe all hands – magistrates and such – to the ‘Admiral Benbow’ – all Flint’s crew that’s left. (p. 18)
+   premise: But you won’t tell unless they get the black spot on me, or you see Black Dog again, or a seafaring man with one leg, Jim – him above all. (p. 18)
+   premise: Probably I should have told the whole story to the doctor, but my poor father died quite suddenly that evening, which put aside all other matters. (p. 18)
+   starter: If Jim could reach the doctor sooner, the doctor might...
+   checklist: You used the request for the doctor’s help to suggest what might change. (p. 18)
+   checklist: You explained how the captain’s condition, or Jim’s grief and duties, might make this difficult. (p. 18-19)
+   talk: A prediction is a possibility. The book does not tell us that earlier help would save the captain.
+[judge] Is the captain’s promise enough for Jim to trust him? Give two reasons from this chapter.
+   premise: “That’s a summons, mate. Keep your weather-eye open, Jim, and I’ll share with you equals, upon my honor.” (p. 18)
+   premise: As he was speaking, he rose with great difficulty, holding my shoulder with a grip that almost made me cry out. “That doctor’s done me,” he murmured. “My ears is singing.” And he fell back on the bed. (p. 17-18)
+   premise: On the night before the funeral he was drunk, and it was shocking in that house of mourning to hear him singing away at his ugly old sea song. But, weak as he was, we were all in the fear of death for him. (p. 19)
+   starter: I think Jim should be... because...
+   checklist: His promise to share with Jim equally. (p. 18)
+   checklist: His painful grip or his behavior in the house of mourning. (p. 17-19)
+   talk: You may decide differently. Explain how both his words and his actions affect your judgment.
+
+== PANELS ==
+--- panel 1 (Reader p. 16)
+  caption: At noon, Jim brings the sick captain cooling drinks and medicines.
+  alt text: Jim brings drinks and medicine to the captain’s bedside.
+  Jim: I brought his drinks and medicines.
+--- panel 2 (Reader p. 16)
+  caption: The captain says he feels low and deserted. He asks Jim for a noggin, or small drink, of rum.
+  alt text: The captain asks Jim for rum while lying in bed.
+  Captain: Bring me one small drink of rum.
+--- panel 3 (Reader p. 17)
+  caption: The captain asks Jim to look at his trembling fingers. He claims he will become very disturbed without rum.
+  alt text: The captain holds out his trembling hands.
+  Captain: Look how my fingers tremble.
+--- panel 4 (Reader p. 17)
+  caption: Jim worries that the captain’s excitement will disturb his father, who needs quiet.
+  alt text: Jim looks worried as he thinks of his father.
+  Jim: Father needs quiet.
+--- panel 5 (Reader p. 17)
+  caption: Jim agrees to bring one glass only. The captain seizes it and drinks it greedily.
+  alt text: The captain takes the single glass Jim has brought.
+  Jim: One glass, and no more.
+--- panel 6 (Reader p. 17)
+  caption: Jim says the doctor ordered at least a week in bed. The captain fears the black spot will reach him first.
+  alt text: Jim gives the doctor’s instruction, and the captain looks alarmed.
+  Jim: The doctor said at least a week.
+--- panel 7 (Reader p. 17-18)
+  caption: The captain struggles up, gripping Jim’s shoulder. Then he falls back on the bed.
+  alt text: The captain sinks back into bed while Jim stands beside him.
+  Jim: He could not stay on his feet.
+--- panel 8 (Reader p. 18)
+  caption: The captain warns Jim that Black Dog has worse men behind him. This is the captain’s warning.
+  alt text: The captain gives Jim an urgent warning.
+  Captain: There are worse men behind Black Dog.
+--- panel 9 (Reader p. 18)
+  caption: He says the men want his old sea chest if they deliver the black spot.
+  alt text: The captain looks toward his closed sea chest.
+  Captain: They are after my old sea chest.
+--- panel 10 (Reader p. 18)
+  caption: If the warning signs appear, Jim must tell the doctor. The captain names the black spot and two feared visitors.
+  alt text: The captain tells Jim when to seek the doctor’s help.
+  Captain: If those signs come, go to the doctor.
+--- panel 11 (Reader p. 18)
+  caption: The captain says he was Flint’s first mate, or second in command. He claims that only he knows the place.
+  alt text: The captain speaks about his past with Flint.
+  Captain: I was Flint’s first mate.
+--- panel 12 (Reader p. 18)
+  caption: He says Flint gave something to him while dying at Savannah. The captain leaves it unnamed.
+  alt text: Jim listens while the captain describes an unnamed gift.
+  Jim: He spoke of Flint at Savannah.
+--- panel 13 (Reader p. 18)
+  caption: A summons calls someone to appear. The captain calls the black spot a summons and promises Jim an equal share.
+  alt text: Jim asks about the black spot, and the captain answers.
+  Captain: It is a summons. I will share equally.
+--- panel 14 (Reader p. 18)
+  caption: The captain’s voice grows weak. Soon he falls into a heavy sleep.
+  alt text: The captain sleeps heavily after speaking to Jim.
+  Jim: Soon he was deeply asleep.
+--- panel 15 (Reader p. 18)
+  caption: That evening, Jim’s father dies suddenly. Jim’s grief pushes the captain’s story aside.
+  alt text: Jim grieves in the inn after his father’s death.
+  Jim: That evening, my father died.
+--- panel 16 (Reader p. 18-19)
+  caption: Neighbors visit, a funeral needs arranging, and the inn still needs work. Jim has little time to think of the captain.
+  alt text: Jim looks weary as the inn’s work continues.
+  Jim: There was so much to do.
+--- panel 17 (Reader p. 19)
+  caption: Next morning, the captain gets downstairs. He eats little and drinks more rum than usual.
+  alt text: The captain sits downstairs with a barely touched meal.
+  Jim: He ate little and took more rum.
+--- panel 18 (Reader p. 19)
+  caption: The night before the funeral, the drunken captain sings. His song shocks the grieving household.
+  alt text: Jim hears the captain singing during the family’s grief.
+  Jim: His singing hurt in our house of mourning.
+--- panel 19 (Reader p. 19)
+  caption: The weak captain holds the walls as he climbs the stairs. He breathes hard, and his temper grows worse.
+  alt text: The captain leans against the wall while climbing the stairs.
+  Jim: He had to hold on to the walls.
+--- panel 20 (Reader p. 19)
+  caption: When drunk, the captain draws his cutlass and puts it on the table. A cutlass is a short, broad sword.
+  alt text: The captain’s cutlass lies flat on the inn table.
+  Jim: He laid his cutlass on the table.
+--- panel 21 (Reader p. 19)
+  caption: The day after the funeral, Jim stands at the door thinking sadly about his father. A blind man approaches.
+  alt text: Jim sees a blind man approaching the inn the day after the funeral.
+  Jim: I was thinking about my father.
+--- panel 22 (Reader p. 19)
+  caption: The stranger taps the road with a stick. A green shade covers his eyes and nose.
+  alt text: The blind man feels his way along the road with a stick.
+  Jim: His stick tapped along the road.
+--- panel 23 (Reader p. 19)
+  caption: His hooded sea cloak is tattered. Jim says he is hunched, perhaps from age or weakness.
+  alt text: The stranger wears a ragged hooded sea cloak.
+  Jim: His sea cloak was tattered.
+--- panel 24 (Reader p. 19-20)
+  caption: The stranger asks where he is. He says he lost his sight defending England; this is his claim.
+  alt text: The stranger calls out for directions near the inn.
+  Blind man: Can someone tell me where I am?
+--- panel 25 (Reader p. 20)
+  caption: Jim answers politely. He names the Admiral Benbow at Black Hill Cove.
+  alt text: Jim tells the stranger where he is.
+  Jim: This is the Admiral Benbow, Black Hill Cove.
+--- panel 26 (Reader p. 20)
+  caption: Hearing Jim’s young voice, the stranger asks him for a hand to lead him inside.
+  alt text: The stranger holds out his hand to Jim.
+  Blind man: Give me your hand and lead me in.
+--- panel 27 (Reader p. 20)
+  caption: When Jim offers his hand, the stranger grips it tightly and pulls him close. Jim struggles to get free.
+  alt text: Jim reacts fearfully when the stranger holds him fast.
+  Jim: I tried to pull my hand away.
+--- panel 28 (Reader p. 20-21)
+  caption: The stranger demands to see the captain. He threatens Jim’s arm, and Jim obeys in fear.
+  alt text: Jim fears the stranger’s threat and cannot safely refuse.
+  Jim: His threat frightened me.
+--- panel 29 (Reader p. 21)
+  caption: The stranger orders Jim to announce a friend for Bill. Jim opens the parlor door and repeats the words, trembling.
+  alt text: Jim announces the stranger to the captain in a trembling voice.
+  Jim: Here is a friend for you, Bill.
+--- panel 30 (Reader p. 21)
+  caption: The captain tries to rise. Jim doubts that he has enough strength left.
+  alt text: The captain struggles to rise from his seat.
+  Jim: I doubted he had the strength to rise.
+--- panel 31 (Reader p. 21)
+  caption: The blind man passes something into the captain’s palm. The captain closes his hand around it.
+  alt text: The captain closes his hand around the stranger’s message.
+  Jim: Something passed into the captain’s hand.
+--- panel 32 (Reader p. 21)
+  caption: The stranger says his task is done. He quickly leaves, and Jim hears his stick tapping away.
+  alt text: The stranger moves quickly away from the inn.
+  Blind man: That is done.
+--- panel 33 (Reader p. 21-22)
+  caption: The captain looks into his palm and cries, “Ten o’clock!” He says there are six hours left.
+  alt text: The captain reads the message in his hand and cries out.
+  Captain: Ten o’clock! Six hours!
+--- panel 34 (Reader p. 22)
+  caption: He springs up, sways, and falls. Jim rushes to him, but the captain has died.
+  alt text: Jim rushes to the captain after he falls.
+  Jim: I ran to him, but I was too late.
+--- panel 35 (Reader p. 22)
+  caption: Jim bursts into tears. This is his second loss, and his sorrow for his father is still fresh.
+  alt text: Jim weeps after a second death so soon after his father’s.
+  Jim: My sorrow for Father was still so fresh.
+--- vocabulary noggin: A small cup or drink.
+--- vocabulary summons: A call or order to appear.
+--- vocabulary magistrates: Officers who have power to enforce the law.
+--- vocabulary first-mate: Second in command.
+--- vocabulary mourning: Grief after someone has died.
+--- vocabulary cutlass: A short, broad sword used by sailors.
+--- vocabulary vise: A tool that holds something very tightly.
+--- vocabulary buccaneer: A pirate.
+--- vocabulary nimbleness: Quick, light movement.
+--- vocabulary swabs: Useless persons.
+--- vocabulary yellow-jack: Yellow fever.
+--- true/false 1: Jim brings cooling drinks and medicines at noon. True. He brings them about noon. (p. 16).
+--- true/false 2: The doctor says the captain needs only one day in bed. Fib. Jim says a week at least. (p. 17).
+--- true/false 3: The captain says he was Flint’s first mate. True. He says he was Flint’s first mate. (p. 18).
+--- true/false 4: The captain calls the black spot a reward. Fib. He calls it a summons. (p. 18).
+--- true/false 5: The captain sings on the night before the funeral. True. The night before the funeral he is drunk and singing. (p. 19).
+--- true/false 6: The blind man arrives on the day before the funeral. Fib. He arrives the day after the funeral. (p. 19).
+--- true/false 7: The blind man wears a green shade over his eyes and nose. True. His shade covers his eyes and nose. (p. 19).
+--- true/false 8: Jim says the stranger is at Bristol docks. Fib. Jim says the Admiral Benbow, Black Hill Cove. (p. 20).
+--- true/false 9: The captain closes his palm around what the stranger gives him. True. His palm closes upon it instantly. (p. 21).
+--- true/false 10: The captain cries that there are two hours left. Fib. He cries Six hours. (p. 21-22).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab noggin: Meaning written for this comic and checked in the Reader context, printed p. 16.
+  vocab summons: Meaning written for this comic and checked in the Reader context, printed p. 18.
+  vocab magistrates: Meaning written for this comic and checked in the Reader context, printed p. 18.
+  vocab mourning: Meaning written for this comic and checked in the Reader context, printed p. 19.
+  vocab cutlass: Meaning written for this comic and checked in the Reader context, printed p. 19.
+  vocab vise: Meaning written for this comic and checked in the Reader context, printed p. 20.
+  vocab buccaneer: Meaning written for this comic and checked in the Reader context, printed p. 21.
+  vocab nimbleness: Meaning written for this comic and checked in the Reader context, printed p. 21.
+  neg mc-3: No more limits the promised amount to one glass; it does not deny that Jim brings one glass.
+  neg mc-5: The captain says if he cannot get away the men are after his old sea chest. The negative condition does not deny the named target.
+  comicSays speakers (confirm each is one person): Blind man, Captain, Jim

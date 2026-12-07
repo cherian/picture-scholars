@@ -1,0 +1,600 @@
+{
+ "grade": 4,
+ "subject": "reading",
+ "unit": "Treasure Island",
+ "unitNumber": null,
+ "series": "Core Knowledge Core Classics",
+ "publisher": "Core Knowledge Foundation",
+ "source": "Treasure Island by Robert Louis Stevenson, abridged by Rebecca Beall Barns, Core Classics edition, 2000, Core Knowledge Foundation, https://www.coreknowledge.org/wp-content/uploads/2024/04/CC_TreasureIsland_Reader_W1.pdf",
+ "author": "Robert Louis Stevenson; abridged by Rebecca Beall Barns",
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "noticeHtml": "This work is based on an original work of the Core Knowledge&reg; Foundation (<a href=\"https://www.coreknowledge.org\">www.coreknowledge.org</a>) made available through licensing under a <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. <b>This does not in any way imply that the Core Knowledge Foundation endorses this work.</b>",
+  "extraHtml": "The Reader is <i>Treasure Island</i> by Robert Louis Stevenson, abridged by Rebecca Beall Barns (copyright 2000 Core Knowledge Foundation). Guide questions, printed study answers, vocabulary lists and exercises come from <i>Teacher&rsquo;s Guide to The Core Classics Edition of Robert Louis Stevenson&rsquo;s Treasure Island</i> by Alice R. Marshall (copyright 2003 Core Knowledge Foundation). The guide is provided as a free resource for Core Knowledge teachers and others using this edition; resale of its pages is strictly prohibited. The guide material is not covered by the Creative Commons license above. Any answers or practice questions written for this comic will be identified as such."
+ },
+ "zip": "source/treasure-island.zip",
+ "pdfs": {
+  "reader": "Reader/CC_TreasureIsland_Reader_W1.pdf",
+  "teacherGuide": "Teacher/Core-Classics-Treasure-Island-Teacher-Guide.pdf"
+ },
+ "sectionWord": "Chapter",
+ "readerName": "book",
+ "readingLevel": "Grade 4. Authoring target for text written for this comic: short sentences (about 20 words or fewer), define every new word, warm teacher voice. Quotations retain the book’s own wording and longer sentences. This Core Classics edition abridges Stevenson’s nautical adventure; explain unfamiliar seafaring words using the Reader’s definitions and context.",
+ "style": {
+  "look": "Classic illustrated adventure storybook in pen and watercolor: fine warm-brown ink contours, softly textured transparent washes, warm ochre stone and timber, muted navy cloth and sea greens, expressive natural human faces and clear silhouettes. Detailed but uncluttered, dignified and readable for a child. A single full-bleed painted book illustration; no photographic grain or dense all-over speckling.",
+  "era": "Eighteenth-century England: the Admiral Benbow inn by the coast and Bristol; the sailing ship Hispaniola and a tropical treasure island, following the Reader’s words. The narrator writes the year as 17______; do not invent a precise year.",
+  "bans": [
+   "any text, letters, numbers, labels, captions or signs",
+   "modern objects, clothing or buildings; steamships, motorboats, engines, electric lights or modern firearms",
+   "graphic violence, blood, explicit wounds or decomposing remains; keep the skeleton clue and pirate flag non-graphic when the story requires them",
+   "a frame, border, inset box or blank band around or above the picture (the scene itself fills the whole image edge to edge; only a split scene may have one thin divider)",
+   "people, animals or buildings other than the ones the scene describes",
+   "white margins, paper edges, torn edges or a vignette around the scene",
+   "invented pirate eye patches, hooks, costume ornaments or supernatural apparitions not stated in the Reader",
+   "pirate flags, skull decorations, tropical islands, ships, treasure piles, costume hats or nautical props unless the Scene paragraph explicitly requests that exact object",
+   "a scar on the captain’s LEFT cheek, scars on both cheeks, or an old healed scar depicted as a fresh wound",
+   "a full-body portrait or wide establishing shot when the Scene paragraph requests a close-up of hands or an object",
+   "dense photographic grain, noisy all-over texture, or harsh black comic outlines"
+  ],
+  "composition": "COMPOSITION: illustrate ONLY the specific action, people, objects and setting requested in the Scene paragraph. The era text is context, never a request to add ships, islands or pirate decorations. Honor the requested crop exactly: a hands-only or object-only close-up excludes heads, bodies and wide scenery. Keep every face entirely below the upper 30 percent, leaving the upper area as quiet continuous sky, plaster wall or ceiling from the same scene. Paint naturally to all four edges, with no divider, border, blank strip or inset. Do not copy props, people or scenery from style references unless the Scene paragraph requests them.",
+  "imageProvider": "codex",
+  "refs": []
+ },
+ "trim": false,
+ "pageRangeNote": "trim=false: readerPages are inclusive whole PDF pages, verified at every chapter heading and final narrative line; PDF page = printed page +16. All chapters start on a new page. Ends are the next heading page minus 1; intervening illustration, blank and part-divider pages remain in the ranges but headings and printer furniture are excluded from narrative extraction. The six parts are Part I The Old Buccaneer (1–6); Part II The Sea-Cook (7–12); Part III My Shore Adventure (13–15); Part IV The Stockade (16–21); Part V My Sea Adventure (22–27); Part VI Captain Silver (28–34). Chapter 34 ends PDF 271 (printed 255), before the Biography at printed 256. Chapter 25 uses its actual heading I Strike the Jolly Roger. Chapters 16–18 are narrated by Dr. Livesey; Jim Hawkins resumes at Chapter 19. pdfs.teacherGuide intentionally avoids extract.py’s CKLA parser; run tg-text.py after extract.py. Shared guide blocks are retained with chapter-specific question scopes by the treasureisland profile. Bbox preserves the story and glossary sidebars; illustration captions and narrator headings remain in source-audit text, not story text. After read-text.py, run work/repair-reader-text.py to restore standalone-pronoun spacing in Chapters 4, 14 and 25 (PDF 39, 110, 191) and the spaced-capital opening We were wakened in Chapter 30 (PDF 233). These repairs restore source typography, not story wording.",
+ "speechNote": "The speech and thought bubbles are written for this comic to retell the story; the book's own words are in “What the book says” under each picture",
+ "readText": {
+  "mode": "bbox",
+  "offset": 16,
+  "bbox": {
+   "body": [
+    10.3,
+    11.0
+   ],
+   "exclude": [],
+   "sidebar": [
+    8.3,
+    8.7
+   ],
+   "sidebarMinY": 45,
+   "dropCap": 50,
+   "columnX": 180,
+   "indent": 25
+  }
+ },
+ "teacherGuide": {
+  "profile": "treasureisland",
+  "citation": "Alice R. Marshall, 2003"
+ },
+ "qaEvidence": "required",
+ "alignCommonWords": true,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Old Sea Dog at the “Admiral Benbow”",
+   "slug": "ch01-old-sea-dog",
+   "status": "ready",
+   "readerPages": [
+    17,
+    23
+   ],
+   "tgPages": [
+    8,
+    10
+   ],
+   "notes": "Part I The Old Buccaneer. Reader heading and final narrative text verified; inclusive whole PDF pages.",
+   "cover": "04-sea-song.webp"
+  },
+  {
+   "n": 2,
+   "title": "Black Dog Appears and Disappears",
+   "slug": "ch02-black-dog",
+   "status": "ready",
+   "readerPages": [
+    24,
+    31
+   ],
+   "tgPages": [
+    11,
+    13
+   ],
+   "notes": "Part I The Old Buccaneer. Reader heading and final narrative text verified; inclusive whole PDF pages.",
+   "cover": "10-hidden-corner.webp"
+  },
+  {
+   "n": 3,
+   "title": "The Black Spot",
+   "slug": "ch03-black-spot",
+   "status": "ready",
+   "readerPages": [
+    32,
+    38
+   ],
+   "tgPages": [
+    14,
+    15
+   ],
+   "notes": "Part I The Old Buccaneer. Reader heading and final narrative text verified; inclusive whole PDF pages.",
+   "cover": "24-asking-the-way.webp"
+  },
+  {
+   "n": 4,
+   "title": "The Sea Chest",
+   "slug": "ch04-sea-chest",
+   "status": "ready",
+   "readerPages": [
+    39,
+    45
+   ],
+   "tgPages": [
+    16,
+    18
+   ],
+   "notes": "Part I The Old Buccaneer. Reader heading and final narrative text verified; inclusive whole PDF pages. PDF 39 starts with the standalone drop-cap pronoun I; run work/repair-reader-text.py after read-text.py to retain the space in I lost.",
+   "style": {
+    "era": "Eighteenth-century England: the Admiral Benbow inn by the coast and Bristol; the sailing ship Hispaniola and a tropical treasure island, following the Reader’s words. The narrator writes the year as 17______; do not invent a precise year. EVERY scene in this chapter happens AFTER DARK on one night: any window, doorway or sky shows deep night blue, never daylight or sunshine; rooms are lit only by fire or candle"
+   },
+   "cover": "26-tapping-fades.webp"
+  },
+  {
+   "n": 5,
+   "title": "The Last of the Blind Man",
+   "slug": "ch05-last-blind-man",
+   "status": "ready",
+   "readerPages": [
+    46,
+    52
+   ],
+   "tgPages": [
+    19,
+    20
+   ],
+   "notes": "Part I The Old Buccaneer. Reader heading and final narrative text verified; inclusive whole PDF pages.",
+   "style": {
+    "era": "Eighteenth-century England: the Admiral Benbow inn by the coast and Bristol; the sailing ship Hispaniola and a tropical treasure island, following the Reader’s words. The narrator writes the year as 17______; do not invent a precise year. EVERY scene in this chapter happens AFTER DARK on one night: any window, doorway or sky shows deep night blue, never daylight or sunshine; rooms are lit only by fire or candle"
+   },
+   "cover": "25-the-ditch.webp"
+  },
+  {
+   "n": 6,
+   "title": "The Captain’s Papers",
+   "slug": "ch06-captains-papers",
+   "status": "ready",
+   "readerPages": [
+    53,
+    61
+   ],
+   "tgPages": [
+    21,
+    22
+   ],
+   "notes": "Part I The Old Buccaneer. Story ends PDF 59 (printed 43); PDF 60 is blank and PDF 61 is the Part II divider.",
+   "style": {
+    "era": "Eighteenth-century England: the Admiral Benbow inn by the coast and Bristol; the sailing ship Hispaniola and a tropical treasure island, following the Reader’s words. The narrator writes the year as 17______; do not invent a precise year. EVERY scene in this chapter happens AFTER DARK on one night: any window, doorway or sky shows deep night blue, never daylight or sunshine; rooms are lit only by fire or candle"
+   },
+   "cover": "21-paper-opened.webp"
+  },
+  {
+   "n": 7,
+   "title": "I Go to Bristol",
+   "slug": "ch07-go-to-bristol",
+   "status": "ready",
+   "readerPages": [
+    62,
+    67
+   ],
+   "tgPages": [
+    23,
+    24
+   ],
+   "notes": "Part II The Sea-Cook. Reader heading and final narrative text verified; inclusive whole PDF pages.",
+   "cover": "32-sail-tomorrow.webp"
+  },
+  {
+   "n": 8,
+   "title": "At the Sign of the “Spyglass”",
+   "slug": "ch08-sign-spyglass",
+   "status": "todo",
+   "readerPages": [
+    68,
+    73
+   ],
+   "tgPages": [
+    25,
+    26
+   ],
+   "notes": "Part II The Sea-Cook. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 9,
+   "title": "Powder and Arms",
+   "slug": "ch09-powder-and-arms",
+   "status": "todo",
+   "readerPages": [
+    74,
+    80
+   ],
+   "tgPages": [
+    27,
+    28
+   ],
+   "notes": "Part II The Sea-Cook. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 10,
+   "title": "The Voyage",
+   "slug": "ch10-voyage",
+   "status": "todo",
+   "readerPages": [
+    81,
+    87
+   ],
+   "tgPages": [
+    29,
+    30
+   ],
+   "notes": "Part II The Sea-Cook. Story ends PDF 86 (printed 70); PDF 87 is an illustration with a caption."
+  },
+  {
+   "n": 11,
+   "title": "What I Heard in the Apple Barrel",
+   "slug": "ch11-apple-barrel",
+   "status": "todo",
+   "readerPages": [
+    88,
+    94
+   ],
+   "tgPages": [
+    31,
+    33
+   ],
+   "notes": "Part II The Sea-Cook. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 12,
+   "title": "Council of War",
+   "slug": "ch12-council-of-war",
+   "status": "todo",
+   "readerPages": [
+    95,
+    103
+   ],
+   "tgPages": [
+    34,
+    35
+   ],
+   "notes": "Part II The Sea-Cook. Story ends PDF 101 (printed 85); PDF 102 is blank and PDF 103 is the Part III divider."
+  },
+  {
+   "n": 13,
+   "title": "How I Began My Shore Adventure",
+   "slug": "ch13-shore-adventure",
+   "status": "todo",
+   "readerPages": [
+    104,
+    109
+   ],
+   "tgPages": [
+    34,
+    35
+   ],
+   "notes": "Part III My Shore Adventure. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 14,
+   "title": "The First Blow",
+   "slug": "ch14-first-blow",
+   "status": "todo",
+   "readerPages": [
+    110,
+    115
+   ],
+   "tgPages": [
+    36,
+    45
+   ],
+   "notes": "Part III My Shore Adventure. Reader heading and final narrative text verified; inclusive whole PDF pages. PDF 110 starts with the standalone drop-cap pronoun I; run work/repair-reader-text.py after read-text.py to retain the space in I was."
+  },
+  {
+   "n": 15,
+   "title": "The Man of the Island",
+   "slug": "ch15-man-of-island",
+   "status": "todo",
+   "readerPages": [
+    116,
+    125
+   ],
+   "tgPages": [
+    46,
+    47
+   ],
+   "notes": "Part III My Shore Adventure. Story ends PDF 123 (printed 107); PDF 124 is blank and PDF 125 is the Part IV divider."
+  },
+  {
+   "n": 16,
+   "title": "How the Ship Was Abandoned",
+   "slug": "ch16-ship-abandoned",
+   "status": "todo",
+   "readerPages": [
+    126,
+    133
+   ],
+   "tgPages": [
+    48,
+    50
+   ],
+   "notes": "Part IV The Stockade. Narrative Continued by the Doctor: Dr. Livesey narrates."
+  },
+  {
+   "n": 17,
+   "title": "The Jolly Boat’s Last Trip",
+   "slug": "ch17-jolly-boat",
+   "status": "todo",
+   "readerPages": [
+    134,
+    139
+   ],
+   "tgPages": [
+    48,
+    50
+   ],
+   "notes": "Part IV The Stockade. Narrative Continued by the Doctor: Dr. Livesey narrates."
+  },
+  {
+   "n": 18,
+   "title": "End of the First Day’s Fighting",
+   "slug": "ch18-first-days-fighting",
+   "status": "todo",
+   "readerPages": [
+    140,
+    146
+   ],
+   "tgPages": [
+    48,
+    50
+   ],
+   "notes": "Part IV The Stockade. Narrative Continued by the Doctor: Dr. Livesey narrates."
+  },
+  {
+   "n": 19,
+   "title": "The Garrison in the Stockade",
+   "slug": "ch19-garrison-stockade",
+   "status": "todo",
+   "readerPages": [
+    147,
+    154
+   ],
+   "tgPages": [
+    51,
+    53
+   ],
+   "notes": "Part IV The Stockade. Narrative Resumed by Jim Hawkins: Jim narrates again."
+  },
+  {
+   "n": 20,
+   "title": "Silver’s Embassy",
+   "slug": "ch20-silvers-embassy",
+   "status": "todo",
+   "readerPages": [
+    155,
+    162
+   ],
+   "tgPages": [
+    51,
+    53
+   ],
+   "notes": "Part IV The Stockade. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 21,
+   "title": "The Attack",
+   "slug": "ch21-attack",
+   "status": "todo",
+   "readerPages": [
+    163,
+    171
+   ],
+   "tgPages": [
+    54,
+    55
+   ],
+   "notes": "Part IV The Stockade. Story ends PDF 169 (printed 153); PDF 170 is blank and PDF 171 is the Part V divider."
+  },
+  {
+   "n": 22,
+   "title": "How I Began My Sea Adventure",
+   "slug": "ch22-sea-adventure",
+   "status": "todo",
+   "readerPages": [
+    172,
+    177
+   ],
+   "tgPages": [
+    56,
+    57
+   ],
+   "notes": "Part V My Sea Adventure. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 23,
+   "title": "The Ebb-Tide Runs",
+   "slug": "ch23-ebb-tide",
+   "status": "todo",
+   "readerPages": [
+    178,
+    183
+   ],
+   "tgPages": [
+    58,
+    63
+   ],
+   "notes": "Part V My Sea Adventure. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 24,
+   "title": "The Cruise of the Coracle",
+   "slug": "ch24-cruise-coracle",
+   "status": "todo",
+   "readerPages": [
+    184,
+    190
+   ],
+   "tgPages": [
+    58,
+    63
+   ],
+   "notes": "Part V My Sea Adventure. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 25,
+   "title": "I Strike the Jolly Roger",
+   "slug": "ch25-strike-jolly-roger",
+   "status": "todo",
+   "readerPages": [
+    191,
+    196
+   ],
+   "tgPages": [
+    58,
+    63
+   ],
+   "notes": "Part V My Sea Adventure. Heading title is I Strike the Jolly Roger; TOC and handoff shorten it to Strike the Jolly Roger. PDF 191 starts with the standalone drop-cap pronoun I; run work/repair-reader-text.py after read-text.py to retain the space in I had."
+  },
+  {
+   "n": 26,
+   "title": "Israel Hands",
+   "slug": "ch26-israel-hands",
+   "status": "todo",
+   "readerPages": [
+    197,
+    206
+   ],
+   "tgPages": [
+    58,
+    63
+   ],
+   "notes": "Part V My Sea Adventure. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 27,
+   "title": "Pieces of Eight",
+   "slug": "ch27-pieces-of-eight",
+   "status": "todo",
+   "readerPages": [
+    207,
+    215
+   ],
+   "tgPages": [
+    58,
+    63
+   ],
+   "notes": "Part V My Sea Adventure. Story ends PDF 213 (printed 197); PDF 214 is blank and PDF 215 is the Part VI divider."
+  },
+  {
+   "n": 28,
+   "title": "In the Enemy’s Camp",
+   "slug": "ch28-enemy-camp",
+   "status": "todo",
+   "readerPages": [
+    216,
+    224
+   ],
+   "tgPages": [
+    64,
+    66
+   ],
+   "notes": "Part VI Captain Silver. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 29,
+   "title": "The Black Spot Again",
+   "slug": "ch29-black-spot-again",
+   "status": "todo",
+   "readerPages": [
+    225,
+    232
+   ],
+   "tgPages": [
+    67,
+    69
+   ],
+   "notes": "Part VI Captain Silver. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 30,
+   "title": "On Parole",
+   "slug": "ch30-on-parole",
+   "status": "todo",
+   "readerPages": [
+    233,
+    240
+   ],
+   "tgPages": [
+    70,
+    72
+   ],
+   "notes": "Part VI Captain Silver. Opening spaced capitals read We were wakened; PDF 233 splits were wakened into individual word boxes. Run work/repair-reader-text.py after read-text.py to restore this typography in sr.txt and read.txt."
+  },
+  {
+   "n": 31,
+   "title": "Flint’s Pointer",
+   "slug": "ch31-flints-pointer",
+   "status": "todo",
+   "readerPages": [
+    241,
+    247
+   ],
+   "tgPages": [
+    73,
+    74
+   ],
+   "notes": "Part VI Captain Silver. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 32,
+   "title": "The Voice Among the Trees",
+   "slug": "ch32-voice-among-trees",
+   "status": "todo",
+   "readerPages": [
+    248,
+    255
+   ],
+   "tgPages": [
+    75,
+    76
+   ],
+   "notes": "Part VI Captain Silver. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 33,
+   "title": "The Fall of a Chieftain",
+   "slug": "ch33-fall-chieftain",
+   "status": "todo",
+   "readerPages": [
+    256,
+    264
+   ],
+   "tgPages": [
+    77,
+    79
+   ],
+   "notes": "Part VI Captain Silver. Reader heading and final narrative text verified; inclusive whole PDF pages."
+  },
+  {
+   "n": 34,
+   "title": "And Last",
+   "slug": "ch34-and-last",
+   "status": "todo",
+   "readerPages": [
+    265,
+    271
+   ],
+   "tgPages": [
+    80,
+    85
+   ],
+   "notes": "Part VI Captain Silver. Ends PDF 271 (printed 255); Biography begins PDF 272 (printed 256) and is excluded."
+  }
+ ]
+}

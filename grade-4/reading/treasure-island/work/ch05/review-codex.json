@@ -1,0 +1,18 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "44576676ff6aea0b7051d12e65e0d63e6c6d709d69761d7f6d925f141f50d40c",
+ "reviewed_at": "2026-12-06T15:55:37",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "qa-3 (look point 1) and deep-compare (look point 2)",
+   "problem": "Both points say the men want to take the coins and leave, and cite only p. 33. Page 33 has the men telling Pew to take the coins and stop squalling. The explicit statement that they must leave is on p. 32, so the citation covers only half of each point.",
+   "quote": "“There’s Dirk again,” said one. “Twice! We’ll have to budge, mates.” (p. 32); “Take the coins, Pew, and don’t stand there squalling.” (p. 33)",
+   "page": "p. 32-33",
+   "fix": "Change \"pg\": 33 to \"pg\": \"32-33\" on the qa-3 look point \"The men want to take the coins and leave.\" and on the deep-compare look point \"The other men want to take the coins and leave.\"",
+   "id": "F1",
+   "status": "open"
+  }
+ ]
+}

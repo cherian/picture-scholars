@@ -1,0 +1,439 @@
+READ THESE. Machine checks prove where each item came from; only a human can confirm the marked answer is RIGHT.
+
+== QUIZ ITEMS (confirm every marked answer against the evidence) ==
+[mc-1] What feeling is stronger than Jim’s fear?
+   * His curiosity
+     His anger
+     His hunger
+     His pride
+   evidence: My curiosity was stronger than my fear.
+   explanation shown to the child: His curiosity is stronger than his fear. (p. 30).
+[mc-2] Where is the blind beggar among the three men holding hands?
+     At the front alone
+   * In the middle
+     Behind them both
+     Across the road
+   evidence: Soon seven or eight of my enemies arrived, running hard. Three men ran together, hand in hand. I made out through the mist that the middle man was the blind beggar.
+   explanation shown to the child: The middle man is the blind beggar. (p. 30).
+[mc-3] What does the blind man order after hearing that Bill is dead?
+     Hold a funeral
+     Fetch the doctor
+   * Search Bill and get the chest
+     Light a fire
+   evidence: There was a cry of surprise, and a shout from the house: “Bill’s dead.” “Search him, you shirking lubbers, and the rest of you get the chest,” the blind man cried.
+   explanation shown to the child: He orders them to search Bill and get the chest. (p. 31).
+[mc-4] What can Jim hear rattling up the stairs?
+     Coins in a purse
+     Rain on the roof
+     A loose window
+   * The men’s feet
+   evidence: I could hear their feet rattling up our stairs.
+   explanation shown to the child: Jim hears their feet rattling up the stairs. (p. 31).
+[mc-5] What does the man tell Pew about the chest?
+   * Someone has already been through it
+     It has been burned
+     It is still locked
+     It has been thrown into the sea
+   evidence: “Pew,” he cried, “Someone’s already been through the chest.”
+   explanation shown to the child: Someone has already been through the chest. (p. 31).
+[mc-6] What does Pew name when told the money is there?
+     A silver watch
+   * Flint’s fist
+     A brass telescope
+     The inn key
+   evidence: The blind man cursed the money. “Flint’s fist, I mean,” he cried.
+   explanation shown to the child: Pew wants Flint’s fist. (p. 31).
+[mc-7] What happens to the inn’s furniture during the search?
+     It is polished
+     It is carried to the hamlet
+   * It is thrown over
+     It is sold at the cove
+   evidence: There was a great to-do through all our old inn. Furniture was thrown over, doors kicked in.
+   explanation shown to the child: Furniture is thrown over. (p. 32).
+[mc-8] What does the whistle from the hillside warn the men about?
+     A coming storm
+     A new guest
+     A missing horse
+   * Approaching danger
+   evidence: Just then a whistle was clearly audible through the night, this time twice repeated. It was a signal from the hillside, and, from its effect on the buccaneers, a signal to warn them of approaching danger.
+   explanation shown to the child: The whistle warns them of approaching danger. (p. 32).
+[mc-9] What are the two searching men also watching for?
+   * Danger
+     Breakfast
+     The doctor’s coach
+     A sunrise
+   evidence: Two men began to look, but with half an eye to danger all the time, while the rest stood in the road, uncertain what to do.
+   explanation shown to the child: They look with half an eye to danger. (p. 32).
+[mc-10] How rich does Pew say they could become?
+     As rich as farmers
+   * As rich as kings
+     As rich as cooks
+     As rich as gardeners
+   evidence: “You have your hands on thousands, you fools, and you hang a leg! You’d be as rich as kings if you could find it, and you stand there skulking.”
+   explanation shown to the child: Pew says they would be as rich as kings. (p. 32).
+[mc-11] What do the men say they already have?
+     The missing papers
+     A new ship
+   * The doubloons
+     The doctor’s horse
+   evidence: “Hang it, Pew, we’ve got the doubloons!” grumbled one.
+   explanation shown to the child: They say they have the doubloons. (p. 33).
+[mc-12] What makes Pew strike at his companions?
+     A friendly game
+     A falling branch
+     A cold wind
+   * His rising anger
+   evidence: Pew’s anger rose so high that he struck at them right and left in his blindness.
+   explanation shown to the child: Pew’s anger rose so high that he struck at them. (p. 33).
+[mc-13] What sound approaches while the men quarrel?
+   * Galloping horses
+     A church bell
+     A dinner gong
+     A sailor’s song
+   evidence: This quarrel saved us. For while it was raging, another sound came from the top of the hill – galloping horses.
+   explanation shown to the child: Jim hears galloping horses from the top of the hill. (p. 33).
+[mc-14] What is the last signal of danger?
+     A lantern light
+   * A pistol shot from the hedge
+     A broken bell
+     A knock at the door
+   evidence: A pistol shot came from the hedge, and that was plainly the last signal of danger. The buccaneers ran in every direction, one seaward along the cove, one slant across the hill, and so on, so that in half a minute only Pew remained.
+   explanation shown to the child: A pistol shot comes from the hedge. (p. 33).
+[mc-15] How do the riders come down the slope?
+     On foot
+     In a cart
+   * At full gallop
+     In a boat
+   evidence: Just then four or five riders swept at full gallop down the slope.
+   explanation shown to the child: The riders swept down at full gallop. (p. 33).
+[mc-16] What does the rider try to do for Pew?
+     Catch his companions
+     Take his coins
+     Give him orders
+   * Save him
+   evidence: The rider tried to save him, but in vain.
+   explanation shown to the child: The rider tries to save Pew, but in vain. (p. 34).
+[mc-17] Where is Jim’s mother carried?
+   * To the hamlet
+     To the lugger
+     To the hilltop
+     To the captain’s room
+   evidence: Pew was dead. We carried my mother up to the hamlet, and a little cold water and salts brought her back again.
+   explanation shown to the child: She is carried up to the hamlet. (p. 35).
+[mc-18] What is the lugger doing when Dance reaches Kitt’s Hole?
+     Sinking at the shore
+   * Already underway, or moving away
+     Being built
+     Waiting in the inn yard
+   evidence: In the meantime the supervisor rode on to Kitt’s Hole. By the time he got there the lugger was underway, though still close in.
+   explanation shown to the child: The lugger is already underway, though still close in. (p. 35).
+[mc-19] Whom does Jim want to receive the thing in his pocket?
+     Black Dog
+     Pew
+   * Dr. Livesey
+     Dirk
+   evidence: “They got the money, you say?” said Mr. Dance. “Well, Hawkins, what were they after?” “I believe I have the thing in my pocket,” I replied. “I should like to get it to Dr. Livesey.”
+   explanation shown to the child: Jim says he would like to get it to Dr. Livesey. (p. 35).
+[mc-20] How do they travel on the road to Dr. Livesey’s house?
+     At a slow walk
+     By boat
+     On foot
+   * At a bouncing trot
+   evidence: Soon we struck out at a bouncing trot on the road to Dr. Livesey’s house.
+   explanation shown to the child: They strike out at a bouncing trot. (p. 36).
+
+== FACT OR FIB ==
+[tf-1] Jim’s curiosity is stronger than his fear.  -> True   evidence: My curiosity was stronger than my fear.
+[tf-2] The blind beggar runs between two men holding his hands.  -> True   evidence: Soon seven or eight of my enemies arrived, running hard. Three men ran together, hand in hand. I made out through the mist that the middle man was the blind beggar.
+[tf-3] The chest is still untouched when the men find it.  -> False   evidence: “Pew,” he cried, “Someone’s already been through the chest.”
+[tf-4] The warning whistle comes from the hillside.  -> True   evidence: Just then a whistle was clearly audible through the night, this time twice repeated. It was a signal from the hillside, and, from its effect on the buccaneers, a signal to warn them of approaching danger.
+[tf-5] The men say they have the doubloons.  -> True   evidence: “Hang it, Pew, we’ve got the doubloons!” grumbled one.
+[tf-6] Pew calmly thanks the men for wanting to leave.  -> False   evidence: Pew’s anger rose so high that he struck at them right and left in his blindness.
+[tf-7] Jim says the quarrel puts him in greater danger.  -> False   evidence: This quarrel saved us. For while it was raging, another sound came from the top of the hill – galloping horses.
+[tf-8] A church bell is the last signal of danger.  -> False   evidence: A pistol shot came from the hedge, and that was plainly the last signal of danger. The buccaneers ran in every direction, one seaward along the cove, one slant across the hill, and so on, so that in half a minute only Pew remained.
+[tf-9] Jim’s mother is carried to the hamlet.  -> True   evidence: Pew was dead. We carried my mother up to the hamlet, and a little cold water and salts brought her back again.
+[tf-10] Jim wants to get the thing in his pocket to Dr. Livesey.  -> True   evidence: “They got the money, you say?” said Mr. Dance. “Well, Hawkins, what were they after?” “I believe I have the thing in my pocket,” I replied. “I should like to get it to Dr. Livesey.”
+
+== ORDER ==
+  Pew orders the men to search Bill and get the chest.
+     evidence: There was a cry of surprise, and a shout from the house: “Bill’s dead.” “Search him, you shirking lubbers, and the rest of you get the chest,” the blind man cried.
+  A man reports that someone has searched the chest.
+     evidence: “Pew,” he cried, “Someone’s already been through the chest.”
+  A whistle warns of approaching danger.
+     evidence: Just then a whistle was clearly audible through the night, this time twice repeated. It was a signal from the hillside, and, from its effect on the buccaneers, a signal to warn them of approaching danger.
+  Pew grows angry and strikes at his companions.
+     evidence: Pew’s anger rose so high that he struck at them right and left in his blindness.
+  A pistol shot sounds, and the men run away.
+     evidence: A pistol shot came from the hedge, and that was plainly the last signal of danger. The buccaneers ran in every direction, one seaward along the cove, one slant across the hill, and so on, so that in half a minute only Pew remained.
+  Jim says he wants to take the thing in his pocket to Dr. Livesey.
+     evidence: “They got the money, you say?” said Mr. Dance. “Well, Hawkins, what were they after?” “I believe I have the thing in my pocket,” I replied. “I should like to get it to Dr. Livesey.”
+  Jim and the riders set off toward Dr. Livesey’s house.
+     evidence: Soon we struck out at a bouncing trot on the road to Dr. Livesey’s house.
+
+== CAUSE -> EFFECT ==
+  Jim’s curiosity is stronger than his fear.  =>  He creeps back to the bank to see the road.
+     evidence: My curiosity was stronger than my fear. I crept back to the bank, where I could see the road before our door.
+  Pew’s anger rises so high.  =>  He strikes at his companions right and left.
+     evidence: Pew’s anger rose so high that he struck at them right and left in his blindness.
+  News of the lugger in Kitt’s Hole reaches Supervisor Dance.  =>  Dance starts in Jim’s direction.
+     evidence: News of the lugger in Kitt’s Hole had found its way to Supervisor Dance and started him in our direction.
+
+== BOOK QUOTES ("real words") ==
+[quote-pew-search] "Is it there?" said by Pew (p. 31)
+   attribution sentence: “Is it there?” roared Pew.
+[quote-pew-near] "They can’t be far," said by Pew (p. 32)
+   attribution sentence: “They can’t be far,” cried Pew.
+[quote-dance] "Well, Hawkins, what were they after?" said by Mr. Dance (p. 35)
+   attribution sentence: “They got the money, you say?” said Mr. Dance. “Well, Hawkins, what were they after?”
+
+== FILL IN THE BLANKS (does each word fit ONLY its own blank? could another bank word fit too?) ==
+bank fill-bank-1: words = ['biscuit', 'chest', 'curiosity', 'stairs', 'whistle']
+bank fill-bank-2: words = ['accident', 'doubloons', 'moonlight', 'pocket', 'quarrel']
+[fill-1] (book, p. 30) My ___ was stronger than my fear.
+   -> ['curiosity']
+[fill-6] (book, p. 31) I could hear their feet rattling up our ___.
+   -> ['stairs']
+[fill-8] (book, p. 31) Someone’s already been through the ___.
+   -> ['chest']
+[fill-14] (book, p. 32) Just then a ___ was clearly audible through the night, this time twice repeated.
+   -> ['whistle']
+[fill-17] (book, p. 33) “Hang it, Pew, we’ve got the ___!” grumbled one.
+   -> ['doubloons']
+[fill-20] (book, p. 33) This ___ saved us.
+   -> ['quarrel']
+[fill-27] (book, p. 34) They were horrified at the ___.
+   -> ['accident']
+[fill-32] (book, p. 35) “I believe I have the thing in my ___,” I replied.
+   -> ['pocket']
+
+== Q&A PARAGRAPHS (is the model answer true to the BOOK? compare with the Teacher Guide original below) ==
+[qa-1] CORE (tg) How do the buccaneers react to finding out that Billy Bones is dead?
+   model: They don’t care. When they tell Pew that he is dead, he just orders some to search his body and others to search for the chest.
+   mention: The men cry out in surprise and say Bill is dead. (p. 31)
+   mention: Pew orders a search of Bill and the chest. (p. 31)
+   TEACHER GUIDE ORIGINAL: 1. How do the buccaneers react to finding out that Billy Bones is dead? They don’t care. When they tell Pew that he is dead, he just orders some to search his body and others to search for the chest.
+[qa-2] CORE (tg) What are Pew and his men looking for?
+   model: They are looking for "Flint's fist," apparently a treasure map.
+   mention: Pew curses the money. (p. 31)
+   mention: He calls the thing Flint’s fist. (p. 31)
+   TEACHER GUIDE ORIGINAL: 2. What are Pew and his men looking for? They are looking for "Flint's fist," apparently a treasure map.
+[qa-3] CORE (tg) Why does Pew begin to strike the other men?
+   model: They want to leave after hearing the second warning. They are satisfied with the doubloons, but Pew says," You have your hands on thousands, you fools, and you hang a leg! You'd be as rich as kings if you could find it, and you stand there skulking." He is so angry at their lack of courage that he lashes out at them with his stick.
+   mention: The men want to take the coins and leave. (p. 33)
+   mention: Pew’s anger makes him strike at them. (p. 33)
+   TEACHER GUIDE ORIGINAL: 3. Why does Pew begin to strike the other men? They want to leave after hearing the second warning. They are satisfied with the doubloons, but Pew says," You have your hands on thousands, you fools, and you hang a leg! You'd be as rich as kings if you could find it, and you stand there skulking." He is so angry at their lack of courage that he lashes out at them with his stick.
+[qa-4] CORE (sample) How does Pew die?
+   model: His men desert him. Confused, Pew runs under one of the horses. The rider tries to save him but cannot. After the accident, Pew is dead.
+   mention: The men desert Pew. (p. 33)
+   mention: Pew runs under one horse, and the rider tries to save him. (p. 34)
+   mention: The Reader then states that Pew is dead. (p. 35)
+   TEACHER GUIDE ORIGINAL: 4. How does Pew die? In a frenzy and deserted by his men, he runs into the path of revenue officers and the boy who was sent to the doctor. He is trampled to death by their horses.
+
+== DEEP QUESTIONS ==
+[why] Why does Jim say the quarrel saved him and his mother?
+   premise: This quarrel saved us. For while it was raging, another sound came from the top of the hill – galloping horses. (p. 33)
+   premise: A pistol shot came from the hedge, and that was plainly the last signal of danger. The buccaneers ran in every direction, one seaward along the cove, one slant across the hill, and so on, so that in half a minute only Pew remained. (p. 33)
+   starter: The men spend time arguing, and during that time...
+   checklist: The quarrel continues while horses approach. (p. 33)
+   checklist: The final warning makes the men run away. (p. 33)
+   talk: How does their argument change the time Jim has before they can find him?
+[compare] How are Pew’s goal and the other men’s goal different after the warning?
+   premise: “They can’t be far,” cried Pew. “Scatter and look for them, dogs! Oh, if I had eyes!” (p. 32)
+   premise: “Hang it, Pew, we’ve got the doubloons!” grumbled one. “They might have hid the blessed thing,” said another. “Take the coins, Pew, and don’t stand there squalling.” (p. 33)
+   starter: Pew wants... but the other men want...
+   checklist: Pew still wants them to search. (p. 32)
+   checklist: The other men want to take the coins and leave. (p. 33)
+   talk: What does each choice show about the danger they are willing to face?
+[whatif] What might have happened if the men had kept searching instead of quarrelling?
+   premise: Two men began to look, but with half an eye to danger all the time, while the rest stood in the road, uncertain what to do. (p. 32)
+   premise: This quarrel saved us. For while it was raging, another sound came from the top of the hill – galloping horses. (p. 33)
+   starter: If they had kept searching, they might...
+   checklist: You used the ongoing search to suggest what might happen. (p. 32)
+   checklist: You considered how the approaching horses might still change events. (p. 33)
+   talk: Keep your possible outcome separate from what the book actually says.
+[judge] Was Jim wise to creep back and watch the inn? Use two details to explain your view.
+   premise: My curiosity was stronger than my fear. (p. 30)
+   premise: I crept back to the bank, where I could see the road before our door. (p. 30)
+   premise: Finally he took a wrong turn, and ran a few steps past me, crying: “Johnny, Black Dog, Dirk, don’t leave old Pew, mates!” (p. 33)
+   starter: I think Jim’s choice was... because...
+   checklist: Jim’s curiosity and what his hiding place lets him see. (p. 30)
+   checklist: The danger when Pew passes close to Jim. (p. 33)
+   talk: You can defend either view if you weigh both the useful information and the danger.
+
+== PANELS ==
+--- panel 1 (Reader p. 30)
+  caption: Jim is afraid, but his curiosity is stronger. He wants to see what is happening.
+  alt text: Jim peers anxiously from a low roadside bank.
+  Jim: I want to know what happens.
+--- panel 2 (Reader p. 30)
+  caption: He creeps back to the bank. From there, he can watch the road in front of the inn.
+  alt text: Jim watches the inn door from behind the bank.
+  Jim: I can see our door from here.
+--- panel 3 (Reader p. 30)
+  caption: Seven or eight enemies arrive. Jim sees three holding hands, with the blind man in the middle.
+  alt text: Two seamen guide Pew by the hands as they run.
+  Jim: The blind man is between two men.
+--- panel 4 (Reader p. 30-31)
+  caption: The men pause at the open door. The blind man shouts at them to go inside.
+  alt text: Pew urges two companions through the inn’s open door.
+  Pew: Go inside!
+--- panel 5 (Reader p. 31)
+  caption: A shout announces Bill’s death. The blind man orders a search of Bill and the chest.
+  alt text: Pew gives search orders from the road.
+  Pew: Search him! Get the chest!
+--- panel 6 (Reader p. 31)
+  caption: Jim hears the men’s feet rattling up the stairs. Sound helps him follow the raid from hiding.
+  alt text: Two pairs of feet climb the inn stairs.
+  Jim: I hear them on our stairs.
+--- panel 7 (Reader p. 31)
+  caption: The captain’s window opens with a crash. A man leans out to speak to the blind man below.
+  alt text: A seaman leans from the broken upstairs window.
+  Jim: A man calls from the window.
+--- panel 8 (Reader p. 31)
+  caption: The man calls the blind man Pew. Someone has already searched the captain’s chest.
+  alt text: A seaman examines the open chest in the captain’s room.
+  The seaman: Someone has searched the chest.
+--- panel 9 (Reader p. 31)
+  caption: The money is still there. Pew wants something he calls “Flint’s fist.” Its meaning is still a mystery here.
+  alt text: Pew angrily calls up toward the window.
+  Pew: I mean Flint’s fist!
+--- panel 10 (Reader p. 31)
+  caption: Pew asks whether the missing thing is on Bill. A voice says Bill has already been searched.
+  alt text: Pew listens toward the inn doorway.
+  Pew: Is it on Bill?
+--- panel 11 (Reader p. 31-32)
+  caption: Pew blames Jim. He orders the men to scatter, find Jim and his mother, and clear the house.
+  alt text: Pew strikes his stick on the road while ordering a search.
+  Pew: Scatter and find them!
+--- panel 12 (Reader p. 32)
+  caption: The search wrecks the inn. Furniture is thrown over, and doors are kicked in.
+  alt text: Overturned furniture and a damaged door fill the empty parlor.
+  Jim: They are smashing our inn.
+--- panel 13 (Reader p. 32)
+  caption: The men return to the road. They say Jim and his mother are nowhere to be found.
+  alt text: Two seamen return to Pew with an unsuccessful search report.
+  The seaman: We cannot find them.
+--- panel 14 (Reader p. 32)
+  caption: A whistle sounds twice from the hillside. The men understand it as a warning of danger.
+  alt text: Two seamen listen toward the hillside at night.
+  Jim: The whistle warns them of danger.
+--- panel 15 (Reader p. 32)
+  caption: Pew still wants a search. Two men look around while watching for danger; the others hesitate.
+  alt text: Two seamen search cautiously while looking toward the hill.
+  Jim: They search, but watch for danger.
+--- panel 16 (Reader p. 32)
+  caption: Pew says the missing thing could make them as rich as kings. He calls the men cowardly for delaying.
+  alt text: Pew argues fiercely with a hesitant companion.
+  Pew: You could be as rich as kings!
+--- panel 17 (Reader p. 33)
+  caption: The men want to leave with the doubloons. One urges Pew to take the coins and stop shouting.
+  alt text: Two companions urge Pew to leave.
+  The seaman: Take the coins, Pew. Let’s go.
+--- panel 18 (Reader p. 33)
+  caption: Pew becomes so angry that he strikes at his companions with his stick.
+  alt text: Pew raises his stick as two companions recoil out of reach.
+  Jim: His anger turns into blows.
+--- panel 19 (Reader p. 33)
+  caption: The men threaten Pew. They try to catch his stick and take it away, but fail.
+  alt text: Two seamen reach toward Pew’s stick without catching it.
+  Jim: They try to take his stick.
+--- panel 20 (Reader p. 33)
+  caption: Jim says their quarrel saves him and his mother. While the men argue, galloping horses approach.
+  alt text: Jim listens alertly from his hiding place.
+  Jim: Now I hear galloping horses.
+--- panel 21 (Reader p. 33)
+  caption: A pistol shot is the last warning. The buccaneers run in every direction.
+  alt text: Two buccaneers flee in different directions.
+  Jim: The men scatter and run.
+--- panel 22 (Reader p. 33)
+  caption: The men leave Pew behind. He taps up and down the road, desperately calling for them.
+  alt text: Pew calls for companions on an empty road.
+  Pew: Where are my mates?
+--- panel 23 (Reader p. 33)
+  caption: Pew takes a wrong turn and runs close past Jim. He calls for Johnny, Black Dog and Dirk.
+  alt text: Pew passes close to hidden Jim while calling for his companions.
+  Pew: Don’t leave me, mates!
+--- panel 24 (Reader p. 33)
+  caption: Four or five riders gallop down the slope. Help is arriving, but Pew is still in the road.
+  alt text: Four riders gallop downhill in the night.
+  Jim: Riders are coming down the hill.
+--- panel 25 (Reader p. 34)
+  caption: Pew realizes his mistake. He turns, rolls into a ditch, then scrambles up again.
+  alt text: Pew scrambles upright out of the roadside ditch.
+  Jim: He scrambles out of the ditch.
+--- panel 26 (Reader p. 34)
+  caption: Confused, Pew runs under one horse. Its rider tries to save him, but cannot stop the accident.
+  alt text: A shocked rider pulls back his reins.
+  Jim: The rider tries to save him.
+--- panel 27 (Reader p. 34-35)
+  caption: Jim calls to the horrified riders. One is the messenger. The rest are revenue officers he met on the way; news of the lugger had started them in this direction.
+  alt text: Jim hails Supervisor Dance and the young messenger.
+  Jim: I am here!
+--- panel 28 (Reader p. 35)
+  caption: Pew is dead. Jim’s mother is carried to the hamlet, where cold water and salts bring her round.
+  alt text: Jim sits beside his revived mother in the hamlet.
+  Jim: Mother is awake again.
+--- panel 29 (Reader p. 35)
+  caption: Dance rides to Kitt’s Hole. The lugger is already moving away, though it is still close to shore.
+  alt text: Dance watches a lugger moving away from the shore.
+  Jim: When Mr. Dance got there, the lugger was already moving.
+--- panel 30 (Reader p. 35)
+  caption: A voice threatens Dance, and a bullet whistles past. Soon the lugger disappears.
+  alt text: The lugger recedes into the dark water.
+  Jim: Mr. Dance could not stop the lugger.
+--- panel 31 (Reader p. 35)
+  caption: Jim returns to the Admiral Benbow with Dance. The smashed house shows how badly the family has been harmed.
+  alt text: Jim and Dance inspect the wrecked inn.
+  Jim: Our inn is ruined.
+--- panel 32 (Reader p. 35)
+  caption: Dance asks what the men wanted. Jim believes the thing in his pocket is the answer and wants Livesey to have it.
+  alt text: Jim points to his pocket while speaking with Dance.
+  Jim: I want to take it to Dr. Livesey.
+--- panel 33 (Reader p. 35)
+  caption: Dance plans to report to Dr. Livesey. He worries how Pew’s death will be described and offers to take Jim.
+  alt text: Dance offers to take Jim to Dr. Livesey.
+  Mr. Dance: I will take you with me.
+--- panel 34 (Reader p. 35-36)
+  caption: Jim and Dance walk back to the hamlet. Jim tells his mother what he plans to do.
+  alt text: Jim tells his mother his plan while Dance waits.
+  Jim: I will go with Mr. Dance.
+--- panel 35 (Reader p. 36)
+  caption: They set off at a bouncing trot toward Dr. Livesey’s house. Jim is bringing the mystery to someone he trusts.
+  alt text: Horses trot along the night road toward Dr. Livesey’s house.
+  Jim: We are on our way.
+--- vocabulary curiosity: A strong wish to find out about something.
+--- vocabulary shirking: Avoiding work or a duty.
+--- vocabulary lubbers: Clumsy people, especially people without sailing skill.
+--- vocabulary audible: Loud enough to be heard.
+--- vocabulary pluck: Courage when facing danger.
+--- vocabulary doubloons: Coins; here, the money the men say they have.
+--- vocabulary frenzy: A state of wild excitement or fear.
+--- vocabulary revenue-officers: Officers who enforce laws about taxes and goods brought into the country.
+--- vocabulary lugger: A small sailing vessel with a particular kind of sail.
+--- vocabulary hamlet: A small village.
+--- true/false 1: Jim’s curiosity is stronger than his fear. True. His curiosity is stronger. (p. 30).
+--- true/false 2: The blind beggar runs between two men holding his hands. True. The middle man is the blind beggar. (p. 30).
+--- true/false 3: The chest is still untouched when the men find it. Fib. Someone has already been through the chest. (p. 31).
+--- true/false 4: The warning whistle comes from the hillside. True. The signal comes from the hillside. (p. 32).
+--- true/false 5: The men say they have the doubloons. True. They say they have the doubloons. (p. 33).
+--- true/false 6: Pew calmly thanks the men for wanting to leave. Fib. Pew’s anger rose, and he struck at them. (p. 33).
+--- true/false 7: Jim says the quarrel puts him in greater danger. Fib. Jim says the quarrel saved them. (p. 33).
+--- true/false 8: A church bell is the last signal of danger. Fib. The last signal is a pistol shot from the hedge. (p. 33).
+--- true/false 9: Jim’s mother is carried to the hamlet. True. They carry her up to the hamlet. (p. 35).
+--- true/false 10: Jim wants to get the thing in his pocket to Dr. Livesey. True. He says he would like to get it to Dr. Livesey. (p. 35).
+
+Capitalized words in captions/dialogue that appear nowhere in the book text (likely fine, e.g. "Sire", but confirm no invented facts):
+  
+
+Exceptions applied / notes:
+  vocab curiosity: Meaning written for this comic and checked in the Reader context, printed p. 30.
+  vocab shirking: Meaning written for this comic and checked in the Reader context, printed p. 31.
+  vocab lubbers: Meaning written for this comic and checked in the Reader context, printed p. 31.
+  vocab audible: Meaning written for this comic and checked in the Reader context, printed p. 32.
+  vocab pluck: Meaning written for this comic and checked in the Reader context, printed p. 32.
+  vocab doubloons: Meaning written for this comic and checked in the Reader context, printed p. 33.
+  vocab frenzy: Meaning written for this comic and checked in the Reader context, printed p. 33.
+  vocab revenue-officers: Meaning written for this comic and checked in the Reader context, printed p. 34-35.
+  vocab lugger: Meaning written for this comic and checked in the Reader context, printed p. 35.
+  vocab hamlet: Meaning written for this comic and checked in the Reader context, printed p. 35.
+  comicSays speakers (confirm each is one person): Jim, Mr. Dance, Pew

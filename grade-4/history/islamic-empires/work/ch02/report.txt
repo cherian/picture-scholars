@@ -1,0 +1,33 @@
+== Medieval Islamic Empires, Chapter 2: Muhammad ==
+Reader text: 132 lines (pdf p15-20); heading check: OK
+Teacher text: 287 lines (pdf p27-31)
+
+BIG QUESTION: What does Muhammad’s decision regarding the replacement of the holy stone reveal about his character?
+OBJECTIVES: ✓ ✓ Describe Muhammad’s early life. (RI.4.2) ✓ ✓ Summarize Muhammad’s message. (RI.4.2) ✓ ✓ Identify the reasons for and the events of the Hegira. (RI.4.3) ✓ ✓ Understandthemeaningofthefollowingdomain-specificvocabulary:sacred,clan,andmeditate(RI.4.4)
+
+
+VERIFIED SETUP REPAIRS (supersede original parser counts):
+Original extraction report retained in work/setup/extract-chNN.log. These notes use the hand-checked guide and assessment audits.
+Reader: read-text.py layout, offset3, followed by work/repair-reader-order.py; all 6 pages preserve the PDF character inventory.
+GUIDE STUDY QUESTIONS: 6 labeled blocks with official responses on TG PDF[29, 30]; Big Question response PDF31.
+Optional art question blocks: 0; see work/setup/guide-audit.md. No chapter lacks study questions.
+
+CORE VOCABULARY (complete verified list; TG PDF[27]):
+  sacred (adj.): related to religion; holy
+  clan (n.): a group of families claiming a common ancestor
+  meditate (v.): to think quietly or carefully about something
+  Verified 3 entries; parser omissions repaired: none
+
+ACTIVITY PAGES AND OFFICIAL ANSWERS (all key entries: TG PDF74 / printed69):
+  AP1.1 World Map, TG PDF62: shared reference map, no numbered question key.
+  No AP2.x; Ch2 vocabulary is revisited in cumulative AP3.2 under Ch3.
+
+TIMELINE CARDS (clean event captions; no map labels, Big Question, or unit footer):
+  TL PDF8 [CHAPTER CARD; printed date: 622 CE; TG placement: 600s, TG PDF p31]: In 622 CE, Muhammad and his followers escaped to Medina (the Hegira).
+
+UNIT ASSESSMENT: 20 verified items across the unit; 5 assigned to this chapter.
+Chapter items: Q5 [official b], Q6 [official b], Q7 [official b], Q14 [official d], Q18 [official c]
+All options and chapter-mapping reasons are in assessment.txt; scored indexes and per-item sources are in keys.json.
+KEY COUNTS: 5 scored Unit Assessment keys; 0 numbered activity-key entries.
+
+SOURCE CAUTIONS: read work/readme-sources.md and work/AUTHORING-BRIEF.md before authoring. Preserve source errors in transcripts; do not turn them into new facts.

@@ -1,0 +1,52 @@
+== Medieval Islamic Empires, Chapter 5: The Crusades ==
+Reader text: 168 lines (pdf p37-46); heading check: OK
+Teacher text: 377 lines (pdf p47-53)
+
+BIG QUESTION: What events caused the First Crusade?
+OBJECTIVES (verified TG PDF47): Identify the events that resulted in the Crusades and the outcome of the Crusades. (RI.4.3); Identify the key historical figures in the Crusades, including Richard the Lionhearted and Saladin. (RI.4.2); Describe Islam’s capture of Constantinople under the leadership of the Ottoman Turks. (RI.4.3); Understand the meaning of the following domain-specific vocabulary: cause, crusader, heretic, and infidel. (RI.4.4)
+
+
+VERIFIED SETUP REPAIRS (supersede original parser counts):
+Original extraction report retained in work/setup/extract-chNN.log. These notes use the hand-checked guide and assessment audits.
+Reader: read-text.py layout, offset3, followed by work/repair-reader-order.py; all 10 pages preserve the PDF character inventory.
+GUIDE STUDY QUESTIONS: 10 labeled blocks with official responses on TG PDF[49, 50, 51]; Big Question response PDF52.
+Optional art question blocks: 0; see work/setup/guide-audit.md. No chapter lacks study questions.
+
+CORE VOCABULARY (complete verified list; TG PDF[47, 48]):
+  cause (n.): something that a group of people believe in or fight for
+  crusader (n.): someone who participated in religious wars during the Middle Ages in which Christians from Europe attempted to take back the Holy Land and other territories from Muslims in the Middle East
+  heretic (n.): a person who does not accept or follow the ideas of a particular religion
+  infidel (n.): someone who does not believe in a certain religion or rejects its teachings
+  Verified 4 entries; parser omissions repaired: heretic, infidel; Chapter5 objectives
+
+ACTIVITY PAGES AND OFFICIAL ANSWERS (all key entries: TG PDF74 / printed69):
+  AP1.1 World Map, TG PDF62: shared reference map, no numbered question key.
+  ap5.1-q1: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: h
+  ap5.1-q2: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: i
+  ap5.1-q3: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: c
+  ap5.1-q4: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: j
+  ap5.1-q5: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: k
+  ap5.1-q6: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: f
+  ap5.1-q7: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: l
+  ap5.1-q8: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: a
+  ap5.1-q9: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: e
+  ap5.1-q10: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: d
+  ap5.1-q11: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: g
+  ap5.1-q12: Domain Vocabulary: Chapters 4–5; question PDF70; OFFICIAL ANSWER: b
+  ap5.2-q4: The Crusades; question PDF73; OFFICIAL ANSWER: about 2500 miles
+  ap5.2-q7: The Crusades; question PDF73; OFFICIAL ANSWER: the Third Crusade
+  ap5.2-q8: The Crusades; question PDF73; OFFICIAL ANSWER: by sea
+  AP5.2 map tasks1–3 and5–6 have no prose official key. No keys invented. AP4.1 is also referenced in Ch5 materials.
+
+TIMELINE CARDS (clean event captions; no map labels, Big Question, or unit footer):
+  TL PDF12 [CHAPTER CARD; printed date: 1096–1099 CE; TG placement: 1000s, TG PDF p52]: Pope Urban II called on Christians to recapture the Holy Land during the First Crusade (1096–1099 CE).
+  TL PDF13 [CHAPTER CARD; printed date: 1187 CE; TG placement: 1100s, TG PDF p52]: In 1187 CE, Saladin reclaimed Jerusalem.
+  TL PDF14 [CHAPTER CARD; printed date: 1192 CE; TG placement: 1100s, TG PDF p52]: In 1192 CE, at the end of the Third Crusade, Richard the Lionhearted and Saladin arrived at a compromise regarding the Holy Land.
+  TL PDF15 [CHAPTER CARD; printed date: 1453 CE; TG placement: 1400s, TG PDF p52]: In 1453 CE, the Ottoman Turks captured Constantinople and renamed it Istanbul. They converted the church Hagia Sophia into a mosque.
+
+UNIT ASSESSMENT: 20 verified items across the unit; 3 assigned to this chapter.
+Chapter items: Q10 [official c], Q11 [official b], Q15 [official h]
+All options and chapter-mapping reasons are in assessment.txt; scored indexes and per-item sources are in keys.json.
+KEY COUNTS: 3 scored Unit Assessment keys; 15 numbered activity-key entries.
+
+SOURCE CAUTIONS: read work/readme-sources.md and work/AUTHORING-BRIEF.md before authoring. Preserve source errors in transcripts; do not turn them into new facts.

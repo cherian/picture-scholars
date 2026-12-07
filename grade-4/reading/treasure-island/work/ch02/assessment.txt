@@ -1,0 +1,6 @@
+Teacher Guide verified: Alice R. Marshall, 2003, 133 PDF pages.
+This guide has no numbered multiple-choice/true-false Unit Assessment and no vocabulary exercise answer key.
+Chapter 2 has 3 assigned study question(s) (original number(s) 1, 2, 3) on guide PDF pp. 11–11.
+3 printed study response(s), of which 3 contain more than "Answers will vary."
+The unmodified source section is in tg.txt; verbatim sourced study responses and missing-answer flags are in keys.json.
+Any new MC, Fact or Fib, or filled vocabulary item must be Reader-based Practice with verbatim Reader evidence, not an invented official key.

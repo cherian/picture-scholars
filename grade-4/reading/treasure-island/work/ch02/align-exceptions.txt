@@ -1,0 +1,14 @@
+vocab|leer|Meaning written for this comic, checked against Reader context p. 9.
+vocab|oath|Meaning written for this comic, checked against Reader context p. 10.
+vocab|hilt|Meaning written for this comic, checked against Reader context p. 10.
+vocab|sheath|Meaning written for this comic, checked against Reader context p. 10.
+vocab|shipmate|Meaning written for this comic, checked against Reader context p. 11.
+vocab|retreat|Meaning written for this comic, checked against Reader context p. 11.
+vocab|sinewy|Meaning written for this comic, checked against Reader context p. 14.
+vocab|basin|Meaning written for this comic, checked against Reader context p. 14.
+neg|mc-2|Never describes Jim’s unfamiliarity with the visitor, not whether he is setting breakfast.
+neg|tf-6|The counterfactual had it not been intercepted confirms that the signboard did intercept the cut.
+neg|tf-8|No idea refers to the family’s uncertainty, not the doctor’s reason for visiting.
+neg|mc-10|The counterfactual says the cut would have struck Black Dog had it not been intercepted; the positive answer correctly names the intercepting signboard.
+neg|mc-14|No idea refers to Jim and his mother’s uncertainty; it does not negate the doctor’s stated visit to Jim’s father.
+neg|mc-15|The doctor rejects a wound with No, then positively states that the captain has had a stroke.

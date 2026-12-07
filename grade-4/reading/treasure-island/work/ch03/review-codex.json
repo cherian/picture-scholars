@@ -1,0 +1,18 @@
+{
+ "complete": true,
+ "scope": "full",
+ "fingerprint": "7e521b8dfdb112288fc410d7d1451f220824257bcb0d0b945732c7bd15db98dd",
+ "reviewed_at": "2026-12-06T15:38:55",
+ "findings": [
+  {
+   "severity": "low",
+   "item": "panel 32 / scene:32-quick-departure",
+   "problem": "The picture shows the blind man already moving away along the road, but his speech bubble \"That is done.\" is spoken there. In the book he says it in the parlor, right after passing the object to the captain and before he skips out. On the road Jim only hears his stick tapping.",
+   "quote": "“Now that’s done,” said the blind man. And with incredible accuracy and nimbleness, he skipped out of the parlor and into the road, where I could hear his stick tapping in the distance.",
+   "page": "p. 21",
+   "fix": "Change the panel 32 bubble to Jim's narration: who \"Jim\", text \"I could hear his stick tapping in the distance.\", with \"notail\": true. Remove 32 from comicSays.panels. Keep the caption and scene as they are.",
+   "id": "F1",
+   "status": "open"
+  }
+ ]
+}
